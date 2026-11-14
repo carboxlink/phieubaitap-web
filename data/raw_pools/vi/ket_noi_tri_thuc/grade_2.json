@@ -1,0 +1,372 @@
+{
+  "Tiếng Việt Tiểu Học (Kết Nối Tri Thức)|2|Tuần 1: Từ Chỉ Sự Vật, Hoạt Động & Câu Kiểu 'Ai là gì?'": {
+    "tracing_pool": [
+      {
+        "word": "học sinh",
+        "phonetic": "từ chỉ người",
+        "meaning_vi": "người đi học ở trường",
+        "image_keyword": "student"
+      },
+      {
+        "word": "giáo viên",
+        "phonetic": "từ chỉ người",
+        "meaning_vi": "thầy cô dạy học",
+        "image_keyword": "teacher"
+      },
+      {
+        "word": "bác sĩ",
+        "phonetic": "từ chỉ người",
+        "meaning_vi": "người khám chữa bệnh",
+        "image_keyword": "doctor"
+      },
+      {
+        "word": "thước kẻ",
+        "phonetic": "từ chỉ đồ vật",
+        "meaning_vi": "dụng cụ kẻ đường thẳng",
+        "image_keyword": "ruler"
+      },
+      {
+        "word": "hoa hướng dương",
+        "phonetic": "từ chỉ cây cối",
+        "meaning_vi": "loài hoa hướng về mặt trời",
+        "image_keyword": "flower"
+      },
+      {
+        "word": "chim bồ câu",
+        "phonetic": "từ chỉ con vật",
+        "meaning_vi": "loài chim biểu tượng hòa bình",
+        "image_keyword": "bird"
+      },
+      {
+        "word": "đọc sách",
+        "phonetic": "từ chỉ hoạt động",
+        "meaning_vi": "hoạt động xem và hiểu sách",
+        "image_keyword": "read"
+      },
+      {
+        "word": "tưới cây",
+        "phonetic": "từ chỉ hoạt động",
+        "meaning_vi": "hoạt động chăm sóc cây cối",
+        "image_keyword": "garden"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Bạn Lan là ai?",
+        "a": "Bạn Lan là học sinh lớp 2A."
+      },
+      {
+        "q": "Mẹ của em làm nghề gì?",
+        "a": "Mẹ của em là giáo viên tiểu học."
+      },
+      {
+        "q": "Chim bồ câu là loài vật gì?",
+        "a": "Chim bồ câu là biểu tượng của hòa bình."
+      },
+      {
+        "q": "Quyển sách Tiếng Việt là gì của em?",
+        "a": "Là người bạn thân thiết của em."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Dòng nào dưới đây chỉ gồm các 'Từ chỉ sự vật' (người, đồ vật, con vật, cây cối)?",
+        "options": [
+          "chạy nhảy, ca hát, múa, đọc sách",
+          "xinh đẹp, chăm chỉ, hiền lành, trắng tinh",
+          "học bài, cái bàn, thông minh, đi bộ",
+          "cô giáo, quyển vở, con mèo, cây bàng"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Từ chỉ sự vật dùng để gọi tên người (cô giáo), đồ vật (quyển vở), con vật (con mèo), cây cối (cây bàng)."
+      },
+      {
+        "question_stem": "Từ nào trong câu 'Bạn Minh đang tưới hoa ngoài vườn' là từ chỉ hoạt động?",
+        "options": [
+          "Bạn Minh",
+          "tưới",
+          "hoa",
+          "vườn"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'tưới' là từ chỉ hoạt động (việc làm của bạn Minh)."
+      },
+      {
+        "question_stem": "Câu nào dưới đây được viết theo mẫu câu 'Ai là gì?'?",
+        "options": [
+          "Bố em là kỹ sư xây dựng.",
+          "Bố em đang đọc báo ở phòng khách.",
+          "Bố em rất hiền và thương con.",
+          "Bố em chở em đi học mỗi sáng."
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Mẫu câu 'Ai là gì?' có từ 'là' ở giữa dùng để giới thiệu hoặc nhận định ('Bố em là kỹ sư xây dựng.')."
+      },
+      {
+        "question_stem": "Trong câu 'Tre là cánh tay của người nông dân', bộ phận trả lời cho câu hỏi 'Là gì?' là:",
+        "options": [
+          "là cánh tay của người nông dân",
+          "Tre",
+          "của người nông dân",
+          "Tre là"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Bộ phận đứng từ chữ 'là' trở về sau trả lời cho câu hỏi 'Là gì?'."
+      },
+      {
+        "question_stem": "Từ nào dưới đây KHÔNG cùng nhóm với các từ còn lại?",
+        "options": [
+          "bút mực",
+          "cặp sách",
+          "bảng đen",
+          "quét nhà"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'quét nhà' là từ chỉ hoạt động, còn 'bút mực, cặp sách, bảng đen' là từ chỉ đồ vật."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Em _________ (từ nối câu giới thiệu) học sinh lớp Hai.",
+        "correct_word": "là",
+        "first_letter_hint": "l"
+      },
+      {
+        "sentence_with_blank": "Cô giáo đang _________ (hoạt động viết lên bảng) bài trên bảng lớp.",
+        "correct_word": "viết",
+        "first_letter_hint": "v"
+      },
+      {
+        "sentence_with_blank": "Cây _________ (loài cây hoa đỏ nở mùa hè) vĩ nở hoa đỏ rực sân trường.",
+        "correct_word": "phượng",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "Bác sĩ là người khám và chữa bệnh ở _________ (nơi làm việc).",
+        "correct_word": "bệnh viện",
+        "first_letter_hint": "b"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "Bạn / Mai / là / lớp / trưởng / lớp / em / .",
+        "correct_sentence": "Bạn Mai là lớp trưởng lớp em."
+      },
+      {
+        "scrambled_text": "Trẻ / em / là / tương / lai / của / đất / nước / .",
+        "correct_sentence": "Trẻ em là tương lai của đất nước."
+      },
+      {
+        "scrambled_text": "Chúng / em / đang / đọc / sách / trong / thư / viện / .",
+        "correct_sentence": "Chúng em đang đọc sách trong thư viện."
+      },
+      {
+        "scrambled_text": "Chiếc / cặp / sách / là / người / bạn / thân / của / em / .",
+        "correct_sentence": "Chiếc cặp sách là người bạn thân của em."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn văn: Ngày đầu năm học mới",
+        "passage_text": "Sáng mùa thu trong xanh, An tung tăng cắp sách tới trường. Năm nay An đã là học sinh lớp Hai. Trong lớp học mới, bàn ghế gỗ thơm mùi sơn mới. Cô giáo của An là cô Thảo. Cô vừa dịu dàng vừa ân cần hướng dẫn cả lớp mở trang sách đầu tiên.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Tìm 3 từ chỉ sự vật có trong đoạn văn trên.",
+            "answer": "Học sinh, bàn ghế, cô giáo (hoặc sách, lớp học)."
+          },
+          {
+            "id": 2,
+            "question": "Tìm 1 câu văn theo mẫu 'Ai là gì?' có trong đoạn văn trên.",
+            "answer": "Năm nay An đã là học sinh lớp Hai. (hoặc: Cô giáo của An là cô Thảo)."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Việt Tiểu Học (Kết Nối Tri Thức)|2|Tuần 15: Phân Biệt Chính Tả (l/n, r/d/gi) & Câu Kiểu 'Ai làm gì?'": {
+    "tracing_pool": [
+      {
+        "word": "hoa sen",
+        "phonetic": "quốc hoa Việt Nam",
+        "meaning_vi": "nở trong đầm mùa hạ",
+        "image_keyword": "flower"
+      },
+      {
+        "word": "cánh diều",
+        "phonetic": "âm đầu d",
+        "meaning_vi": "bay cao trên bầu trời",
+        "image_keyword": "kite"
+      },
+      {
+        "word": "tiếng trống",
+        "phonetic": "âm đầu tr",
+        "meaning_vi": "gióng giả gọi vào lớp",
+        "image_keyword": "bell"
+      },
+      {
+        "word": "ngọn núi",
+        "phonetic": "âm đầu n",
+        "meaning_vi": "vùng đất nhô rất cao",
+        "image_keyword": "mountain"
+      },
+      {
+        "word": "bầu trời",
+        "phonetic": "âm đầu tr",
+        "meaning_vi": "không gian xanh cao trên đầu",
+        "image_keyword": "sky"
+      },
+      {
+        "word": "cơn gió",
+        "phonetic": "âm đầu gi",
+        "meaning_vi": "không khí chuyển động mát mẻ",
+        "image_keyword": "windy"
+      },
+      {
+        "word": "ríu rít",
+        "phonetic": "âm đầu r",
+        "meaning_vi": "tiếng chim hót vui vẻ",
+        "image_keyword": "bird"
+      },
+      {
+        "word": "long lanh",
+        "phonetic": "âm đầu l",
+        "meaning_vi": "sáng lấp lánh như giọt sương",
+        "image_keyword": "water"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Đàn chim én đang làm gì?",
+        "a": "Đang chao liệng trên bầu trời mùa xuân."
+      },
+      {
+        "q": "Các bạn học sinh đang làm gì trên sân trường?",
+        "a": "Đang xếp hàng ngay ngắn tập thể dục."
+      },
+      {
+        "q": "Bác nông dân đang làm gì ngoài đồng?",
+        "a": "Đang cày ruộng và chăm sóc lúa non."
+      },
+      {
+        "q": "Chị gió mùa thu đang làm gì?",
+        "a": "Đang thổi mát rượi qua hàng cây."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Điền chữ 'l' hoặc 'n' thích hợp vào chỗ trống: 'Hạt gạo ______àng ta / Có vị phù sa'.",
+        "options": [
+          "l",
+          "n",
+          "r",
+          "d"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'Hạt gạo làng ta' (làng xóm viết bằng chữ 'l')."
+      },
+      {
+        "question_stem": "Chọn cặp từ viết ĐÚNG chính tả để điền vào câu: 'Cơn ______ó thổi làm cánh ______iều bay cao'.",
+        "options": [
+          "gió - diều",
+          "dó - giều",
+          "ró - diều",
+          "gió - riều"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'cơn gió' viết bằng 'gi', 'cánh diều' viết bằng 'd'."
+      },
+      {
+        "question_stem": "Câu nào dưới đây được viết theo mẫu câu 'Ai làm gì?'?",
+        "options": [
+          "Đàn cò trắng sải cánh bay qua cánh đồng.",
+          "Cánh đồng quê em rộng mênh mông.",
+          "Đàn cò trắng là bạn của nhà nông.",
+          "Bầu trời mùa thu xanh ngắt một màu."
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Câu 'Đàn cò trắng sải cánh bay qua cánh đồng' kể về hoạt động bay của đàn cò (Ai làm gì?)."
+      },
+      {
+        "question_stem": "Tìm từ viết SAI chính tả trong các từ sau:",
+        "options": [
+          "nưu niệm",
+          "lưu luyến",
+          "nắng nóng",
+          "lung linh"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'nưu niệm' viết sai, viết đúng phải là 'lưu niệm'."
+      },
+      {
+        "question_stem": "Điền 'r', 'd' hoặc 'gi' vào chỗ trống: 'Tiếng chim hót ______íu ______ít trong vòm lá'.",
+        "options": [
+          "d - d",
+          "gi - gi",
+          "r - d",
+          "r - r"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Từ láy 'ríu rít' viết bằng âm đầu 'r'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Giọt sương sớm _________ (l/n + ong) lanh trên phiến lá.",
+        "correct_word": "long",
+        "first_letter_hint": "l"
+      },
+      {
+        "sentence_with_blank": "Cô _________ (r/d/gi + áo) dạy chúng em viết chữ đẹp.",
+        "correct_word": "giáo",
+        "first_letter_hint": "g"
+      },
+      {
+        "sentence_with_blank": "Ánh mặt trời _________ (r/d/gi + ực) rỡ chiếu xuống mặt biển.",
+        "correct_word": "rực",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "Mẹ em đang _________ (n/l + ấu) bữa cơm tối thơm phức.",
+        "correct_word": "nấu",
+        "first_letter_hint": "n"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "Đàn / cá / vàng / bơi / lội / tung / tăng / .",
+        "correct_sentence": "Đàn cá vàng bơi lội tung tăng."
+      },
+      {
+        "scrambled_text": "Những / chú / chim / sâu / nhảy / nhót / trên / cành / .",
+        "correct_sentence": "Những chú chim sâu nhảy nhót trên cành."
+      },
+      {
+        "scrambled_text": "Em / cùng / các / bạn / trồng / cây / xanh / .",
+        "correct_sentence": "Em cùng các bạn trồng cây xanh."
+      },
+      {
+        "scrambled_text": "Cơn / gió / mát / thổi / qua / cánh / đồng / lúa / .",
+        "correct_sentence": "Cơn gió mát thổi qua cánh đồng lúa."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn văn: Buổi sáng trên quê hương",
+        "passage_text": "Ông mặt trời từ từ nhô lên sau dãy núi xa. Những giọt sương đêm còn đọng long lanh trên ngọn cỏ. Trên cành cây cao, đàn chim khuyên ríu rít gọi nhau đi tìm mồi. Ngoài cánh đồng, các bác nông dân đang vui vẻ gặt những bông lúa chín vàng.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Trên cành cây cao, đàn chim khuyên đang làm gì?",
+            "answer": "Đàn chim khuyên ríu rít gọi nhau đi tìm mồi."
+          },
+          {
+            "id": 2,
+            "question": "Ngoài cánh đồng, các bác nông dân đang làm gì?",
+            "answer": "Các bác nông dân đang vui vẻ gặt những bông lúa chín vàng."
+          }
+        ]
+      }
+    ]
+  }
+}

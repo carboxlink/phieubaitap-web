@@ -1,0 +1,372 @@
+{
+  "Luyện Thi TOEIC & TOEFL (Chuẩn ETS)|3|TOEIC 450+ Unit 1: Photographs & Office Routines (Part 1 & 2)": {
+    "tracing_pool": [
+      {
+        "word": "conference room",
+        "phonetic": "/ˈkɒn.fər.əns ruːm/",
+        "meaning_vi": "phòng họp",
+        "image_keyword": "office"
+      },
+      {
+        "word": "photocopier",
+        "phonetic": "/ˈfəʊ.təʊˌkɒp.i.ər/",
+        "meaning_vi": "máy phô-tô / sao chụp",
+        "image_keyword": "computer"
+      },
+      {
+        "word": "document",
+        "phonetic": "/ˈdɒk.jə.mənt/",
+        "meaning_vi": "tài liệu / văn bản",
+        "image_keyword": "book"
+      },
+      {
+        "word": "colleague",
+        "phonetic": "/ˈkɒl.iːɡ/",
+        "meaning_vi": "đồng nghiệp",
+        "image_keyword": "friendly"
+      },
+      {
+        "word": "receptionist",
+        "phonetic": "/rɪˈsep.ʃən.ɪst/",
+        "meaning_vi": "nhân viên lễ tân",
+        "image_keyword": "girl"
+      },
+      {
+        "word": "projector",
+        "phonetic": "/prəˈdʒek.tər/",
+        "meaning_vi": "máy chiếu",
+        "image_keyword": "tvshow"
+      },
+      {
+        "word": "signature",
+        "phonetic": "/ˈsɪɡ.nə.tʃər/",
+        "meaning_vi": "chữ ký",
+        "image_keyword": "pen"
+      },
+      {
+        "word": "schedule",
+        "phonetic": "/ˈʃed.juːl/",
+        "meaning_vi": "lịch trình / kế hoạch",
+        "image_keyword": "calendar"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "When will the staff meeting begin?",
+        "a": "At 10:00 AM in Conference Room B."
+      },
+      {
+        "q": "Who is setting up the projector for the presentation?",
+        "a": "Mr. Tanaka from the IT department."
+      },
+      {
+        "q": "Where should I leave these signed documents?",
+        "a": "Please hand them to the receptionist at the front desk."
+      },
+      {
+        "q": "Why isn't the photocopier working?",
+        "a": "It ran out of paper this morning."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "[TOEIC Part 5] Please review the attached ______ carefully before signing the bottom page.",
+        "options": [
+          "colleague",
+          "receptionist",
+          "document",
+          "projector"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Vui lòng xem kỹ tài liệu đính kèm ('attached document') trước khi ký vào trang cuối."
+      },
+      {
+        "question_stem": "Ms. Lin asked her ______ in the sales department to help prepare the monthly report.",
+        "options": [
+          "photocopiers",
+          "colleagues",
+          "signatures",
+          "schedules"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Cô Lin nhờ các đồng nghiệp ('colleagues') ở phòng kinh doanh hỗ trợ chuẩn bị báo cáo tháng."
+      },
+      {
+        "question_stem": "Visitors must sign in with the ______ at the main lobby desk to receive a security badge.",
+        "options": [
+          "projector",
+          "document",
+          "signature",
+          "receptionist"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Khách đến thăm phải đăng ký với nhân viên lễ tân ('receptionist') ở quầy sảnh chính."
+      },
+      {
+        "question_stem": "We need to connect the laptop to the ______ so everyone in the room can see the slides.",
+        "options": [
+          "signature",
+          "projector",
+          "colleague",
+          "schedule"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Kết nối máy tính xách tay với máy chiếu ('projector') để mọi người trong phòng nhìn thấy slide."
+      },
+      {
+        "question_stem": "The manager's ______ is required on all purchase orders over $500.",
+        "options": [
+          "signature",
+          "photocopier",
+          "receptionist",
+          "projector"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chữ ký của giám đốc ('manager's signature') là bắt buộc trên mọi đơn đặt hàng trên 500 đô la."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "The weekly team meeting will be held in the _________ (phòng họp).",
+        "correct_word": "conference room",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "Could you make ten copies of this report on the _________ (máy phô-tô)?",
+        "correct_word": "photocopier",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "We need the director's _________ (chữ ký) on this contract today.",
+        "correct_word": "signature",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "Please check your work _________ (lịch trình) for next week.",
+        "correct_word": "schedule",
+        "first_letter_hint": "s"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "is / The / meeting / in / the / conference / room / .",
+        "correct_sentence": "The meeting is in the conference room."
+      },
+      {
+        "scrambled_text": "Please / give / the / document / to / the / receptionist / .",
+        "correct_sentence": "Please give the document to the receptionist."
+      },
+      {
+        "scrambled_text": "connected / He / his / laptop / to / the / projector / .",
+        "correct_sentence": "He connected his laptop to the projector."
+      },
+      {
+        "scrambled_text": "requires / This / form / your / manager's / signature / .",
+        "correct_sentence": "This form requires your manager's signature."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "[TOEIC Part 7 Office Memo] New Photocopier Installation",
+        "passage_text": "MEMORANDUM\nTo: All Office Staff\nFrom: Facilities Management\nDate: November 10\nSubject: New Photocopier on the 3rd Floor\n\nPlease be advised that a new high-speed photocopier has been installed next to Conference Room A on the third floor. A technician will conduct a 15-minute training session tomorrow at 9:30 AM to show employees how to scan documents directly to email. If you experience any paper jams, please notify the receptionist at extension 101.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Where was the new high-speed photocopier installed?",
+            "answer": "Next to Conference Room A on the third floor."
+          },
+          {
+            "id": 2,
+            "question": "Who should employees contact if there is a paper jam?",
+            "answer": "They should notify the receptionist at extension 101."
+          }
+        ]
+      }
+    ]
+  },
+  "Luyện Thi TOEIC & TOEFL (Chuẩn ETS)|3|TOEIC 450+ Unit 2: Business Travel, Flights & Reservations": {
+    "tracing_pool": [
+      {
+        "word": "itinerary",
+        "phonetic": "/aɪˈtɪn.ər.ər.i/",
+        "meaning_vi": "lịch trình chuyến đi",
+        "image_keyword": "calendar"
+      },
+      {
+        "word": "boarding pass",
+        "phonetic": "/ˈbɔː.dɪŋ pɑːs/",
+        "meaning_vi": "thẻ lên máy bay",
+        "image_keyword": "plane"
+      },
+      {
+        "word": "reservation",
+        "phonetic": "/ˌrez.əˈveɪ.ʃən/",
+        "meaning_vi": "sự đặt chỗ trước (khách sạn/nhà hàng)",
+        "image_keyword": "building"
+      },
+      {
+        "word": "luggage",
+        "phonetic": "/ˈlʌɡ.ɪdʒ/",
+        "meaning_vi": "hành lý",
+        "image_keyword": "bag"
+      },
+      {
+        "word": "departure",
+        "phonetic": "/dɪˈpɑː.tʃər/",
+        "meaning_vi": "sự khởi hành / giờ bay",
+        "image_keyword": "plane"
+      },
+      {
+        "word": "destination",
+        "phonetic": "/ˌdes.tɪˈneɪ.ʃən/",
+        "meaning_vi": "điểm đến",
+        "image_keyword": "city"
+      },
+      {
+        "word": "shuttle bus",
+        "phonetic": "/ˈʃʌt.əl bʌs/",
+        "meaning_vi": "xe buýt đưa đón sân bay",
+        "image_keyword": "bus"
+      },
+      {
+        "word": "complimentary",
+        "phonetic": "/ˌkɒm.plɪˈmen.tər.i/",
+        "meaning_vi": "miễn phí (đi kèm dịch vụ)",
+        "image_keyword": "present"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What document do you need to show at the airport gate?",
+        "a": "Your passport and boarding pass."
+      },
+      {
+        "q": "How can hotel guests get from the airport to the Grand Hotel?",
+        "a": "By taking the complimentary hotel shuttle bus."
+      },
+      {
+        "q": "Did you book a room for Mr. Miller in Tokyo?",
+        "a": "Yes, I made a three-night reservation for him."
+      },
+      {
+        "q": "Where can I find the flight times and hotel addresses?",
+        "a": "They are all listed on your travel itinerary."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "[TOEIC Part 5] All hotel guests enjoy a ______ continental breakfast in the dining lounge from 6:30 AM to 9:30 AM.",
+        "options": [
+          "complimentary",
+          "mandatory",
+          "postponed",
+          "broken"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Trong đề thi TOEIC, 'complimentary breakfast' (bữa sáng miễn phí đi kèm phòng khách sạn) là cụm từ xuất hiện cực kỳ thường xuyên."
+      },
+      {
+        "question_stem": "Passengers are reminded to keep their carry-on ______ with them at all times inside the airport terminal.",
+        "options": [
+          "luggage",
+          "departure",
+          "destination",
+          "itinerary"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'carry-on luggage' nghĩa là hành lý xách tay."
+      },
+      {
+        "question_stem": "Ms. Gomez printed her ______ at the airport kiosk before heading to Departure Gate 14.",
+        "options": [
+          "shuttle bus",
+          "boarding pass",
+          "receptionist",
+          "photocopier"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "In thẻ lên máy bay ('boarding pass') tại quầy tự động ở sân bay."
+      },
+      {
+        "question_stem": "The travel agency sent Mr. Park his updated travel ______, including flight numbers and hotel details.",
+        "options": [
+          "itinerary",
+          "luggage",
+          "passenger",
+          "signature"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'travel itinerary' là bản lịch trình chi tiết của chuyến công tác."
+      },
+      {
+        "question_stem": "Flight VN254 to Hanoi has been delayed, and the new ______ time is 4:45 PM.",
+        "options": [
+          "reservation",
+          "luggage",
+          "departure",
+          "colleague"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'departure time' nghĩa là thời gian khởi hành / giờ cất cánh."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "I would like to make a hotel _________ (đặt phòng trước) for two nights.",
+        "correct_word": "reservation",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "Please show your passport and _________ (thẻ lên máy bay) at Gate 12.",
+        "correct_word": "boarding pass",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "The hotel offers a _________ (miễn phí) shuttle bus to the airport.",
+        "correct_word": "complimentary",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "Your complete travel _________ (lịch trình chuyến đi) has been sent to your email.",
+        "correct_word": "itinerary",
+        "first_letter_hint": "i"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "made / I / a / hotel / reservation / for / three / nights / .",
+        "correct_sentence": "I made a hotel reservation for three nights."
+      },
+      {
+        "scrambled_text": "show / Please / your / boarding / pass / at / the / gate / .",
+        "correct_sentence": "Please show your boarding pass at the gate."
+      },
+      {
+        "scrambled_text": "includes / The / room / rate / a / complimentary / breakfast / .",
+        "correct_sentence": "The room rate includes a complimentary breakfast."
+      },
+      {
+        "scrambled_text": "checked / We / our / travel / itinerary / before / departure / .",
+        "correct_sentence": "We checked our travel itinerary before departure."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "[TOEIC Part 7 E-Ticket & Hotel Confirmation] Business Trip to Singapore",
+        "passage_text": "TRAVEL ITINERARY FOR: Mr. Hoanh Phan\nFlight: SQ185 | Departure: 09:15 AM (Nov 15) | Arrival: 12:15 PM (Changi Airport, Terminal 3)\nHotel Reservation: Marina Bay Business Hotel (Check-in: Nov 15 - Check-out: Nov 18)\nNotes: Please present your passport and boarding pass at Gate B6 at least 40 minutes prior to departure. Upon arrival at Changi Airport, a complimentary hotel shuttle bus departs every 30 minutes from Exit 4. High-speed Wi-Fi and breakfast are included in your booking.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "When must Mr. Phan arrive at Gate B6?",
+            "answer": "At least 40 minutes prior to departure."
+          },
+          {
+            "id": 2,
+            "question": "Where can he catch the complimentary hotel shuttle bus at Changi Airport?",
+            "answer": "From Exit 4 (it departs every 30 minutes)."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,372 @@
+{
+  "Luyện Thi TOEIC & TOEFL (Chuẩn ETS)|5|TOEIC 800+ Unit 1: Corporate Finance, Budgets & Revenue": {
+    "tracing_pool": [
+      {
+        "word": "revenue",
+        "phonetic": "/ˈrev.ən.juː/",
+        "meaning_vi": "doanh thu",
+        "image_keyword": "luckymoney"
+      },
+      {
+        "word": "expenditure",
+        "phonetic": "/ɪkˈspen.dɪ.tʃər/",
+        "meaning_vi": "chi phí / khoản chi tiêu",
+        "image_keyword": "card"
+      },
+      {
+        "word": "budget",
+        "phonetic": "/ˈbʌdʒ.ɪt/",
+        "meaning_vi": "ngân sách",
+        "image_keyword": "bank"
+      },
+      {
+        "word": "forecast",
+        "phonetic": "/ˈfɔː.kɑːst/",
+        "meaning_vi": "dự báo (tài chính / doanh số)",
+        "image_keyword": "high"
+      },
+      {
+        "word": "quarterly",
+        "phonetic": "/ˈkwɔː.təl.i/",
+        "meaning_vi": "hàng quý (3 tháng 1 lần)",
+        "image_keyword": "calendar"
+      },
+      {
+        "word": "reimburse",
+        "phonetic": "/ˌriː.ɪmˈbɜːs/",
+        "meaning_vi": "hoàn trả lại chi phí công tác",
+        "image_keyword": "luckymoney"
+      },
+      {
+        "word": "lucrative",
+        "phonetic": "/ˈluː.krə.tɪv/",
+        "meaning_vi": "sinh lời cao",
+        "image_keyword": "great"
+      },
+      {
+        "word": "substantial",
+        "phonetic": "/səbˈstæn.ʃəl/",
+        "meaning_vi": "đáng kể / lớn",
+        "image_keyword": "big"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "How do employees get reimbursed for travel expenses?",
+        "a": "By submitting an expense report with original receipts to Accounting."
+      },
+      {
+        "q": "Why did the company's quarterly revenue increase by 25%?",
+        "a": "Thanks to the lucrative new software contract in Asia."
+      },
+      {
+        "q": "What did the Chief Financial Officer propose at the board meeting?",
+        "a": "Reducing unnecessary travel expenditures to stay within the budget."
+      },
+      {
+        "q": "What does the financial forecast predict for next year?",
+        "a": "A substantial growth in online sales."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "[TOEIC 800+ Part 5] The accounting department will ______ employees for all approved travel expenses within seven business days.",
+        "options": [
+          "reimbursement",
+          "reimbursed",
+          "reimbursing",
+          "reimburse"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Sau trợ động từ khuyết thiếu 'will' cần một động từ nguyên thể -> 'reimburse' (hoàn trả chi phí công tác)."
+      },
+      {
+        "question_stem": "Thanks to strong holiday sales, the company generated ______ more revenue in the fourth quarter than analysts had forecast.",
+        "options": [
+          "substantial",
+          "substance",
+          "substantially",
+          "substantiate"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Đứng trước bổ nghĩa cho tính từ so sánh hơn 'more' cần một trạng từ -> 'substantially' (nhiều hơn một cách đáng kể)."
+      },
+      {
+        "question_stem": "All department managers must submit their proposed annual ______ to the Chief Financial Officer by Friday.",
+        "options": [
+          "candidates",
+          "warranties",
+          "budgets",
+          "passengers"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'annual budgets' nghĩa là bản ngân sách hàng năm của các phòng ban."
+      },
+      {
+        "question_stem": "To improve profit margins, the board voted to reduce operating ______ by 12 percent.",
+        "options": [
+          "signatures",
+          "itineraries",
+          "expenditures",
+          "rehearsals"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'operating expenditures' nghĩa là chi phí vận hành."
+      },
+      {
+        "question_stem": "Expanding into the Southeast Asian market proved to be a highly ______ decision for our firm.",
+        "options": [
+          "defective",
+          "complimentary",
+          "lucrative",
+          "confidential"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'highly lucrative' nghĩa là mang lại lợi nhuận rất cao."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "The company's _________ (hàng quý) financial report showed a 15% profit increase.",
+        "correct_word": "quarterly",
+        "first_letter_hint": "q"
+      },
+      {
+        "sentence_with_blank": "Accounting will _________ (hoàn trả chi phí) you for your hotel and flight tickets.",
+        "correct_word": "reimburse",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "Our advertising _________ (ngân sách) for next year has been increased.",
+        "correct_word": "budget",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "Total sales _________ (doanh thu) exceeded $5 million this year.",
+        "correct_word": "revenue",
+        "first_letter_hint": "r"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "increased / Quarterly / revenue / by / twenty / percent / .",
+        "correct_sentence": "Quarterly revenue increased by twenty percent."
+      },
+      {
+        "scrambled_text": "will / The / company / reimburse / your / travel / expenses / .",
+        "correct_sentence": "The company will reimburse your travel expenses."
+      },
+      {
+        "scrambled_text": "must / We / stay / within / our / annual / budget / .",
+        "correct_sentence": "We must stay within our annual budget."
+      },
+      {
+        "scrambled_text": "predicts / The / forecast / substantial / growth / next / year / .",
+        "correct_sentence": "The forecast predicts substantial growth next year."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "[TOEIC 800+ Part 7 Financial Report] Q3 Earnings Summary",
+        "passage_text": "EXECUTIVE SUMMARY – THIRD QUARTER FINANCIAL RESULTS\nGlobal Tech Corp achieved record revenue of $18.4 million in the third quarter, representing a substantial 22% increase compared to the same period last year. This growth was primarily driven by lucrative cloud-computing contracts in Vietnam and Singapore. Meanwhile, operating expenditures were reduced by 8% after switching to digital invoicing. Based on our fourth-quarter forecast, the Board of Directors has approved a 10% increase in the R&D budget for the upcoming fiscal year.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What primarily drove Global Tech Corp's 22% revenue increase in Q3?",
+            "answer": "Lucrative cloud-computing contracts in Vietnam and Singapore."
+          },
+          {
+            "id": 2,
+            "question": "What did the Board of Directors approve for the upcoming fiscal year?",
+            "answer": "A 10% increase in the R&D budget."
+          }
+        ]
+      }
+    ]
+  },
+  "Luyện Thi TOEIC & TOEFL (Chuẩn ETS)|5|TOEIC 800+ Unit 2: Marketing Strategy, Supply Chain & Logistics": {
+    "tracing_pool": [
+      {
+        "word": "inventory",
+        "phonetic": "/ˈɪn.vən.tər.i/",
+        "meaning_vi": "hàng tồn kho / kiểm kê kho",
+        "image_keyword": "box"
+      },
+      {
+        "word": "warehouse",
+        "phonetic": "/ˈweə.haʊs/",
+        "meaning_vi": "nhà kho chứa hàng",
+        "image_keyword": "building"
+      },
+      {
+        "word": "commercial",
+        "phonetic": "/kəˈmɜː.ʃəl/",
+        "meaning_vi": "quảng cáo truyền hình / thuộc thương mại",
+        "image_keyword": "tvshow"
+      },
+      {
+        "word": "consumer",
+        "phonetic": "/kənˈsjuː.mər/",
+        "meaning_vi": "người tiêu dùng",
+        "image_keyword": "shopping"
+      },
+      {
+        "word": "competitor",
+        "phonetic": "/kəmˈpet.ɪ.tər/",
+        "meaning_vi": "đối thủ cạnh tranh",
+        "image_keyword": "run"
+      },
+      {
+        "word": "launch",
+        "phonetic": "/lɔːntʃ/",
+        "meaning_vi": "tung ra / ra mắt (sản phẩm mới)",
+        "image_keyword": "rocket"
+      },
+      {
+        "word": "survey",
+        "phonetic": "/ˈsɜː.veɪ/",
+        "meaning_vi": "cuộc khảo sát khách hàng",
+        "image_keyword": "question"
+      },
+      {
+        "word": "distribute",
+        "phonetic": "/dɪˈstrɪb.juːt/",
+        "meaning_vi": "phân phối hàng hóa",
+        "image_keyword": "truck"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "When will the marketing team launch the new smartphone?",
+        "a": "In early December, right before the holiday shopping season."
+      },
+      {
+        "q": "Why is the central warehouse closed this weekend?",
+        "a": "Staff are conducting an annual inventory check."
+      },
+      {
+        "q": "How did we learn about consumer preferences?",
+        "a": "By conducting an online customer satisfaction survey."
+      },
+      {
+        "q": "Why did our market share grow so quickly?",
+        "a": "Our prices are lower than those of our main competitors."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "[TOEIC 800+ Part 5] According to a recent market ______, 78% of consumers prefer eco-friendly packaging.",
+        "options": [
+          "warehouse",
+          "inventory",
+          "survey",
+          "competitor"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'market survey' nghĩa là cuộc khảo sát thị trường."
+      },
+      {
+        "question_stem": "Our automated ______ in Da Nang can store and distribute over 50,000 packages per day.",
+        "options": [
+          "commercial",
+          "consumer",
+          "warehouse",
+          "signature"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Nơi lưu trữ và phân phối 50.000 kiện hàng mỗi ngày là nhà kho tự động ('automated warehouse')."
+      },
+      {
+        "question_stem": "To stay ahead of our ______, we must continuously innovate and improve customer service.",
+        "options": [
+          "inventories",
+          "commercials",
+          "receipts",
+          "competitors"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'stay ahead of our competitors' nghĩa là dẫn trước các đối thủ cạnh tranh."
+      },
+      {
+        "question_stem": "The company plans to ______ its new line of organic beverages in supermarkets nationwide next month.",
+        "options": [
+          "reimburse",
+          "apologize",
+          "resign",
+          "launch"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'launch a new line of products' nghĩa là ra mắt/tung ra dòng sản phẩm mới."
+      },
+      {
+        "question_stem": "Store clerks must check the ______ database to see if the requested shoe size is currently in stock.",
+        "options": [
+          "inventory",
+          "passenger",
+          "auditorium",
+          "itinerary"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'inventory database' là cơ sở dữ liệu kiểm kê hàng tồn kho."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "We are conducting a customer _________ (cuộc khảo sát) to improve our products.",
+        "correct_word": "survey",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "All goods are stored in our main _________ (nhà kho) before shipping.",
+        "correct_word": "warehouse",
+        "first_letter_hint": "w"
+      },
+      {
+        "sentence_with_blank": "The company will _________ (ra mắt / tung ra) its new mobile app on Monday.",
+        "correct_word": "launch",
+        "first_letter_hint": "l"
+      },
+      {
+        "sentence_with_blank": "Our prices are much more affordable than those of our _________ (đối thủ cạnh tranh).",
+        "correct_word": "competitors",
+        "first_letter_hint": "c"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "will / The / company / launch / a / new / product / next / month / .",
+        "correct_sentence": "The company will launch a new product next month."
+      },
+      {
+        "scrambled_text": "conducted / We / an / online / survey / of / consumers / .",
+        "correct_sentence": "We conducted an online survey of consumers."
+      },
+      {
+        "scrambled_text": "is / The / shipment / stored / in / our / central / warehouse / .",
+        "correct_sentence": "The shipment is stored in our central warehouse."
+      },
+      {
+        "scrambled_text": "checked / The / staff / the / store / inventory / yesterday / .",
+        "correct_sentence": "The staff checked the store inventory yesterday."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "[TOEIC 800+ Part 7 Press Release] EcoFresh Launches New Distribution Center",
+        "passage_text": "FOR IMMEDIATE RELEASE\nDA LAT, November 10 — EcoFresh Foods announced today the official launch of its new cold-storage warehouse and distribution center in Lam Dong Province. Equipped with real-time digital inventory tracking, the facility will distribute fresh organic vegetables to supermarkets across Vietnam within 24 hours of harvest. A recent consumer survey revealed that freshness is the top priority for 85% of shoppers, giving EcoFresh a major advantage over its competitors.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What technology is the new EcoFresh warehouse equipped with?",
+            "answer": "It is equipped with real-time digital inventory tracking."
+          },
+          {
+            "id": 2,
+            "question": "What did the recent consumer survey reveal?",
+            "answer": "It revealed that freshness is the top priority for 85% of shoppers."
+          }
+        ]
+      }
+    ]
+  }
+}

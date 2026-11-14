@@ -1,0 +1,5868 @@
+{
+  "Global Success|3|Unit 1: Hello": {
+    "tracing_pool": [
+      {
+        "word": "hello",
+        "phonetic": "/həˈləʊ/",
+        "meaning_vi": "xin chào",
+        "image_keyword": "hello"
+      },
+      {
+        "word": "hi",
+        "phonetic": "/haɪ/",
+        "meaning_vi": "chào (thân mật)",
+        "image_keyword": "hi"
+      },
+      {
+        "word": "goodbye",
+        "phonetic": "/ˌɡʊdˈbaɪ/",
+        "meaning_vi": "tạm biệt",
+        "image_keyword": "goodbye"
+      },
+      {
+        "word": "bye",
+        "phonetic": "/baɪ/",
+        "meaning_vi": "tạm biệt (ngắn gọn)",
+        "image_keyword": "bye"
+      },
+      {
+        "word": "fine",
+        "phonetic": "/faɪn/",
+        "meaning_vi": "khỏe, tốt",
+        "image_keyword": "fine"
+      },
+      {
+        "word": "thank you",
+        "phonetic": "/ˈθæŋk juː/",
+        "meaning_vi": "cảm ơn bạn",
+        "image_keyword": "thank"
+      },
+      {
+        "word": "name",
+        "phonetic": "/neɪm/",
+        "meaning_vi": "tên",
+        "image_keyword": "name"
+      },
+      {
+        "word": "spell",
+        "phonetic": "/spel/",
+        "meaning_vi": "đánh vần",
+        "image_keyword": "spell"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Hello, I'm Ben.",
+        "a": "Hi Ben, I'm Mai."
+      },
+      {
+        "q": "How are you?",
+        "a": "Fine, thank you."
+      },
+      {
+        "q": "Goodbye, Miss Hien!",
+        "a": "Bye, see you tomorrow!"
+      },
+      {
+        "q": "Nice to meet you!",
+        "a": "Nice to meet you, too!"
+      },
+      {
+        "q": "Hi, Minh. How are you?",
+        "a": "I'm fine, thanks. And you?"
+      },
+      {
+        "q": "Bye, Lucy!",
+        "a": "Goodbye, Nam!"
+      },
+      {
+        "q": "Hello, class!",
+        "a": "Hello, Miss Hien!"
+      },
+      {
+        "q": "Thank you very much!",
+        "a": "You're welcome!"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Hello, I ______ Mai.",
+        "options": [
+          "is",
+          "am",
+          "are",
+          "be"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Chủ ngữ 'I' luôn đi với động từ to be 'am'."
+      },
+      {
+        "question_stem": "How ______ you? - Fine, thank you.",
+        "options": [
+          "are",
+          "am",
+          "is",
+          "do"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Câu hỏi thăm sức khỏe chuẩn là 'How are you?'."
+      },
+      {
+        "question_stem": "Fine, ______ you.",
+        "options": [
+          "hello",
+          "hi",
+          "bye",
+          "thank"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Cụm từ cố định 'Fine, thank you' (Khỏe, cảm ơn bạn)."
+      },
+      {
+        "question_stem": "______ , Miss Hien. See you later!",
+        "options": [
+          "Hello",
+          "Hi",
+          "Goodbye",
+          "Fine"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Khi tạm biệt ('See you later'), ta dùng 'Goodbye'."
+      },
+      {
+        "question_stem": "Hi, ______ Ben.",
+        "options": [
+          "you",
+          "my",
+          "I'm",
+          "is"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Dùng 'I'm + tên' để giới thiệu bản thân."
+      },
+      {
+        "question_stem": "Nice ______ meet you!",
+        "options": [
+          "in",
+          "to",
+          "on",
+          "at"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Cấu trúc 'Nice to meet you' nghĩa là 'Rất vui được gặp bạn'."
+      },
+      {
+        "question_stem": "How are you, Nam? - I'm ______, thanks.",
+        "options": [
+          "bye",
+          "hello",
+          "fine",
+          "spell"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'I'm fine, thanks' nghĩa là 'Mình khỏe, cảm ơn'."
+      },
+      {
+        "question_stem": "Hello, I'm Lucy. - ______, Lucy. I'm Minh.",
+        "options": [
+          "Bye",
+          "Hi",
+          "Goodbye",
+          "Thank"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Đáp lại lời chào 'Hello', ta dùng 'Hi' hoặc 'Hello'."
+      },
+      {
+        "question_stem": "How do you ______ your name? - B-E-N.",
+        "options": [
+          "fine",
+          "thank",
+          "meet",
+          "spell"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'spell' nghĩa là đánh vần (B-E-N)."
+      },
+      {
+        "question_stem": "I am fine, thank ______.",
+        "options": [
+          "my",
+          "I",
+          "your",
+          "you"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Cụm từ cảm ơn là 'thank you'."
+      },
+      {
+        "question_stem": "Bye, Mai! - ______, Ben!",
+        "options": [
+          "Hello",
+          "Hi",
+          "Goodbye",
+          "Fine"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Đáp lại lời chào tạm biệt 'Bye' bằng 'Goodbye'."
+      },
+      {
+        "question_stem": "Hello, ______ name is Mary.",
+        "options": [
+          "I",
+          "you",
+          "my",
+          "am"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Trước danh từ 'name' cần tính từ sở hữu 'my' (tên của tôi)."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "_________, I'm Ben.",
+        "correct_word": "Hello",
+        "first_letter_hint": "H"
+      },
+      {
+        "sentence_with_blank": "How are you? - _________, thank you.",
+        "correct_word": "Fine",
+        "first_letter_hint": "F"
+      },
+      {
+        "sentence_with_blank": "Fine, _________ you.",
+        "correct_word": "thank",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "_________, Miss Hien! See you tomorrow.",
+        "correct_word": "Goodbye",
+        "first_letter_hint": "G"
+      },
+      {
+        "sentence_with_blank": "_________, Mai. I'm Lucy.",
+        "correct_word": "Hi",
+        "first_letter_hint": "H"
+      },
+      {
+        "sentence_with_blank": "_________, Nam! See you soon.",
+        "correct_word": "Bye",
+        "first_letter_hint": "B"
+      },
+      {
+        "sentence_with_blank": "Hello, my _________ is Minh.",
+        "correct_word": "name",
+        "first_letter_hint": "n"
+      },
+      {
+        "sentence_with_blank": "How do you _________ your name?",
+        "correct_word": "spell",
+        "first_letter_hint": "s"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "I'm / Hello, / Ben / .",
+        "correct_sentence": "Hello, I'm Ben."
+      },
+      {
+        "scrambled_text": "are / How / you / ?",
+        "correct_sentence": "How are you?"
+      },
+      {
+        "scrambled_text": "thank / Fine, / you / .",
+        "correct_sentence": "Fine, thank you."
+      },
+      {
+        "scrambled_text": "Miss / Goodbye, / Hien / !",
+        "correct_sentence": "Goodbye, Miss Hien!"
+      },
+      {
+        "scrambled_text": "meet / Nice / to / you / !",
+        "correct_sentence": "Nice to meet you!"
+      },
+      {
+        "scrambled_text": "Mai / Hi, / I'm / .",
+        "correct_sentence": "Hi, I'm Mai."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read the conversation and answer",
+        "passage_text": "Hello! My name is Ben. Today is my first day at school. In the classroom, I meet a new friend. Her name is Mai. I say 'Hello, I'm Ben. How are you?' and Mai says 'Hi, Ben. I'm fine, thank you!'",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What is the boy's name?",
+            "answer": "His name is Ben."
+          },
+          {
+            "id": 2,
+            "question": "How is Mai today?",
+            "answer": "She is fine."
+          }
+        ]
+      },
+      {
+        "passage_title": "Read about Miss Hien's class and answer",
+        "passage_text": "Good morning! Miss Hien is in the classroom. She says 'Hello, class! How are you today?'. The students say 'Fine, thank you, Miss Hien!'. After school, the students say 'Goodbye, Miss Hien!'.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Who is in the classroom?",
+            "answer": "Miss Hien and the students are in the classroom."
+          },
+          {
+            "id": 2,
+            "question": "What do the students say after school?",
+            "answer": "They say 'Goodbye, Miss Hien!'."
+          }
+        ]
+      },
+      {
+        "passage_title": "Read about Lucy and Minh and answer",
+        "passage_text": "Hi! I am Lucy. I meet Minh in the school yard. Minh is a nice boy. We say 'Hello' and talk together. Before going home, I say 'Bye, Minh!' and he says 'Goodbye, Lucy!'.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Where does Lucy meet Minh?",
+            "answer": "She meets Minh in the school yard."
+          },
+          {
+            "id": 2,
+            "question": "What does Lucy say before going home?",
+            "answer": "She says 'Bye, Minh!'."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|3|Unit 2: Our Names": {
+    "tracing_pool": [
+      {
+        "word": "name",
+        "phonetic": "/neɪm/",
+        "meaning_vi": "tên",
+        "image_keyword": "name"
+      },
+      {
+        "word": "what",
+        "phonetic": "/wɒt/",
+        "meaning_vi": "cái gì",
+        "image_keyword": "what"
+      },
+      {
+        "word": "old",
+        "phonetic": "/əʊld/",
+        "meaning_vi": "tuổi, cũ",
+        "image_keyword": "old"
+      },
+      {
+        "word": "years",
+        "phonetic": "/jɪəz/",
+        "meaning_vi": "năm (tuổi)",
+        "image_keyword": "years"
+      },
+      {
+        "word": "seven",
+        "phonetic": "/ˈsev.ən/",
+        "meaning_vi": "số 7",
+        "image_keyword": "seven"
+      },
+      {
+        "word": "eight",
+        "phonetic": "/eɪt/",
+        "meaning_vi": "số 8",
+        "image_keyword": "eight"
+      },
+      {
+        "word": "nine",
+        "phonetic": "/naɪn/",
+        "meaning_vi": "số 9",
+        "image_keyword": "nine"
+      },
+      {
+        "word": "ten",
+        "phonetic": "/ten/",
+        "meaning_vi": "số 10",
+        "image_keyword": "ten"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What's your name?",
+        "a": "My name's Mary."
+      },
+      {
+        "q": "How old are you?",
+        "a": "I'm eight years old."
+      },
+      {
+        "q": "How do you spell your name?",
+        "a": "L-U-C-Y."
+      },
+      {
+        "q": "Are you nine years old?",
+        "a": "Yes, I am."
+      },
+      {
+        "q": "What is his name?",
+        "a": "His name is Bill."
+      },
+      {
+        "q": "Hello, I'm Linh. What's your name?",
+        "a": "Hi Linh, my name's Ben."
+      },
+      {
+        "q": "How old is Mai?",
+        "a": "She is seven years old."
+      },
+      {
+        "q": "Is your name Nam?",
+        "a": "Yes, it is."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "______ is your name? - My name's Mary.",
+        "options": [
+          "How",
+          "Who",
+          "Where",
+          "What"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Dùng 'What' trong câu hỏi tên: 'What is your name?'."
+      },
+      {
+        "question_stem": "What's ______ name? - My name's Minh.",
+        "options": [
+          "you",
+          "I",
+          "your",
+          "my"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'your name' nghĩa là 'tên của bạn'."
+      },
+      {
+        "question_stem": "______ name is Lucy.",
+        "options": [
+          "I",
+          "You",
+          "My",
+          "Me"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Dùng tính từ sở hữu 'My' trước danh từ 'name' (My name is...)."
+      },
+      {
+        "question_stem": "______ old are you? - I'm eight years old.",
+        "options": [
+          "What",
+          "How",
+          "Where",
+          "When"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Cấu trúc hỏi tuổi là 'How old are you?'."
+      },
+      {
+        "question_stem": "I'm eight ______ old.",
+        "options": [
+          "year",
+          "name",
+          "names",
+          "years"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Số tuổi từ 2 trở lên dùng 'years old' (có 's')."
+      },
+      {
+        "question_stem": "How old ______ you? - I'm nine years old.",
+        "options": [
+          "am",
+          "are",
+          "is",
+          "be"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Chủ ngữ 'you' đi với động từ to be 'are'."
+      },
+      {
+        "question_stem": "Seven, eight, ______, ten.",
+        "options": [
+          "six",
+          "nine",
+          "five",
+          "four"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Thứ tự đếm số từ 7 đến 10: seven (7), eight (8), nine (9), ten (10)."
+      },
+      {
+        "question_stem": "What's your name? - ______ name's Ben.",
+        "options": [
+          "Your",
+          "He",
+          "My",
+          "She"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Khi trả lời về tên mình, dùng 'My name's...'."
+      },
+      {
+        "question_stem": "I ______ seven years old.",
+        "options": [
+          "is",
+          "are",
+          "have",
+          "am"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Khi nói tuổi với chủ ngữ 'I', ta dùng 'I am' (I'm)."
+      },
+      {
+        "question_stem": "How old are you? - I'm ______.",
+        "options": [
+          "fine",
+          "Mary",
+          "ten",
+          "hello"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Câu hỏi tuổi 'How old are you?' trả lời bằng số tuổi ('ten' - 10 tuổi)."
+      },
+      {
+        "question_stem": "My name ______ Linh.",
+        "options": [
+          "am",
+          "is",
+          "are",
+          "be"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'My name' là ngôi thứ ba số ít nên đi với 'is'."
+      },
+      {
+        "question_stem": "Six + two = ______.",
+        "options": [
+          "seven",
+          "nine",
+          "ten",
+          "eight"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "6 (six) + 2 (two) = 8 (eight)."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "_________ is your name? - My name's Lucy.",
+        "correct_word": "What",
+        "first_letter_hint": "W"
+      },
+      {
+        "sentence_with_blank": "My _________ is Minh.",
+        "correct_word": "name",
+        "first_letter_hint": "n"
+      },
+      {
+        "sentence_with_blank": "How _________ are you?",
+        "correct_word": "old",
+        "first_letter_hint": "o"
+      },
+      {
+        "sentence_with_blank": "I'm eight _________ old.",
+        "correct_word": "years",
+        "first_letter_hint": "y"
+      },
+      {
+        "sentence_with_blank": "What's _________ name? - My name's Ben.",
+        "correct_word": "your",
+        "first_letter_hint": "y"
+      },
+      {
+        "sentence_with_blank": "_________ old are you? - I'm seven.",
+        "correct_word": "How",
+        "first_letter_hint": "H"
+      },
+      {
+        "sentence_with_blank": "Seven, _________, nine, ten.",
+        "correct_word": "eight",
+        "first_letter_hint": "e"
+      },
+      {
+        "sentence_with_blank": "_________ name is Mary.",
+        "correct_word": "My",
+        "first_letter_hint": "M"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "your / What's / name / ?",
+        "correct_sentence": "What's your name?"
+      },
+      {
+        "scrambled_text": "name's / My / Mary / .",
+        "correct_sentence": "My name's Mary."
+      },
+      {
+        "scrambled_text": "old / How / are / you / ?",
+        "correct_sentence": "How old are you?"
+      },
+      {
+        "scrambled_text": "eight / I'm / years / old / .",
+        "correct_sentence": "I'm eight years old."
+      },
+      {
+        "scrambled_text": "is / My / name / Ben / .",
+        "correct_sentence": "My name is Ben."
+      },
+      {
+        "scrambled_text": "nine / am / I / years / old / .",
+        "correct_sentence": "I am nine years old."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Mary and answer",
+        "passage_text": "Hello! My name is Mary. I am eight years old. I am a student in Grade 3. Look at my birthday cake! It has eight candles on it. My friend Bill is nine years old.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "How old is Mary?",
+            "answer": "She is eight years old."
+          },
+          {
+            "id": 2,
+            "question": "How old is her friend Bill?",
+            "answer": "He is nine years old."
+          }
+        ]
+      },
+      {
+        "passage_title": "Read about Nam and his friends and answer",
+        "passage_text": "Hi, my name is Nam. I am eight years old. I have two good friends at school. Their names are Linh and Lucy. Linh is seven years old, and Lucy is ten years old.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What are the names of Nam's friends?",
+            "answer": "Their names are Linh and Lucy."
+          },
+          {
+            "id": 2,
+            "question": "How old is Lucy?",
+            "answer": "She is ten years old."
+          }
+        ]
+      },
+      {
+        "passage_title": "Read the dialogue and answer",
+        "passage_text": "Ben meets a new boy in the park. Ben asks: 'Hello! What's your name?'. The boy says: 'My name's Minh. What's your name?'. Ben says: 'My name's Ben. I'm eight years old. How old are you?'. Minh smiles and says: 'I'm nine years old.'",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What is the new boy's name?",
+            "answer": "His name is Minh."
+          },
+          {
+            "id": 2,
+            "question": "How old is Ben?",
+            "answer": "He is eight years old."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|3|Unit 3: Our Friends": {
+    "tracing_pool": [
+      {
+        "word": "this",
+        "phonetic": "/ðɪs/",
+        "meaning_vi": "đây, người này",
+        "image_keyword": "this"
+      },
+      {
+        "word": "that",
+        "phonetic": "/ðæt/",
+        "meaning_vi": "đó, kia, người kia",
+        "image_keyword": "that"
+      },
+      {
+        "word": "friend",
+        "phonetic": "/frend/",
+        "meaning_vi": "bạn bè",
+        "image_keyword": "friend"
+      },
+      {
+        "word": "teacher",
+        "phonetic": "/ˈtiː.tʃər/",
+        "meaning_vi": "giáo viên",
+        "image_keyword": "teacher"
+      },
+      {
+        "word": "Mr",
+        "phonetic": "/ˈmɪs.tər/",
+        "meaning_vi": "thầy, ông (Mr)",
+        "image_keyword": "mr"
+      },
+      {
+        "word": "Ms",
+        "phonetic": "/mɪz/",
+        "meaning_vi": "cô, bà (Ms)",
+        "image_keyword": "ms"
+      },
+      {
+        "word": "yes",
+        "phonetic": "/jes/",
+        "meaning_vi": "đúng, vâng",
+        "image_keyword": "yes"
+      },
+      {
+        "word": "no",
+        "phonetic": "/nəʊ/",
+        "meaning_vi": "không",
+        "image_keyword": "no"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Is this Bill?",
+        "a": "Yes, it is."
+      },
+      {
+        "q": "Is that Mary?",
+        "a": "No, it isn't. It's Lucy."
+      },
+      {
+        "q": "This is my friend, Nam.",
+        "a": "Hello, Nam. Nice to meet you!"
+      },
+      {
+        "q": "That's Mr Long, my teacher.",
+        "a": "Good morning, Mr Long!"
+      },
+      {
+        "q": "Is this your teacher, Ms Hoa?",
+        "a": "Yes, it is."
+      },
+      {
+        "q": "Is that Minh?",
+        "a": "No, it isn't. That's Ben."
+      },
+      {
+        "q": "Who is this?",
+        "a": "This is my friend, Linh."
+      },
+      {
+        "q": "Is this Lucy?",
+        "a": "No, it isn't. It's Mai."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "______ is my friend, Mary.",
+        "options": [
+          "Are",
+          "This",
+          "You",
+          "My"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Dùng 'This is...' để giới thiệu một người ở gần."
+      },
+      {
+        "question_stem": "Is this Bill? - Yes, it ______.",
+        "options": [
+          "is",
+          "am",
+          "isn't",
+          "are"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Câu trả lời khẳng định cho 'Is this...?' là 'Yes, it is.'."
+      },
+      {
+        "question_stem": "Is that Linh? - No, it ______. It's Mai.",
+        "options": [
+          "is",
+          "am",
+          "isn't",
+          "are"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Câu trả lời phủ định là 'No, it isn't.'."
+      },
+      {
+        "question_stem": "That's ______ Long. He is my teacher.",
+        "options": [
+          "Ms",
+          "Mr",
+          "Miss",
+          "friend"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Thầy giáo (nam, 'He') dùng danh xưng 'Mr' (Mr Long)."
+      },
+      {
+        "question_stem": "This is Ms Hoa. She is my ______.",
+        "options": [
+          "teacher",
+          "yes",
+          "this",
+          "that"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Ms Hoa là cô giáo ('teacher') của tôi."
+      },
+      {
+        "question_stem": "______ that Nam? - Yes, it is.",
+        "options": [
+          "Am",
+          "Are",
+          "Is",
+          "What"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Cấu trúc câu hỏi nghi vấn số ít: 'Is that + tên?'."
+      },
+      {
+        "question_stem": "This is Ben. He is my good ______.",
+        "options": [
+          "Ms",
+          "friend",
+          "yes",
+          "no"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'good friend' nghĩa là người bạn tốt."
+      },
+      {
+        "question_stem": "Is this Lucy? - ______, it is.",
+        "options": [
+          "Yes",
+          "No",
+          "Not",
+          "Hello"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Vế sau là 'it is' (khẳng định) nên dùng 'Yes'."
+      },
+      {
+        "question_stem": "Is that Mr Long? - ______, it isn't.",
+        "options": [
+          "Yes",
+          "Fine",
+          "No",
+          "Hi"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Vế sau là 'it isn't' (phủ định) nên dùng 'No'."
+      },
+      {
+        "question_stem": "This is ______ Hoa, my English teacher.",
+        "options": [
+          "Ms",
+          "Mr",
+          "he",
+          "boy"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cô Hoa (nữ) dùng danh xưng 'Ms' (Ms Hoa)."
+      },
+      {
+        "question_stem": "______ is my teacher, Mr Long (ở đằng kia).",
+        "options": [
+          "My",
+          "That",
+          "You",
+          "Are"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Chỉ người ở xa (đằng kia) dùng 'That is...'."
+      },
+      {
+        "question_stem": "Is this your friend? - No, it isn't. ______ my teacher.",
+        "options": [
+          "I'm",
+          "You're",
+          "Are",
+          "It's"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Dùng 'It's' (It is) để giới thiệu lại người được hỏi."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "_________ is my friend, Mary (ở gần).",
+        "correct_word": "This",
+        "first_letter_hint": "T"
+      },
+      {
+        "sentence_with_blank": "_________ is Mr Long over there (ở xa).",
+        "correct_word": "That",
+        "first_letter_hint": "T"
+      },
+      {
+        "sentence_with_blank": "Is this Bill? - _________, it is.",
+        "correct_word": "Yes",
+        "first_letter_hint": "Y"
+      },
+      {
+        "sentence_with_blank": "Is that Mai? - _________, it isn't.",
+        "correct_word": "No",
+        "first_letter_hint": "N"
+      },
+      {
+        "sentence_with_blank": "Ben is my good _________ (bạn bè).",
+        "correct_word": "friend",
+        "first_letter_hint": "f"
+      },
+      {
+        "sentence_with_blank": "Ms Hoa is my English _________ (giáo viên).",
+        "correct_word": "teacher",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "This is _________ Long. He is a nice teacher.",
+        "correct_word": "Mr",
+        "first_letter_hint": "M"
+      },
+      {
+        "sentence_with_blank": "That is _________ Hoa. She is my teacher.",
+        "correct_word": "Ms",
+        "first_letter_hint": "M"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "is / This / Mai / .",
+        "correct_sentence": "This is Mai."
+      },
+      {
+        "scrambled_text": "friend / my / That's / Bill / .",
+        "correct_sentence": "That's my friend Bill."
+      },
+      {
+        "scrambled_text": "this / Is / Lucy / ?",
+        "correct_sentence": "Is this Lucy?"
+      },
+      {
+        "scrambled_text": "it / Yes, / is / .",
+        "correct_sentence": "Yes, it is."
+      },
+      {
+        "scrambled_text": "isn't / No, / it / .",
+        "correct_sentence": "No, it isn't."
+      },
+      {
+        "scrambled_text": "teacher / This / my / is / Ms Hoa / .",
+        "correct_sentence": "This is my teacher Ms Hoa."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Mai's friends and teacher and answer",
+        "passage_text": "Hello, I am Mai. Look at my school photos! This is my teacher, Ms Hoa. She is very kind. And that is my friend, Bill. He is nine years old. We are happy at school.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Who is Mai's teacher?",
+            "answer": "Her teacher is Ms Hoa."
+          },
+          {
+            "id": 2,
+            "question": "Who is Mai's friend?",
+            "answer": "Her friend is Bill."
+          }
+        ]
+      },
+      {
+        "passage_title": "Read the conversation in the school yard and answer",
+        "passage_text": "Nam and Lucy are in the school yard. Lucy points to a boy and asks: 'Is that Minh?'. Nam says: 'No, it isn't. It's Ben. Ben is my new friend.' Then they see Mr Long, their music teacher.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Is the boy Minh?",
+            "answer": "No, it isn't. It's Ben."
+          },
+          {
+            "id": 2,
+            "question": "Who is Mr Long?",
+            "answer": "He is their music teacher."
+          }
+        ]
+      },
+      {
+        "passage_title": "Read about Ben's classroom and answer",
+        "passage_text": "Hi! My name is Ben. Welcome to my classroom. This is Mary and this is Linh. They are my good friends. Look over there! That is Mr Long. He is our teacher.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Who are Ben's good friends?",
+            "answer": "Mary and Linh are his good friends."
+          },
+          {
+            "id": 2,
+            "question": "Is Mr Long their teacher?",
+            "answer": "Yes, he is."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|3|Unit 4: Our Bodies": {
+    "tracing_pool": [
+      {
+        "word": "face",
+        "phonetic": "/feɪs/",
+        "meaning_vi": "khuôn mặt",
+        "image_keyword": "face"
+      },
+      {
+        "word": "hand",
+        "phonetic": "/hænd/",
+        "meaning_vi": "bàn tay",
+        "image_keyword": "hand"
+      },
+      {
+        "word": "ear",
+        "phonetic": "/ɪər/",
+        "meaning_vi": "cái tai",
+        "image_keyword": "ear"
+      },
+      {
+        "word": "eye",
+        "phonetic": "/aɪ/",
+        "meaning_vi": "con mắt",
+        "image_keyword": "eye"
+      },
+      {
+        "word": "nose",
+        "phonetic": "/nəʊz/",
+        "meaning_vi": "cái mũi",
+        "image_keyword": "nose"
+      },
+      {
+        "word": "mouth",
+        "phonetic": "/maʊθ/",
+        "meaning_vi": "cái miệng",
+        "image_keyword": "mouth"
+      },
+      {
+        "word": "hair",
+        "phonetic": "/heər/",
+        "meaning_vi": "mái tóc",
+        "image_keyword": "hair"
+      },
+      {
+        "word": "touch",
+        "phonetic": "/tʌtʃ/",
+        "meaning_vi": "chạm vào",
+        "image_keyword": "touch"
+      },
+      {
+        "word": "open",
+        "phonetic": "/ˈəʊ.pən/",
+        "meaning_vi": "mở ra",
+        "image_keyword": "open"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What's this?",
+        "a": "It's a nose."
+      },
+      {
+        "q": "Touch your hair!",
+        "a": "Okay! (Chạm vào tóc)"
+      },
+      {
+        "q": "Open your mouth!",
+        "a": "Sure! (Há miệng ra)"
+      },
+      {
+        "q": "Is this your ear?",
+        "a": "Yes, it is my ear."
+      },
+      {
+        "q": "What are these?",
+        "a": "They are my eyes."
+      },
+      {
+        "q": "Close your eyes, please!",
+        "a": "All right! (Nhắm mắt lại)"
+      },
+      {
+        "q": "Is that a hand?",
+        "a": "No, it isn't. It's a foot."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "What ______ this? - It's an eye.",
+        "options": [
+          "am",
+          "is",
+          "are",
+          "be"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Chủ ngữ số ít 'this' đi với động từ to be 'is'."
+      },
+      {
+        "question_stem": "It is ______ ear.",
+        "options": [
+          "a",
+          "two",
+          "an",
+          "some"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'ear' bắt đầu bằng nguyên âm 'e' nên dùng mạo từ 'an'."
+      },
+      {
+        "question_stem": "______ your nose, please!",
+        "options": [
+          "Open",
+          "Walk",
+          "Speak",
+          "Touch"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'Touch your nose' nghĩa là 'Hãy chạm vào mũi của bạn'."
+      },
+      {
+        "question_stem": "Open your ______, please!",
+        "options": [
+          "hair",
+          "mouth",
+          "ear",
+          "nose"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'Open your mouth' nghĩa là 'Hãy há miệng ra'."
+      },
+      {
+        "question_stem": "I see with my two ______.",
+        "options": [
+          "eyes",
+          "ears",
+          "hands",
+          "noses"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chúng ta nhìn bằng hai mắt ('eyes')."
+      },
+      {
+        "question_stem": "Wash your ______ before eating!",
+        "options": [
+          "hands",
+          "hair",
+          "ears",
+          "eyes"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'Wash your hands' là rửa tay trước khi ăn."
+      },
+      {
+        "question_stem": "It is ______ big nose.",
+        "options": [
+          "an",
+          "are",
+          "a",
+          "two"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'big' bắt đầu bằng phụ âm nên dùng 'a'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "What's this? - It's a _________.",
+        "correct_word": "hand",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "It is an _________.",
+        "correct_word": "eye",
+        "first_letter_hint": "e"
+      },
+      {
+        "sentence_with_blank": "_________ your hair, please!",
+        "correct_word": "Touch",
+        "first_letter_hint": "T"
+      },
+      {
+        "sentence_with_blank": "_________ your mouth, please!",
+        "correct_word": "Open",
+        "first_letter_hint": "O"
+      },
+      {
+        "sentence_with_blank": "This is my _________ (khuôn mặt).",
+        "correct_word": "face",
+        "first_letter_hint": "f"
+      },
+      {
+        "sentence_with_blank": "I smell with my _________.",
+        "correct_word": "nose",
+        "first_letter_hint": "n"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "is / What / this / ?",
+        "correct_sentence": "What is this?"
+      },
+      {
+        "scrambled_text": "an / It / is / ear / .",
+        "correct_sentence": "It is an ear."
+      },
+      {
+        "scrambled_text": "your / Touch / nose / !",
+        "correct_sentence": "Touch your nose!"
+      },
+      {
+        "scrambled_text": "mouth / Open / your / please / !",
+        "correct_sentence": "Open your mouth, please!"
+      },
+      {
+        "scrambled_text": "my / This / is / face / .",
+        "correct_sentence": "This is my face."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Minh and answer",
+        "passage_text": "Hi, my name is Minh. Look at my face! This is my nose and this is my mouth. I have two eyes and two ears. Every morning, I wash my face and my hands.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What is the boy's name?",
+            "answer": "His name is Minh."
+          },
+          {
+            "id": 2,
+            "question": "How many eyes and ears does he have?",
+            "answer": "He has two eyes and two ears."
+          }
+        ]
+      },
+      {
+        "passage_title": "Read about Mai's robot and answer",
+        "passage_text": "Hello! I am Mai. This is my toy robot. It has a big head and black hair. It has two blue eyes, one small nose and two hands. It can touch its nose!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What color are the robot's eyes?",
+            "answer": "They are blue."
+          },
+          {
+            "id": 2,
+            "question": "What can the robot do?",
+            "answer": "It can touch its nose."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|3|Unit 11: My Family": {
+    "tracing_pool": [
+      {
+        "word": "mother",
+        "phonetic": "/ˈmʌð.ər/",
+        "meaning_vi": "mẹ",
+        "image_keyword": "mother"
+      },
+      {
+        "word": "father",
+        "phonetic": "/ˈfɑː.ðər/",
+        "meaning_vi": "bố / cha",
+        "image_keyword": "father"
+      },
+      {
+        "word": "brother",
+        "phonetic": "/ˈbrʌð.ər/",
+        "meaning_vi": "anh / em trai",
+        "image_keyword": "brother"
+      },
+      {
+        "word": "sister",
+        "phonetic": "/ˈsɪs.tər/",
+        "meaning_vi": "chị / em gái",
+        "image_keyword": "sister"
+      },
+      {
+        "word": "family",
+        "phonetic": "/ˈfæm.əl.i/",
+        "meaning_vi": "gia đình",
+        "image_keyword": "family"
+      },
+      {
+        "word": "eleven",
+        "phonetic": "/ɪˈlev.ən/",
+        "meaning_vi": "số 11",
+        "image_keyword": "eleven"
+      },
+      {
+        "word": "twelve",
+        "phonetic": "/twelv/",
+        "meaning_vi": "số 12",
+        "image_keyword": "twelve"
+      },
+      {
+        "word": "eighteen",
+        "phonetic": "/ˌeɪˈtiːn/",
+        "meaning_vi": "số 18",
+        "image_keyword": "eighteen"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Who's this?",
+        "a": "It's my mother."
+      },
+      {
+        "q": "Who's that?",
+        "a": "It's my brother."
+      },
+      {
+        "q": "How old is your sister?",
+        "a": "She is twelve years old."
+      },
+      {
+        "q": "How old is your brother?",
+        "a": "He is fourteen years old."
+      },
+      {
+        "q": "Is that your father?",
+        "a": "Yes, it is."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "______ is this? - It's my sister.",
+        "options": [
+          "What",
+          "Who",
+          "Where",
+          "How"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Dùng 'Who' (Ai) để hỏi về người trong gia đình."
+      },
+      {
+        "question_stem": "How ______ is your brother? - He's eleven years old.",
+        "options": [
+          "many",
+          "colour",
+          "name",
+          "old"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'How old' dùng để hỏi tuổi."
+      },
+      {
+        "question_stem": "How old is your sister? - ______ is nineteen years old.",
+        "options": [
+          "He",
+          "She",
+          "It",
+          "They"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'your sister' (chị/em gái) dùng đại từ nhân xưng 'She'."
+      },
+      {
+        "question_stem": "How old is your father? - ______ is forty years old.",
+        "options": [
+          "She",
+          "I",
+          "He",
+          "We"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'your father' (bố) là nam giới nên dùng 'He'."
+      },
+      {
+        "question_stem": "Who is that? - ______ is my mother.",
+        "options": [
+          "He",
+          "They",
+          "We",
+          "It"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Câu hỏi 'Who's this/that?' trả lời bằng 'It's my...'."
+      },
+      {
+        "question_stem": "My brother is ______ years old.",
+        "options": [
+          "name",
+          "brother",
+          "fourteen",
+          "open"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Trước 'years old' cần điền một số đếm chỉ tuổi ('fourteen' - 14)."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Who's this? - It's my _________ (mẹ).",
+        "correct_word": "mother",
+        "first_letter_hint": "m"
+      },
+      {
+        "sentence_with_blank": "That is my _________ (bố).",
+        "correct_word": "father",
+        "first_letter_hint": "f"
+      },
+      {
+        "sentence_with_blank": "My _________ (chị gái) is twelve years old.",
+        "correct_word": "sister",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "How old is your _________ (anh trai)? - He's fifteen.",
+        "correct_word": "brother",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "I love my happy _________ (gia đình).",
+        "correct_word": "family",
+        "first_letter_hint": "f"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "is / Who / this / ?",
+        "correct_sentence": "Who is this?"
+      },
+      {
+        "scrambled_text": "my / It / is / mother / .",
+        "correct_sentence": "It is my mother."
+      },
+      {
+        "scrambled_text": "old / How / is / your / brother / ?",
+        "correct_sentence": "How old is your brother?"
+      },
+      {
+        "scrambled_text": "twelve / She / is / years / old / .",
+        "correct_sentence": "She is twelve years old."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Mai's family",
+        "passage_text": "Hi, my name is Mai. Look at this photo of my family! This is my father and this is my mother. That is my brother, Phong. He is fourteen years old. And this is my sister, Lan. She is eleven years old. I love my family very much!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "How old is Mai's brother?",
+            "answer": "He is fourteen years old."
+          },
+          {
+            "id": 2,
+            "question": "What is her sister's name?",
+            "answer": "Her name is Lan."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|3|Unit 12: Jobs": {
+    "tracing_pool": [
+      {
+        "word": "doctor",
+        "phonetic": "/ˈdɒk.tər/",
+        "meaning_vi": "bác sĩ",
+        "image_keyword": "doctor"
+      },
+      {
+        "word": "driver",
+        "phonetic": "/ˈdraɪ.vər/",
+        "meaning_vi": "tài xế",
+        "image_keyword": "driver"
+      },
+      {
+        "word": "teacher",
+        "phonetic": "/ˈtiː.tʃər/",
+        "meaning_vi": "giáo viên",
+        "image_keyword": "teacher"
+      },
+      {
+        "word": "worker",
+        "phonetic": "/ˈwɜː.kər/",
+        "meaning_vi": "công nhân",
+        "image_keyword": "worker"
+      },
+      {
+        "word": "farmer",
+        "phonetic": "/ˈfɑː.mər/",
+        "meaning_vi": "nông dân",
+        "image_keyword": "farmer"
+      },
+      {
+        "word": "nurse",
+        "phonetic": "/nɜːs/",
+        "meaning_vi": "y tá",
+        "image_keyword": "nurse"
+      },
+      {
+        "word": "cook",
+        "phonetic": "/kʊk/",
+        "meaning_vi": "đầu bếp",
+        "image_keyword": "cook"
+      },
+      {
+        "word": "singer",
+        "phonetic": "/ˈsɪŋ.ər/",
+        "meaning_vi": "ca sĩ",
+        "image_keyword": "singer"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What's his job?",
+        "a": "He's a doctor."
+      },
+      {
+        "q": "What's her job?",
+        "a": "She's a nurse."
+      },
+      {
+        "q": "Is your mother a teacher?",
+        "a": "Yes, she is."
+      },
+      {
+        "q": "Is your father a driver?",
+        "a": "No, he isn't. He's a worker."
+      },
+      {
+        "q": "What does your brother do?",
+        "a": "He is a singer."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "What's his ______? - He's a driver.",
+        "options": [
+          "name",
+          "hobby",
+          "job",
+          "age"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'What's his job?' dùng để hỏi nghề nghiệp của anh/ông ấy."
+      },
+      {
+        "question_stem": "Is she a doctor? - Yes, she ______.",
+        "options": [
+          "is",
+          "isn't",
+          "do",
+          "can"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Trả lời khẳng định cho 'Is she...?' là 'Yes, she is.'."
+      },
+      {
+        "question_stem": "Is he a farmer? - No, he ______.",
+        "options": [
+          "is",
+          "don't",
+          "not",
+          "isn't"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Trả lời phủ định cho 'Is he...?' là 'No, he isn't.'."
+      },
+      {
+        "question_stem": "My mother teaches students at school. She is a ______.",
+        "options": [
+          "driver",
+          "farmer",
+          "singer",
+          "teacher"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Dạy học sinh ở trường là giáo viên ('teacher')."
+      },
+      {
+        "question_stem": "My father works at a hospital. He is a ______.",
+        "options": [
+          "farmer",
+          "doctor",
+          "singer",
+          "pupil"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Làm việc ở bệnh viện ('hospital') là bác sĩ ('doctor')."
+      },
+      {
+        "question_stem": "What is ______ job? - She is a cook.",
+        "options": [
+          "her",
+          "his",
+          "he",
+          "she"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Câu trả lời dùng 'She' nên câu hỏi dùng tính từ sở hữu 'her' (của cô ấy)."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "What's his job? - He's a _________ (bác sĩ).",
+        "correct_word": "doctor",
+        "first_letter_hint": "d"
+      },
+      {
+        "sentence_with_blank": "My mother is a _________ (y tá) at the hospital.",
+        "correct_word": "nurse",
+        "first_letter_hint": "n"
+      },
+      {
+        "sentence_with_blank": "Is he a _________ (tài xế)? - Yes, he is.",
+        "correct_word": "driver",
+        "first_letter_hint": "d"
+      },
+      {
+        "sentence_with_blank": "My grandfather is a _________ (nông dân).",
+        "correct_word": "farmer",
+        "first_letter_hint": "f"
+      },
+      {
+        "sentence_with_blank": "She likes singing. She is a famous _________ (ca sĩ).",
+        "correct_word": "singer",
+        "first_letter_hint": "s"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "his / What / is / job / ?",
+        "correct_sentence": "What is his job?"
+      },
+      {
+        "scrambled_text": "a / She / is / teacher / .",
+        "correct_sentence": "She is a teacher."
+      },
+      {
+        "scrambled_text": "he / Is / a / doctor / ?",
+        "correct_sentence": "Is he a doctor?"
+      },
+      {
+        "scrambled_text": "worker / My / father / is / a / .",
+        "correct_sentence": "My father is a worker."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Nam's family jobs",
+        "passage_text": "Hello! My name is Nam. There are four people in my family. My father is forty-two years old. He is a doctor. My mother is thirty-eight years old. She is an English teacher. My sister is twenty-two. She is a nurse. And I am a pupil!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What is Nam's father's job?",
+            "answer": "He is a doctor."
+          },
+          {
+            "id": 2,
+            "question": "Is his mother a nurse?",
+            "answer": "No, she isn't. She is an English teacher."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|3|Unit 13: My House": {
+    "tracing_pool": [
+      {
+        "word": "house",
+        "phonetic": "/haʊs/",
+        "meaning_vi": "ngôi nhà",
+        "image_keyword": "house"
+      },
+      {
+        "word": "living room",
+        "phonetic": "/ˈlɪv.ɪŋ ruːm/",
+        "meaning_vi": "phòng khách",
+        "image_keyword": "livingroom"
+      },
+      {
+        "word": "bedroom",
+        "phonetic": "/ˈbed.ruːm/",
+        "meaning_vi": "phòng ngủ",
+        "image_keyword": "bedroom"
+      },
+      {
+        "word": "kitchen",
+        "phonetic": "/ˈkɪtʃ.ən/",
+        "meaning_vi": "phòng bếp",
+        "image_keyword": "kitchen"
+      },
+      {
+        "word": "bathroom",
+        "phonetic": "/ˈbɑːθ.ruːm/",
+        "meaning_vi": "phòng tắm",
+        "image_keyword": "bathroom"
+      },
+      {
+        "word": "table",
+        "phonetic": "/ˈteɪ.bəl/",
+        "meaning_vi": "cái bàn",
+        "image_keyword": "table"
+      },
+      {
+        "word": "chair",
+        "phonetic": "/tʃeər/",
+        "meaning_vi": "cái ghế",
+        "image_keyword": "chair"
+      },
+      {
+        "word": "lamp",
+        "phonetic": "/læmp/",
+        "meaning_vi": "cây đèn bàn",
+        "image_keyword": "lamp"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Where's the living room?",
+        "a": "It's here."
+      },
+      {
+        "q": "Where's the kitchen?",
+        "a": "It's there."
+      },
+      {
+        "q": "Where's the lamp?",
+        "a": "It's on the table."
+      },
+      {
+        "q": "Where are the chairs?",
+        "a": "They're in the kitchen."
+      },
+      {
+        "q": "Where are the books?",
+        "a": "They're on the desk."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "______ is the bedroom? - It's there.",
+        "options": [
+          "Who",
+          "What",
+          "How",
+          "Where"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Dùng 'Where' (Ở đâu) để hỏi vị trí phòng hoặc đồ vật."
+      },
+      {
+        "question_stem": "Where ______ the chairs? - They're in the living room.",
+        "options": [
+          "are",
+          "is",
+          "am",
+          "do"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'the chairs' là danh từ số nhiều nên đi với 'are'."
+      },
+      {
+        "question_stem": "Where is the lamp? - It's ______ the table.",
+        "options": [
+          "here",
+          "there",
+          "on",
+          "who"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'on the table' nghĩa là ở trên mặt bàn."
+      },
+      {
+        "question_stem": "My mother is cooking in the ______.",
+        "options": [
+          "bedroom",
+          "kitchen",
+          "bathroom",
+          "lamp"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Nấu ăn ở trong phòng bếp ('kitchen')."
+      },
+      {
+        "question_stem": "Where are the tables? - ______ in the kitchen.",
+        "options": [
+          "It's",
+          "They're",
+          "He's",
+          "She's"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'the tables' là số nhiều nên trả lời bằng 'They're'."
+      },
+      {
+        "question_stem": "I sleep in my ______.",
+        "options": [
+          "kitchen",
+          "bathroom",
+          "chair",
+          "bedroom"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Ngủ ở trong phòng ngủ ('bedroom')."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Where is the _________ (phòng khách)? - It's here.",
+        "correct_word": "living room",
+        "first_letter_hint": "l"
+      },
+      {
+        "sentence_with_blank": "The lamp is on the _________ (cái bàn).",
+        "correct_word": "table",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "Where are the _________ (những cái ghế)? - They're in the kitchen.",
+        "correct_word": "chairs",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "My mother is in the _________ (phòng bếp).",
+        "correct_word": "kitchen",
+        "first_letter_hint": "k"
+      },
+      {
+        "sentence_with_blank": "This is my _________ (phòng ngủ).",
+        "correct_word": "bedroom",
+        "first_letter_hint": "b"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "the / Where / is / kitchen / ?",
+        "correct_sentence": "Where is the kitchen?"
+      },
+      {
+        "scrambled_text": "on / It / is / the / table / .",
+        "correct_sentence": "It is on the table."
+      },
+      {
+        "scrambled_text": "are / Where / the / chairs / ?",
+        "correct_sentence": "Where are the chairs?"
+      },
+      {
+        "scrambled_text": "in / They / are / the / living / room / .",
+        "correct_sentence": "They are in the living room."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Linh's house",
+        "passage_text": "Hi! Welcome to my house. This is the living room. It is big. There is a table and four chairs in the living room. The lamp is on the table. That is the kitchen. And my bedroom is over there. I like my house very much!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Where is the lamp?",
+            "answer": "It is on the table."
+          },
+          {
+            "id": 2,
+            "question": "How many chairs are there in the living room?",
+            "answer": "There are four chairs."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|3|Unit 14: My Bedroom": {
+    "tracing_pool": [
+      {
+        "word": "bed",
+        "phonetic": "/bed/",
+        "meaning_vi": "cái giường",
+        "image_keyword": "bed"
+      },
+      {
+        "word": "desk",
+        "phonetic": "/desk/",
+        "meaning_vi": "bàn học",
+        "image_keyword": "desk"
+      },
+      {
+        "word": "door",
+        "phonetic": "/dɔːr/",
+        "meaning_vi": "cửa ra vào",
+        "image_keyword": "door"
+      },
+      {
+        "word": "window",
+        "phonetic": "/ˈwɪn.dəʊ/",
+        "meaning_vi": "cửa sổ",
+        "image_keyword": "window"
+      },
+      {
+        "word": "big",
+        "phonetic": "/bɪɡ/",
+        "meaning_vi": "to / lớn",
+        "image_keyword": "big"
+      },
+      {
+        "word": "small",
+        "phonetic": "/smɔːl/",
+        "meaning_vi": "nhỏ / bé",
+        "image_keyword": "small"
+      },
+      {
+        "word": "new",
+        "phonetic": "/njuː/",
+        "meaning_vi": "mới",
+        "image_keyword": "new"
+      },
+      {
+        "word": "old",
+        "phonetic": "/əʊld/",
+        "meaning_vi": "cũ",
+        "image_keyword": "old"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "There is a bed in the room.",
+        "a": "It is big and new."
+      },
+      {
+        "q": "There are two windows in my bedroom.",
+        "a": "They are small."
+      },
+      {
+        "q": "Is the desk new?",
+        "a": "Yes, it is."
+      },
+      {
+        "q": "Are the chairs old?",
+        "a": "No, they aren't. They are new."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "There ______ a desk in my bedroom.",
+        "options": [
+          "is",
+          "are",
+          "am",
+          "have"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'a desk' là danh từ số ít nên dùng 'There is'."
+      },
+      {
+        "question_stem": "There ______ two windows in the room.",
+        "options": [
+          "is",
+          "are",
+          "am",
+          "a"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'two windows' là danh từ số nhiều nên dùng 'There are'."
+      },
+      {
+        "question_stem": "The bed is not big. It is ______.",
+        "options": [
+          "two",
+          "door",
+          "small",
+          "window"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Trái nghĩa với 'big' (to) là 'small' (nhỏ)."
+      },
+      {
+        "question_stem": "There are two ______ in the bedroom.",
+        "options": [
+          "bed",
+          "desk",
+          "door",
+          "chairs"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Sau 'There are two' cần một danh từ số nhiều có 's' ('chairs')."
+      },
+      {
+        "question_stem": "The door is ______. It is not old.",
+        "options": [
+          "chairs",
+          "new",
+          "beds",
+          "they"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Trái nghĩa với 'old' (cũ) là 'new' (mới)."
+      },
+      {
+        "question_stem": "The windows in my room ______ big.",
+        "options": [
+          "is",
+          "am",
+          "has",
+          "are"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'The windows' là số nhiều nên đi với 'are'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "There is a _________ (cái giường) in my bedroom.",
+        "correct_word": "bed",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "There are two _________ (cửa sổ) in the room.",
+        "correct_word": "windows",
+        "first_letter_hint": "w"
+      },
+      {
+        "sentence_with_blank": "My desk is _________ (mới).",
+        "correct_word": "new",
+        "first_letter_hint": "n"
+      },
+      {
+        "sentence_with_blank": "The bedroom is _________ (to/rộng).",
+        "correct_word": "big",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "Open the _________ (cửa ra vào), please!",
+        "correct_word": "door",
+        "first_letter_hint": "d"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "is / There / a / bed / in / the / room / .",
+        "correct_sentence": "There is a bed in the room."
+      },
+      {
+        "scrambled_text": "two / There / are / chairs / .",
+        "correct_sentence": "There are two chairs."
+      },
+      {
+        "scrambled_text": "is / The / desk / new / .",
+        "correct_sentence": "The desk is new."
+      },
+      {
+        "scrambled_text": "small / The / windows / are / .",
+        "correct_sentence": "The windows are small."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Minh's bedroom",
+        "passage_text": "Hi, I am Minh. This is my bedroom. It is small but very nice. There is a bed and a desk in the room. The bed is big and new. There are two chairs near the desk. There is a big window and a brown door.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Is Minh's bedroom big or small?",
+            "answer": "It is small."
+          },
+          {
+            "id": 2,
+            "question": "How many chairs are there in the room?",
+            "answer": "There are two chairs."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|3|Unit 15: At the Dining Table": {
+    "tracing_pool": [
+      {
+        "word": "bread",
+        "phonetic": "/bred/",
+        "meaning_vi": "bánh mì",
+        "image_keyword": "bread"
+      },
+      {
+        "word": "rice",
+        "phonetic": "/raɪs/",
+        "meaning_vi": "cơm",
+        "image_keyword": "rice"
+      },
+      {
+        "word": "beans",
+        "phonetic": "/biːnz/",
+        "meaning_vi": "hạt đậu",
+        "image_keyword": "beans"
+      },
+      {
+        "word": "milk",
+        "phonetic": "/mɪlk/",
+        "meaning_vi": "sữa",
+        "image_keyword": "milk"
+      },
+      {
+        "word": "juice",
+        "phonetic": "/dʒuːs/",
+        "meaning_vi": "nước ép trái cây",
+        "image_keyword": "juice"
+      },
+      {
+        "word": "water",
+        "phonetic": "/ˈwɔː.tər/",
+        "meaning_vi": "nước lọc",
+        "image_keyword": "water"
+      },
+      {
+        "word": "egg",
+        "phonetic": "/eɡ/",
+        "meaning_vi": "quả trứng",
+        "image_keyword": "egg"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Would you like some milk?",
+        "a": "Yes, please."
+      },
+      {
+        "q": "Would you like some beans?",
+        "a": "No, thanks."
+      },
+      {
+        "q": "What would you like to eat?",
+        "a": "I'd like some bread, please."
+      },
+      {
+        "q": "What would you like to drink?",
+        "a": "I'd like some orange juice, please."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Would you like some rice? - Yes, ______.",
+        "options": [
+          "thanks",
+          "no",
+          "please",
+          "I am"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Đồng ý lời mời ăn/uống 'Would you like...?' dùng 'Yes, please.'."
+      },
+      {
+        "question_stem": "Would you like some water? - No, ______.",
+        "options": [
+          "please",
+          "yes",
+          "thanks",
+          "do"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Từ chối lịch sự lời mời 'Would you like...?' dùng 'No, thanks.'."
+      },
+      {
+        "question_stem": "What would you like to ______? - I'd like some bread, please.",
+        "options": [
+          "drink",
+          "eat",
+          "go",
+          "play"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'bread' (bánh mì) là đồ ăn nên dùng động từ 'eat'."
+      },
+      {
+        "question_stem": "What would you like to ______? - I'd like some milk, please.",
+        "options": [
+          "eat",
+          "sit",
+          "drink",
+          "open"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'milk' (sữa) là đồ uống nên dùng động từ 'drink'."
+      },
+      {
+        "question_stem": "______ you like some juice? - Yes, please.",
+        "options": [
+          "Would",
+          "Are",
+          "Is",
+          "Have"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Mẫu câu mời lịch sự: 'Would you like some...?'."
+      },
+      {
+        "question_stem": "I'd like some ______ and beans, please.",
+        "options": [
+          "chair",
+          "desk",
+          "lamp",
+          "rice"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'rice' (cơm) là danh từ chỉ món ăn."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "What would you like to eat? - I'd like some _________ (bánh mì).",
+        "correct_word": "bread",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "What would you like to drink? - I'd like some _________ (sữa).",
+        "correct_word": "milk",
+        "first_letter_hint": "m"
+      },
+      {
+        "sentence_with_blank": "Would you like some _________ (nước ép)? - Yes, please.",
+        "correct_word": "juice",
+        "first_letter_hint": "j"
+      },
+      {
+        "sentence_with_blank": "I'd like some _________ (cơm) and beans.",
+        "correct_word": "rice",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "I'd like some _________ (nước lọc), please.",
+        "correct_word": "water",
+        "first_letter_hint": "w"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "like / Would / you / some / milk / ?",
+        "correct_sentence": "Would you like some milk?"
+      },
+      {
+        "scrambled_text": "to / What / would / you / like / eat / ?",
+        "correct_sentence": "What would you like to eat?"
+      },
+      {
+        "scrambled_text": "some / I'd / like / bread, / please / .",
+        "correct_sentence": "I'd like some bread, please."
+      },
+      {
+        "scrambled_text": "to / What / would / you / like / drink / ?",
+        "correct_sentence": "What would you like to drink?"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about breakfast with Mai's family",
+        "passage_text": "Mai and her family are at the dining table. Her father would like some bread and milk. Her mother would like some rice and beans. Mai would like some bread and orange juice. They have a nice breakfast together!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What would Mai's mother like?",
+            "answer": "She would like some rice and beans."
+          },
+          {
+            "id": 2,
+            "question": "What would Mai like to drink?",
+            "answer": "She would like some orange juice."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|3|Unit 16: My Pets": {
+    "tracing_pool": [
+      {
+        "word": "dog",
+        "phonetic": "/dɒɡ/",
+        "meaning_vi": "con chó",
+        "image_keyword": "dog"
+      },
+      {
+        "word": "cat",
+        "phonetic": "/kæt/",
+        "meaning_vi": "con mèo",
+        "image_keyword": "cat"
+      },
+      {
+        "word": "bird",
+        "phonetic": "/bɜːd/",
+        "meaning_vi": "con chim",
+        "image_keyword": "bird"
+      },
+      {
+        "word": "goldfish",
+        "phonetic": "/ˈɡəʊld.fɪʃ/",
+        "meaning_vi": "cá vàng",
+        "image_keyword": "goldfish"
+      },
+      {
+        "word": "parrot",
+        "phonetic": "/ˈpær.ət/",
+        "meaning_vi": "con vẹt",
+        "image_keyword": "parrot"
+      },
+      {
+        "word": "rabbit",
+        "phonetic": "/ˈræb.ɪt/",
+        "meaning_vi": "con thỏ",
+        "image_keyword": "rabbit"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Do you have any cats?",
+        "a": "Yes, I do. I have two cats."
+      },
+      {
+        "q": "Do you have any parrots?",
+        "a": "No, I don't."
+      },
+      {
+        "q": "How many dogs do you have?",
+        "a": "I have one dog."
+      },
+      {
+        "q": "How many goldfish do you have?",
+        "a": "I have many goldfish."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Do you have ______ pets? - Yes, I do.",
+        "options": [
+          "a",
+          "an",
+          "some",
+          "any"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Trong câu hỏi nghi vấn 'Do you have...?' dùng 'any' trước danh từ số nhiều."
+      },
+      {
+        "question_stem": "How ______ rabbits do you have? - I have three rabbits.",
+        "options": [
+          "old",
+          "colour",
+          "many",
+          "what"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'How many' dùng để hỏi số lượng."
+      },
+      {
+        "question_stem": "Do you have any birds? - No, I ______.",
+        "options": [
+          "do",
+          "isn't",
+          "aren't",
+          "don't"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Trả lời phủ định cho 'Do you...?' là 'No, I don't.'."
+      },
+      {
+        "question_stem": "I have two cute white ______.",
+        "options": [
+          "rabbit",
+          "a rabbit",
+          "an rabbit",
+          "rabbits"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Sau số đếm 'two' cần danh từ số nhiều có 's' ('rabbits')."
+      },
+      {
+        "question_stem": "My ______ can swim in the fish tank.",
+        "options": [
+          "parrot",
+          "cat",
+          "bird",
+          "goldfish"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Bơi trong bể cá ('fish tank') là cá vàng ('goldfish')."
+      },
+      {
+        "question_stem": "How many parrots do you have? - I have ______.",
+        "options": [
+          "a",
+          "some",
+          "an",
+          "any"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'I have some / many' dùng trong câu khẳng định chỉ số lượng."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Do you have any _________ (con mèo)? - Yes, I do.",
+        "correct_word": "cats",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "I have three _________ (con thỏ) in the garden.",
+        "correct_word": "rabbits",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "How many _________ (con vẹt) do you have?",
+        "correct_word": "parrots",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "My brother has four _________ (cá vàng).",
+        "correct_word": "goldfish",
+        "first_letter_hint": "g"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "you / Do / have / any / dogs / ?",
+        "correct_sentence": "Do you have any dogs?"
+      },
+      {
+        "scrambled_text": "many / How / birds / do / you / have / ?",
+        "correct_sentence": "How many birds do you have?"
+      },
+      {
+        "scrambled_text": "have / I / two / cats / .",
+        "correct_sentence": "I have two cats."
+      },
+      {
+        "scrambled_text": "many / I / have / goldfish / .",
+        "correct_sentence": "I have many goldfish."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Ben's pets",
+        "passage_text": "Hi! My name is Ben. I love pets very much. I have a dog and two white cats. My sister Lucy has three rabbits and a parrot. We also have many goldfish in the living room.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "How many cats does Ben have?",
+            "answer": "He has two white cats."
+          },
+          {
+            "id": 2,
+            "question": "What pets does Lucy have?",
+            "answer": "She has three rabbits and a parrot."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|3|Unit 17: Our Toys": {
+    "tracing_pool": [
+      {
+        "word": "car",
+        "phonetic": "/kɑːr/",
+        "meaning_vi": "ô tô đồ chơi",
+        "image_keyword": "car"
+      },
+      {
+        "word": "kite",
+        "phonetic": "/kaɪt/",
+        "meaning_vi": "con diều",
+        "image_keyword": "kite"
+      },
+      {
+        "word": "plane",
+        "phonetic": "/pleɪn/",
+        "meaning_vi": "máy bay",
+        "image_keyword": "plane"
+      },
+      {
+        "word": "train",
+        "phonetic": "/treɪn/",
+        "meaning_vi": "tàu hỏa",
+        "image_keyword": "train"
+      },
+      {
+        "word": "truck",
+        "phonetic": "/trʌk/",
+        "meaning_vi": "xe tải",
+        "image_keyword": "truck"
+      },
+      {
+        "word": "doll",
+        "phonetic": "/dɒl/",
+        "meaning_vi": "búp bê",
+        "image_keyword": "doll"
+      },
+      {
+        "word": "teddy bear",
+        "phonetic": "/ˈted.i ˌbeər/",
+        "meaning_vi": "gấu bông",
+        "image_keyword": "teddy"
+      },
+      {
+        "word": "ship",
+        "phonetic": "/ʃɪp/",
+        "meaning_vi": "tàu thủy",
+        "image_keyword": "ship"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What toys does he have?",
+        "a": "He has two cars and a train."
+      },
+      {
+        "q": "What toys does she have?",
+        "a": "She has a doll and a teddy bear."
+      },
+      {
+        "q": "What toys do they have?",
+        "a": "They have three kites."
+      },
+      {
+        "q": "Do you have a toy plane?",
+        "a": "Yes, I do."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "He ______ a toy car and two trains.",
+        "options": [
+          "has",
+          "have",
+          "is",
+          "are"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chủ ngữ ngôi thứ 3 số ít 'He/She' đi với động từ 'has'."
+      },
+      {
+        "question_stem": "They ______ three kites and four ships.",
+        "options": [
+          "has",
+          "have",
+          "is",
+          "am"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Chủ ngữ số nhiều 'They' đi với động từ 'have'."
+      },
+      {
+        "question_stem": "Lucy ______ a nice teddy bear.",
+        "options": [
+          "have",
+          "has",
+          "are",
+          "do"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'Lucy' là chủ ngữ số ít nên dùng 'has'."
+      },
+      {
+        "question_stem": "Nam and Minh ______ two big trucks.",
+        "options": [
+          "has",
+          "is",
+          "was",
+          "have"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'Nam and Minh' (2 người) là chủ ngữ số nhiều nên dùng 'have'."
+      },
+      {
+        "question_stem": "My sister likes playing with her ______.",
+        "options": [
+          "eat",
+          "drink",
+          "doll",
+          "open"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'doll' (búp bê) là danh từ chỉ đồ chơi."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "He has two toy _________ (ô tô).",
+        "correct_word": "cars",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "She has a cute _________ (gấu bông).",
+        "correct_word": "teddy bear",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "They have three _________ (con diều).",
+        "correct_word": "kites",
+        "first_letter_hint": "k"
+      },
+      {
+        "sentence_with_blank": "My brother has a blue _________ (máy bay).",
+        "correct_word": "plane",
+        "first_letter_hint": "p"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "has / He / two / trucks / .",
+        "correct_sentence": "He has two trucks."
+      },
+      {
+        "scrambled_text": "a / She / has / teddy / bear / .",
+        "correct_sentence": "She has a teddy bear."
+      },
+      {
+        "scrambled_text": "have / They / three / kites / .",
+        "correct_sentence": "They have three kites."
+      },
+      {
+        "scrambled_text": "has / Minh / a / train / and / a / ship / .",
+        "correct_sentence": "Minh has a train and a ship."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about our toys",
+        "passage_text": "Look at our toys in the bedroom! Nam has a red car, a blue plane and two trains. Mai has three dolls and a big brown teddy bear. They also have two kites to play in the park.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What toys does Nam have?",
+            "answer": "He has a red car, a blue plane and two trains."
+          },
+          {
+            "id": 2,
+            "question": "How many dolls does Mai have?",
+            "answer": "She has three dolls."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|3|Unit 18: Playing and Doing": {
+    "tracing_pool": [
+      {
+        "word": "reading",
+        "phonetic": "/ˈriː.dɪŋ/",
+        "meaning_vi": "đang đọc sách",
+        "image_keyword": "reading"
+      },
+      {
+        "word": "writing",
+        "phonetic": "/ˈraɪ.tɪŋ/",
+        "meaning_vi": "đang viết bài",
+        "image_keyword": "writing"
+      },
+      {
+        "word": "listening",
+        "phonetic": "/ˈlɪs.ən.ɪŋ/",
+        "meaning_vi": "đang nghe",
+        "image_keyword": "listening"
+      },
+      {
+        "word": "watching",
+        "phonetic": "/ˈwɒtʃ.ɪŋ/",
+        "meaning_vi": "đang xem",
+        "image_keyword": "watching"
+      },
+      {
+        "word": "playing",
+        "phonetic": "/ˈpleɪ.ɪŋ/",
+        "meaning_vi": "đang chơi",
+        "image_keyword": "playing"
+      },
+      {
+        "word": "cleaning",
+        "phonetic": "/ˈkliː.nɪŋ/",
+        "meaning_vi": "đang lau dọn",
+        "image_keyword": "cleaning"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What are you doing?",
+        "a": "I'm reading a book."
+      },
+      {
+        "q": "Are you listening to music?",
+        "a": "Yes, I am."
+      },
+      {
+        "q": "What are you doing in the living room?",
+        "a": "I'm watching TV."
+      },
+      {
+        "q": "What are you doing in the playground?",
+        "a": "I'm playing basketball."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "What ______ you doing? - I'm reading.",
+        "options": [
+          "are",
+          "is",
+          "am",
+          "do"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chủ ngữ 'you' đi với động từ to be 'are' (What are you doing?)."
+      },
+      {
+        "question_stem": "What are you doing? - I ______ listening to music.",
+        "options": [
+          "is",
+          "are",
+          "have",
+          "am"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Chủ ngữ 'I' đi với 'am' (I am + V-ing)."
+      },
+      {
+        "question_stem": "I am listening ______ music in my bedroom.",
+        "options": [
+          "at",
+          "in",
+          "to",
+          "on"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Cụm cố định: 'listen to music' (nghe nhạc)."
+      },
+      {
+        "question_stem": "I am ______ TV in the living room.",
+        "options": [
+          "listening",
+          "watching",
+          "reading",
+          "writing"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'watching TV' là đang xem ti vi."
+      },
+      {
+        "question_stem": "I am ______ a book in the library.",
+        "options": [
+          "reading",
+          "playing",
+          "listening",
+          "dancing"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'reading a book' là đang đọc sách."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "What are you doing? - I'm _________ (đang đọc) a book.",
+        "correct_word": "reading",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "I am _________ (đang nghe) to music.",
+        "correct_word": "listening",
+        "first_letter_hint": "l"
+      },
+      {
+        "sentence_with_blank": "I am _________ (đang xem) TV with my brother.",
+        "correct_word": "watching",
+        "first_letter_hint": "w"
+      },
+      {
+        "sentence_with_blank": "I am _________ (đang viết) in my notebook.",
+        "correct_word": "writing",
+        "first_letter_hint": "w"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "are / What / you / doing / ?",
+        "correct_sentence": "What are you doing?"
+      },
+      {
+        "scrambled_text": "reading / I / am / a / book / .",
+        "correct_sentence": "I am reading a book."
+      },
+      {
+        "scrambled_text": "to / I'm / listening / music / .",
+        "correct_sentence": "I'm listening to music."
+      },
+      {
+        "scrambled_text": "watching / I / am / TV / .",
+        "correct_sentence": "I am watching TV."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Sunday at home",
+        "passage_text": "Today is Sunday. My family is at home. I am in my bedroom. I am reading a book and listening to music. My brother is in the living room. He is watching TV. My sister is drawing a picture.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Where is the writer?",
+            "answer": "He/She is in the bedroom."
+          },
+          {
+            "id": 2,
+            "question": "What is the brother doing in the living room?",
+            "answer": "He is watching TV."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|3|Unit 19: Outdoor Activities": {
+    "tracing_pool": [
+      {
+        "word": "skating",
+        "phonetic": "/ˈskeɪ.tɪŋ/",
+        "meaning_vi": "trượt pa-tanh",
+        "image_keyword": "skating"
+      },
+      {
+        "word": "skipping",
+        "phonetic": "/ˈskɪp.ɪŋ/",
+        "meaning_vi": "nhảy dây",
+        "image_keyword": "skipping"
+      },
+      {
+        "word": "cycling",
+        "phonetic": "/ˈsaɪ.klɪŋ/",
+        "meaning_vi": "đạp xe",
+        "image_keyword": "cycling"
+      },
+      {
+        "word": "flying a kite",
+        "phonetic": "/ˈflaɪ.ɪŋ ə kaɪt/",
+        "meaning_vi": "thả diều",
+        "image_keyword": "kite"
+      },
+      {
+        "word": "painting",
+        "phonetic": "/ˈpeɪn.tɪŋ/",
+        "meaning_vi": "vẽ tranh",
+        "image_keyword": "painting"
+      },
+      {
+        "word": "running",
+        "phonetic": "/ˈrʌn.ɪŋ/",
+        "meaning_vi": "chạy bộ",
+        "image_keyword": "running"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What is he doing?",
+        "a": "He's skating in the park."
+      },
+      {
+        "q": "What is she doing?",
+        "a": "She's skipping with her friends."
+      },
+      {
+        "q": "Is Bill cycling?",
+        "a": "Yes, he is."
+      },
+      {
+        "q": "What is Mai doing?",
+        "a": "She is flying a kite."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "What ______ he doing? - He's cycling.",
+        "options": [
+          "is",
+          "are",
+          "am",
+          "do"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chủ ngữ 'he' đi với động từ to be 'is'."
+      },
+      {
+        "question_stem": "What is she doing? - ______ is skipping.",
+        "options": [
+          "She",
+          "He",
+          "I",
+          "They"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hỏi 'she' nên trả lời bằng 'She is...'."
+      },
+      {
+        "question_stem": "Nam is ______ a kite in the park.",
+        "options": [
+          "flying",
+          "cycling",
+          "skating",
+          "skipping"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'flying a kite' nghĩa là đang thả diều."
+      },
+      {
+        "question_stem": "Linh and Mai like riding bikes. Now they are ______.",
+        "options": [
+          "cycling",
+          "painting",
+          "reading",
+          "singing"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'cycling' nghĩa là đang đạp xe."
+      },
+      {
+        "question_stem": "What is Ben doing? - He ______ playing badminton.",
+        "options": [
+          "is",
+          "am",
+          "are",
+          "has"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'He' đi với 'is + V-ing' ở thì hiện tại tiếp diễn."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "What is he doing? - He's _________ (đạp xe).",
+        "correct_word": "cycling",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "What is she doing? - She's _________ (nhảy dây).",
+        "correct_word": "skipping",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "Ben is _________ (trượt pa-tanh) in the park.",
+        "correct_word": "skating",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "My brother is _________ (thả) a kite.",
+        "correct_word": "flying",
+        "first_letter_hint": "f"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "is / What / he / doing / ?",
+        "correct_sentence": "What is he doing?"
+      },
+      {
+        "scrambled_text": "cycling / He / is / in / the / park / .",
+        "correct_sentence": "He is cycling in the park."
+      },
+      {
+        "scrambled_text": "doing / What / is / she / ?",
+        "correct_sentence": "What is she doing?"
+      },
+      {
+        "scrambled_text": "a / She / is / flying / kite / .",
+        "correct_sentence": "She is flying a kite."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about children in the park",
+        "passage_text": "The weather is fine today. The children are in the park. Nam is cycling with his dog. Minh is flying a kite. Lucy is skating and Mai is skipping. Everyone is very happy!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Where are the children?",
+            "answer": "They are in the park."
+          },
+          {
+            "id": 2,
+            "question": "What is Minh doing?",
+            "answer": "He is flying a kite."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|3|Unit 20: At the Zoo": {
+    "tracing_pool": [
+      {
+        "word": "tiger",
+        "phonetic": "/ˈtaɪ.ɡər/",
+        "meaning_vi": "con hổ",
+        "image_keyword": "tiger"
+      },
+      {
+        "word": "monkey",
+        "phonetic": "/ˈmʌŋ.ki/",
+        "meaning_vi": "con khỉ",
+        "image_keyword": "monkey"
+      },
+      {
+        "word": "elephant",
+        "phonetic": "/ˈel.ɪ.fənt/",
+        "meaning_vi": "con voi",
+        "image_keyword": "elephant"
+      },
+      {
+        "word": "peacock",
+        "phonetic": "/ˈpiː.kɒk/",
+        "meaning_vi": "con công",
+        "image_keyword": "peacock"
+      },
+      {
+        "word": "horse",
+        "phonetic": "/hɔːs/",
+        "meaning_vi": "con ngựa",
+        "image_keyword": "horse"
+      },
+      {
+        "word": "swinging",
+        "phonetic": "/ˈswɪŋ.ɪŋ/",
+        "meaning_vi": "đánh đu / chuyền cành",
+        "image_keyword": "swing"
+      },
+      {
+        "word": "climbing",
+        "phonetic": "/ˈklaɪ.mɪŋ/",
+        "meaning_vi": "leo trèo",
+        "image_keyword": "climb"
+      },
+      {
+        "word": "counting",
+        "phonetic": "/ˈkaʊn.tɪŋ/",
+        "meaning_vi": "tập đếm",
+        "image_keyword": "count"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What can you see at the zoo?",
+        "a": "I can see a tiger and an elephant."
+      },
+      {
+        "q": "What is the monkey doing?",
+        "a": "It's swinging on the tree."
+      },
+      {
+        "q": "What is the peacock doing?",
+        "a": "It's dancing beautifully."
+      },
+      {
+        "q": "What is the parrot doing?",
+        "a": "It's counting from one to ten."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "What can you ______ at the zoo? - I can see a monkey.",
+        "options": [
+          "see",
+          "seeing",
+          "sees",
+          "to see"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Sau động từ khuyết thiếu 'can' dùng động từ nguyên thể ('see')."
+      },
+      {
+        "question_stem": "I can see ______ elephant.",
+        "options": [
+          "a",
+          "two",
+          "some",
+          "an"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'elephant' bắt đầu bằng nguyên âm 'e' nên dùng mạo từ 'an'."
+      },
+      {
+        "question_stem": "What is the monkey doing? - It's ______ a tree.",
+        "options": [
+          "counting",
+          "reading",
+          "writing",
+          "climbing"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'climbing a tree' là đang trèo cây."
+      },
+      {
+        "question_stem": "What is the peacock doing? - ______ is dancing.",
+        "options": [
+          "He",
+          "They",
+          "It",
+          "We"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'the peacock' (1 con công) dùng đại từ 'It'."
+      },
+      {
+        "question_stem": "Look at the parrot! It is ______ one, two, three.",
+        "options": [
+          "counting",
+          "swinging",
+          "climbing",
+          "skating"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Đếm 1, 2, 3 là 'counting'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "What can you see? - I can see a _________ (con hổ).",
+        "correct_word": "tiger",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "I can see an _________ (con voi) at the zoo.",
+        "correct_word": "elephant",
+        "first_letter_hint": "e"
+      },
+      {
+        "sentence_with_blank": "The monkey is _________ (chuyền cành) on the tree.",
+        "correct_word": "swinging",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "The _________ (con công) is dancing.",
+        "correct_word": "peacock",
+        "first_letter_hint": "p"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "can / What / you / see / ?",
+        "correct_sentence": "What can you see?"
+      },
+      {
+        "scrambled_text": "can / I / see / an / elephant / .",
+        "correct_sentence": "I can see an elephant."
+      },
+      {
+        "scrambled_text": "the / What / is / monkey / doing / ?",
+        "correct_sentence": "What is the monkey doing?"
+      },
+      {
+        "scrambled_text": "climbing / It / is / a / tree / .",
+        "correct_sentence": "It is climbing a tree."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about a trip to the zoo",
+        "passage_text": "Today Mai and Nam are at the zoo. They can see many animals. Look! There is a big elephant and a fast horse. The monkey is climbing a tree. The peacock is dancing and the parrot is counting. They love the animals at the zoo!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Where are Mai and Nam today?",
+            "answer": "They are at the zoo."
+          },
+          {
+            "id": 2,
+            "question": "What is the peacock doing?",
+            "answer": "It is dancing."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|3|Unit 5: My Hobbies": {
+    "tracing_pool": [
+      {
+        "word": "singing",
+        "phonetic": "/ˈsɪŋ.ɪŋ/",
+        "meaning_vi": "ca hát",
+        "image_keyword": "singing"
+      },
+      {
+        "word": "drawing",
+        "phonetic": "/ˈdrɔː.ɪŋ/",
+        "meaning_vi": "vẽ tranh",
+        "image_keyword": "drawing"
+      },
+      {
+        "word": "dancing",
+        "phonetic": "/ˈdɑːn.sɪŋ/",
+        "meaning_vi": "nhảy múa",
+        "image_keyword": "dancing"
+      },
+      {
+        "word": "swimming",
+        "phonetic": "/ˈswɪm.ɪŋ/",
+        "meaning_vi": "bơi lội",
+        "image_keyword": "swimming"
+      },
+      {
+        "word": "running",
+        "phonetic": "/ˈrʌn.ɪŋ/",
+        "meaning_vi": "chạy bộ",
+        "image_keyword": "running"
+      },
+      {
+        "word": "walking",
+        "phonetic": "/ˈwɔː.kɪŋ/",
+        "meaning_vi": "đi bộ",
+        "image_keyword": "walking"
+      },
+      {
+        "word": "cooking",
+        "phonetic": "/ˈkʊk.ɪŋ/",
+        "meaning_vi": "nấu ăn",
+        "image_keyword": "cooking"
+      },
+      {
+        "word": "painting",
+        "phonetic": "/ˈpeɪn.tɪŋ/",
+        "meaning_vi": "tô màu / vẽ sơn",
+        "image_keyword": "painting"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What's your hobby?",
+        "a": "It's singing."
+      },
+      {
+        "q": "Do you like swimming?",
+        "a": "Yes, I do. I swim every Sunday."
+      },
+      {
+        "q": "What do you like doing?",
+        "a": "I like drawing pictures."
+      },
+      {
+        "q": "Is your hobby dancing?",
+        "a": "No, it isn't. I like cooking."
+      },
+      {
+        "q": "What is Ben's hobby?",
+        "a": "His hobby is running."
+      },
+      {
+        "q": "Let's go swimming!",
+        "a": "Great idea! Let's go."
+      },
+      {
+        "q": "Is your hobby swimming?",
+        "a": "Yes, it is. I love swimming."
+      },
+      {
+        "q": "What's Mai's hobby?",
+        "a": "She likes dancing."
+      },
+      {
+        "q": "Do you like cooking?",
+        "a": "Yes, I cook with my mum."
+      },
+      {
+        "q": "What is Ben doing?",
+        "a": "He is running in the park."
+      },
+      {
+        "q": "What's his hobby?",
+        "a": "It's painting."
+      },
+      {
+        "q": "Do you like walking?",
+        "a": "Yes, I like walking with my dog."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "What is your ______? - It's singing.",
+        "options": [
+          "hobby",
+          "name",
+          "body",
+          "school"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'What is your hobby?' nghĩa là 'Sở thích của bạn là gì?'."
+      },
+      {
+        "question_stem": "I ______ drawing and painting.",
+        "options": [
+          "am",
+          "is",
+          "touch",
+          "like"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Cấu trúc 'I like + V-ing' diễn tả sở thích."
+      },
+      {
+        "question_stem": "What's your hobby? - ______ swimming.",
+        "options": [
+          "I'm",
+          "He's",
+          "It's",
+          "They're"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Trả lời cho câu hỏi 'What's your hobby?' dùng 'It's + V-ing'."
+      },
+      {
+        "question_stem": "My sister likes ______ in the kitchen.",
+        "options": [
+          "swimming",
+          "cooking",
+          "running",
+          "walking"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'in the kitchen' (trong bếp) phù hợp với hoạt động 'cooking' (nấu ăn)."
+      },
+      {
+        "question_stem": "Ben likes ______ in the park every morning.",
+        "options": [
+          "running",
+          "cooking",
+          "Open",
+          "ear"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'running in the park' nghĩa là chạy bộ trong công viên."
+      },
+      {
+        "question_stem": "______ is your hobby? - I like dancing.",
+        "options": [
+          "What",
+          "Who",
+          "Where",
+          "How"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Dùng từ để hỏi 'What' để hỏi về sở thích."
+      },
+      {
+        "question_stem": "She has a box of crayons. She likes ______.",
+        "options": [
+          "swimming",
+          "singing",
+          "drawing",
+          "walking"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Có hộp bút màu ('crayons') nên sở thích là 'drawing' (vẽ tranh)."
+      },
+      {
+        "question_stem": "I like ______ English songs.",
+        "options": [
+          "cooking",
+          "singing",
+          "running",
+          "painting"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'singing English songs' là hát các bài hát tiếng Anh."
+      },
+      {
+        "question_stem": "What's your ______? - It's singing.",
+        "options": [
+          "name",
+          "hobby",
+          "friend",
+          "body"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Câu hỏi sở thích: 'What's your hobby?'."
+      },
+      {
+        "question_stem": "I like ______ pictures in my free time.",
+        "options": [
+          "swimming",
+          "running",
+          "walking",
+          "drawing"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'drawing pictures' nghĩa là vẽ tranh."
+      },
+      {
+        "question_stem": "What's your hobby? - ______ dancing.",
+        "options": [
+          "I",
+          "It's",
+          "My",
+          "Are"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Trả lời cho 'What's your hobby?' dùng 'It's + V-ing'."
+      },
+      {
+        "question_stem": "Ben likes ______ in the pool.",
+        "options": [
+          "painting",
+          "swimming",
+          "drawing",
+          "cooking"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Ở hồ bơi ('pool') thì hoạt động phù hợp là 'swimming' (bơi lội)."
+      },
+      {
+        "question_stem": "I ______ singing English songs.",
+        "options": [
+          "is",
+          "are",
+          "hobby",
+          "like"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Cấu trúc 'I like + V-ing' diễn tả sở thích."
+      },
+      {
+        "question_stem": "______ is your hobby? - I like painting.",
+        "options": [
+          "What",
+          "Who",
+          "How",
+          "Where"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Dùng 'What' để hỏi sở thích là gì."
+      },
+      {
+        "question_stem": "Nam likes ______ in the park every morning.",
+        "options": [
+          "cooking",
+          "swimming",
+          "running",
+          "sleeping"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'running in the park' là chạy bộ trong công viên."
+      },
+      {
+        "question_stem": "She has a paintbrush. She likes ______.",
+        "options": [
+          "painting",
+          "walking",
+          "running",
+          "singing"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Có cọ vẽ ('paintbrush') nên sở thích là 'painting'."
+      },
+      {
+        "question_stem": "We like ______ to music and dancing.",
+        "options": [
+          "cooking",
+          "swimming",
+          "singing",
+          "drawing"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'singing' và 'dancing' thường đi cùng âm nhạc ('music')."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "What's your hobby? - It's _________ (bơi lội).",
+        "correct_word": "swimming",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "I like _________ (vẽ tranh) in my art class.",
+        "correct_word": "drawing",
+        "first_letter_hint": "d"
+      },
+      {
+        "sentence_with_blank": "My mother likes _________ (nấu ăn) every day.",
+        "correct_word": "cooking",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "Lucy likes _________ (ca hát) and dancing.",
+        "correct_word": "singing",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "We like _________ (đi bộ) in the morning.",
+        "correct_word": "walking",
+        "first_letter_hint": "w"
+      },
+      {
+        "sentence_with_blank": "His hobby is _________ (chạy bộ).",
+        "correct_word": "running",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "What's your hobby? - It's _________ (ca hát).",
+        "correct_word": "singing",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "I like _________ pictures (vẽ tranh).",
+        "correct_word": "drawing",
+        "first_letter_hint": "d"
+      },
+      {
+        "sentence_with_blank": "My hobby is _________ (nhảy múa).",
+        "correct_word": "dancing",
+        "first_letter_hint": "d"
+      },
+      {
+        "sentence_with_blank": "He likes _________ in the pool (bơi lội).",
+        "correct_word": "swimming",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "Minh likes _________ in the park (chạy bộ).",
+        "correct_word": "running",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "I like _________ to school (đi bộ).",
+        "correct_word": "walking",
+        "first_letter_hint": "w"
+      },
+      {
+        "sentence_with_blank": "My mother likes _________ (nấu ăn).",
+        "correct_word": "cooking",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "Lucy likes _________ flowers (tô màu).",
+        "correct_word": "painting",
+        "first_letter_hint": "p"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "your / What / is / hobby / ?",
+        "correct_sentence": "What is your hobby?"
+      },
+      {
+        "scrambled_text": "like / I / swimming / .",
+        "correct_sentence": "I like swimming."
+      },
+      {
+        "scrambled_text": "dancing / It / is / .",
+        "correct_sentence": "It is dancing."
+      },
+      {
+        "scrambled_text": "painting / likes / Mary / and / drawing / .",
+        "correct_sentence": "Mary likes painting and drawing."
+      },
+      {
+        "scrambled_text": "cooking / I / like / very / much / .",
+        "correct_sentence": "I like cooking very much."
+      },
+      {
+        "scrambled_text": "your / What's / hobby / ?",
+        "correct_sentence": "What's your hobby?"
+      },
+      {
+        "scrambled_text": "singing / It / is / .",
+        "correct_sentence": "It is singing."
+      },
+      {
+        "scrambled_text": "like / I / drawing / .",
+        "correct_sentence": "I like drawing."
+      },
+      {
+        "scrambled_text": "cooking / likes / She / .",
+        "correct_sentence": "She likes cooking."
+      },
+      {
+        "scrambled_text": "It's / dancing / .",
+        "correct_sentence": "It's dancing."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Linh and her friends",
+        "passage_text": "Hi! My name is Linh. I am eight years old. I like singing and dancing. This is my friend, Nam. His hobby is swimming. And that is Mai. She likes drawing pictures and cooking with her mother.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What does Linh like doing?",
+            "answer": "She likes singing and dancing."
+          },
+          {
+            "id": 2,
+            "question": "What is Nam's hobby?",
+            "answer": "His hobby is swimming."
+          }
+        ]
+      },
+      {
+        "passage_title": "Read about Ben's weekend",
+        "passage_text": "Hello, I am Ben. On Sundays, my family is at home. My father likes running in the park. My mother likes cooking. My sister Lucy likes painting. I like walking with my dog.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What does Ben's father like?",
+            "answer": "He likes running in the park."
+          },
+          {
+            "id": 2,
+            "question": "What does Lucy like?",
+            "answer": "She likes painting."
+          }
+        ]
+      },
+      {
+        "passage_title": "Read about Mai and her friends' hobbies",
+        "passage_text": "Hi, my name is Mai. My hobby is singing. I like singing English songs. I have two close friends, Ben and Lucy. Ben likes swimming and running. Lucy likes drawing and painting.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What is Mai's hobby?",
+            "answer": "Her hobby is singing."
+          },
+          {
+            "id": 2,
+            "question": "What does Lucy like doing?",
+            "answer": "She likes drawing and painting."
+          }
+        ]
+      },
+      {
+        "passage_title": "Read about Minh's family",
+        "passage_text": "Hello! I am Minh. Everyone in my family has a hobby. My father likes walking in the morning. My mother likes cooking nice food. My sister likes dancing, and I like swimming.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What does Minh's mother like doing?",
+            "answer": "She likes cooking nice food."
+          },
+          {
+            "id": 2,
+            "question": "What is Minh's hobby?",
+            "answer": "His hobby is swimming."
+          }
+        ]
+      },
+      {
+        "passage_title": "Read about the art club",
+        "passage_text": "This is our school club. Mary and Linh are in the art room. Mary likes drawing animals. Linh likes painting flowers. Meanwhile, Nam is outside. He likes running in the playground.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What does Mary like drawing?",
+            "answer": "She likes drawing animals."
+          },
+          {
+            "id": 2,
+            "question": "Where does Nam like running?",
+            "answer": "He likes running in the playground."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|3|Unit 6: Our School": {
+    "tracing_pool": [
+      {
+        "word": "school",
+        "phonetic": "/skuːl/",
+        "meaning_vi": "trường học",
+        "image_keyword": "school"
+      },
+      {
+        "word": "classroom",
+        "phonetic": "/ˈklɑːs.ruːm/",
+        "meaning_vi": "phòng học",
+        "image_keyword": "classroom"
+      },
+      {
+        "word": "library",
+        "phonetic": "/ˈlaɪ.brər.i/",
+        "meaning_vi": "thư viện",
+        "image_keyword": "library"
+      },
+      {
+        "word": "playground",
+        "phonetic": "/ˈpleɪ.ɡraʊnd/",
+        "meaning_vi": "sân chơi",
+        "image_keyword": "playground"
+      },
+      {
+        "word": "computer room",
+        "phonetic": "/kəmˈpjuː.tər ruːm/",
+        "meaning_vi": "phòng tin học",
+        "image_keyword": "computer"
+      },
+      {
+        "word": "art room",
+        "phonetic": "/ɑːt ruːm/",
+        "meaning_vi": "phòng mỹ thuật",
+        "image_keyword": "art"
+      },
+      {
+        "word": "music room",
+        "phonetic": "/ˈmjuː.zɪk ruːm/",
+        "meaning_vi": "phòng âm nhạc",
+        "image_keyword": "music"
+      },
+      {
+        "word": "gym",
+        "phonetic": "/dʒɪm/",
+        "meaning_vi": "phòng tập thể dục",
+        "image_keyword": "gym"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Is this our school?",
+        "a": "Yes, it is."
+      },
+      {
+        "q": "Is that our playground?",
+        "a": "No, it isn't. It's the gym."
+      },
+      {
+        "q": "Let's go to the library!",
+        "a": "OK, let's go and read books!"
+      },
+      {
+        "q": "Where do you draw pictures?",
+        "a": "In the art room."
+      },
+      {
+        "q": "Where do you sing songs?",
+        "a": "In the music room."
+      },
+      {
+        "q": "Is this our classroom?",
+        "a": "Yes, it's Class 3A."
+      },
+      {
+        "q": "Where do you read books?",
+        "a": "In the school library."
+      },
+      {
+        "q": "Is this the music room?",
+        "a": "Yes, it is. We sing here."
+      },
+      {
+        "q": "Let's go to the art room!",
+        "a": "Great! I like drawing."
+      },
+      {
+        "q": "Is that our classroom?",
+        "a": "Yes, it is Class 3A."
+      },
+      {
+        "q": "Let's go to the playground!",
+        "a": "Yes! Let's play together."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Is this our ______? - Yes, it is.",
+        "options": [
+          "like",
+          "singing",
+          "touch",
+          "school"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Sau tính từ sở hữu 'our' cần một danh từ ('school')."
+      },
+      {
+        "question_stem": "Let's ______ to the computer room!",
+        "options": [
+          "going",
+          "goes",
+          "go",
+          "is"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Cấu trúc rủ ai làm gì: 'Let's + V nguyên thể' (Let's go)."
+      },
+      {
+        "question_stem": "Is that our library? - No, it ______.",
+        "options": [
+          "is",
+          "not",
+          "isn't",
+          "aren't"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Câu trả lời phủ định cho 'Is that...?' là 'No, it isn't.'."
+      },
+      {
+        "question_stem": "We read books in the ______.",
+        "options": [
+          "gym",
+          "library",
+          "playground",
+          "music room"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Chúng ta đọc sách ở thư viện ('library')."
+      },
+      {
+        "question_stem": "We sing and dance in the ______.",
+        "options": [
+          "computer room",
+          "music room",
+          "library",
+          "art room"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Hát và múa ở phòng âm nhạc ('music room')."
+      },
+      {
+        "question_stem": "We play football in the ______.",
+        "options": [
+          "library",
+          "computer room",
+          "art room",
+          "playground"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Chơi bóng đá ở sân trường ('playground')."
+      },
+      {
+        "question_stem": "Let's go to the art room! - ______, let's go.",
+        "options": [
+          "No",
+          "Goodbye",
+          "What",
+          "OK"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Đáp lại lời rủ 'Let's go...' bằng 'OK, let's go.'."
+      },
+      {
+        "question_stem": "______ this our classroom? - Yes, it is.",
+        "options": [
+          "Is",
+          "Are",
+          "Am",
+          "Do"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Câu hỏi nghi vấn với 'this' dùng 'Is this...?'."
+      },
+      {
+        "question_stem": "Let's ______ to the library!",
+        "options": [
+          "going",
+          "goes",
+          "to go",
+          "go"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Cấu trúc rủ rê: 'Let's + V nguyên thể' (Let's go)."
+      },
+      {
+        "question_stem": "Let's go to the ______ to draw pictures.",
+        "options": [
+          "gym",
+          "art room",
+          "computer room",
+          "library"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Vẽ tranh ('draw pictures') ở phòng mỹ thuật ('art room')."
+      },
+      {
+        "question_stem": "Is that our playground? - No, it ______.",
+        "options": [
+          "is",
+          "isn't",
+          "am",
+          "are"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Câu trả lời phủ định với 'No' là 'No, it isn't.'."
+      },
+      {
+        "question_stem": "Is this your ______? - Yes, it's Class 3B.",
+        "options": [
+          "library",
+          "gym",
+          "playground",
+          "classroom"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Class 3B là một lớp học ('classroom')."
+      },
+      {
+        "question_stem": "Let's go ______ the computer room.",
+        "options": [
+          "to",
+          "in",
+          "on",
+          "at"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cụm từ 'go to the...' nghĩa là đi đến đâu."
+      },
+      {
+        "question_stem": "We play sports inside the ______.",
+        "options": [
+          "gym",
+          "library",
+          "art room",
+          "computer room"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chơi thể thao trong nhà tại phòng thể chất ('gym')."
+      },
+      {
+        "question_stem": "______ this our music room? - Yes, it is.",
+        "options": [
+          "Are",
+          "Is",
+          "Am",
+          "Do"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Câu hỏi nghi vấn với 'this' bắt đầu bằng 'Is'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Is this our _________ (trường học)? - Yes, it is.",
+        "correct_word": "school",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "Let's go to the _________ (thư viện)!",
+        "correct_word": "library",
+        "first_letter_hint": "l"
+      },
+      {
+        "sentence_with_blank": "This is our _________ (phòng học).",
+        "correct_word": "classroom",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "We play in the _________ (sân chơi) at break time.",
+        "correct_word": "playground",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "Let's go to the _________ (phòng tập thể dục)!",
+        "correct_word": "gym",
+        "first_letter_hint": "g"
+      },
+      {
+        "sentence_with_blank": "I like the _________ (phòng mỹ thuật) very much.",
+        "correct_word": "art room",
+        "first_letter_hint": "a"
+      },
+      {
+        "sentence_with_blank": "Is this our _________ (trường học)?",
+        "correct_word": "school",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "This is my _________ (lớp học).",
+        "correct_word": "classroom",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "Let's go to the _________ (thư viện) to read books.",
+        "correct_word": "library",
+        "first_letter_hint": "l"
+      },
+      {
+        "sentence_with_blank": "We play in the _________ (sân chơi).",
+        "correct_word": "playground",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "Let's go to the _________ (phòng tập thể dục).",
+        "correct_word": "gym",
+        "first_letter_hint": "g"
+      },
+      {
+        "sentence_with_blank": "She is in the _________ room (phòng mỹ thuật).",
+        "correct_word": "art",
+        "first_letter_hint": "a"
+      },
+      {
+        "sentence_with_blank": "We sing in the _________ room (phòng âm nhạc).",
+        "correct_word": "music",
+        "first_letter_hint": "m"
+      },
+      {
+        "sentence_with_blank": "That is the _________ room (phòng máy tính).",
+        "correct_word": "computer",
+        "first_letter_hint": "c"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "our / Is / this / school / ?",
+        "correct_sentence": "Is this our school?"
+      },
+      {
+        "scrambled_text": "to / Let's / go / the / library / .",
+        "correct_sentence": "Let's go to the library."
+      },
+      {
+        "scrambled_text": "playground / That / is / our / .",
+        "correct_sentence": "That is our playground."
+      },
+      {
+        "scrambled_text": "music / Let's / go / to / the / room / !",
+        "correct_sentence": "Let's go to the music room!"
+      },
+      {
+        "scrambled_text": "isn't / No, / it / .",
+        "correct_sentence": "No, it isn't."
+      },
+      {
+        "scrambled_text": "our / This / is / classroom / .",
+        "correct_sentence": "This is our classroom."
+      },
+      {
+        "scrambled_text": "the / go / Let's / to / playground / !",
+        "correct_sentence": "Let's go to the playground!"
+      },
+      {
+        "scrambled_text": "that / Is / the / gym / ?",
+        "correct_sentence": "Is that the gym?"
+      },
+      {
+        "scrambled_text": "music / It's / the / room / .",
+        "correct_sentence": "It's the music room."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Minh's school",
+        "passage_text": "Hello! My name is Minh. This is my school. It is big and nice. Look! This is my classroom, Class 3B. That is the library and the computer room. At break time, we go to the playground. I love my school!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What class is Minh in?",
+            "answer": "He is in Class 3B."
+          },
+          {
+            "id": 2,
+            "question": "Where do they go at break time?",
+            "answer": "They go to the playground."
+          }
+        ]
+      },
+      {
+        "passage_title": "Read about Ben's school",
+        "passage_text": "Hi! I am Ben. Welcome to my school! It is big and nice. This is my classroom, Class 3A. Over there is the library. I like reading books in the library. We also have a big playground.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What class is Ben in?",
+            "answer": "He is in Class 3A."
+          },
+          {
+            "id": 2,
+            "question": "Where does Ben like reading books?",
+            "answer": "He likes reading books in the library."
+          }
+        ]
+      },
+      {
+        "passage_title": "Read about Mai and Lucy at school",
+        "passage_text": "Mai and Lucy are at school. Mai says: 'Let's go to the art room! I want to draw a picture.' After that, they go to the music room to sing a song with Ms Hoa.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Why does Mai want to go to the art room?",
+            "answer": "Because she wants to draw a picture."
+          },
+          {
+            "id": 2,
+            "question": "Where do they go to sing a song?",
+            "answer": "They go to the music room."
+          }
+        ]
+      },
+      {
+        "passage_title": "Read about Minh's favourite rooms",
+        "passage_text": "Hello, my name is Minh. My school has many rooms: a computer room, an art room, a music room, and a gym. My favourite place is the gym because I like playing sports with my friends.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What rooms does Minh's school have?",
+            "answer": "It has a computer room, an art room, a music room, and a gym."
+          },
+          {
+            "id": 2,
+            "question": "What is Minh's favourite place?",
+            "answer": "His favourite place is the gym."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|3|Unit 7: Classroom Instructions": {
+    "tracing_pool": [
+      {
+        "word": "open",
+        "phonetic": "/ˈəʊ.pən/",
+        "meaning_vi": "mở ra",
+        "image_keyword": "open"
+      },
+      {
+        "word": "close",
+        "phonetic": "/kləʊz/",
+        "meaning_vi": "đóng lại",
+        "image_keyword": "close"
+      },
+      {
+        "word": "stand up",
+        "phonetic": "/stænd ʌp/",
+        "meaning_vi": "đứng lên",
+        "image_keyword": "stand"
+      },
+      {
+        "word": "sit down",
+        "phonetic": "/sɪt daʊn/",
+        "meaning_vi": "ngồi xuống",
+        "image_keyword": "sit"
+      },
+      {
+        "word": "come in",
+        "phonetic": "/kʌm ɪn/",
+        "meaning_vi": "mời vào",
+        "image_keyword": "enter"
+      },
+      {
+        "word": "go out",
+        "phonetic": "/ɡəʊ aʊt/",
+        "meaning_vi": "đi ra ngoài",
+        "image_keyword": "exit"
+      },
+      {
+        "word": "speak",
+        "phonetic": "/spiːk/",
+        "meaning_vi": "nói",
+        "image_keyword": "speak"
+      },
+      {
+        "word": "quiet",
+        "phonetic": "/ˈkwaɪ.ət/",
+        "meaning_vi": "trật tự / yên lặng",
+        "image_keyword": "quiet"
+      },
+      {
+        "word": "English",
+        "phonetic": "/ˈɪŋ.ɡlɪʃ/",
+        "meaning_vi": "tiếng Anh",
+        "image_keyword": "english"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "May I come in, Mr Long?",
+        "a": "Yes, you can. Come in, please."
+      },
+      {
+        "q": "May I go out, Ms Hoa?",
+        "a": "No, you can't."
+      },
+      {
+        "q": "Open your book, please!",
+        "a": "Yes, teacher!"
+      },
+      {
+        "q": "May I speak Vietnamese?",
+        "a": "No, you can't. Speak English, please!"
+      },
+      {
+        "q": "Stand up, please!",
+        "a": "Good morning, teacher!"
+      },
+      {
+        "q": "Be quiet, please!",
+        "a": "Sorry, teacher."
+      },
+      {
+        "q": "May I come in, Miss Hien?",
+        "a": "Yes, you can. Come in, please!"
+      },
+      {
+        "q": "May I go out?",
+        "a": "No, you can't. Wait a minute."
+      },
+      {
+        "q": "Close your book, please!",
+        "a": "OK, teacher! (Gấp sách lại)"
+      },
+      {
+        "q": "Good morning, class! Sit down, please!",
+        "a": "Thank you, Miss Hien!"
+      },
+      {
+        "q": "May I open the book?",
+        "a": "Yes, you can."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "______ I come in? - Yes, you can.",
+        "options": [
+          "Do",
+          "Are",
+          "Is",
+          "May"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Mẫu câu xin phép lịch sự trong lớp học: 'May I + V...?'."
+      },
+      {
+        "question_stem": "Sit ______, please!",
+        "options": [
+          "up",
+          "in",
+          "down",
+          "out"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'Sit down' nghĩa là ngồi xuống."
+      },
+      {
+        "question_stem": "Stand ______, please!",
+        "options": [
+          "down",
+          "book",
+          "up",
+          "open"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'Stand up' nghĩa là đứng lên."
+      },
+      {
+        "question_stem": "May I go out? - No, you ______.",
+        "options": [
+          "can",
+          "aren't",
+          "don't",
+          "can't"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Từ chối lời xin phép 'May I...?' dùng 'No, you can't.'."
+      },
+      {
+        "question_stem": "______ your book, please!",
+        "options": [
+          "Open",
+          "Come",
+          "Stand",
+          "Sit"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'Open your book' là hãy mở sách ra."
+      },
+      {
+        "question_stem": "May I open the book? - Yes, you ______.",
+        "options": [
+          "can",
+          "can't",
+          "are",
+          "do"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Đồng ý lời xin phép 'May I...?' dùng 'Yes, you can.'."
+      },
+      {
+        "question_stem": "Be ______, please! The teacher is speaking.",
+        "options": [
+          "open",
+          "close",
+          "out",
+          "quiet"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'Be quiet, please!' nghĩa là 'Vui lòng giữ trật tự!'."
+      },
+      {
+        "question_stem": "______ your book and listen to me!",
+        "options": [
+          "Sit",
+          "Close",
+          "Stand",
+          "Go"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'Close your book' nghĩa là gấp/đóng sách lại."
+      },
+      {
+        "question_stem": "______ your book, please! Let's read page 10.",
+        "options": [
+          "Sit",
+          "Stand",
+          "Come",
+          "Open"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Để đọc trang 10, ta cần mở sách ra ('Open your book')."
+      },
+      {
+        "question_stem": "______ your book, please! The lesson is over.",
+        "options": [
+          "Speak",
+          "Come",
+          "Close",
+          "Go"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Khi hết giờ học, ta gấp sách lại ('Close your book')."
+      },
+      {
+        "question_stem": "May I come in? - Yes, you ______.",
+        "options": [
+          "are",
+          "can",
+          "do",
+          "is"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Câu trả lời cho phép với 'May I...?' là 'Yes, you can.'."
+      },
+      {
+        "question_stem": "May I come ______?",
+        "options": [
+          "in",
+          "up",
+          "down",
+          "to"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'come in' nghĩa là xin phép vào lớp."
+      },
+      {
+        "question_stem": "May I go ______?",
+        "options": [
+          "in",
+          "down",
+          "out",
+          "up"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'go out' nghĩa là xin phép ra ngoài."
+      },
+      {
+        "question_stem": "May I ______ English, Mr Long?",
+        "options": [
+          "speak",
+          "sit",
+          "stand",
+          "come"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'speak English' nghĩa là nói tiếng Anh."
+      },
+      {
+        "question_stem": "______ I open the book? - Yes, you can.",
+        "options": [
+          "Are",
+          "May",
+          "Is",
+          "Am"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Dùng 'May I...?' để xin phép thầy cô trong lớp học."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "_________ your book, please! (Mở sách ra)",
+        "correct_word": "Open",
+        "first_letter_hint": "O"
+      },
+      {
+        "sentence_with_blank": "_________ your book, please! (Gấp sách lại)",
+        "correct_word": "Close",
+        "first_letter_hint": "C"
+      },
+      {
+        "sentence_with_blank": "May I _________ in? - Yes, you can.",
+        "correct_word": "come",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "Sit _________, please!",
+        "correct_word": "down",
+        "first_letter_hint": "d"
+      },
+      {
+        "sentence_with_blank": "Stand _________, please!",
+        "correct_word": "up",
+        "first_letter_hint": "u"
+      },
+      {
+        "sentence_with_blank": "May I _________ English?",
+        "correct_word": "speak",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "_________ down, please!",
+        "correct_word": "Sit",
+        "first_letter_hint": "S"
+      },
+      {
+        "sentence_with_blank": "May I _________ in?",
+        "correct_word": "come",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "May I go _________?",
+        "correct_word": "out",
+        "first_letter_hint": "o"
+      },
+      {
+        "sentence_with_blank": "_________ English, please!",
+        "correct_word": "Speak",
+        "first_letter_hint": "S"
+      },
+      {
+        "sentence_with_blank": "May I speak _________ (tiếng Anh)?",
+        "correct_word": "English",
+        "first_letter_hint": "E"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "come / May / I / in / ?",
+        "correct_sentence": "May I come in?"
+      },
+      {
+        "scrambled_text": "your / Open / book, / please / !",
+        "correct_sentence": "Open your book, please!"
+      },
+      {
+        "scrambled_text": "down, / Sit / please / !",
+        "correct_sentence": "Sit down, please!"
+      },
+      {
+        "scrambled_text": "you / Yes, / can / .",
+        "correct_sentence": "Yes, you can."
+      },
+      {
+        "scrambled_text": "quiet, / Be / please / !",
+        "correct_sentence": "Be quiet, please!"
+      },
+      {
+        "scrambled_text": "book, / Close / your / please / !",
+        "correct_sentence": "Close your book, please!"
+      },
+      {
+        "scrambled_text": "go / May / I / out / ?",
+        "correct_sentence": "May I go out?"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read the classroom conversation",
+        "passage_text": "Ms Hoa is in Class 3A. All students stand up and say: 'Good morning, Ms Hoa!'. Ms Hoa says: 'Good morning, class. Sit down, please!'. Nam is late. He asks: 'May I come in, Ms Hoa?'. Ms Hoa smiles and says: 'Yes, you can. Open your book, please!'.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Where is Ms Hoa?",
+            "answer": "She is in Class 3A."
+          },
+          {
+            "id": 2,
+            "question": "What does Nam ask Ms Hoa?",
+            "answer": "He asks: 'May I come in, Ms Hoa?'."
+          }
+        ]
+      },
+      {
+        "passage_title": "Read about the English lesson",
+        "passage_text": "It is time for our English lesson. Miss Hien comes into the classroom. The students stand up and say 'Good morning, Miss Hien!'. Miss Hien smiles and says: 'Sit down, please! Now, open your books and speak English!'",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What do the students do when Miss Hien comes in?",
+            "answer": "They stand up and say 'Good morning, Miss Hien!'."
+          },
+          {
+            "id": 2,
+            "question": "What does Miss Hien tell the students to do?",
+            "answer": "She tells them to sit down, open their books and speak English."
+          }
+        ]
+      },
+      {
+        "passage_title": "Read about Nam in the classroom",
+        "passage_text": "Nam arrives at the classroom door. He asks: 'May I come in, Mr Long?'. Mr Long says: 'Yes, you can. Come in and sit down, please!'. Later, Ben asks: 'May I go out?'. Mr Long says: 'Yes, you can.'",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What does Nam ask Mr Long?",
+            "answer": "He asks 'May I come in, Mr Long?'."
+          },
+          {
+            "id": 2,
+            "question": "Can Ben go out?",
+            "answer": "Yes, he can."
+          }
+        ]
+      },
+      {
+        "passage_title": "Read about end of the class",
+        "passage_text": "The English class is very fun. Lucy asks: 'May I speak English with Mary?'. Miss Hien says: 'Yes, you can!'. At the end of the lesson, Miss Hien says: 'Close your books, please! Goodbye, class!'",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Who does Lucy want to speak English with?",
+            "answer": "She wants to speak English with Mary."
+          },
+          {
+            "id": 2,
+            "question": "What does Miss Hien say at the end of the lesson?",
+            "answer": "She says 'Close your books, please! Goodbye, class!'."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|3|Unit 8: My School Things": {
+    "tracing_pool": [
+      {
+        "word": "pen",
+        "phonetic": "/pen/",
+        "meaning_vi": "bút mực",
+        "image_keyword": "pen"
+      },
+      {
+        "word": "ruler",
+        "phonetic": "/ˈruː.lər/",
+        "meaning_vi": "thước kẻ",
+        "image_keyword": "ruler"
+      },
+      {
+        "word": "book",
+        "phonetic": "/bʊk/",
+        "meaning_vi": "quyển sách",
+        "image_keyword": "book"
+      },
+      {
+        "word": "school bag",
+        "phonetic": "/ˈskuːl ˌbæɡ/",
+        "meaning_vi": "cặp sách",
+        "image_keyword": "bag"
+      },
+      {
+        "word": "pencil",
+        "phonetic": "/ˈpen.səl/",
+        "meaning_vi": "bút chì",
+        "image_keyword": "pencil"
+      },
+      {
+        "word": "pencil case",
+        "phonetic": "/ˈpen.səl ˌkeɪs/",
+        "meaning_vi": "hộp bút",
+        "image_keyword": "case"
+      },
+      {
+        "word": "notebook",
+        "phonetic": "/ˈnəʊt.bʊk/",
+        "meaning_vi": "quyển vở",
+        "image_keyword": "notebook"
+      },
+      {
+        "word": "eraser",
+        "phonetic": "/ɪˈreɪ.zər/",
+        "meaning_vi": "cục tẩy",
+        "image_keyword": "eraser"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Do you have a pen?",
+        "a": "Yes, I do."
+      },
+      {
+        "q": "Do you have an eraser?",
+        "a": "No, I don't."
+      },
+      {
+        "q": "What do you have?",
+        "a": "I have a new school bag."
+      },
+      {
+        "q": "Is this your pencil case?",
+        "a": "Yes, it is my pencil case."
+      },
+      {
+        "q": "Do you have a ruler, Mai?",
+        "a": "Yes, here you are."
+      },
+      {
+        "q": "What do you have in your school bag?",
+        "a": "I have two books and a notebook."
+      },
+      {
+        "q": "Does Ben have a pencil case?",
+        "a": "Yes, he has a new pencil case."
+      },
+      {
+        "q": "Do you have a pencil?",
+        "a": "No, I don't. I have a pen."
+      },
+      {
+        "q": "Is this your school bag?",
+        "a": "Yes, it is my new school bag."
+      },
+      {
+        "q": "Do you have a notebook?",
+        "a": "Yes, I do."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "I ______ a new pencil case.",
+        "options": [
+          "am",
+          "is",
+          "can",
+          "have"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'I have + đồ vật' nghĩa là 'Tôi có...'."
+      },
+      {
+        "question_stem": "______ you have a ruler? - Yes, I do.",
+        "options": [
+          "Are",
+          "Is",
+          "May",
+          "Do"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Câu hỏi với động từ thường 'have' dùng trợ động từ 'Do'."
+      },
+      {
+        "question_stem": "Do you have a pen? - No, I ______.",
+        "options": [
+          "don't",
+          "do",
+          "isn't",
+          "can't"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Trả lời phủ định cho 'Do you...?' là 'No, I don't.'."
+      },
+      {
+        "question_stem": "I have ______ eraser in my pencil case.",
+        "options": [
+          "a",
+          "two",
+          "an",
+          "are"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'eraser' bắt đầu bằng nguyên âm 'e' nên dùng mạo từ 'an'."
+      },
+      {
+        "question_stem": "Do you have a notebook? - Yes, I ______.",
+        "options": [
+          "do",
+          "don't",
+          "am",
+          "have"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Trả lời khẳng định cho 'Do you...?' là 'Yes, I do.'."
+      },
+      {
+        "question_stem": "I put my books and notebooks in my ______.",
+        "options": [
+          "eraser",
+          "ruler",
+          "pen",
+          "school bag"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Sách và vở được đựng trong cặp sách ('school bag')."
+      },
+      {
+        "question_stem": "I write in my ______ with a pen.",
+        "options": [
+          "notebook",
+          "ruler",
+          "eraser",
+          "pencil case"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Viết bài vào quyển vở ('notebook')."
+      },
+      {
+        "question_stem": "I have a pencil, a pen and a ______.",
+        "options": [
+          "ruler",
+          "open",
+          "sit",
+          "singing"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'ruler' (thước kẻ) là danh từ chỉ đồ dùng học tập."
+      },
+      {
+        "question_stem": "I ______ a new school bag.",
+        "options": [
+          "has",
+          "am",
+          "is",
+          "have"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Chủ ngữ 'I' đi với động từ 'have' (có)."
+      },
+      {
+        "question_stem": "Do you have a ruler? - Yes, I ______.",
+        "options": [
+          "do",
+          "am",
+          "don't",
+          "have"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Câu trả lời khẳng định cho 'Do you...?' là 'Yes, I do.'."
+      },
+      {
+        "question_stem": "Do you have a pencil case? - No, I ______.",
+        "options": [
+          "do",
+          "don't",
+          "aren't",
+          "isn't"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Câu trả lời phủ định cho 'Do you...?' là 'No, I don't.'."
+      },
+      {
+        "question_stem": "I have ______ new notebook.",
+        "options": [
+          "an",
+          "a",
+          "some",
+          "two"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'new' bắt đầu bằng phụ âm 'n' và 'notebook' số ít nên dùng 'a'."
+      },
+      {
+        "question_stem": "______ you have a pencil? - Yes, I do.",
+        "options": [
+          "Are",
+          "Is",
+          "May",
+          "Do"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Câu hỏi với động từ thường 'have' dùng trợ động từ 'Do'."
+      },
+      {
+        "question_stem": "I put my pens and pencils in my ______.",
+        "options": [
+          "ruler",
+          "eraser",
+          "pencil case",
+          "book"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Chúng ta cất bút mực và bút chì vào trong hộp bút ('pencil case')."
+      },
+      {
+        "question_stem": "I write in my ______ at school.",
+        "options": [
+          "ruler",
+          "notebook",
+          "eraser",
+          "school bag"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Chúng ta viết bài vào quyển vở ('notebook')."
+      },
+      {
+        "question_stem": "Do you ______ an English book?",
+        "options": [
+          "has",
+          "having",
+          "have",
+          "is"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Sau 'Do you' dùng động từ nguyên thể 'have'."
+      },
+      {
+        "question_stem": "I carry my books in my ______.",
+        "options": [
+          "pen",
+          "ruler",
+          "school bag",
+          "eraser"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Chúng ta đựng sách trong cặp sách ('school bag')."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "I have a _________ (bút mực).",
+        "correct_word": "pen",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "Do you have a _________ (thước kẻ)? - Yes, I do.",
+        "correct_word": "ruler",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "I have an _________ (cục tẩy).",
+        "correct_word": "eraser",
+        "first_letter_hint": "e"
+      },
+      {
+        "sentence_with_blank": "This is my new _________ (quyển vở).",
+        "correct_word": "notebook",
+        "first_letter_hint": "n"
+      },
+      {
+        "sentence_with_blank": "Do you have a _________ (bút chì)? - No, I don't.",
+        "correct_word": "pencil",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "I have a big _________ (cặp sách).",
+        "correct_word": "school bag",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "I have a new _________ (bút mực).",
+        "correct_word": "pen",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "Do you have a _________ (thước kẻ)?",
+        "correct_word": "ruler",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "I have an English _________ (quyển sách).",
+        "correct_word": "book",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "This is my school _________ (cặp sách).",
+        "correct_word": "bag",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "Do you have a _________ (bút chì)? - Yes, I do.",
+        "correct_word": "pencil",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "I have a nice pencil _________ (hộp bút).",
+        "correct_word": "case",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "I write in my _________ (quyển vở).",
+        "correct_word": "notebook",
+        "first_letter_hint": "n"
+      },
+      {
+        "sentence_with_blank": "Do you have an _________ (cục tẩy)?",
+        "correct_word": "eraser",
+        "first_letter_hint": "e"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "have / I / a / pen / .",
+        "correct_sentence": "I have a pen."
+      },
+      {
+        "scrambled_text": "you / Do / have / a / ruler / ?",
+        "correct_sentence": "Do you have a ruler?"
+      },
+      {
+        "scrambled_text": "have / I / an / eraser / .",
+        "correct_sentence": "I have an eraser."
+      },
+      {
+        "scrambled_text": "don't / No, / I / .",
+        "correct_sentence": "No, I don't."
+      },
+      {
+        "scrambled_text": "school / I / have / a / bag / .",
+        "correct_sentence": "I have a school bag."
+      },
+      {
+        "scrambled_text": "do / Yes, / I / .",
+        "correct_sentence": "Yes, I do."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Mai's school things",
+        "passage_text": "Hi! My name is Mai. Look at my new school bag! In my school bag, I have two books, three notebooks and a pencil case. In my pencil case, I have a pen, a pencil, a ruler and an eraser. I love my school things!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What does Mai have in her school bag?",
+            "answer": "She has two books, three notebooks and a pencil case."
+          },
+          {
+            "id": 2,
+            "question": "Does she have an eraser in her pencil case?",
+            "answer": "Yes, she does."
+          }
+        ]
+      },
+      {
+        "passage_title": "Read about Lucy's school things",
+        "passage_text": "Hi! My name is Lucy. Look at my new school bag! In my school bag, I have two books and three notebooks. I also have a big pencil case. In the pencil case, I have a pen, a pencil, a ruler, and an eraser.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "How many notebooks does Lucy have?",
+            "answer": "She has three notebooks."
+          },
+          {
+            "id": 2,
+            "question": "What does she have in her pencil case?",
+            "answer": "She has a pen, a pencil, a ruler, and an eraser."
+          }
+        ]
+      },
+      {
+        "passage_title": "Read the dialogue between Minh and Mai",
+        "passage_text": "Minh and Mai are in the art room. Minh asks: 'Do you have a pencil, Mai?'. Mai says: 'Yes, I do. I have two pencils.' Then Minh asks: 'Do you have an eraser?'. Mai says: 'No, I don't. Ask Ben!'",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Does Mai have a pencil?",
+            "answer": "Yes, she does. She has two pencils."
+          },
+          {
+            "id": 2,
+            "question": "Does Mai have an eraser?",
+            "answer": "No, she doesn't."
+          }
+        ]
+      },
+      {
+        "passage_title": "Read about Nam's desk",
+        "passage_text": "Hello, I am Nam. This is my desk in Class 3A. On my desk, I have an English book, a notebook, and a long ruler. My pen and my pencil are in my pencil case.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What is on Nam's desk?",
+            "answer": "An English book, a notebook, and a long ruler are on his desk."
+          },
+          {
+            "id": 2,
+            "question": "Where are his pen and pencil?",
+            "answer": "They are in his pencil case."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|3|Unit 9: Colours": {
+    "tracing_pool": [
+      {
+        "word": "red",
+        "phonetic": "/red/",
+        "meaning_vi": "màu đỏ",
+        "image_keyword": "red"
+      },
+      {
+        "word": "blue",
+        "phonetic": "/bluː/",
+        "meaning_vi": "màu xanh dương",
+        "image_keyword": "blue"
+      },
+      {
+        "word": "yellow",
+        "phonetic": "/ˈjel.əʊ/",
+        "meaning_vi": "màu vàng",
+        "image_keyword": "yellow"
+      },
+      {
+        "word": "green",
+        "phonetic": "/ɡriːn/",
+        "meaning_vi": "màu xanh lá",
+        "image_keyword": "green"
+      },
+      {
+        "word": "brown",
+        "phonetic": "/braʊn/",
+        "meaning_vi": "màu nâu",
+        "image_keyword": "brown"
+      },
+      {
+        "word": "orange",
+        "phonetic": "/ˈɒr.ɪndʒ/",
+        "meaning_vi": "màu cam",
+        "image_keyword": "orange"
+      },
+      {
+        "word": "white",
+        "phonetic": "/waɪt/",
+        "meaning_vi": "màu trắng",
+        "image_keyword": "white"
+      },
+      {
+        "word": "black",
+        "phonetic": "/blæk/",
+        "meaning_vi": "màu đen",
+        "image_keyword": "black"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What colour is it?",
+        "a": "It's blue."
+      },
+      {
+        "q": "What colour are they?",
+        "a": "They're green and yellow."
+      },
+      {
+        "q": "What colour is your school bag?",
+        "a": "My school bag is red."
+      },
+      {
+        "q": "What colour are your pens?",
+        "a": "They are black."
+      },
+      {
+        "q": "Is your ruler white?",
+        "a": "Yes, it is."
+      },
+      {
+        "q": "What colour are your pencils?",
+        "a": "They're yellow and red."
+      },
+      {
+        "q": "What colour is the board?",
+        "a": "It's black."
+      },
+      {
+        "q": "What colour are the notebooks?",
+        "a": "They're green."
+      },
+      {
+        "q": "Is your ruler orange?",
+        "a": "Yes, it is."
+      },
+      {
+        "q": "Are your erasers white?",
+        "a": "Yes, they are."
+      },
+      {
+        "q": "What colour is your desk?",
+        "a": "It's brown."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "What ______ is it? - It's red.",
+        "options": [
+          "name",
+          "hobby",
+          "school",
+          "colour"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'What colour is it?' dùng để hỏi màu sắc của 1 vật."
+      },
+      {
+        "question_stem": "What colour ______ they? - They're brown.",
+        "options": [
+          "are",
+          "is",
+          "am",
+          "do"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chủ ngữ số nhiều 'they' đi với động từ to be 'are'."
+      },
+      {
+        "question_stem": "What colour is your pen? - ______ blue.",
+        "options": [
+          "They're",
+          "I'm",
+          "It's",
+          "We're"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'your pen' là danh từ số ít nên trả lời bằng 'It's...'."
+      },
+      {
+        "question_stem": "What colour are your notebooks? - ______ yellow.",
+        "options": [
+          "It's",
+          "He's",
+          "I'm",
+          "They're"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'your notebooks' là số nhiều nên trả lời bằng 'They're...'."
+      },
+      {
+        "question_stem": "My school bag is ______ and white.",
+        "options": [
+          "black",
+          "book",
+          "pen",
+          "open"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cần điền một từ chỉ màu sắc ('black' - màu đen)."
+      },
+      {
+        "question_stem": "I have two ______ pencils.",
+        "options": [
+          "a",
+          "an",
+          "green",
+          "is"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Tính từ chỉ màu sắc 'green' đứng trước danh từ 'pencils'."
+      },
+      {
+        "question_stem": "What colour is the sun? - It's ______.",
+        "options": [
+          "blue",
+          "green",
+          "yellow",
+          "black"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Mặt trời có màu vàng ('yellow')."
+      },
+      {
+        "question_stem": "What colour ______ your eraser? - It's white.",
+        "options": [
+          "are",
+          "is",
+          "do",
+          "have"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'your eraser' là số ít nên dùng 'is'."
+      },
+      {
+        "question_stem": "What ______ is your pen? - It's blue.",
+        "options": [
+          "name",
+          "hobby",
+          "colour",
+          "old"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Câu hỏi màu sắc: 'What colour is...?'."
+      },
+      {
+        "question_stem": "What colour is your book? - ______ red.",
+        "options": [
+          "They're",
+          "I'm",
+          "We're",
+          "It's"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'your book' là danh từ số ít nên trả lời bằng 'It's...'."
+      },
+      {
+        "question_stem": "What colour ______ your pencils? - They're green.",
+        "options": [
+          "am",
+          "is",
+          "do",
+          "are"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'your pencils' là danh từ số nhiều nên dùng động từ to be 'are'."
+      },
+      {
+        "question_stem": "What colour are the erasers? - ______ white and blue.",
+        "options": [
+          "It's",
+          "He's",
+          "She's",
+          "They're"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'the erasers' là số nhiều nên trả lời bằng 'They're...'."
+      },
+      {
+        "question_stem": "The leaves on the tree are ______.",
+        "options": [
+          "blue",
+          "white",
+          "black",
+          "green"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Lá cây trên cây thường có màu xanh lá ('green')."
+      },
+      {
+        "question_stem": "The sun in my picture is ______.",
+        "options": [
+          "black",
+          "brown",
+          "green",
+          "yellow"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Mặt trời thường được tô màu vàng ('yellow')."
+      },
+      {
+        "question_stem": "My wooden desk is ______.",
+        "options": [
+          "blue",
+          "green",
+          "orange",
+          "brown"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Bàn gỗ thường có màu nâu ('brown')."
+      },
+      {
+        "question_stem": "I have an ______ carrot.",
+        "options": [
+          "blue",
+          "black",
+          "orange",
+          "white"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Củ cà rốt có màu cam ('orange')."
+      },
+      {
+        "question_stem": "What colour ______ it? - It's black.",
+        "options": [
+          "are",
+          "is",
+          "am",
+          "do"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Chủ ngữ số ít 'it' đi với 'is'."
+      },
+      {
+        "question_stem": "My school shirt is ______.",
+        "options": [
+          "tree",
+          "white",
+          "book",
+          "bag"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Áo đồng phục đi học có màu trắng ('white')."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "What colour is it? - It's _________ (màu đỏ).",
+        "correct_word": "red",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "What colour are they? - They're _________ (màu xanh dương).",
+        "correct_word": "blue",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "My pencil case is _________ (màu vàng).",
+        "correct_word": "yellow",
+        "first_letter_hint": "y"
+      },
+      {
+        "sentence_with_blank": "I have a _________ (màu xanh lá) ruler.",
+        "correct_word": "green",
+        "first_letter_hint": "g"
+      },
+      {
+        "sentence_with_blank": "They are _________ (màu cam) and white.",
+        "correct_word": "orange",
+        "first_letter_hint": "o"
+      },
+      {
+        "sentence_with_blank": "His school bag is _________ (màu nâu).",
+        "correct_word": "brown",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "What colour is your pen? - It's _________ (màu đỏ).",
+        "correct_word": "red",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "My school bag is _________ (màu xanh dương).",
+        "correct_word": "blue",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "I have a _________ ruler (màu vàng).",
+        "correct_word": "yellow",
+        "first_letter_hint": "y"
+      },
+      {
+        "sentence_with_blank": "The notebooks are _________ (màu xanh lá).",
+        "correct_word": "green",
+        "first_letter_hint": "g"
+      },
+      {
+        "sentence_with_blank": "My desk and chair are _________ (màu nâu).",
+        "correct_word": "brown",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "Her pencil case is _________ (màu cam).",
+        "correct_word": "orange",
+        "first_letter_hint": "o"
+      },
+      {
+        "sentence_with_blank": "My eraser is _________ (màu trắng).",
+        "correct_word": "white",
+        "first_letter_hint": "w"
+      },
+      {
+        "sentence_with_blank": "His hair is _________ (màu đen).",
+        "correct_word": "black",
+        "first_letter_hint": "b"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "colour / What / is / it / ?",
+        "correct_sentence": "What colour is it?"
+      },
+      {
+        "scrambled_text": "are / What / colour / they / ?",
+        "correct_sentence": "What colour are they?"
+      },
+      {
+        "scrambled_text": "is / It / blue / .",
+        "correct_sentence": "It is blue."
+      },
+      {
+        "scrambled_text": "green / They / are / .",
+        "correct_sentence": "They are green."
+      },
+      {
+        "scrambled_text": "pen / My / is / black / .",
+        "correct_sentence": "My pen is black."
+      },
+      {
+        "scrambled_text": "red / My / pen / is / .",
+        "correct_sentence": "My pen is red."
+      },
+      {
+        "scrambled_text": "yellow / They're / and / orange / .",
+        "correct_sentence": "They're yellow and orange."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Nam's school things",
+        "passage_text": "Hello! I am Nam. Look at my desk! I have a school bag. It is blue and white. I have a pencil case. It is orange. My pen is black and my ruler is green. I also have two notebooks. They are yellow and red.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What colour is Nam's school bag?",
+            "answer": "It is blue and white."
+          },
+          {
+            "id": 2,
+            "question": "What colour are his notebooks?",
+            "answer": "They are yellow and red."
+          }
+        ]
+      },
+      {
+        "passage_title": "Read about Mai's colourful school things",
+        "passage_text": "Hello! I am Mai. I love colours! Look at my school things. My school bag is blue and white. My pencil case is orange. Inside it, my pens are black and my rulers are yellow.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What colour is Mai's school bag?",
+            "answer": "It is blue and white."
+          },
+          {
+            "id": 2,
+            "question": "What colour are her rulers?",
+            "answer": "They are yellow."
+          }
+        ]
+      },
+      {
+        "passage_title": "Read about Ben's picture",
+        "passage_text": "Ben is in the art room. He is painting a big picture. In his picture, the sky is blue and the sun is yellow. There is a big tree. It is green and brown. There are also three red flowers.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What colour is the tree in Ben's picture?",
+            "answer": "It is green and brown."
+          },
+          {
+            "id": 2,
+            "question": "What colour are the flowers?",
+            "answer": "They are red."
+          }
+        ]
+      },
+      {
+        "passage_title": "Read about Minh and Lucy's desks",
+        "passage_text": "Minh and Lucy sit together in Class 3A. Their desk is brown. On the desk, Minh has a green notebook and a black pen. Lucy has two red pencils and a white eraser.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What colour is Minh's notebook?",
+            "answer": "It is green."
+          },
+          {
+            "id": 2,
+            "question": "What colour are Lucy's pencils?",
+            "answer": "They are red."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|3|Unit 10: Break Time Activities": {
+    "tracing_pool": [
+      {
+        "word": "chess",
+        "phonetic": "/tʃes/",
+        "meaning_vi": "cờ vua",
+        "image_keyword": "chess"
+      },
+      {
+        "word": "volleyball",
+        "phonetic": "/ˈvɒl.i.bɔːl/",
+        "meaning_vi": "bóng chuyền",
+        "image_keyword": "volleyball"
+      },
+      {
+        "word": "basketball",
+        "phonetic": "/ˈbɑː.skɪt.bɔːl/",
+        "meaning_vi": "bóng rổ",
+        "image_keyword": "basketball"
+      },
+      {
+        "word": "badminton",
+        "phonetic": "/ˈbæd.mɪn.tən/",
+        "meaning_vi": "cầu lông",
+        "image_keyword": "badminton"
+      },
+      {
+        "word": "table tennis",
+        "phonetic": "/ˈteɪ.bəl ˌten.ɪs/",
+        "meaning_vi": "bóng bàn",
+        "image_keyword": "pingpong"
+      },
+      {
+        "word": "word puzzles",
+        "phonetic": "/wɜːd ˈpʌz.əlz/",
+        "meaning_vi": "trò chơi giải ô chữ",
+        "image_keyword": "puzzle"
+      },
+      {
+        "word": "chat",
+        "phonetic": "/tʃæt/",
+        "meaning_vi": "trò chuyện",
+        "image_keyword": "chat"
+      },
+      {
+        "word": "football",
+        "phonetic": "/ˈfʊt.bɔːl/",
+        "meaning_vi": "bóng đá",
+        "image_keyword": "football"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What do you do at break time?",
+        "a": "I play badminton."
+      },
+      {
+        "q": "Do you play chess at break time?",
+        "a": "Yes, I do."
+      },
+      {
+        "q": "What does Mai do at break time?",
+        "a": "She chats with her friends."
+      },
+      {
+        "q": "Let's play football!",
+        "a": "OK, let's go to the playground!"
+      },
+      {
+        "q": "Do you like word puzzles?",
+        "a": "Yes, I do. It's fun!"
+      },
+      {
+        "q": "Do you play football at break time?",
+        "a": "Yes, I do. I love football."
+      },
+      {
+        "q": "Let's play chess!",
+        "a": "Good idea! I like chess."
+      },
+      {
+        "q": "What do Ben and Nam play?",
+        "a": "They play basketball in the gym."
+      },
+      {
+        "q": "Do you do word puzzles?",
+        "a": "Yes, I do word puzzles in the library."
+      },
+      {
+        "q": "Does Lucy play volleyball?",
+        "a": "No, she plays table tennis."
+      },
+      {
+        "q": "Where do you play football?",
+        "a": "In the school playground."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "What do you do ______ break time?",
+        "options": [
+          "in",
+          "on",
+          "at",
+          "to"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Cụm cố định: 'at break time' (vào giờ ra chơi)."
+      },
+      {
+        "question_stem": "I ______ football at break time.",
+        "options": [
+          "play",
+          "chat",
+          "do",
+          "are"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chơi các môn thể thao dùng động từ 'play' (play football)."
+      },
+      {
+        "question_stem": "I chat ______ my friends at break time.",
+        "options": [
+          "to",
+          "at",
+          "in",
+          "with"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'chat with my friends' nghĩa là trò chuyện với bạn bè."
+      },
+      {
+        "question_stem": "I ______ word puzzles at break time.",
+        "options": [
+          "do",
+          "play",
+          "chat",
+          "go"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Giải ô chữ dùng cụm 'do word puzzles'."
+      },
+      {
+        "question_stem": "______ do you do at break time? - I play chess.",
+        "options": [
+          "Where",
+          "Who",
+          "What",
+          "How"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Hỏi bạn làm gì vào giờ ra chơi dùng 'What do you do...?'."
+      },
+      {
+        "question_stem": "We play ______ in the gym.",
+        "options": [
+          "basketball",
+          "word puzzles",
+          "book",
+          "ruler"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'play basketball' là chơi bóng rổ."
+      },
+      {
+        "question_stem": "Ben and Minh play table ______ at break time.",
+        "options": [
+          "ball",
+          "chess",
+          "chat",
+          "tennis"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'table tennis' là môn bóng bàn."
+      },
+      {
+        "question_stem": "Do you play volleyball? - Yes, I ______.",
+        "options": [
+          "am",
+          "can",
+          "do",
+          "play"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Câu hỏi 'Do you...?' trả lời 'Yes, I do.'."
+      },
+      {
+        "question_stem": "I ______ word puzzles with my friend.",
+        "options": [
+          "do",
+          "play",
+          "chat",
+          "run"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cụm từ cố định: 'do word puzzles' (giải ô chữ)."
+      },
+      {
+        "question_stem": "We ______ with our friends in the classroom.",
+        "options": [
+          "play",
+          "chat",
+          "do",
+          "chess"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'chat with our friends' nghĩa là trò chuyện cùng bạn bè."
+      },
+      {
+        "question_stem": "They are tall. They like playing ______.",
+        "options": [
+          "word puzzles",
+          "chat",
+          "basketball",
+          "chess"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Cao lớn ('tall') thường thích chơi bóng rổ ('basketball')."
+      },
+      {
+        "question_stem": "Mai and Lucy play ______ in the playground.",
+        "options": [
+          "badminton",
+          "chat",
+          "word",
+          "table"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'play badminton' là chơi cầu lông."
+      },
+      {
+        "question_stem": "Do you play ______ at break time? - Yes, I do.",
+        "options": [
+          "chat",
+          "word puzzles",
+          "volleyball",
+          "sing"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Sau 'play' là môn thể thao 'volleyball' (bóng chuyền)."
+      },
+      {
+        "question_stem": "I play ______ with Bill in the classroom.",
+        "options": [
+          "chess",
+          "football",
+          "volleyball",
+          "basketball"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Trong lớp học ('in the classroom'), môn phù hợp là cờ vua ('chess')."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "I play _________ (cờ vua) at break time.",
+        "correct_word": "chess",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "We play _________ (cầu lông) in the playground.",
+        "correct_word": "badminton",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "I _________ (trò chuyện) with my friends at break time.",
+        "correct_word": "chat",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "I do _________ (giải ô chữ) in the classroom.",
+        "correct_word": "word puzzles",
+        "first_letter_hint": "w"
+      },
+      {
+        "sentence_with_blank": "Nam likes playing _________ (bóng đá).",
+        "correct_word": "football",
+        "first_letter_hint": "f"
+      },
+      {
+        "sentence_with_blank": "They play _________ (bóng chuyền) at break time.",
+        "correct_word": "volleyball",
+        "first_letter_hint": "v"
+      },
+      {
+        "sentence_with_blank": "We play _________ (bóng chuyền) in the gym.",
+        "correct_word": "volleyball",
+        "first_letter_hint": "v"
+      },
+      {
+        "sentence_with_blank": "Ben likes playing _________ (bóng rổ).",
+        "correct_word": "basketball",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "Mai plays _________ (cầu lông) with Lucy.",
+        "correct_word": "badminton",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "I play table _________ (bóng bàn) at break time.",
+        "correct_word": "tennis",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "She likes doing word _________ (giải ô chữ).",
+        "correct_word": "puzzles",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "I _________ (trò chuyện) with my friends.",
+        "correct_word": "chat",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "The boys play _________ (bóng đá) in the playground.",
+        "correct_word": "football",
+        "first_letter_hint": "f"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "do / What / you / do / at / break / time / ?",
+        "correct_sentence": "What do you do at break time?"
+      },
+      {
+        "scrambled_text": "play / I / badminton / .",
+        "correct_sentence": "I play badminton."
+      },
+      {
+        "scrambled_text": "with / I / chat / my / friends / .",
+        "correct_sentence": "I chat with my friends."
+      },
+      {
+        "scrambled_text": "word / I / do / puzzles / .",
+        "correct_sentence": "I do word puzzles."
+      },
+      {
+        "scrambled_text": "football / Let's / play / !",
+        "correct_sentence": "Let's play football!"
+      },
+      {
+        "scrambled_text": "play / I / chess / at / break / time / .",
+        "correct_sentence": "I play chess at break time."
+      },
+      {
+        "scrambled_text": "football / I / play / .",
+        "correct_sentence": "I play football."
+      },
+      {
+        "scrambled_text": "badminton / We / play / .",
+        "correct_sentence": "We play badminton."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about break time at school",
+        "passage_text": "It is break time now. My friends and I are in the playground. Nam and Bill play football. Lucy and Mai play badminton. Ben plays chess with Mr Long in the classroom. I chat with my friend Linh. Break time is so much fun!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What do Nam and Bill play?",
+            "answer": "They play football."
+          },
+          {
+            "id": 2,
+            "question": "Who does Ben play chess with?",
+            "answer": "He plays chess with Mr Long."
+          }
+        ]
+      },
+      {
+        "passage_title": "Read about break time at Nam's school",
+        "passage_text": "It is break time at our school. All the students are very happy. In the playground, Nam and Bill play football. Near the gym, Minh and Ben play basketball. Mai and Lucy play badminton together.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What do Nam and Bill play in the playground?",
+            "answer": "They play football."
+          },
+          {
+            "id": 2,
+            "question": "What do Mai and Lucy play?",
+            "answer": "They play badminton."
+          }
+        ]
+      },
+      {
+        "passage_title": "Read about indoor activities at break time",
+        "passage_text": "Today it is raining, so we stay in the classroom at break time. I play chess with my friend Ben. Mary and Linh do word puzzles at their desk. Some other students chat with their friends.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Where are the students at break time today?",
+            "answer": "They are in the classroom."
+          },
+          {
+            "id": 2,
+            "question": "What do Mary and Linh do?",
+            "answer": "They do word puzzles."
+          }
+        ]
+      },
+      {
+        "passage_title": "Read about Minh's favourite break time activities",
+        "passage_text": "Hello! I am Minh. Break time is my favourite time at school. I like playing table tennis and volleyball with my classmates in the gym. Sometimes, I sit under the tree and chat with my best friend, Nam.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What sports does Minh like playing in the gym?",
+            "answer": "He likes playing table tennis and volleyball."
+          },
+          {
+            "id": 2,
+            "question": "Who does Minh chat with under the tree?",
+            "answer": "He chats with his best friend, Nam."
+          }
+        ]
+      }
+    ]
+  }
+}

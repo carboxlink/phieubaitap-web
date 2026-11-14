@@ -1,0 +1,50 @@
+{
+  "Global Success": {
+    "3": {
+      "Unit 1: Hello": {
+        "vocab": ["hello", "hi", "goodbye", "bye", "fine", "thank you"],
+        "grammar": ["Hello, I am...", "How are you? - Fine, thank you."]
+      },
+      "Unit 4: Our Bodies": {
+        "vocab": ["face", "hand", "ear", "eye", "nose", "mouth", "hair"],
+        "grammar": ["What's this? - It's a/an...", "Touch your..., please!", "Open your..., please!"]
+      },
+      "Unit 7: Classroom Instructions": {
+        "vocab": ["open", "close", "stand up", "sit down", "come in", "go out"],
+        "grammar": ["May I come in? - Yes, you can.", "Sit down, please!"]
+      }
+    },
+    "4": {
+      "Unit 1: My Friends": {
+        "vocab": ["Vietnam", "America", "Britain", "Australia", "Thailand", "Japan"],
+        "grammar": ["Where are you from? - I'm from...", "Where is he/she from?"]
+      },
+      "Unit 2: Time and Daily Routines": {
+        "vocab": ["get up", "have breakfast", "go to school", "go to bed", "o'clock"],
+        "grammar": ["What time is it?", "What time do you get up? - I get up at 6 o'clock."]
+      }
+    },
+    "5": {
+      "Unit 1: All About Me!": {
+        "vocab": ["city", "countryside", "class", "dolphin", "pink", "sandwich"],
+        "grammar": ["Can you tell me about yourself?", "What's your favourite...?"]
+      }
+    }
+  },
+  "i-Learn Smart Start": {
+    "3": {
+      "Unit 1: My Friends": {
+        "vocab": ["hello", "spell", "name", "nice", "meet"],
+        "grammar": ["What's your name?", "How do you spell your name?"]
+      }
+    }
+  },
+  "Family and Friends": {
+    "3": {
+      "Unit 1: What's this?": {
+        "vocab": ["pen", "rubber", "pencil", "ruler", "book", "bag"],
+        "grammar": ["What's this? - It's a pen."]
+      }
+    }
+  }
+}

@@ -1,0 +1,1011 @@
+{
+  "Family and Friends|1|Unit 1: What color is it?": {
+    "tracing_pool": [
+      {
+        "word": "red",
+        "phonetic": "/red/",
+        "meaning_vi": "màu đỏ",
+        "image_keyword": "red"
+      },
+      {
+        "word": "green",
+        "phonetic": "/ɡriːn/",
+        "meaning_vi": "màu xanh lá",
+        "image_keyword": "green"
+      },
+      {
+        "word": "blue",
+        "phonetic": "/bluː/",
+        "meaning_vi": "màu xanh dương",
+        "image_keyword": "blue"
+      },
+      {
+        "word": "black",
+        "phonetic": "/blæk/",
+        "meaning_vi": "màu đen",
+        "image_keyword": "black"
+      },
+      {
+        "word": "white",
+        "phonetic": "/waɪt/",
+        "meaning_vi": "màu trắng",
+        "image_keyword": "white"
+      },
+      {
+        "word": "yellow",
+        "phonetic": "/ˈjel.əʊ/",
+        "meaning_vi": "màu vàng",
+        "image_keyword": "yellow"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What color is it?",
+        "a": "It's red."
+      },
+      {
+        "q": "Is it green?",
+        "a": "Yes, it is. It's green."
+      },
+      {
+        "q": "What color is the cat?",
+        "a": "It's black and white."
+      },
+      {
+        "q": "What color is the sun?",
+        "a": "It's yellow."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "What ______ is it? - It's blue.",
+        "options": [
+          "name",
+          "hello",
+          "color",
+          "cat"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Mẫu câu hỏi màu sắc: 'What color is it?'."
+      },
+      {
+        "question_stem": "What color is it? - ______ green.",
+        "options": [
+          "I'm",
+          "Am",
+          "It's",
+          "Are"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Trả lời màu sắc của 1 vật bắt đầu bằng 'It's + tên màu'."
+      },
+      {
+        "question_stem": "Look at the apple! It's ______ (màu đỏ).",
+        "options": [
+          "black",
+          "blue",
+          "red",
+          "white"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Quả táo chín có màu đỏ ('red')."
+      },
+      {
+        "question_stem": "The leaf is ______ (màu xanh lá).",
+        "options": [
+          "blue",
+          "green",
+          "white",
+          "black"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'green' nghĩa là màu xanh lá cây."
+      },
+      {
+        "question_stem": "It is ______ (màu trắng).",
+        "options": [
+          "color",
+          "what",
+          "white",
+          "hello"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'white' nghĩa là màu trắng."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "What color is it? - It's _________ (màu đỏ).",
+        "correct_word": "red",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "What color is it? - It's _________ (màu xanh lá).",
+        "correct_word": "green",
+        "first_letter_hint": "g"
+      },
+      {
+        "sentence_with_blank": "What color is it? - It's _________ (màu xanh dương).",
+        "correct_word": "blue",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "What color is it? - It's _________ (màu đen).",
+        "correct_word": "black",
+        "first_letter_hint": "b"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "color / What / is / it / ?",
+        "correct_sentence": "What color is it?"
+      },
+      {
+        "scrambled_text": "is / It / green / .",
+        "correct_sentence": "It is green."
+      },
+      {
+        "scrambled_text": "is / It / blue / .",
+        "correct_sentence": "It is blue."
+      },
+      {
+        "scrambled_text": "black / It / is / and / white / .",
+        "correct_sentence": "It is black and white."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Rosy's colors",
+        "passage_text": "Hi! My name is Rosy. Look at my paint box! What color is it? It's red, blue and green. Look at my cat! It's black and white. I love colors!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What colors are in Rosy's paint box?",
+            "answer": "It is red, blue and green."
+          },
+          {
+            "id": 2,
+            "question": "What color is Rosy's cat?",
+            "answer": "It is black and white."
+          }
+        ]
+      }
+    ]
+  },
+  "Family and Friends|1|Unit 2: What's this?": {
+    "tracing_pool": [
+      {
+        "word": "desk",
+        "phonetic": "/desk/",
+        "meaning_vi": "bàn học",
+        "image_keyword": "desk"
+      },
+      {
+        "word": "chair",
+        "phonetic": "/tʃeər/",
+        "meaning_vi": "cái ghế",
+        "image_keyword": "chair"
+      },
+      {
+        "word": "crayon",
+        "phonetic": "/ˈkreɪ.ɒn/",
+        "meaning_vi": "bút sáp màu",
+        "image_keyword": "crayon"
+      },
+      {
+        "word": "pencil",
+        "phonetic": "/ˈpen.səl/",
+        "meaning_vi": "bút chì",
+        "image_keyword": "pencil"
+      },
+      {
+        "word": "notebook",
+        "phonetic": "/ˈnəʊt.bʊk/",
+        "meaning_vi": "quyển vở",
+        "image_keyword": "notebook"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What's this?",
+        "a": "It's a desk."
+      },
+      {
+        "q": "What's on the desk?",
+        "a": "It's a notebook and a crayon."
+      },
+      {
+        "q": "Is it a chair?",
+        "a": "Yes, it's a blue chair."
+      },
+      {
+        "q": "What color is the pencil?",
+        "a": "It's a yellow pencil."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "What's ______? - It's a notebook.",
+        "options": [
+          "color",
+          "am",
+          "are",
+          "this"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Mẫu câu hỏi đồ vật ở gần: 'What's this?' (Đây là cái gì?)."
+      },
+      {
+        "question_stem": "What's this? - It's a ______ (bàn học).",
+        "options": [
+          "desk",
+          "red",
+          "green",
+          "blue"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'desk' nghĩa là chiếc bàn học."
+      },
+      {
+        "question_stem": "Sit on the ______ (cái ghế), please!",
+        "options": [
+          "chair",
+          "crayon",
+          "pencil",
+          "notebook"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Ngồi lên ghế ('chair')."
+      },
+      {
+        "question_stem": "I color pictures with a red ______ (bút sáp màu).",
+        "options": [
+          "desk",
+          "chair",
+          "notebook",
+          "crayon"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'crayon' nghĩa là bút sáp màu."
+      },
+      {
+        "question_stem": "I write in my ______ (quyển vở).",
+        "options": [
+          "chair",
+          "notebook",
+          "desk",
+          "white"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'notebook' nghĩa là quyển vở."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "What's this? - It's a _________ (bàn học).",
+        "correct_word": "desk",
+        "first_letter_hint": "d"
+      },
+      {
+        "sentence_with_blank": "What's this? - It's a _________ (cái ghế).",
+        "correct_word": "chair",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "It's a red _________ (bút sáp màu).",
+        "correct_word": "crayon",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "It's my new _________ (quyển vở).",
+        "correct_word": "notebook",
+        "first_letter_hint": "n"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "is / What / this / ?",
+        "correct_sentence": "What is this?"
+      },
+      {
+        "scrambled_text": "a / It's / desk / .",
+        "correct_sentence": "It's a desk."
+      },
+      {
+        "scrambled_text": "is / It / a / chair / .",
+        "correct_sentence": "It is a chair."
+      },
+      {
+        "scrambled_text": "a / It's / green / crayon / .",
+        "correct_sentence": "It's a green crayon."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Tim's classroom",
+        "passage_text": "Hello! I am Tim. Look at my classroom! What's this? It's a brown desk and it's a blue chair. On my desk, I have a white notebook, a yellow pencil and a red crayon.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What color is Tim's chair?",
+            "answer": "It is blue."
+          },
+          {
+            "id": 2,
+            "question": "What does Tim have on his desk?",
+            "answer": "He has a white notebook, a yellow pencil and a red crayon."
+          }
+        ]
+      }
+    ]
+  },
+  "Family and Friends|1|Unit 3: Is it a plane?": {
+    "tracing_pool": [
+      {
+        "word": "plane",
+        "phonetic": "/pleɪn/",
+        "meaning_vi": "máy bay",
+        "image_keyword": "plane"
+      },
+      {
+        "word": "puppet",
+        "phonetic": "/ˈpʌp.ɪt/",
+        "meaning_vi": "con rối",
+        "image_keyword": "puppet"
+      },
+      {
+        "word": "robot",
+        "phonetic": "/ˈrəʊ.bɒt/",
+        "meaning_vi": "người máy",
+        "image_keyword": "robot"
+      },
+      {
+        "word": "balloon",
+        "phonetic": "/bəˈluːn/",
+        "meaning_vi": "quả bóng bay",
+        "image_keyword": "balloon"
+      },
+      {
+        "word": "teddy bear",
+        "phonetic": "/ˈted.i beər/",
+        "meaning_vi": "gấu bông",
+        "image_keyword": "teddy"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Is it a plane?",
+        "a": "Yes, it is."
+      },
+      {
+        "q": "Is it a robot?",
+        "a": "No, it isn't. It's a puppet."
+      },
+      {
+        "q": "Is it a balloon?",
+        "a": "Yes, it's a red balloon."
+      },
+      {
+        "q": "What toy is brown?",
+        "a": "It's a brown teddy bear."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "______ it a plane? - Yes, it is.",
+        "options": [
+          "Is",
+          "Are",
+          "Am",
+          "What"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Mẫu câu hỏi đoán đồ chơi: 'Is it a...?'."
+      },
+      {
+        "question_stem": "Is it a balloon? - No, it ______.",
+        "options": [
+          "isn't",
+          "is",
+          "not",
+          "aren't"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Trả lời phủ định cho 'Is it...?' là 'No, it isn't.'."
+      },
+      {
+        "question_stem": "Is it a teddy bear? - Yes, ______ is.",
+        "options": [
+          "I",
+          "you",
+          "it",
+          "they"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Trả lời khẳng định cho 'Is it...?' là 'Yes, it is.'."
+      },
+      {
+        "question_stem": "Look at my toy! It's a funny ______ (con rối).",
+        "options": [
+          "desk",
+          "chair",
+          "puppet",
+          "notebook"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'puppet' nghĩa là con rối."
+      },
+      {
+        "question_stem": "It isn't a car. It's a blue ______ (người máy).",
+        "options": [
+          "crayon",
+          "pencil",
+          "robot",
+          "green"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'robot' nghĩa là người máy."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Is it a _________ (máy bay)? - Yes, it is.",
+        "correct_word": "plane",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "Is it a _________ (người máy)? - No, it isn't.",
+        "correct_word": "robot",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "It is a funny _________ (con rối).",
+        "correct_word": "puppet",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "It is a pink _________ (quả bóng bay).",
+        "correct_word": "balloon",
+        "first_letter_hint": "b"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "it / Is / a / plane / ?",
+        "correct_sentence": "Is it a plane?"
+      },
+      {
+        "scrambled_text": "it / Is / a / teddy / bear / ?",
+        "correct_sentence": "Is it a teddy bear?"
+      },
+      {
+        "scrambled_text": "is / Yes, / it / .",
+        "correct_sentence": "Yes, it is."
+      },
+      {
+        "scrambled_text": "isn't / No, / it / .",
+        "correct_sentence": "No, it isn't."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Billy's toys",
+        "passage_text": "Billy has a big toy box. Tim asks: 'Is it a plane, Billy?'. Billy says: 'No, it isn't. It's a blue robot!'. Look! Billy also has a funny puppet, a red balloon and a brown teddy bear.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Is Billy's toy a plane?",
+            "answer": "No, it isn't. It is a blue robot."
+          },
+          {
+            "id": 2,
+            "question": "What color is Billy's balloon?",
+            "answer": "It is red."
+          }
+        ]
+      }
+    ]
+  },
+  "Family and Friends|1|Unit 4: This is my mom!": {
+    "tracing_pool": [
+      {
+        "word": "mom",
+        "phonetic": "/mɒm/",
+        "meaning_vi": "mẹ",
+        "image_keyword": "mom"
+      },
+      {
+        "word": "dad",
+        "phonetic": "/dæd/",
+        "meaning_vi": "bố / ba",
+        "image_keyword": "dad"
+      },
+      {
+        "word": "brother",
+        "phonetic": "/ˈbrʌð.ər/",
+        "meaning_vi": "anh / em trai",
+        "image_keyword": "brother"
+      },
+      {
+        "word": "sister",
+        "phonetic": "/ˈsɪs.tər/",
+        "meaning_vi": "chị / em gái",
+        "image_keyword": "sister"
+      },
+      {
+        "word": "grandpa",
+        "phonetic": "/ˈɡræn.pɑː/",
+        "meaning_vi": "ông (nội/ngoại)",
+        "image_keyword": "grandpa"
+      },
+      {
+        "word": "grandma",
+        "phonetic": "/ˈɡræn.mɑː/",
+        "meaning_vi": "bà (nội/ngoại)",
+        "image_keyword": "grandma"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Who is this?",
+        "a": "This is my mom."
+      },
+      {
+        "q": "And who is this man?",
+        "a": "This is my dad."
+      },
+      {
+        "q": "Is this your grandpa?",
+        "a": "Yes, this is my grandpa and my grandma."
+      },
+      {
+        "q": "Who is the little boy?",
+        "a": "This is my brother, Billy."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "______ is my mom.",
+        "options": [
+          "It",
+          "Are",
+          "Am",
+          "This"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Mẫu câu giới thiệu các thành viên trong gia đình: 'This is my...'."
+      },
+      {
+        "question_stem": "This is ______ dad.",
+        "options": [
+          "my",
+          "I",
+          "you",
+          "is"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Trước danh từ 'dad' dùng tính từ sở hữu 'my' (của em)."
+      },
+      {
+        "question_stem": "This is my ______ (ông nội/ngoại).",
+        "options": [
+          "grandma",
+          "grandpa",
+          "sister",
+          "mom"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'grandpa' nghĩa là ông."
+      },
+      {
+        "question_stem": "Rosy is my ______ (chị gái).",
+        "options": [
+          "brother",
+          "dad",
+          "sister",
+          "grandpa"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'sister' nghĩa là chị hoặc em gái."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "This is my _________ (mẹ).",
+        "correct_word": "mom",
+        "first_letter_hint": "m"
+      },
+      {
+        "sentence_with_blank": "This is my _________ (bố).",
+        "correct_word": "dad",
+        "first_letter_hint": "d"
+      },
+      {
+        "sentence_with_blank": "This is my _________ (ông).",
+        "correct_word": "grandpa",
+        "first_letter_hint": "g"
+      },
+      {
+        "sentence_with_blank": "This is my _________ (bà).",
+        "correct_word": "grandma",
+        "first_letter_hint": "g"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "is / This / my / mom / .",
+        "correct_sentence": "This is my mom."
+      },
+      {
+        "scrambled_text": "my / This / is / dad / .",
+        "correct_sentence": "This is my dad."
+      },
+      {
+        "scrambled_text": "is / This / my / grandpa / .",
+        "correct_sentence": "This is my grandpa."
+      },
+      {
+        "scrambled_text": "my / This / is / sister / .",
+        "correct_sentence": "This is my sister."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Rosy's family",
+        "passage_text": "Hi! My name is Rosy. Meet my family! This is my mom and this is my dad. This is my grandpa and this is my grandma. And look! This is my little brother, Billy. We are a happy family!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Who is Rosy's little brother?",
+            "answer": "Billy is her little brother."
+          },
+          {
+            "id": 2,
+            "question": "Is Rosy's family happy?",
+            "answer": "Yes, they are a happy family."
+          }
+        ]
+      }
+    ]
+  },
+  "Family and Friends|1|Unit 5: He's happy!": {
+    "tracing_pool": [
+      {
+        "word": "happy",
+        "phonetic": "/ˈhæp.i/",
+        "meaning_vi": "vui vẻ",
+        "image_keyword": "happy"
+      },
+      {
+        "word": "sad",
+        "phonetic": "/sæd/",
+        "meaning_vi": "buồn",
+        "image_keyword": "sad"
+      },
+      {
+        "word": "hungry",
+        "phonetic": "/ˈhʌŋ.ɡri/",
+        "meaning_vi": "đói bụng",
+        "image_keyword": "hungry"
+      },
+      {
+        "word": "thirsty",
+        "phonetic": "/ˈθɜː.sti/",
+        "meaning_vi": "khát nước",
+        "image_keyword": "thirsty"
+      },
+      {
+        "word": "hot",
+        "phonetic": "/hɒt/",
+        "meaning_vi": "nóng",
+        "image_keyword": "hot"
+      },
+      {
+        "word": "cold",
+        "phonetic": "/kəʊld/",
+        "meaning_vi": "lạnh",
+        "image_keyword": "cold"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Look at Billy! He is smiling.",
+        "a": "He's happy!"
+      },
+      {
+        "q": "Look at Rosy! She wants some water.",
+        "a": "She's thirsty."
+      },
+      {
+        "q": "He wants an apple and a sandwich.",
+        "a": "He's hungry."
+      },
+      {
+        "q": "The sun is shining brightly.",
+        "a": "She's hot."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Look at Tim! ______ is happy.",
+        "options": [
+          "She",
+          "Am",
+          "He",
+          "Are"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'Tim' là bạn nam nên dùng đại từ 'He' (He's happy)."
+      },
+      {
+        "question_stem": "Look at Rosy! ______ is cold.",
+        "options": [
+          "He",
+          "She",
+          "I",
+          "They"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'Rosy' là bạn nữ nên dùng đại từ 'She' (She's cold)."
+      },
+      {
+        "question_stem": "He wants some food. He's ______ (đói bụng).",
+        "options": [
+          "thirsty",
+          "hot",
+          "hungry",
+          "cold"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Muốn ăn thức ăn là đang đói bụng ('hungry')."
+      },
+      {
+        "question_stem": "She wants some juice. She's ______ (khát nước).",
+        "options": [
+          "hungry",
+          "sad",
+          "thirsty",
+          "happy"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Muốn uống nước ép là đang khát nước ('thirsty')."
+      },
+      {
+        "question_stem": "He lost his balloon. He's ______ (buồn).",
+        "options": [
+          "happy",
+          "sad",
+          "hot",
+          "hungry"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Làm mất bóng bay nên cậu ấy buồn ('sad')."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "He's _________ (vui vẻ).",
+        "correct_word": "happy",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "She's _________ (buồn).",
+        "correct_word": "sad",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "He's _________ (đói bụng).",
+        "correct_word": "hungry",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "She's _________ (khát nước).",
+        "correct_word": "thirsty",
+        "first_letter_hint": "t"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "is / He / happy / .",
+        "correct_sentence": "He is happy."
+      },
+      {
+        "scrambled_text": "is / She / hungry / .",
+        "correct_sentence": "She is hungry."
+      },
+      {
+        "scrambled_text": "thirsty / He / is / .",
+        "correct_sentence": "He is thirsty."
+      },
+      {
+        "scrambled_text": "is / She / cold / .",
+        "correct_sentence": "She is cold."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about feelings at the park",
+        "passage_text": "Tim, Rosy and Billy are in the park. The sun is hot. Tim is running, so he is hot and thirsty. Rosy has an ice cream. She is happy! Little Billy wants a sandwich. He is hungry!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "How is Tim?",
+            "answer": "He is hot and thirsty."
+          },
+          {
+            "id": 2,
+            "question": "Why does Billy want a sandwich?",
+            "answer": "Because he is hungry."
+          }
+        ]
+      }
+    ]
+  },
+  "Family and Friends|1|Unit 6: They're bears!": {
+    "tracing_pool": [
+      {
+        "word": "bird",
+        "phonetic": "/bɜːd/",
+        "meaning_vi": "con chim",
+        "image_keyword": "bird"
+      },
+      {
+        "word": "bear",
+        "phonetic": "/beər/",
+        "meaning_vi": "con gấu",
+        "image_keyword": "bear"
+      },
+      {
+        "word": "hippo",
+        "phonetic": "/ˈhɪp.əʊ/",
+        "meaning_vi": "con hà mã",
+        "image_keyword": "hippo"
+      },
+      {
+        "word": "crocodile",
+        "phonetic": "/ˈkrɒk.ə.daɪl/",
+        "meaning_vi": "con cá sấu",
+        "image_keyword": "crocodile"
+      },
+      {
+        "word": "tiger",
+        "phonetic": "/ˈtaɪ.ɡər/",
+        "meaning_vi": "con hổ",
+        "image_keyword": "tiger"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What are they?",
+        "a": "They're bears."
+      },
+      {
+        "q": "Look at the river! What are they?",
+        "a": "They're green crocodiles."
+      },
+      {
+        "q": "Look at the sky! What are they?",
+        "a": "They're little birds."
+      },
+      {
+        "q": "How many tigers?",
+        "a": "Three tigers."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "What ______ they? - They're hippos.",
+        "options": [
+          "is",
+          "am",
+          "are",
+          "it"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Chủ ngữ số nhiều 'they' đi với động từ to be 'are' (What are they?)."
+      },
+      {
+        "question_stem": "What are they? - ______ bears.",
+        "options": [
+          "It's",
+          "He's",
+          "They're",
+          "She's"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Trả lời cho 'What are they?' dùng 'They're + danh từ số nhiều'."
+      },
+      {
+        "question_stem": "Look at the two brown ______ (những con gấu)!",
+        "options": [
+          "bear",
+          "bears",
+          "a bear",
+          "bird"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Sau số đếm 'two' dùng danh từ số nhiều có '-s' ('bears')."
+      },
+      {
+        "question_stem": "They're big ______ (những con hà mã).",
+        "options": [
+          "hippo",
+          "hippos",
+          "a hippo",
+          "happy"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Sau 'They're' dùng danh từ số nhiều ('hippos')."
+      },
+      {
+        "question_stem": "They're orange and black ______ (những con hổ).",
+        "options": [
+          "birds",
+          "desks",
+          "tigers",
+          "chairs"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Con vật có vằn cam và đen là con hổ ('tigers')."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "What are they? - They're _________ (những con gấu).",
+        "correct_word": "bears",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "They're _________ (những con chim) in the tree.",
+        "correct_word": "birds",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "They're _________ (những con hà mã).",
+        "correct_word": "hippos",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "They're _________ (những con cá sấu).",
+        "correct_word": "crocodiles",
+        "first_letter_hint": "c"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "are / What / they / ?",
+        "correct_sentence": "What are they?"
+      },
+      {
+        "scrambled_text": "are / They / bears / .",
+        "correct_sentence": "They are bears."
+      },
+      {
+        "scrambled_text": "are / They / crocodiles / .",
+        "correct_sentence": "They are crocodiles."
+      },
+      {
+        "scrambled_text": "tigers / They / are / .",
+        "correct_sentence": "They are tigers."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about animals at the zoo",
+        "passage_text": "Rosy, Tim and Billy are at the zoo. Billy points and asks: 'What are they?'. Tim says: 'They're brown bears!'. Look at the water! There are two big hippos and three green crocodiles. And in the tree, they're five little birds!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What color are the bears?",
+            "answer": "They are brown."
+          },
+          {
+            "id": 2,
+            "question": "How many hippos and crocodiles are in the water?",
+            "answer": "There are two big hippos and three green crocodiles."
+          }
+        ]
+      }
+    ]
+  }
+}

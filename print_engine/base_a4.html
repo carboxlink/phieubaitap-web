@@ -1,0 +1,1409 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>{{ worksheet.worksheet_title }} | {{ brand_display }}</title>
+    <!-- ===== CDN: paper-css (khung giấy A4 chuẩn Cognito/paper-css) ===== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/paper-css/0.4.1/paper.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/core@1.7.4/dist/css/tabler.min.css">
+    <!-- ===== CDN: Tabler UI (@tabler/core) - CSS Variables + Component chuẩn ===== -->
+    
+    <!-- ===== CSS riêng của dự án (luôn nạp SAU Tabler để không bị ghi đè) ===== -->
+    <link rel="stylesheet" href="/print_engine/print_core.css">
+    <link rel="stylesheet" href="/print_engine/exam_layout.css">
+    <link rel="stylesheet" href="/print_engine/ads.css">
+    <link rel="stylesheet" href="/print_engine/wizard.css">
+    <link rel="stylesheet" href="/print_engine/voice.css">
+    <link rel="stylesheet" href="/print_engine/history_nav.css">
+    <link rel="stylesheet" href="/print_engine/responsive.css">
+    {{ ad_head | default('') }}
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <!-- ===== CDN: Lucide Icons (nhúng trực tiếp + gọi lucide.createIcons()) ===== -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Thư viện html2pdf.js chính chuẩn giúp tải trực tiếp file PDF A4 trên cả Điện thoại & Máy tính -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <style>
+        .btn-speak-inline {
+            border: 1px solid #cbd5e1;
+            background: #eff6ff;
+            color: #1d4ed8;
+            border-radius: 4px;
+            padding: 1px 5px;
+            font-size: 11px;
+            cursor: pointer;
+            margin-left: 4px;
+            vertical-align: middle;
+        }
+
+        .btn-speak-inline:hover {
+            background: #dbeafe;
+        }
+
+        @media print {
+            .btn-speak-inline {
+                display: none !important;
+            }
+        }
+    </style>
+</head>
+
+<body class="A4">
+    <!-- KHU VỰC ĐIỀU KHIỂN TRỰC QUAN 3 BƯỚC DÀNH CHO GIÁO VIÊN (TỰ ẨN KHI IN CTRL + P) -->
+    <div class="no-print-toolbar">
+        <div class="teacher-control-wrapper">
+
+            <!-- THANH TRÊN CÙNG: THƯƠNG HIỆU & TÀI KHOẢN GIÁO VIÊN -->
+            <div class="top-brand-bar">
+                <div class="brand-logo-title">
+                    <span>🖨️ {{ brand_display | upper }}</span>
+                    <span class="brand-subtitle">— Hệ thống tạo Phiếu Bài Tập & Đề Thi chuẩn A4 (Chọn bài ➔ Tạo đề ➔ Bấm
+                        In / Tải PDF)</span>
+                </div>
+
+                <div class="toolbar-group" style="font-size:13px;">
+                    <button type="button" id="btn-open-wizard" class="btn-tool pw-launch"
+                        title="Hỏi từng bước để chọn bài thật nhanh">🧭 Chọn bài nhanh</button>
+                    {% if user %}
+                    <span style="background:#1e293b; padding:7px 12px; border-radius:8px; border:1px solid #475569;">
+                        👤 <b>{{ user.email }}</b> &nbsp;|&nbsp; Xu AI: <b style="color:#4ade80;">{{ user.credits }}</b>
+                        {% if user.is_vip %}<b style="color:#facc15;">(👑 VIP)</b>{% endif %}
+                    </span>
+                    <a href="/my-worksheets" class="btn-tool" style="background:#0284c7;">📂 Kho đề đã lưu</a>
+                    <a href="/pricing" class="btn-tool" style="background:#eab308; color:#111;">💎 Nâng VIP</a>
+                    <a href="/logout"
+                        style="color:#cbd5e1; text-decoration:none; font-weight:600; margin-left:6px;">Thoát</a>
+                    {% else %}
+                    <a href="/login" class="btn-tool" style="background:#ef4444; padding:8px 14px;">
+                        🔐 Đăng nhập Gmail
+                    </a>
+                    {% endif %}
+                </div>
+            </div>
+
+            <!-- FORM CHỌN BÀI & TẠO ĐỀ -->
+            <form id="form-generate" action="/generate" method="post" style="margin:0;">
+
+                <!-- KHUNG BƯỚC 1: CHỌN MÔN -> BỘ SÁCH -> LỚP/TRÌNH ĐỘ -> BÀI HỌC -> MẪU PHIẾU -->
+                <div class="step-card" id="step-card-1">
+                    <!-- Header có nút thu gọn (Flowbite Collapse) - chỉ hữu ích trên mobile -->
+                    <button type="button" class="step-header step-header-toggle" aria-expanded="true"
+                        aria-controls="step-body-1" onclick="toggleStepCard('step-card-1', this)">
+                        <span class="step-badge">BƯỚC 1</span>
+                        <span class="step-header-text">CHỌN CHƯƠNG TRÌNH HỌC &amp; MẪU ĐỀ THI</span>
+                        <i data-lucide="chevron-down" class="step-chevron" aria-hidden="true"></i>
+                    </button>
+
+                    <div class="step-body" id="step-body-1">
+                        <div class="selectors-grid">
+                            <div class="field-group">
+                                <label class="field-label" for="sel-lang">
+                                    <i data-lucide="languages" class="field-icon" aria-hidden="true"></i>
+                                    <span>1. Chọn Môn học</span>
+                                </label>
+                                <select id="sel-lang" class="field-select" onchange="onLanguageChange(false)"></select>
+                            </div>
+
+                            <div class="field-group">
+                                <label class="field-label" for="sel-book">
+                                    <i data-lucide="book-open" class="field-icon" aria-hidden="true"></i>
+                                    <span>2. Chọn Bộ sách / Giáo trình</span>
+                                </label>
+                                <select id="sel-book" name="book" class="field-select"
+                                    onchange="onBookOrGradeChange(false)">
+                                    <option value="Global Success">Global Success</option>
+                                </select>
+                            </div>
+
+                            <div class="field-group">
+                                <label id="label-grade" class="field-label" for="sel-grade">
+                                    <i data-lucide="graduation-cap" class="field-icon" aria-hidden="true"></i>
+                                    <span>3. Chọn Khối lớp</span>
+                                </label>
+                                <select id="sel-grade" name="grade" class="field-select"
+                                    onchange="onBookOrGradeChange(false)">
+                                    <option value="3">Lớp 3</option>
+                                </select>
+                            </div>
+
+                            <div class="field-group">
+                                <label class="field-label" for="sel-unit">
+                                    <i data-lucide="layers" class="field-icon" aria-hidden="true"></i>
+                                    <span>4. Chọn Bài học (Unit / Tuần)</span>
+                                </label>
+                                <select id="sel-unit" name="unit_name" class="field-select">
+                                    <option value="Unit 4: Our Bodies">Unit 4: Our Bodies</option>
+                                </select>
+                            </div>
+
+                            <div class="field-group">
+                                <label class="field-label highlight" for="sel-style">
+                                    <i data-lucide="file-text" class="field-icon" aria-hidden="true"></i>
+                                    <span>5. Chọn Mẫu phiếu / Đề thi</span>
+                                </label>
+                                <select id="sel-style" name="style" class="field-select style-highlight">
+                                    <option value="standard">Phiếu Bài Tập Chuẩn (6 Phần)</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- HÀNG DƯỚI: CHIA 2 KHUNG RÕ RÀNG (BƯỚC 2: TẠO ĐỀ & BƯỚC 3: TRỘN ĐỀ + IN ẤN) -->
+                <div class="actions-row">
+
+                    <!-- KHUNG BƯỚC 2: BẤM NÚT TẠO ĐỀ -->
+                    <div class="step-card" style="display:flex; flex-direction:column; justify-content:space-between;">
+                        <div>
+                            <div class="step-header">
+                                <span class="step-badge step-2">BƯỚC 2</span>
+                                <span class="step-header-text">TẠO ĐỀ MỚI HOẶC XEM LẠI ĐỀ TRƯỚC</span>
+                            </div>
+
+                            <div class="toolbar-group" style="margin-top:6px;">
+                                <button type="submit" name="mode" value="library" class="btn-tool btn-generate-main">
+                                    <i data-lucide="shuffle" aria-hidden="true"></i>
+                                    <span>TẠO ĐỀ MỚI</span>
+                                </button>
+                                <!-- Mở lại đề đã tạo ngay trước đó (history_nav.js, lưu trên máy) -->
+                                <button type="button" id="btn-prev-worksheet" class="btn-tool btn-prev-worksheet">
+                                    <i data-lucide="undo-2" aria-hidden="true"></i>
+                                    <span>QUAY LẠI ĐỀ TRƯỚC</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Tùy chọn nâng cao bằng AI: TẠM ẨN theo yêu cầu (giữ nguyên markup để bật lại: bỏ hidden) -->
+                        <details hidden
+                            style="display:none; margin-top:12px; background:#0f172a; padding:8px 12px; border-radius:8px; border:1px solid #334155;">
+                            <summary
+                                style="cursor:pointer; font-size:13px; font-weight:700; color:#facc15; user-select:none;">
+                                <i data-lucide="sparkles" class="summary-icon" aria-hidden="true"></i>
+                                Nâng cao: Tạo đề theo yêu cầu riêng bằng AI
+                            </summary>
+                            <div style="display:flex; gap:8px; margin-top:8px; align-items:center; flex-wrap:wrap;">
+                                <input type="text" name="custom_prompt" placeholder="Nhập yêu cầu riêng cho AI..."
+                                    style="flex:1; min-width:160px; padding:8px 10px; border-radius:6px; border:1px solid #64748b; font-size:13px; color:#0f172a;">
+                                <button type="submit" name="mode" value="ai_pro" class="btn-tool"
+                                    style="background:#f59e0b; color:#111; font-weight:800; padding:8px 14px;">
+                                    <i data-lucide="wand-2" aria-hidden="true"></i>
+                                    <span>Tạo Đề AI</span>
+                                </button>
+                            </div>
+                        </details>
+                    </div>
+
+                    <!-- KHUNG BƯỚC 3: TRỘN MÃ ĐỀ A/B/C & IN RA GIẤY A4 / TẢI PDF -->
+                    <div class="step-card" style="display:flex; flex-direction:column; justify-content:space-between;">
+                        <div>
+                            <div class="step-header">
+                                <span class="step-badge step-3">BƯỚC 3</span>
+                                <span class="step-header-text">TRỘN MÃ ĐỀ A/B/C &amp; IN RA GIẤY A4 / TẢI PDF</span>
+                            </div>
+
+                            <div class="code-and-print-row"
+                                style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px;">
+                                <!-- Cụm nút trộn mã đề A / B / C -->
+                                <div class="toolbar-group code-buttons-group" style="gap:6px;">
+                                    <button id="btn-code-A" type="button" class="btn-tool"
+                                        onclick="handleCodeSwitch('A')"
+                                        style="background:#2563eb; color:#fff; font-weight:800; border:2px solid #93c5fd;">
+                                        <i data-lucide="file-check" aria-hidden="true"></i>
+                                        <span>Mã A (Gốc)</span>
+                                    </button>
+                                    <button id="btn-code-B" type="button" class="btn-tool"
+                                        onclick="handleCodeSwitch('B')" style="background:#334155; color:#fff;">
+                                        <i data-lucide="shuffle" aria-hidden="true"></i>
+                                        <span>Mã B</span>
+                                    </button>
+                                    <button id="btn-code-C" type="button" class="btn-tool"
+                                        onclick="handleCodeSwitch('C')" style="background:#334155; color:#fff;">
+                                        <i data-lucide="shuffle" aria-hidden="true"></i>
+                                        <span>Mã C</span>
+                                    </button>
+                                </div>
+
+                                <!-- Cụm nút Nghe thử QR, Tải PDF & Nút In A4 -->
+                                <div class="toolbar-group print-buttons-group" style="gap:8px;">
+                                    <a href="/q/{{ short_id }}" target="_blank" class="btn-tool"
+                                        style="background:#6366f1; padding:10px 12px;">
+                                        <i data-lucide="volume-2" aria-hidden="true"></i>
+                                        <span>Nghe QR</span>
+                                    </a>
+                                    <button id="btn-download-pdf" type="button" class="btn-tool btn-pdf"
+                                        onclick="exportWorksheetPDF()">
+                                        <i data-lucide="download" aria-hidden="true"></i>
+                                        <span>Tải PDF</span>
+                                    </button>
+                                    <button type="button" class="btn-tool btn-print" onclick="triggerNativePrint()">
+                                        <i data-lucide="printer" aria-hidden="true"></i>
+                                        <span>IN GIẤY A4</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Hàng tùy chỉnh hiển thị trước khi in -->
+                        <div class="options-bar">
+                            <div class="toolbar-group" style="gap:6px;">
+                                <label class="checkbox-label">
+                                    <input id="chk-wordbank" type="checkbox" checked
+                                        onchange="toggleWordBank(this.checked)">
+                                    Hiện từ gợi ý
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" onchange="toggleFirstLetterHint(this.checked)">
+                                    Gợi ý chữ đầu
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" checked
+                                        onchange="toggleAnswerKey(this.checked); setTimeout(scaleA4ForMobile, 50);">
+                                    Kèm tờ Đáp án
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" onchange="toggleEcoPrint(this.checked)">
+                                    Nét đậm (Photocopy)
+                                </label>
+                            </div>
+                            <span style="color:#38bdf8; font-size:12px; font-weight:600;">
+                                💡 <i>Chạm trực tiếp vào chữ trên giấy để sửa nội dung</i>
+                            </span>
+                        </div>
+
+                        <!-- ===== CHỌN KIỂU DÀN TRANG A4 KHI ĐỀ QUÁ DÀI =====
+                             [Dồn lại] = auto-fit cỡ chữ để NHÉT VỪA 1 trang (giữ Footer QR)
+                             [Dãn ra]  = giữ cỡ chữ gốc, cho phép tràn sang trang 2 -->
+                        <div class="fit-mode-bar no-print" role="group"
+                            aria-label="Kiểu dàn trang khi đề quá dài">
+                            <span class="fit-mode-label">
+                                <i data-lucide="scaling" class="fit-mode-icon" aria-hidden="true"></i>
+                                <span>Dàn trang A4:</span>
+                            </span>
+                            <div class="fit-mode-buttons">
+                                <button type="button" id="btn-fit-compact" class="btn-fit-mode is-active"
+                                    aria-pressed="true" onclick="setFitMode('compact')"
+                                    title="Tự thu nhỏ cỡ chữ để vừa đúng 1 trang A4 (giữ Footer QR)">
+                                    <i data-lucide="minimize-2" aria-hidden="true"></i>
+                                    <span>Dồn lại (1 trang)</span>
+                                </button>
+                                <button type="button" id="btn-fit-relaxed" class="btn-fit-mode"
+                                    aria-pressed="false" onclick="setFitMode('relaxed')"
+                                    title="Giữ cỡ chữ gốc, chấp nhận nội dung tràn sang trang 2">
+                                    <i data-lucide="maximize-2" aria-hidden="true"></i>
+                                    <span>Dãn ra (tràn trang)</span>
+                                </button>
+                            </div>
+                            <span id="fit-mode-status" class="fit-mode-status" aria-live="polite"></span>
+                        </div>
+
+                        <!-- Giọng đọc: tốc độ, đọc kèm nghĩa tiếng Việt, kiểm tra máy đã có giọng chưa -->
+                        <details class="vc-panel no-print" id="voice-panel"
+                            ontoggle="if (this.open && window.PBTVoice) { PBTVoice.init(SPEECH_LANG); PBTVoice.mountSettings(document.getElementById('voice-settings')); }">
+                            <summary>🔊 Giọng đọc</summary>
+                            <div id="voice-settings" class="vc-box"></div>
+                        </details>
+                    </div>
+
+                </div>
+            </form>
+
+        </div>
+    </div>
+
+    <!-- =========================================================================
+         FLOWBITE PATTERN: STICKY BOTTOM BAR (CHỈ HIỆN TRÊN ĐIỆN THOẠI < 768px)
+         Ẩn hoàn toàn trên Desktop và khi in (@media print).
+         ========================================================================= -->
+    <nav class="mobile-bottom-bar no-print" aria-label="Tác vụ nhanh trên điện thoại">
+        <button type="button" class="mbb-btn mbb-primary" onclick="mobileScrollToStep1()">
+            <i data-lucide="shuffle" aria-hidden="true"></i>
+            <span>Đổi bài / Tạo đề</span>
+        </button>
+        <button type="button" class="mbb-btn mbb-print" onclick="triggerNativePrint()">
+            <i data-lucide="printer" aria-hidden="true"></i>
+            <span>In / Xuất PDF</span>
+        </button>
+    </nav>
+
+    <!-- QUẢNG CÁO TRÊN TỜ GIẤY (mọi màn hình): cách khu nút bấm >= 18px để tránh nhấp nhầm -->
+    <div class="adx-wrap">{{ ad_slot('home_top', 'banner') if ad_slot is defined else '' }}</div>
+
+    <!-- KHUNG LÀM VIỆC CHÍNH: TỰ ĐỘNG CO GIÃN VỪA MỌI MÀN HÌNH ĐIỆN THOẠI & MÁY TÍNH -->
+    <div class="workspace-with-ads">
+
+        {% if not user or not user.is_vip %}
+        <!-- QUẢNG CÁO CỘT TRÁI 160x600 (chỉ màn hình >= 1220px) -->
+        <aside class="ad-banner-slot no-print-ad">{{ ad_slot('side', 'side') if ad_slot is defined else '' }}</aside>
+        {% endif %}
+
+        <!-- CỘT GIỮA: KHUNG VIEWPORT TỰ ĐỘNG SCALE TỜ GIẤY A4 TRÊN ĐIỆN THOẠI -->
+        <div id="a4-scale-viewport">
+            <div id="a4-sheets-wrapper">
+                <!-- TRANG 1: ĐỀ BÀI -->
+                <section class="sheet padding-10mm">
+                    <!-- .a4-body: thân tờ giấy, là vùng duy nhất bị thu nhỏ khi [Dồn lại] -->
+                    <div class="a4-body">
+                        <header class="ws-header">
+                            <div>
+                                <div class="ws-teacher-brand" id="ws-brand-line" contenteditable="true">{{ custom_header
+                                    or
+                                    "TRƯỜNG TIỂU HỌC ............................ - TỔ TIẾNG ANH" }}</div>
+                                <div class="ws-title" contenteditable="true">{{ worksheet.worksheet_title }}</div>
+                                <div id="ws-meta-line" style="font-size: 12px; font-weight: 600;"
+                                    contenteditable="true">Bộ sách: {{
+                                    worksheet.book_series }} - Khối {{ worksheet.grade }} | {{ worksheet.unit_topic }}
+                                </div>
+                                <div class="ws-student-info" id="ws-student-line" contenteditable="true">Full name:
+                                    ........................................................... Class: .................
+                                    Score: ......... / 10</div>
+                            </div>
+                            <div class="ws-code-badge" id="exam-code-label">MÃ ĐỀ: A</div>
+                        </header>
+
+                        {% if worksheet.tracing_section %}
+                        <div class="ws-section" data-sec="tracing">
+                            <div class="ws-section-title section-title" contenteditable="true">Part 1. Trace the words
+                                and
+                                read aloud (Tô chữ và đọc to từ vựng)</div>
+                            <div class="ex-trace-grid">
+                                {% for item in worksheet.tracing_section %}
+                                <div class="ex-trace-item trace-row" data-img="{{ item.image_keyword }}"
+                                    contenteditable="true">
+                                    <div>
+                                        <span class="visual-badge" style="font-size:16px; margin-right:4px;"></span>
+                                        <strong class="trace-word-sample">{{ item.word }}</strong>
+                                        <span style="font-size:11px; color:#555;">
+                                            <span class="trace-phonetic">{{ item.phonetic }}</span>
+                                            <span class="trace-meaning-wrap">(<span class="trace-meaning">{{ item.meaning_vi }}</span>)</span>
+                                        </span>
+                                        <button type="button" class="btn-speak-inline" contenteditable="false"
+                                            data-text="{{ item.word }}" onclick="speakWord(this.dataset.text)"
+                                            title="Nghe phát âm">🔊</button>
+                                    </div>
+                                    <div class="ex-trace-word-dots">{{ item.word }} &nbsp; {{ item.word }}</div>
+                                </div>
+                                {% endfor %}
+                            </div>
+                        </div>
+                        {% endif %}
+
+                        <div class="ws-section" data-sec="matching">
+                            <div class="ws-section-title section-title" contenteditable="true">Part 2. Match column A
+                                with
+                                column B (Nối cột A với cột B)</div>
+                            <table class="ex-match-table" contenteditable="true">
+                                {% for pair in worksheet.matching_section %}
+                                <tr data-ans="{{ pair.correct_match_letter }}" data-choice="ABCD">
+                                    <td style="width: 45%;">
+                                        <strong class="q-num">{{ pair.id }}.</strong> {{ pair.left_column_word }}
+                                        <button type="button" class="btn-speak-inline" contenteditable="false"
+                                            data-text="{{ pair.left_column_word }}"
+                                            onclick="speakWord(this.dataset.text)" title="Nghe câu hỏi">🔊</button>
+                                    </td>
+                                    <td style="width: 10%; text-align: center;" class="q-num-mirror">{{ pair.id }} - .....</td>
+                                    <td style="width: 45%;">{{ pair.right_column_match }}</td>
+                                </tr>
+                                {% endfor %}
+                            </table>
+                        </div>
+
+                        <div class="ws-section" data-sec="mcq">
+                            <div class="ws-section-title section-title" contenteditable="true">Part 3. Circle the
+                                correct
+                                answer A, B, C or D (Khoanh tròn đáp án đúng)</div>
+                            <div class="ex-mcq-list" id="mcq-container">
+                                {% set letters = ['A', 'B', 'C', 'D'] %}
+                                {% for q in worksheet.mcq_section %}
+                                <div class="ex-mcq-item mcq-item" data-orig-id="{{ q.id }}" data-choice="ABCD"
+                                    data-ans="{{ letters[q.correct_option_index] }}" contenteditable="true">
+                                    <div class="mcq-stem"><strong class="q-num"><b>{{ q.id }}.</b> </strong><span>{{
+                                            q.question_stem }}</span></div>
+                                    <div class="ex-mcq-options mcq-options">
+                                        {% for opt in q.options %}
+                                        <div><span><strong>{{ letters[loop.index0] }}.</strong> {{ opt }}</span></div>
+                                        {% endfor %}
+                                    </div>
+                                </div>
+                                {% endfor %}
+                            </div>
+                        </div>
+
+                        <div class="ws-section" data-sec="fill">
+                            <div class="ws-section-title section-title" contenteditable="true">Part 4. Fill in the
+                                blanks
+                                using the words in the box (Điền từ vào chỗ trống)</div>
+                            <div class="ex-fill-wordbank" id="wordbank-box" contenteditable="true">
+                                <span id="wordbank-label">Word Bank:</span>
+                                {% for w in worksheet.fill_blank_section.word_bank %}
+                                <span style="margin: 0 8px;">{{ w }}</span>{% if not loop.last %}|{% endif %}
+                                {% endfor %}
+                            </div>
+                            <div class="ex-fill-grid" id="fill-container">
+                                {% for item in worksheet.fill_blank_section.questions %}
+                                <div data-orig-id="{{ item.id }}" data-ans="{{ item.correct_word }}"
+                                    contenteditable="true">
+                                    <strong class="q-num">{{ item.id }}. </strong>
+                                    <span>{{ item.sentence_with_blank }}</span>
+                                    <span class="first-letter-hint">(Gợi ý: {{ item.first_letter_hint }}...)</span>
+                                </div>
+                                {% endfor %}
+                            </div>
+                        </div>
+
+                        <div class="ws-section" data-sec="scramble">
+                            <div class="ws-section-title section-title" contenteditable="true">Part 5. Reorder the words
+                                to
+                                make correct sentences (Sắp xếp từ thành câu đúng)</div>
+                            <div id="scramble-container">
+                                {% for item in worksheet.scramble_section %}
+                                <div class="ex-scram-item" data-orig-id="{{ item.id }}"
+                                    data-ans="{{ item.correct_sentence }}" contenteditable="true">
+                                    <strong class="q-num">{{ item.id }}. </strong> {{ item.scrambled_text }}
+                                    <div style="border-bottom: 1px dotted #666; height: 16px; margin-top: 2px;">&#10132;
+                                    </div>
+                                </div>
+                                {% endfor %}
+                            </div>
+                        </div>
+
+                        {% if worksheet.reading_section %}
+                        <div class="ws-section" data-sec="reading">
+                            <div class="ws-section-title section-title" contenteditable="true">
+                                <span class="read-title-text">Part 6. {{ worksheet.reading_section.passage_title }} (Đọc
+                                    và
+                                    trả lời câu hỏi)</span>
+                                <button type="button" class="btn-speak-inline" contenteditable="false"
+                                    data-text="{{ worksheet.reading_section.passage_text }}"
+                                    onclick="speakWord(this.dataset.text)" title="Nghe bài đọc">🔊 Nghe bài</button>
+                            </div>
+                            <div class="ex-read-passage" contenteditable="true">{{
+                                worksheet.reading_section.passage_text }}
+                            </div>
+                            {% for rq in worksheet.reading_section.questions %}
+                            <div class="ex-read-box" contenteditable="true" data-ans="{{ rq.answer }}">
+                                <strong><span class="q-num">{{ rq.id }}. </span>{{ rq.question }}</strong>
+                                <button type="button" class="btn-speak-inline" contenteditable="false"
+                                    data-text="{{ rq.question }}" onclick="speakWord(this.dataset.text)"
+                                    title="Nghe câu hỏi">🔊</button> &#10132;
+                                ............................................................................................................
+                            </div>
+                            {% endfor %}
+                        </div>
+                        {% endif %}
+                    </div>
+
+                    <footer class="a4-footer-bar">
+                        <div contenteditable="true">
+                            {% if custom_footer %}
+                            <strong>🏫 {{ custom_footer }}</strong>
+                            {% else %}
+                            🌐 Tạo phiếu bài tập tự động chuẩn SGK tại: <strong>www.{{ brand_display }}</strong>
+                            {% endif %}
+                        </div>
+                        <div class="footer-qr-box">
+                            <div style="text-align: right; line-height: 1.3;">
+                                <strong>📱 Quét QR nghe phát âm & Xem đáp án</strong><br>
+                                <span>Hoặc mở: <b>www.{{ brand_display }}/q/{{ short_id }}</b></span>
+                            </div>
+                            <div id="worksheet-qr-code"></div>
+                        </div>
+                    </footer>
+                </section>
+
+                <!-- TRANG 2: ANSWER KEY -->
+                <section class="sheet padding-10mm" id="answer-key-sheet">
+                    <div class="a4-body">
+                        <header class="ws-header">
+                            <div>
+                                <div class="ws-title" id="ak-main-title">ANSWER KEY (ĐÁP ÁN & HƯỚNG DẪN CHẤM BÀI)</div>
+                                <div id="ak-meta-line" style="font-size: 12px;">Đề: {{ worksheet.worksheet_title }} ({{
+                                    worksheet.book_series
+                                    }} - Lớp {{ worksheet.grade }})</div>
+                            </div>
+                            <div class="ws-code-badge" id="ak-code-label">MÃ ĐỀ: A</div>
+                        </header>
+                        <div class="ws-section">
+                            <div class="ws-section-title section-title" id="ak-sec2-title">Part 2 - Matching</div>
+                            <p style="font-size: 13px;">{% for pair in worksheet.matching_section %}<strong>{{ pair.id
+                                    }} -
+                                    {{ pair.correct_match_letter }}</strong> &nbsp;&nbsp;|&nbsp;&nbsp;{% endfor %}</p>
+                        </div>
+                        <div class="ws-section">
+                            <div class="ws-section-title section-title" id="ak-sec3-title">Part 3 - Multiple Choice
+                            </div>
+                            <p id="ak-mcq-list" style="font-size: 13px; font-weight: 700;">{% set letters = ['A', 'B',
+                                'C',
+                                'D'] %}{% for q in worksheet.mcq_section %}{{ q.id }}: {{
+                                letters[q.correct_option_index] }}
+                                &nbsp;|&nbsp;{% endfor %}</p>
+                            <ul style="font-size: 12px; color: #374151;">{% for q in worksheet.mcq_section %}<li
+                                    data-explain-id="{{ q.id }}" data-explain="{{ q.explanation_vi }}">
+                                    <strong>Câu
+                                        gốc {{ q.id }}:</strong> {{ q.explanation_vi }}
+                                </li>{% endfor %}</ul>
+                        </div>
+                        <div class="ws-section">
+                            <div class="ws-section-title section-title" id="ak-sec4-title">Part 4 - Fill in the Blanks
+                            </div>
+                            <p id="ak-fill-list" style="font-size: 13px; font-weight: 700;">{% for item in
+                                worksheet.fill_blank_section.questions %}{{ item.id }}: {{ item.correct_word }}
+                                &nbsp;|&nbsp;{% endfor %}</p>
+                        </div>
+                        <div class="ws-section">
+                            <div class="ws-section-title section-title" id="ak-sec5-title">Part 5 - Word Scramble</div>
+                            <p id="ak-scramble-list" style="font-size: 13px; font-weight: 700;">{% for item in
+                                worksheet.scramble_section %}{{ item.id }}: {{ item.correct_sentence }} &nbsp;|&nbsp;{%
+                                endfor %}</p>
+                        </div>
+                        {% if worksheet.reading_section %}
+                        <div class="ws-section">
+                            <div class="ws-section-title section-title" id="ak-sec6-title">Part 6 - Reading
+                                Comprehension
+                            </div>
+                            <ul style="font-size: 12.5px; color: #1e293b;">
+                                {% for rq in worksheet.reading_section.questions %}
+                                <li><strong>Câu {{ rq.id }}:</strong> {{ rq.answer }}</li>
+                                {% endfor %}
+                            </ul>
+                        </div>
+                        {% endif %}
+                    </div>
+                    <footer class="a4-footer-bar">
+                        <div>Bảng đáp án tự động dành cho Giáo viên & Phụ huynh — <strong>www.{{ brand_display
+                                }}</strong>
+                        </div>
+                    </footer>
+                </section>
+            </div>
+        </div>
+
+        {% if not user or not user.is_vip %}
+        <!-- QUẢNG CÁO CỘT PHẢI 160x600 (chỉ màn hình >= 1220px) -->
+        <aside class="ad-banner-slot no-print-ad">{{ ad_slot('side', 'side') if ad_slot is defined else '' }}</aside>
+        {% endif %}
+
+    </div>
+
+    <!-- QUẢNG CÁO SAU TỜ ĐÁP ÁN (mọi màn hình) -->
+    <div class="adx-wrap adx-after">{{ ad_slot('home_bottom', 'banner') if ad_slot is defined else '' }}</div>
+
+    <!-- Dữ liệu JSON tách riêng để VS Code / Antigravity không báo lỗi cú pháp JS -->
+    <script id="json-lang-tree" type="application/json">{{ lang_tree_json | default('{}') | safe }}</script>
+    <script id="json-pool-keys" type="application/json">{{ pool_keys_json | default('[]') | safe }}</script>
+    <!--
+        Giá trị của đề đang mở cũng phải đi qua JSON + |tojson để giữ ĐÚNG nguyên văn.
+        Nếu nhúng thẳng vào chuỗi JS thì Jinja sẽ escape dấu nháy đơn thành &#39;,
+        khiến tên Unit như "Unit 2: What's this?" không khớp lại được với danh sách
+        option -> dropdown bị nhảy về option đầu tiên sau mỗi lần tạo đề.
+    -->
+    <script id="json-current-context" type="application/json">{{ {
+        "lang": current_lang,
+        "speech_lang": speech_lang,
+        "book": worksheet.book_series,
+        "grade": worksheet.grade,
+        "unit": worksheet.unit_topic,
+        "style": style | default('standard'),
+        "short_id": short_id,
+        "qr_text": qr_text,
+        "title": worksheet.worksheet_title
+    } | tojson | safe }}</script>
+
+    <script src="/print_engine/client_tools.js"></script>
+    <!-- Dàn đề chuẩn: cấu trúc từng kỳ thi -> biến đổi dạng bài -> đánh số/chia điểm/header -> tờ đáp án khớp đề -->
+    <script src="/print_engine/exam_blueprints.js"></script>
+    <script src="/print_engine/exam_format.js"></script>
+    <script src="/print_engine/exam_transform.js"></script>
+    <script src="/print_engine/exam_styles.js"></script>
+    <script src="/print_engine/exam_paper_lang.js"></script>
+    <script src="/print_engine/exam_answer_key.js"></script>
+    <!-- Bảng hướng dẫn chọn bài từng bước (mở tự động lần đầu vào trang) -->
+    <script src="/print_engine/wizard.js"></script>
+    <script src="/print_engine/history_nav.js"></script>
+    <!-- Đọc to đa ngôn ngữ: tách câu theo thứ tiếng, mỗi đoạn đọc đúng giọng -->
+    <script src="/print_engine/voice.js"></script>
+    <script>
+        const QR_TEXT = (JSON.parse(document.getElementById("json-current-context")?.textContent || "{}")).qr_text || "";
+        new QRCode(document.getElementById("worksheet-qr-code"), {
+            text: QR_TEXT,
+            width: 56,
+            height: 56,
+            colorDark: "#000000",
+            colorLight: "#ffffff",
+            correctLevel: QRCode.CorrectLevel.L
+        });
+    </script>
+    <script>
+        const LANG_TREE = JSON.parse(document.getElementById("json-lang-tree")?.textContent || "{}");
+        const POOL_KEYS = new Set(JSON.parse(document.getElementById("json-pool-keys")?.textContent || "[]"));
+
+        // Ngữ cảnh đề đang mở: đọc từ JSON để giữ nguyên văn (không bị HTML-escape
+        // dấu nháy đơn trong tên Unit như "What's this?").
+        const CTX = JSON.parse(document.getElementById("json-current-context")?.textContent || "{}");
+        const CURRENT_LANG = CTX.lang || "🇬🇧 Tiếng Anh";
+        const SPEECH_LANG = CTX.speech_lang || "en-US";
+        const CURRENT_BOOK = CTX.book || "";
+        const CURRENT_GRADE = String(CTX.grade ?? "");
+        const CURRENT_UNIT = CTX.unit || "";
+        const CURRENT_STYLE = CTX.style || "standard";
+        const SHORT_ID = CTX.short_id || "";
+        const CURRENT_TITLE = CTX.title || "";
+
+        // =========================================================================
+        // CƠ CHẾ TỰ ĐỘNG THU PHÓNG TỜ GIẤY A4 VỪA KHÍT MÀN HÌNH ĐIỆN THOẠI & LAPTOP
+        // =========================================================================
+        function fitA4SheetToScreen() {
+            const viewport = document.getElementById("a4-scale-viewport");
+            const wrapper = document.getElementById("a4-sheets-wrapper");
+            if (!viewport || !wrapper) return;
+
+            wrapper.style.transform = "none";
+            viewport.style.height = "auto";
+
+            const availableWidth = Math.min(window.innerWidth - 16, viewport.clientWidth || window.innerWidth - 16);
+            const a4PixelWidth = wrapper.offsetWidth || 794;
+
+            if (availableWidth < a4PixelWidth) {
+                const scale = availableWidth / a4PixelWidth;
+                wrapper.style.transform = `scale(${scale})`;
+                viewport.style.height = `${Math.ceil(wrapper.offsetHeight * scale)}px`;
+            }
+        }
+
+        // =========================================================================
+        // PAPER-CSS + JS SCALE: TỰ THU PHÓNG TỜ A4 (210mm x 297mm) TRÊN MOBILE
+        // ---------------------------------------------------------------------
+        // - Giữ nguyên kích thước giấy thật của paper-css để bố cục không bao giờ vỡ.
+        // - Dưới 820px: thu phóng theo tỷ lệ (window.innerWidth - 24) / 794.
+        // - Bù khoảng trắng dư bằng margin-bottom ÂM để cuộn không bị hụt.
+        // - Ở @media print CSS đã reset transform/margin về mặc định.
+        // =========================================================================
+        const A4_PIXEL_WIDTH = 794;   // 210mm @ 96dpi
+        let __a4ResizeTimer = null;
+
+        function scaleA4ForMobile() {
+            const viewport = document.getElementById("a4-scale-viewport");
+            const wrapper = document.getElementById("a4-sheets-wrapper");
+            if (!viewport || !wrapper) return;
+
+            // Luôn đo ở kích thước GỐC 1:1 trước khi tính tỷ lệ thu phóng màn hình
+            wrapper.style.transform = "none";
+            wrapper.style.marginBottom = "0px";
+            viewport.style.width = "";
+            viewport.style.maxWidth = "";
+            viewport.style.height = "auto";
+
+            const screenWidth = document.documentElement.clientWidth || window.innerWidth;
+            const paperWidth = wrapper.offsetWidth || A4_PIXEL_WIDTH;
+            let scale = 1;
+
+            if (screenWidth < paperWidth + 20) {
+                scale = Math.max(0.32, (screenWidth - 16) / paperWidth);
+            } else if (screenWidth >= 1680) {
+                const visibleAds = Array.from(document.querySelectorAll(".ad-banner-slot"))
+                    .filter(a => getComputedStyle(a).display !== "none");
+                const adSpace = visibleAds.reduce((s, a) => s + a.offsetWidth, 0) + (visibleAds.length ? 96 : 64);
+                scale = Math.min(1.95, Math.max(1, +(((screenWidth - adSpace) / (paperWidth * 1.72))).toFixed(3)));
+            }
+
+            if (!(scale > 0) || Math.abs(scale - 1) <= 0.005) return;
+
+            const realHeight = wrapper.offsetHeight;
+            const shownWidth = Math.ceil(paperWidth * scale);
+            const shownHeight = Math.ceil(realHeight * scale);
+
+            viewport.style.width = `${shownWidth}px`;
+            viewport.style.maxWidth = `${shownWidth}px`;
+            viewport.style.height = `${shownHeight}px`;
+            wrapper.style.transformOrigin = "top center";
+            wrapper.style.transform = `scale(${scale})`;
+            if (scale < 1) {
+                wrapper.style.marginBottom = `${Math.round(shownHeight - realHeight)}px`;
+            }
+        }
+
+        function resetA4ScaleForPrint() {
+            const viewport = document.getElementById("a4-scale-viewport");
+            const wrapper = document.getElementById("a4-sheets-wrapper");
+            if (wrapper) {
+                wrapper.style.transform = "none";
+                wrapper.style.marginBottom = "0px";
+            }
+            if (viewport) {
+                viewport.style.width = "";
+                viewport.style.maxWidth = "";
+                viewport.style.height = "auto";
+            }
+        }
+
+        // =========================================================================
+        // FLOWBITE PATTERN: COLLAPSE / ACCORDION cho khung chọn bài (Bước 1)
+        // =========================================================================
+        function toggleStepCard(cardId, triggerEl) {
+            const card = document.getElementById(cardId);
+            if (!card) return;
+            const isCollapsed = card.classList.toggle("is-collapsed");
+            if (triggerEl) triggerEl.setAttribute("aria-expanded", isCollapsed ? "false" : "true");
+            setTimeout(scaleA4ForMobile, 220);
+        }
+
+        // Nút đáy mobile: mở khung chọn bài + cuộn lên
+        function mobileScrollToStep1() {
+            const card = document.getElementById("step-card-1");
+            if (card && card.classList.contains("is-collapsed")) {
+                card.classList.remove("is-collapsed");
+                const btn = card.querySelector(".step-header-toggle");
+                if (btn) btn.setAttribute("aria-expanded", "true");
+            }
+            const top = document.querySelector(".no-print-toolbar") || card;
+            if (top) top.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+
+        // =========================================================================
+        // LUCIDE ICONS: vẽ lại icon sau mỗi lần DOM thay đổi
+        // =========================================================================
+        function renderLucideIcons() {
+            if (typeof lucide !== "undefined" && typeof lucide.createIcons === "function") {
+                try { lucide.createIcons(); } catch (e) { /* icon lỗi không được làm vỡ trang */ }
+            }
+        }
+
+        function triggerNativePrint() {
+            resetA4ScaleForPrint();
+            setTimeout(() => {
+                window.print();
+            }, 50);
+        }
+
+        // Tải trực tiếp file PDF chuẩn A4 bằng thư viện html2pdf.js (Tiện lợi trên Điện thoại & Máy tính)
+        function exportWorksheetPDF() {
+            const btn = document.getElementById("btn-download-pdf");
+            const wrapper = document.getElementById("a4-sheets-wrapper");
+            if (!wrapper || typeof html2pdf === "undefined") {
+                triggerNativePrint();
+                return;
+            }
+
+            const origText = btn ? btn.innerHTML : "";
+            if (btn) {
+                btn.innerHTML = "⏳ Đang tạo PDF...";
+                btn.disabled = true;
+            }
+
+            resetA4ScaleForPrint();
+
+            const safeUnit = (CURRENT_UNIT || "Worksheet").replace(/[^a-zA-Z0-9_\u00C0-\u1EF9\s-]/g, "").trim().replace(/\s+/g, "_");
+            const opt = {
+                // Khớp đúng @page { margin: 8mm 10mm } để file tải về giống hệt bản in
+                margin: [8, 10, 8, 10],
+                filename: `PhieuBaiTap_${safeUnit}.pdf`,
+                image: { type: 'jpeg', quality: 0.98 },
+                html2canvas: { scale: 2, useCORS: true, logging: false },
+                jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' },
+                pagebreak: { mode: ['css', 'legacy'] }
+            };
+
+            html2pdf().set(opt).from(wrapper).save().then(() => {
+                if (btn) {
+                    btn.innerHTML = origText;
+                    btn.disabled = false;
+                }
+                applyFitMode();
+            }).catch(() => {
+                if (btn) {
+                    btn.innerHTML = origText;
+                    btn.disabled = false;
+                }
+                applyFitMode();
+                triggerNativePrint();
+            });
+        }
+
+        // Thu phóng tờ A4: dùng scaleA4ForMobile làm nguồn duy nhất để
+        // không bị hai hàm cùng ghi transform gây giật/nhảy.
+        window.addEventListener("resize", () => {
+            clearTimeout(__a4ResizeTimer);
+            __a4ResizeTimer = setTimeout(scaleA4ForMobile, 120);
+        });
+        window.addEventListener("beforeprint", () => {
+            // Đảm bảo tỷ lệ auto-fit đã áp xong trước khi trình duyệt chụp trang
+            applyFitMode();
+            resetA4ScaleForPrint();
+        });
+        window.addEventListener("afterprint", () => {
+            applyFitMode();
+            scaleA4ForMobile();
+        });
+        window.addEventListener("DOMContentLoaded", () => {
+            renderLucideIcons();
+            applyFitMode();
+            // Font/QRCode có thể nạp chậm -> fit lại sau khi nạp
+            setTimeout(applyFitMode, 400);
+            setTimeout(applyFitMode, 1200);
+        });
+        // Ảnh/font nạp xong có thể đổi chiều cao tờ giấy -> đo lại
+        window.addEventListener("load", () => {
+            renderLucideIcons();
+            applyFitMode();
+            setTimeout(applyFitMode, 300);
+        });
+
+        // =========================================================================
+        // AUTO-FIT A4: ĐỒNG BỘ CHIỀU CAO WEB PREVIEW ↔ BẢN IN
+        // -------------------------------------------------------------------------
+        // VẤN ĐỀ: đề dài (TOEIC 800+) cao hơn vùng in 281mm -> Part 6 + Footer QR
+        // bị đẩy sang trang 2 (PDF lẻ 3 trang). Hai chế độ cho người dùng chọn:
+        //   compact = thu nhỏ cỡ chữ vừa đúng 1 trang (GIỮ Footer QR)
+        //   relaxed = giữ cỡ chữ gốc, cho phép tràn trang 2
+        // =========================================================================
+        const FIT_SCALE_MIN = 0.62;   // sàn: nhỏ hơn nữa thì không đọc được
+        const FIT_SCALE_STEP = 0.01;
+        let CURRENT_FIT_MODE = localStorage.getItem("a4_fit_mode") || "compact";
+
+        function getFitTargets() {
+            // Mọi tờ giấy A4 trên trang (đề bài + đáp án)
+            return Array.from(document.querySelectorAll(".sheet > .a4-body"));
+        }
+
+        function resetFitScale() {
+            getFitTargets().forEach(el => el.style.removeProperty("--fit-scale"));
+        }
+
+        function fitSingleBody(bodyEl) {
+            const sheet = bodyEl.parentElement;
+            if (!sheet) return { scale: 1, overflow: 0 };
+            // Đo bằng toạ độ HIỂN THỊ (getBoundingClientRect đã tính cả zoom lẫn transform mobile):
+            // nội dung phải kết thúc TRÊN mép footer QR. Trước đây so với chiều cao cả tờ giấy
+            // (chưa trừ footer) nên câu cuối / dòng "THE END" có thể đè lên footer.
+            const footer = sheet.querySelector(":scope > .a4-footer-bar");
+            const contentBottom = () => Math.max(bodyEl.getBoundingClientRect().top,
+                ...Array.from(bodyEl.children).map(c => c.getBoundingClientRect().bottom));
+            const limit = () => (footer ? footer.getBoundingClientRect().top : sheet.getBoundingClientRect().bottom) - 4;
+
+            bodyEl.style.setProperty("--fit-scale", "1");
+            if (contentBottom() <= limit()) {
+                bodyEl.style.removeProperty("--fit-scale");
+                return { scale: 1, overflow: 0 };
+            }
+            let scale = 1;
+            while (scale > FIT_SCALE_MIN) {
+                scale = Math.round((scale - FIT_SCALE_STEP) * 1000) / 1000;
+                bodyEl.style.setProperty("--fit-scale", String(scale));
+                if (contentBottom() <= limit()) break;
+            }
+            return { scale, overflow: Math.max(0, Math.round(contentBottom() - limit())) };
+        }
+
+        function applyFitMode() {
+            const bodies = getFitTargets();
+            if (!bodies.length) return;
+
+            // Đo auto-fit ở kích thước giấy 1:1 (trước khi scale màn hình 4K/Mobile)
+            resetA4ScaleForPrint();
+
+            document.body.classList.toggle("fit-compact", CURRENT_FIT_MODE === "compact");
+            document.body.classList.toggle("fit-relaxed", CURRENT_FIT_MODE === "relaxed");
+
+            // Đồng bộ trạng thái 2 nút
+            const bCompact = document.getElementById("btn-fit-compact");
+            const bRelaxed = document.getElementById("btn-fit-relaxed");
+            if (bCompact && bRelaxed) {
+                const compactOn = CURRENT_FIT_MODE === "compact";
+                bCompact.classList.toggle("is-active", compactOn);
+                bRelaxed.classList.toggle("is-active", !compactOn);
+                bCompact.setAttribute("aria-pressed", compactOn ? "true" : "false");
+                bRelaxed.setAttribute("aria-pressed", compactOn ? "false" : "true");
+            }
+
+            const statusEl = document.getElementById("fit-mode-status");
+            if (CURRENT_FIT_MODE === "relaxed") {
+                resetFitScale();
+                if (statusEl) {
+                    statusEl.textContent = "Cỡ chữ gốc — đề dài sẽ tràn sang trang 2";
+                    statusEl.className = "fit-mode-status";
+                }
+                scaleA4ForMobile();
+                return;
+            }
+
+            // compact: thu nhỏ từng tờ
+            let worst = 1;
+            bodies.forEach(b => {
+                const r = fitSingleBody(b);
+                if (r.scale < worst) worst = r.scale;
+            });
+
+            if (statusEl) {
+                if (worst >= 1) {
+                    statusEl.textContent = "Vừa 1 trang ở cỡ chữ gốc";
+                    statusEl.className = "fit-mode-status is-ok";
+                } else if (worst <= FIT_SCALE_MIN + 0.001) {
+                    statusEl.textContent = "Đề rất dài — đã thu nhỏ tối đa, nên chọn [Dãn ra]";
+                    statusEl.className = "fit-mode-status is-warn";
+                } else {
+                    statusEl.textContent = "Đã dồn vừa 1 trang (cỡ " + Math.round(worst * 100) + "%)";
+                    statusEl.className = "fit-mode-status is-ok";
+                }
+            }
+            scaleA4ForMobile();
+        }
+
+        function setFitMode(mode) {
+            CURRENT_FIT_MODE = (mode === "relaxed") ? "relaxed" : "compact";
+            try { localStorage.setItem("a4_fit_mode", CURRENT_FIT_MODE); } catch (e) { }
+            applyFitMode();
+        }
+
+        // Ảnh/font/QRCode nạp xong có thể đổi chiều cao -> fit lại
+        let __fitTimer = null;
+        function scheduleFit(delay) {
+            clearTimeout(__fitTimer);
+            __fitTimer = setTimeout(applyFitMode, delay || 120);
+        }
+
+        function speakWord(text) {
+            // Văn bản trộn nhiều thứ tiếng -> voice.js tách đoạn, mỗi đoạn đọc bằng đúng giọng
+            if (window.PBTVoice) {
+                PBTVoice.init(SPEECH_LANG);
+                PBTVoice.speak(text);
+                return;
+            }
+            if (!('speechSynthesis' in window) || !text) return;
+            window.speechSynthesis.cancel();
+            const u = new SpeechSynthesisUtterance(text);
+            u.lang = SPEECH_LANG;
+            u.rate = 0.85;
+            window.speechSynthesis.speak(u);
+        }
+
+        function handleCodeSwitch(codeLetter) {
+            if (typeof switchExamCode === "function") {
+                switchExamCode(codeLetter);
+            }
+            // Trộn mã đề làm đổi thứ tự câu -> đánh số lại + dựng lại đáp án cho khớp
+            if (typeof finalizeExamLayout === "function") finalizeExamLayout(CURRENT_STYLE);
+            ["A", "B", "C"].forEach(c => {
+                const btn = document.getElementById("btn-code-" + c);
+                if (btn) {
+                    const isActive = (c === codeLetter);
+                    btn.style.background = isActive ? "#2563eb" : "#334155";
+                    btn.style.fontWeight = isActive ? "800" : "600";
+                    btn.style.border = isActive ? "2px solid #93c5fd" : "none";
+                }
+            });
+            setTimeout(scaleA4ForMobile, 50);
+        }
+
+        // =========================================================================
+        // CHUẨN HÓA BỘ SÁCH, LỚP HỌC VÀ CẤP ĐỘ LUYỆN THI CHỨNG CHỈ
+        // =========================================================================
+        const ENGLISH_BOOK_PRIORITY = [
+            "Global Success",
+            "i-Learn Smart Start",
+            "Family and Friends",
+            "Luyện Thi TOEIC & TOEFL (Chuẩn ETS)"
+        ];
+
+        function sortBooksForLanguage(langVal, bookKeys) {
+            if (!langVal.includes("Tiếng Anh")) return bookKeys;
+            return [...bookKeys].sort((a, b) => {
+                let idxA = ENGLISH_BOOK_PRIORITY.findIndex(p => a.toLowerCase().includes(p.toLowerCase()));
+                let idxB = ENGLISH_BOOK_PRIORITY.findIndex(p => b.toLowerCase().includes(p.toLowerCase()));
+                if (idxA === -1) idxA = 50;
+                if (idxB === -1) idxB = 50;
+                if (a.includes("TOEIC") || a.includes("ETS")) idxA = 99;
+                if (b.includes("TOEIC") || b.includes("ETS")) idxB = 99;
+                return idxA - idxB;
+            });
+        }
+
+        // Kiểm tra bộ sách có phải là sách Luyện thi chứng chỉ (không chia Lớp Tiểu học)
+        function isCertificationBook(bookName) {
+            const b = (bookName || "").toUpperCase();
+            return b.includes("TOEIC") || b.includes("TOEFL") || b.includes("ETS") ||
+                b.includes("HSK") || b.includes("MINNA") || b.includes("TOPIK");
+        }
+
+        // Chuẩn hóa tên hiển thị Lớp / Cấp trình độ theo từng bộ sách
+        function formatGradeLabel(bookName, gradeVal) {
+            const g = String(gradeVal).trim();
+            const book = (bookName || "").trim();
+
+            if (book.includes("TOEIC") || book.includes("TOEFL") || book.includes("ETS")) {
+                const etsMap = {
+                    "1": "Step 1: TOEFL Primary",
+                    "2": "Step 2: TOEFL Junior",
+                    "3": "Cấp 3: TOEIC 450+",
+                    "4": "Cấp 4: TOEIC 650+",
+                    "5": "Cấp 5: TOEIC 800+"
+                };
+                return etsMap[g] || `Cấp độ ${g}`;
+            }
+
+            if (book.includes("Minna")) {
+                if (g === "5") return "Trình độ JLPT N5 (Sơ cấp)";
+                return `Trình độ JLPT N${g}`;
+            }
+
+            if (book.includes("HSK")) {
+                return `Trình độ HSK ${g}`;
+            }
+
+            if (book.includes("TOPIK")) {
+                if (g === "1") return "Trình độ TOPIK I (Sơ cấp)";
+                return `Trình độ TOPIK ${g}`;
+            }
+
+            // Mặc định cho các bộ sách Tiểu học Tiếng Anh & Tiếng Việt
+            return `Lớp ${g}`;
+        }
+
+        // Đồng bộ tiêu đề trên Tờ giấy A4 (Trang 1) & Tờ đáp án (Trang 2) đúng bản chất Lớp hoặc Chứng chỉ
+        function syncPaperHeaderWithGrade() {
+            const levelLabel = formatGradeLabel(CURRENT_BOOK, CURRENT_GRADE);
+            const wsMeta = document.getElementById("ws-meta-line");
+            const akMeta = document.getElementById("ak-meta-line");
+            const brandLine = document.getElementById("ws-brand-line");
+
+            if (wsMeta) {
+                const prefix = isCertificationBook(CURRENT_BOOK) ? "Chương trình" : "Bộ sách";
+                wsMeta.innerText = `${prefix}: ${CURRENT_BOOK} — ${levelLabel} | ${CURRENT_UNIT}`;
+            }
+            if (akMeta) {
+                akMeta.innerText = `Đề: ${CTX.title || ""} (${CURRENT_BOOK} — ${levelLabel})`;
+            }
+            if (brandLine && isCertificationBook(CURRENT_BOOK) && brandLine.innerText.includes("TRƯỜNG TIỂU HỌC")) {
+                if (parseInt(CURRENT_GRADE, 10) >= 3 || CURRENT_BOOK.includes("Minna") || CURRENT_BOOK.includes("HSK") || CURRENT_BOOK.includes("TOPIK")) {
+                    brandLine.innerText = "TRUNG TÂM NGOẠI NGỮ & LUYỆN THI QUỐC TẾ ............................";
+                }
+            }
+        }
+
+        const EXAM_STYLES_BY_LANG = {
+            "🇬🇧 Tiếng Anh": [
+                { value: "standard", label: "📄 Phiếu Bài Tập Chuẩn (6 Phần)" },
+                { value: "exam_term", label: "📋 Đề Kiểm Tra Định Kỳ (Chuẩn Bộ GD&ĐT — Thang 10)" },
+                { value: "exam_ioe", label: "🏆 Đề Luyện Thi IOE (Chuẩn 200 Câu · 30' · 2.000đ)" },
+                { value: "exam_cambridge", label: "🎓 Đề Quốc Tế Cambridge YLE (Starters/Movers/Flyers — 5 Khiên)" },
+                { value: "vocab_games", label: "🧩 Đề Trò Chơi Từ Vựng (Word Search + Xáo Chữ)" },
+                { value: "visual", label: "🖼️ Đề Trực Quan Hình Ảnh (Cho Bé Lớp 1-2)" },
+                { value: "exam_thpt", label: "🏫 Đề Thi TN THPT (Trắc Nghiệm A–D · 50 Phút · Thang 10)" },
+                { value: "exam_toefl", label: "🦅 Đề Thi TOEFL Primary (A–C) / Junior (A–D) Chuẩn ETS" },
+                { value: "exam_toeic", label: "💼 Đề Thi TOEIC L&R Chuẩn ETS (200 Câu · 120' · 990 Điểm)" }
+            ],
+            "🇨🇳 Tiếng Trung": [
+                { value: "standard", label: "📄 Phiếu Bài Tập Hán Ngữ Chuẩn" },
+                { value: "exam_hsk12", label: "🏮 Đề Thi HSK 1–2 Chuẩn CTI (Trắc Nghiệm Có Pinyin · 200đ)" },
+                { value: "exam_hsk34", label: "🐉 Đề Thi HSK 3–4 Chuẩn CTI (Đọc & Viết Hán Tự · 300đ)" },
+                { value: "zh_tianzi", label: "✍️ Phiếu Tập Viết Chữ Hán Ô Điền Tự (田) & Pinyin" }
+            ],
+            "🇯🇵 Tiếng Nhật": [
+                { value: "standard", label: "📄 Phiếu Bài Tập Minna no Nihongo Chuẩn" },
+                { value: "exam_jlpt", label: "🌸 Đề Thi JLPT N5–N4 (100% Trắc Nghiệm 1–4 & Câu ★ · 180đ)" },
+                { value: "exam_jft", label: "🗾 Đề Thi JFT-Basic A2 (Tokutei · Trắc Nghiệm 1–4 · 250đ)" }
+            ],
+            "🇰🇷 Tiếng Hàn": [
+                { value: "standard", label: "📄 Phiếu Bài Tập Tiếng Hàn Tổng Hợp Chuẩn" },
+                { value: "exam_topik", label: "🌺 Đề Thi TOPIK I (100% Trắc Nghiệm ①–④ · 100' · 200đ)" },
+                { value: "exam_epstopik", label: "👷 Đề Thi EPS-TOPIK (Nhìn Hình & Đọc Chọn ①–④ · 50' · 200đ)" }
+            ],
+            "🇻🇳 Tiếng Việt": [
+                { value: "standard", label: "📄 Phiếu Bài Tập Tiếng Việt Hàng Tuần" },
+                { value: "exam_trangnguyen", label: "📜 Đề Thi Trạng Nguyên Tiếng Việt (30 Câu · 30' · 300đ)" },
+                { value: "exam_term", label: "📋 Đề Kiểm Tra Định Kỳ Tiếng Việt (Chuẩn TT 27 — Thang 10)" }
+            ]
+        };
+
+        const ICON_MAP = {
+            "above": "⬆️", "active": "🏃", "actor": "🎭", "address": "📍", "afternoon": "🌤️", "airport": "🛫", "alive": "🌱", "along": "➡️", "always": "💯", "america": "🇺🇸", "american": "🇺🇸", "apple": "🍎", "april": "📅", "aquarium": "🐠", "arm": "💪", "arms": "💪", "art": "🎨", "astronaut": "👨‍🚀", "august": "📅", "aunt": "👩",
+            "australia": "🇦🇺", "australian": "🇦🇺", "autumn": "🍂", "baby": "👶", "badly": "👎", "badminton": "🏸", "bag": "🎒", "bake": "🧁", "bakery": "🥐", "ball": "⚽", "balloon": "🎈", "bamboo": "🎍", "banahills": "🎢", "banana": "🍌", "bananas": "🍌", "banhchung": "🟩", "bank": "🏦", "basketball": "🏀", "bath": "🛁", "bathroom": "🛁",
+            "beach": "🏖️", "beans": "🫘", "bear": "🐻", "beard": "🧔", "beautiful": "✨", "bed": "🛏️", "bedroom": "🛏️", "behind": "⬇️", "bell": "🔔", "beside": "↔️", "between": "↔️", "bicycle": "🚲", "big": "🐘", "bike": "🚲", "biologist": "🔬", "bird": "🐦", "black": "⬛", "blanket": "🛌", "blond": "👱", "blue": "🟦",
+            "boardgame": "🎲", "boat": "⛵", "book": "📘", "bookshop": "📚", "bored": "🥱", "bottle": "🍾", "box": "📦", "boy": "👦", "brave": "🦁", "bread": "🍞", "breakfast": "🍳", "breeze": "🍃", "bridge": "🌉", "britain": "🇬🇧", "brother": "👦", "brown": "🟫", "brushteeth": "🪥", "bubbletea": "🧋", "bug": "🐞", "building": "🏢",
+            "buildings": "🏙️", "bus": "🚌", "business": "💼", "busy": "🐝", "butter": "🧈", "bye": "👋", "cafe": "☕", "cake": "🎂", "calendar": "📅", "calm": "😌", "cambodia": "🇰🇭", "camel": "🐪", "camp": "⛺", "campfire": "🔥", "camping": "⛺", "campsite": "🏕️", "can": "🥫", "candle": "🕯️", "candy": "🍬", "car": "🚗",
+            "card": "🃏", "cards": "🃏", "carrot": "🥕", "carrots": "🥕", "carton": "🧃", "cartoon": "📺", "case": "🧰", "cashier": "💁‍♀️", "cat": "🐱", "catching": "🧤", "cave": "⛰️", "cellphone": "📱", "cereal": "🥣", "chair": "🪑", "channel": "📺", "chat": "💬", "cheerful": "😄", "chess": "♟️", "children": "👧👦", "china": "🇨🇳",
+            "chips": "🍟", "chocolate": "🍫", "christmas": "🎅", "christmastree": "🎄", "cinema": "🎬", "circle": "⭕", "city": "🏙️", "class": "🏫", "classroom": "🏫", "clean": "🧹", "cleaning": "🧹", "clear": "☀️", "clever": "💡", "climb": "🧗", "clock": "🕒", "clocks": "🕒", "close": "📕", "cloudy": "☁️", "coat": "🧥", "cold": "🥶",
+            "colouring": "🖍️", "comic": "📖", "computer": "💻", "cook": "👩‍🍳", "cookie": "🍪", "cooking": "🍳", "cool": "😎", "corner": "↪️", "costume": "🎭", "cough": "😷", "count": "🔢", "countryside": "🌾", "cousin": "🧒", "cow": "🐄", "crayon": "🖍️", "crocodile": "🐊", "crow": "🐦‍⬛", "cucumber": "🥒", "cup": "☕", "cupcake": "🧁",
+            "curly": "🦱", "cycling": "🚴", "dad": "👨", "dancing": "💃", "december": "🎄", "decorate": "🎀", "deep": "🌊", "delicious": "😋", "dentist": "🦷", "designer": "👗", "desk": "🪑", "diningroom": "🍽️", "dinner": "🍽️", "dinosaur": "🦖", "dishes": "🍽️", "distance": "📏", "dive": "🤿", "doctor": "👨‍⚕️", "documentary": "🎞️", "dog": "🐶",
+            "doll": "🎎", "dolphin": "🐬", "donut": "🍩", "door": "🚪", "downstairs": "⬇️", "draw": "🎨", "drawing": "🎨", "dress": "👗", "dressed": "👔", "drinks": "🥤", "driver": "🚗", "driving": "🚗", "drums": "🥁", "dry": "☀️", "duck": "🦆", "ear": "👂", "earache": "👂", "ears": "👂", "ebike": "🛵", "ecofarm": "🚜",
+            "egg": "🥚", "eight": "8️⃣", "eighteen": "🔞", "elephant": "🐘", "eleven": "1️⃣1️⃣", "engineer": "👷", "english": "🇬🇧", "enter": "🚪", "eraser": "🧼", "ethics": "🤝", "evening": "🌆", "everyday": "📆", "exciting": "🤩", "exercise": "🤸", "exit": "🚪", "experiment": "🧪", "eye": "👁️", "eyes": "👀", "face": "😊", "factory": "🏭",
+            "family": "👨‍👩‍👧‍👦", "fantastic": "🌟", "far": "🔭", "farm": "🚜", "farmer": "👨‍🌾", "fast": "⚡", "father": "👨", "favourite": "❤️", "feathers": "🪶", "february": "📅", "ferry": "⛴️", "fever": "🤒", "fifteen": "1️⃣5️⃣", "fifty": "5️⃣0️⃣", "film": "🎬", "fine": "👌", "fingers": "🖐️", "finish": "🏁", "firefighter": "👨‍🚒", "firestation": "🚒",
+            "fireworks": "🎆", "firstfloor": "1️⃣", "fish": "🐟", "five": "5️⃣", "flat": "🏢", "flour": "🌾", "flower": "🌸", "flowers": "💐", "fly": "🦅", "foggy": "🌫️", "food": "🍱", "foot": "🦶", "football": "⚽", "forest": "🌲", "fortyfive": "4️⃣5️⃣", "fountain": "⛲", "four": "4️⃣", "fourteen": "1️⃣4️⃣", "fox": "🦊", "france": "🇫🇷",
+            "freezing": "❄️", "friday": "📅", "friend": "🤝", "friendly": "😊", "fries": "🍟", "frisbee": "🥏", "funfair": "🎡", "future": "🚀", "games": "🎮", "garden": "🌻", "gardener": "🧑‍🌾", "gate": "⛩️", "geography": "🌍", "germany": "🇩🇪", "getup": "⏰", "gift": "🎁", "giraffe": "🦒", "girl": "👧", "glue": "🧴", "goal": "🥅",
+            "goat": "🐐", "goldfish": "🐠", "goodbye": "👋", "grandfather": "👴", "grandma": "👵", "grandmother": "👵", "grandpa": "👴", "grapes": "🍇", "grass": "🌿", "grasshopper": "🦗", "great": "👍", "green": "🟩", "groceries": "🛒", "groundfloor": "0️⃣", "group": "👥", "guitar": "🎸", "gym": "🏋️", "gymnastics": "🤸", "hair": "💇", "hairdresser": "💇‍♀️",
+            "halloween": "🎃", "hand": "✋", "hands": "👐", "handsdown": "🙌", "handsome": "🤵", "handsup": "🙋", "happy": "😄", "hare": "🐇", "hat": "👒", "hate": "😠", "head": "🗣️", "headache": "🤕", "healthyfood": "🥗", "heart": "❤️", "helicopter": "🚁", "hello": "👋", "helpful": "🤝", "here": "👇", "hi": "👋", "hideandseek": "🙈",
+            "high": "⛰️", "hippo": "🦛", "history": "📜", "hitting": "🏏", "hoian": "🏮", "holiday": "🏖️", "home": "🏠", "homework": "📝", "hop": "🦘", "hopscotch": "🔢", "horse": "🐴", "hospital": "🏥", "hot": "🥵", "house": "🏠", "housework": "🧹", "humid": "💧", "hundred": "💯", "hungry": "😋", "icecream": "🍦", "icetea": "🍹",
+            "india": "🇮🇳", "infront": "⬆️", "inside": "📥", "interesting": "🤩", "internet": "🌐", "island": "🏝️", "italy": "🇮🇹", "jacket": "🧥", "jam": "🍓", "january": "📅", "japan": "🇯🇵", "japanese": "🇯🇵", "jelly": "🍮", "juice": "🧃", "july": "📅", "jumper": "🧶", "june": "📅", "kangaroo": "🦘", "kayak": "🛶", "keyboard": "🎹",
+            "kicking": "🦵", "kitchen": "🍳", "kite": "🪁", "kitten": "🐱", "korea": "🇰🇷", "lake": "🏞️", "lamp": "💡", "late": "🌙", "laundry": "🧺", "leaf": "🍃", "left": "⬅️", "leg": "🦵", "legs": "🦵", "lemonade": "🍋", "lemons": "🍋", "letter": "✉️", "library": "📚", "line": "🚶‍♂️", "link": "🔗", "lion": "🦁",
+            "liondance": "🦁", "listening": "🎧", "litter": "🗑️", "little": "🐣", "live": "🏡", "livingroom": "🛋️", "lizard": "🦎", "locks": "🔒", "london": "🇬🇧", "long": "📏", "love": "❤️", "luckymoney": "🧧", "lunchbox": "🍱", "malaysia": "🇲🇾", "malaysian": "🇲🇾", "mall": "🏬", "mango": "🥭", "many": "🔢", "marble": "🔮", "march": "📅",
+            "market": "🏪", "martialarts": "🥋", "math": "➗", "maths": "➗", "mathsteacher": "👨‍🏫", "may": "📅", "me": "🙋", "meat": "🥩", "meatballs": "🧆", "medicine": "💊", "melon": "🍈", "midautumn": "🥮", "middle": "🎯", "milk": "🥛", "milktea": "🧋", "minibus": "🚐", "mirror": "🪞", "model": "🤖", "mom": "👩", "monday": "📅",
+            "money": "💵", "monkey": "🐒", "monster": "👾", "moon": "🌙", "mops": "🧹", "morning": "🌅", "mother": "👩", "motorbike": "🛵", "motorcycle": "🏍️", "mountain": "⛰️", "mountains": "🏔️", "mouse": "🐭", "mouth": "👄", "mr": "👨", "ms": "👩", "mum": "👩", "museum": "🏛️", "mushrooms": "🍄", "music": "🎵", "musicclub": "🎶",
+            "mustache": "🥸", "name": "📛", "near": "📍", "neat": "✨", "never": "🚫", "new": "🆕", "news": "📰", "newyear": "🎆", "nine": "9️⃣", "nineteen": "1️⃣9️⃣", "no": "❌", "noentry": "⛔", "noisy": "📢", "noodles": "🍜", "noparking": "🚫", "nose": "👃", "notebook": "📓", "november": "📅", "nurse": "👩‍⚕️", "nuts": "🥜",
+            "ocean": "🌊", "october": "📅", "office": "🏢", "often": "🔄", "oil": "🫙", "old": "⏳", "once": "1️⃣", "one": "1️⃣", "onion": "🧅", "open": "📖", "operahouse": "🎭", "opposite": "🔄", "orange": "🍊", "ox": "🐂", "pagoda": "🛕", "paint": "🎨", "paintbrush": "🖌️", "painter": "👩‍🎨", "painting": "🖼️", "pancakes": "🥞",
+            "panda": "🐼", "pants": "👖", "park": "🌳", "parrot": "🦜", "party": "🎉", "pass": "🤲", "past": "🚶", "pasta": "🍝", "path": "🛣️", "pe": "⚽", "peaceful": "🕊️", "peach": "🍑", "peacock": "🦚", "pear": "🍐", "pen": "🖊️", "pencil": "✏️", "pencilcase": "✏️", "penguin": "🐧", "photo": "📷", "photos": "📸",
+            "piano": "🎹", "pig": "🐷", "pilot": "👨‍✈️", "pingpong": "🏓", "pink": "🩷", "pizza": "🍕", "places": "🗺️", "plane": "✈️", "planet": "🪐", "plant": "🌱", "playground": "🛝", "playing": "⛹️", "point": "👉", "police": "👮", "policestation": "🚓", "polite": "🙇", "pool": "🏊", "popcorn": "🍿", "potato": "🥔", "pots": "🍲",
+            "present": "🎁", "pretty": "👸", "project": "📊", "puppet": "🧸", "puzzle": "🧩", "question": "❓", "quiet": "🤫", "quiz": "📝", "rabbit": "🐰", "rainbow": "🌈", "raincoat": "🧥", "rainstorm": "⛈️", "rainy": "🌧️", "rarely": "⏳", "read": "📖", "reading": "📖", "rectangle": "▭", "red": "🟥", "relaxed": "😌", "remote": "📱",
+            "reporter": "🎤", "rest": "🛌", "rhino": "🦏", "rice": "🍚", "riding": "🚴", "right": "➡️", "river": "🏞️", "road": "🛣️", "roar": "🦁", "robot": "🤖", "rocket": "🚀", "rule": "📋", "ruler": "📏", "run": "🏃", "running": "🏃", "sad": "😢", "sail": "⛵", "sand": "🏖️", "sandwich": "🥪", "saturday": "📅",
+            "sausage": "🌭", "scared": "😱", "scary": "👻", "school": "🏫", "schoolyard": "🏫", "science": "🔬", "scientist": "👩‍🔬", "scissors": "✂️", "scooter": "🛴", "scream": "😱", "sea": "🌊", "seashells": "🐚", "secondfloor": "2️⃣", "seesaw": "⚖️", "september": "📅", "setsquare": "📐", "seven": "7️⃣", "seventeen": "1️⃣7️⃣", "shield": "🛡️", "ship": "🚢",
+            "shirt": "👔", "shoes": "👟", "shop": "🏪", "shopping": "🛍️", "short": "📏", "shorts": "🩳", "shower": "🚿", "shy": "😳", "sing": "🎤", "singapore": "🇸🇬", "singer": "🎤", "singing": "🎤", "sister": "👧", "sit": "🪑", "six": "6️⃣", "sixteen": "1️⃣6️⃣", "skate": "⛸️", "skateboard": "🛹", "skatepark": "🛹", "skating": "⛸️",
+            "skeleton": "🦴", "skipping": "🤸", "skirt": "👗", "sky": "🌤️", "sleep": "😴", "sleeping": "😴", "slide": "🛝", "sliding": "🛝", "slim": "🧍‍♀️", "slow": "🐢", "small": "🐁", "smoothie": "🥤", "snack": "🍿", "snacks": "🍪", "snake": "🐍", "snorkel": "🤿", "snowman": "⛄", "snowy": "❄️", "soccer": "⚽", "socks": "🧦",
+            "soda": "🥤", "sofa": "🛋️", "sometimes": "🔄", "sorethroat": "😷", "souvenir": "🎁", "spaceship": "🛸", "sparrow": "🐦", "speak": "🗣️", "speedboat": "🚤", "spell": "🔤", "sports": "🏅", "sportscenter": "🏟️", "sportsday": "🏅", "spring": "🌸", "springrolls": "🌯", "square": "🟦", "stadium": "🏟️", "stand": "🧍", "star": "⭐", "start": "🏁",
+            "stomach": "🤰", "stomachache": "🤢", "stop": "🛑", "store": "🏪", "stories": "📚", "stormy": "⛈️", "story": "📖", "straight": "📏", "street": "🛣️", "strong": "💪", "student": "🧑‍🎓", "study": "📚", "subway": "🚇", "sugar": "🧂", "summer": "☀️", "sun": "☀️", "sunday": "📅", "sunglasses": "🕶️", "sunny": "☀️", "supermarket": "🛒",
+            "surf": "🏄", "sweater": "🧶", "sweep": "🧹", "swim": "🏊", "swimming": "🏊", "swing": "🎠", "sydney": "🇦🇺", "table": "🪑", "tag": "🏃", "tall": "🦒", "taxi": "🚕", "teach": "👩‍🏫", "teacher": "👩‍🏫", "teachersday": "💐", "teapot": "🫖", "teddy": "🧸", "ten": "🔟", "tent": "⛺", "tet": "🧧", "thailand": "🇹🇭",
+            "thank": "🙏", "thanks": "🙏", "that": "👉", "theatre": "🎭", "themepark": "🎡", "thirdfloor": "3️⃣", "thirsty": "🥤", "thirteen": "1️⃣3️⃣", "thirty": "3️⃣0️⃣", "this": "👇", "three": "3️⃣", "threetimes": "3️⃣", "throwing": "🤾", "thursday": "📅", "tiger": "🐯", "tired": "😩", "tokyo": "🗼", "tomato": "🍅", "tomorrow": "📆", "tonight": "🌙",
+            "toothache": "🦷", "top": "🪀", "tortoise": "🐢", "touch": "👆", "tourguide": "🚩", "tower": "🗼", "town": "🏘️", "train": "🚂", "trash": "🗑️", "trashcan": "🗑️", "travel": "🧳", "tree": "🌳", "triangle": "🔺", "trolley": "🚋", "trousers": "👖", "truck": "🚚", "tshirt": "👕", "tuesday": "📅", "tugofwar": "🪢", "turn": "🔄",
+            "turtle": "🐢", "tv": "📺", "tvshow": "📺", "twelve": "1️⃣2️⃣", "twenty": "2️⃣0️⃣", "twice": "2️⃣", "two": "2️⃣", "uncle": "👨", "under": "⬇️", "uniform": "👔", "upstairs": "⬆️", "use": "🛠️", "useful": "👍", "usually": "🔄", "van": "🚐", "vegetables": "🥦", "vietnam": "🇻🇳", "vietnamese": "🇻🇳", "village": "🏡", "violin": "🎻",
+            "volleyball": "🏐", "waiter": "🤵", "wakeup": "⏰", "walk": "🚶", "walking": "🚶", "want": "🤲", "warm": "🌤️", "warmwater": "☕", "washing": "🧼", "watching": "👀", "water": "💧", "waterfall": "🏞️", "waterpark": "🛝", "waterski": "🎿", "wednesday": "📅", "well": "👍", "what": "❓", "white": "⬜", "wide": "↔️", "window": "🪟",
+            "windsurf": "🏄", "windy": "💨", "winter": "⛄", "work": "💼", "worker": "👷", "worried": "😟", "writer": "✍️", "writing": "✍️", "yam": "🍠", "yard": "🏡", "years": "🎂", "yellow": "🟨", "yes": "✅", "yoga": "🧘", "yogurt": "🍨", "young": "👶", "yoyo": "🪀", "zebra": "🦓", "zebu": "🐂", "zoo": "🦁"
+        };
+
+        function getVisualEmoji(keyword, word) {
+            const kw = (keyword || "").trim().toLowerCase();
+            if (kw && ICON_MAP[kw]) return ICON_MAP[kw];
+            const w = (word || "").trim().toLowerCase();
+            if (w && ICON_MAP[w]) return ICON_MAP[w];
+            const combined = kw + " " + w;
+            for (const [key, emo] of Object.entries(ICON_MAP)) {
+                if (combined.includes(key)) return emo;
+            }
+            return "🖼️";
+        }
+
+        function setSectionTitle(secEl, text) {
+            if (!secEl) return;
+            const titleEl = secEl.querySelector(".ws-section-title, .section-title");
+            if (!titleEl) return;
+            const spanText = titleEl.querySelector(".read-title-text");
+            if (spanText) {
+                spanText.innerText = text;
+            } else {
+                titleEl.innerText = text;
+            }
+        }
+
+        function collectTracingVocab() {
+            const items = [];
+            document.querySelectorAll(".trace-row, .ex-trace-item").forEach(row => {
+                const w = row.querySelector(".trace-word-sample")?.innerText.trim() || "";
+                const p = row.querySelector(".trace-phonetic")?.innerText.trim() || "";
+                const m = row.querySelector(".trace-meaning")?.innerText.trim() || "";
+                const imgKey = row.getAttribute("data-img") || w;
+                const badge = row.querySelector(".visual-badge");
+                if (badge) badge.innerText = getVisualEmoji(imgKey, w);
+                if (w) items.push({ word: w, phonetic: p, meaning: m, imageKeyword: imgKey });
+            });
+            return items;
+        }
+
+        function maskWord(word) {
+            const chars = word.split("");
+            return chars.map((ch, idx) => {
+                if (ch === " " || ch === "-") return ch;
+                if (idx === 0 || (chars.length > 4 && idx === chars.length - 1)) return ch;
+                return "_";
+            }).join(" ");
+        }
+
+        function scrambleWordLetters(word) {
+            const clean = word.replace(/\s+/g, "");
+            const arr = clean.split("");
+            const rnd = (typeof examRandom === "function") ? examRandom : Math.random;
+            for (let i = arr.length - 1; i > 0; i--) {
+                const j = Math.floor(rnd() * (i + 1));
+                [arr[i], arr[j]] = [arr[j], arr[i]];
+            }
+            if (arr.join("") === clean && arr.length > 1) {
+                [arr[0], arr[arr.length - 1]] = [arr[arr.length - 1], arr[0]];
+            }
+            return arr.join(" / ").toUpperCase();
+        }
+
+        function buildWordSearchGrid(words, size = 9) {
+            const grid = Array.from({ length: size }, () => Array(size).fill(""));
+            const alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+            const cleanWords = words
+                .map(w => w.replace(/[^a-zA-Z]/g, "").toUpperCase())
+                .filter(w => w.length >= 2 && w.length <= size)
+                .slice(0, 6);
+
+            cleanWords.forEach((w, idx) => {
+                const row = idx % size;
+                if (row < size && w.length <= size) {
+                    const startCol = Math.floor(Math.random() * (size - w.length + 1));
+                    for (let c = 0; c < w.length; c++) {
+                        grid[row][startCol + c] = w[c];
+                    }
+                }
+            });
+
+            for (let r = 0; r < size; r++) {
+                for (let c = 0; c < size; c++) {
+                    if (!grid[r][c]) {
+                        grid[r][c] = alphabet[Math.floor(Math.random() * alphabet.length)];
+                    }
+                }
+            }
+            return { grid, cleanWords };
+        }
+
+        // Danh sách Mẫu đề hợp với Ngôn ngữ + Bộ sách + Lớp (hàm thuần: dùng chung cho
+        // thanh công cụ và bảng hướng dẫn chọn bài wizard.js -> hai nơi luôn khớp nhau)
+        function filterStylesFor(langLabel, bookVal, gradeVal) {
+            let styles = [...(EXAM_STYLES_BY_LANG[langLabel] || EXAM_STYLES_BY_LANG["🇬🇧 Tiếng Anh"])];
+            const grade = parseInt(gradeVal || "3", 10);
+            const book = bookVal || "";
+            if (langLabel.includes("Tiếng Anh")) {
+                const isETS = book.includes("ETS") || book.includes("TOEIC") || book.includes("TOEFL");
+                if (isETS) {
+                    // Cấp 3-5 là TOEIC -> chỉ mẫu TOEIC, Phiếu chuẩn, Từ vựng; Step 1-2 (TOEFL) ẩn TOEIC & mẫu bé lớp 1-2
+                    styles = grade >= 3
+                        ? styles.filter(st => ["exam_toeic", "standard", "vocab_games"].includes(st.value))
+                        : styles.filter(st => !["exam_toeic", "visual"].includes(st.value));
+                } else {
+                    styles = styles.filter(st => st.value !== "exam_toeic");
+                    if (grade <= 2) styles = styles.filter(st => st.value !== "exam_thpt");
+                    if (grade >= 4) styles = styles.filter(st => st.value !== "visual");
+                }
+            }
+            return styles;
+        }
+
+        // Lọc danh sách Mẫu đề (#sel-style) khớp với Bộ sách & Cấp độ/Lớp đang chọn
+        function updateStyleDropdownForLanguage(langLabel, isInit = false) {
+            const styleSel = document.getElementById("sel-style");
+            const bookSel = document.getElementById("sel-book");
+            const gradeSel = document.getElementById("sel-grade");
+            if (!styleSel) return;
+
+            const currentBookVal = isInit ? CURRENT_BOOK : (bookSel?.value || "");
+            const currentGradeVal = isInit ? CURRENT_GRADE : (gradeSel?.value || "3");
+            const styles = filterStylesFor(langLabel, currentBookVal, currentGradeVal);
+
+            const prevVal = isInit ? CURRENT_STYLE : styleSel.value;
+            styleSel.innerHTML = "";
+            let foundPrev = false;
+            styles.forEach(st => {
+                const opt = new Option(st.label, st.value);
+                if (st.value === prevVal) {
+                    opt.selected = true;
+                    foundPrev = true;
+                }
+                styleSel.add(opt);
+            });
+            if (!foundPrev && styleSel.options.length > 0) {
+                styleSel.options[0].selected = true;
+            }
+        }
+
+        function initCurriculumSelectors() {
+            const langSel = document.getElementById("sel-lang");
+            const styleSel = document.getElementById("sel-style");
+            if (styleSel) {
+                styleSel.addEventListener("change", () => {
+                    const b = document.getElementById("sel-book")?.value;
+                    const g = document.getElementById("sel-grade")?.value;
+                    const u = document.getElementById("sel-unit")?.value;
+                    if (b !== CURRENT_BOOK || String(g) !== String(CURRENT_GRADE) || u !== CURRENT_UNIT) {
+                        document.getElementById("form-generate")?.submit();
+                    } else {
+                        window.location.href = "/?wid=" + SHORT_ID + "&style=" + styleSel.value;
+                    }
+                });
+            }
+            if (langSel && Object.keys(LANG_TREE).length > 0) {
+                langSel.innerHTML = "";
+                Object.keys(LANG_TREE).forEach(l => {
+                    const opt = new Option(l, l);
+                    if (l === CURRENT_LANG) opt.selected = true;
+                    langSel.add(opt);
+                });
+                onLanguageChange(true);
+            }
+            syncPaperHeaderWithGrade();
+            if (window.innerWidth <= 768) {
+                const card1 = document.getElementById("step-card-1");
+                const btn1 = card1?.querySelector(".step-header-toggle");
+                if (card1 && !card1.classList.contains("is-collapsed")) {
+                    card1.classList.add("is-collapsed");
+                    if (btn1) btn1.setAttribute("aria-expanded", "false");
+                }
+            }
+            applyWorksheetStyle(CURRENT_STYLE);
+            // Đánh số / chia điểm / header chuẩn / tờ đáp án khớp đề (exam_format.js)
+            if (typeof finalizeExamLayout === "function") finalizeExamLayout(CURRENT_STYLE);
+            setTimeout(scaleA4ForMobile, 60);
+            setTimeout(renderLucideIcons, 80);
+        }
+
+        function onLanguageChange(isInit = false) {
+            const langSel = document.getElementById("sel-lang");
+            const bookSel = document.getElementById("sel-book");
+            const langVal = langSel.value;
+            const booksObj = LANG_TREE[langVal] || {};
+
+            bookSel.innerHTML = "";
+            const sortedBooks = sortBooksForLanguage(langVal, Object.keys(booksObj));
+            sortedBooks.forEach(b => {
+                const opt = new Option(b, b);
+                if (isInit && b === CURRENT_BOOK) opt.selected = true;
+                bookSel.add(opt);
+            });
+            onBookOrGradeChange(isInit);
+        }
+
+        function onBookOrGradeChange(isInit = false) {
+            const langSel = document.getElementById("sel-lang");
+            const bookSel = document.getElementById("sel-book");
+            const gradeSel = document.getElementById("sel-grade");
+            const unitSel = document.getElementById("sel-unit");
+            const gradeLabelEl = document.getElementById("label-grade");
+
+            const b = bookSel.value;
+            const gradesObj = (LANG_TREE[langSel.value] || {})[b] || {};
+
+            // Tự động đổi nhãn Ô số 3 đúng bản chất: "Khối lớp" hoặc "Cấp độ / Chứng chỉ"
+            if (gradeLabelEl) {
+                gradeLabelEl.innerText = isCertificationBook(b)
+                    ? "3. Cấp độ / Chứng chỉ"
+                    : "3. Chọn Khối lớp";
+            }
+
+            // GIỮ LỰA CHỌN: khi khởi tạo trang (sau mỗi lần bấm Tạo đề/Bước 2) lấy lại
+            // đúng Lớp và Unit mà người dùng đã chọn thay vì nhảy về mặc định.
+            const prevGrade = isInit ? String(CURRENT_GRADE) : String(gradeSel.value);
+            const prevUnit = isInit ? CURRENT_UNIT : unitSel.value;
+
+            gradeSel.innerHTML = "";
+            Object.keys(gradesObj).sort((x, y) => parseInt(x) - parseInt(y)).forEach(g => {
+                const displayLabel = formatGradeLabel(b, g);
+                const opt = new Option(displayLabel, g);
+                if (String(g) === prevGrade) opt.selected = true;
+                gradeSel.add(opt);
+            });
+
+            // Cập nhật lại danh sách Mẫu đề (#sel-style) sau khi đã có bộ sách và cấp lớp mới
+            updateStyleDropdownForLanguage(langSel.value, isInit);
+
+            const g = gradeSel.value;
+            const unitsList = gradesObj[g] || [];
+            unitSel.innerHTML = "";
+            let unitRestored = false;
+            unitsList.forEach(u => {
+                const key = `${b}|${g}|${u}`;
+                const label = POOL_KEYS.has(key) ? `⭐ ${u}` : u;
+                const opt = new Option(label, u);
+                // So khớp CHÍNH XÁC (không dùng includes: "Unit 1" sẽ khớp nhầm "Unit 10")
+                if (!unitRestored && prevUnit && u === prevUnit) {
+                    opt.selected = true;
+                    unitRestored = true;
+                }
+                unitSel.add(opt);
+            });
+            // Nếu Unit cũ không còn trong bộ sách/lớp mới thì giữ option đầu tiên
+            // (trình duyệt tự chọn option 1) — đây là trường hợp duy nhất được phép đổi.
+        }
+
+        window.addEventListener("DOMContentLoaded", initCurriculumSelectors);
+    </script>
+</body>
+
+</html>

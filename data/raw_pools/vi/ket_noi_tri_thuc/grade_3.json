@@ -1,0 +1,372 @@
+{
+  "Tiếng Việt Tiểu Học (Kết Nối Tri Thức)|3|Tuần 8: Từ Chỉ Đặc Điểm, Câu 'Ai thế nào?' & Dấu Câu": {
+    "tracing_pool": [
+      {
+        "word": "trong vắt",
+        "phonetic": "từ chỉ đặc điểm",
+        "meaning_vi": "rất trong, nhìn thấu đáy",
+        "image_keyword": "water"
+      },
+      {
+        "word": "xanh biếc",
+        "phonetic": "từ chỉ màu sắc",
+        "meaning_vi": "xanh tươi và ánh lên",
+        "image_keyword": "green"
+      },
+      {
+        "word": "chăm chỉ",
+        "phonetic": "từ chỉ phẩm chất",
+        "meaning_vi": "siêng năng, chịu khó",
+        "image_keyword": "student"
+      },
+      {
+        "word": "mênh mông",
+        "phonetic": "từ chỉ kích thước",
+        "meaning_vi": "rộng lớn không thấy bờ",
+        "image_keyword": "ocean"
+      },
+      {
+        "word": "ngào ngạt",
+        "phonetic": "từ chỉ mùi hương",
+        "meaning_vi": "hương thơm tỏa ra đậm đà",
+        "image_keyword": "flower"
+      },
+      {
+        "word": "chót vót",
+        "phonetic": "từ chỉ độ cao",
+        "meaning_vi": "rất cao trên đỉnh núi",
+        "image_keyword": "mountain"
+      },
+      {
+        "word": "hiền hậu",
+        "phonetic": "từ chỉ tính tình",
+        "meaning_vi": "hiền lành và nhân hậu",
+        "image_keyword": "grandma"
+      },
+      {
+        "word": "rực rỡ",
+        "phonetic": "từ chỉ màu sắc",
+        "meaning_vi": "sáng tươi và nổi bật",
+        "image_keyword": "sun"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Mặt hồ Gươm buổi sớm thế nào?",
+        "a": "Phẳng lặng và trong vắt như gương."
+      },
+      {
+        "q": "Tính tình của bà ngoại em thế nào?",
+        "a": "Bà rất hiền hậu và yêu thương con cháu."
+      },
+      {
+        "q": "Đỉnh núi Langbiang thế nào?",
+        "a": "Cao chót vót giữa làn mây trắng."
+      },
+      {
+        "q": "Hương hoa sữa mùa thu thế nào?",
+        "a": "Thơm ngào ngạt khắp các con phố."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Dòng nào dưới đây chỉ gồm các 'Từ chỉ đặc điểm' (màu sắc, hình dáng, tính chất)?",
+        "options": [
+          "xanh ngắt, tròn xoe, chăm chỉ, cao vút",
+          "bầu trời, mặt biển, học sinh, ngọn núi",
+          "bay lượn, học tập, ca hát, chạy bộ",
+          "quyển sách, thông minh, viết bài, cái thước"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'xanh ngắt, tròn xoe, chăm chỉ, cao vút' đều là các từ miêu tả đặc điểm của sự vật."
+      },
+      {
+        "question_stem": "Câu nào dưới đây được viết theo mẫu câu 'Ai (cái gì, con gì) thế nào?'?",
+        "options": [
+          "Chúng em cùng nhau đi dạo quanh hồ Xuân Hương.",
+          "Bầu trời Đà Lạt buổi sớm trong xanh và se lạnh.",
+          "Đà Lạt là thành phố ngàn hoa của Việt Nam.",
+          "Mẹ mua cho em một chiếc áo len ấm áp."
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Câu 'Bầu trời Đà Lạt buổi sớm trong xanh và se lạnh' miêu tả đặc điểm của bầu trời (Thế nào?)."
+      },
+      {
+        "question_stem": "Cuối câu cảm (dùng để bộc lộ cảm xúc khen ngợi, ngạc nhiên) ta phải đặt dấu câu gì?",
+        "options": [
+          "Dấu chấm hỏi (?)",
+          "Dấu phẩy (,)",
+          "Dấu chấm than (!)",
+          "Dấu hai chấm (:)"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Cuối câu cảm và câu khiến luôn đặt dấu chấm than (!)."
+      },
+      {
+        "question_stem": "Từ nào trái nghĩa với từ 'chăm chỉ'?",
+        "options": [
+          "siêng năng",
+          "cần cù",
+          "lười biếng",
+          "chịu khó"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'lười biếng' trái nghĩa với 'chăm chỉ'; các từ 'siêng năng, cần cù, chịu khó' là từ đồng nghĩa."
+      },
+      {
+        "question_stem": "Trong câu 'Đôi mắt chú mèo tròn xoe và xanh biếc', có mấy từ chỉ đặc điểm?",
+        "options": [
+          "1 từ (tròn xoe)",
+          "3 từ (đôi mắt, tròn xoe, xanh biếc)",
+          "4 từ",
+          "2 từ (tròn xoe, xanh biếc)"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Có 2 từ chỉ đặc điểm hình dáng và màu sắc là 'tròn xoe' và 'xanh biếc'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Nước suối đầu nguồn _________ (trong đến mức nhìn rõ đáy) vắt và mát lạnh.",
+        "correct_word": "trong",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "Chú ong mật rất _________ (siêng năng) chỉ đi tìm mật ngọt.",
+        "correct_word": "chăm",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "Cánh đồng lúa chín vàng _________ (tươi sáng nổi bật) rỡ dưới nắng mai.",
+        "correct_word": "rực",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "Ôi, bông hoa hồng nhung mới đẹp làm sao_________ (điền dấu câu thích hợp)",
+        "correct_word": "!",
+        "first_letter_hint": "!"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "Bầu / trời / mùa / thu / xanh / ngắt / và / cao / vút / .",
+        "correct_sentence": "Bầu trời mùa thu xanh ngắt và cao vút."
+      },
+      {
+        "scrambled_text": "Những / đóa / hoa / dã / quỳ / vàng / rực / rỡ / .",
+        "correct_sentence": "Những đóa hoa dã quỳ vàng rực rỡ."
+      },
+      {
+        "scrambled_text": "Ôi, / cảnh / biển / Nha / Trang / đẹp / biết / bao / !",
+        "correct_sentence": "Ôi, cảnh biển Nha Trang đẹp biết bao!"
+      },
+      {
+        "scrambled_text": "Bạn / Lan / vừa / thông / minh / vừa / chăm / chỉ / .",
+        "correct_sentence": "Bạn Lan vừa thông minh vừa chăm chỉ."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn văn: Sắc màu của rừng thông",
+        "passage_text": "Buổi sáng trên cao nguyên, rừng thông hiện lên thật hùng vĩ và thơ mộng. Những thân thông thẳng tắp, vươn cao đón ánh nắng vàng dịu. Lá thông xanh biếc, nhỏ như những chiếc kim khâu, reo vi vu trong làn gió mát. Dưới chân đồi, thảm cỏ non xanh mướt còn đọng những giọt sương tròn xoe, lấp lánh như ngọc.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Những thân thông và lá thông được miêu tả có đặc điểm thế nào?",
+            "answer": "Thân thông thẳng tắp, vươn cao; lá thông xanh biếc, nhỏ như chiếc kim khâu."
+          },
+          {
+            "id": 2,
+            "question": "Những giọt sương trên thảm cỏ non được so sánh với hình ảnh gì?",
+            "answer": "Những giọt sương tròn xoe, lấp lánh như ngọc."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Việt Tiểu Học (Kết Nối Tri Thức)|3|Tuần 22: Biện Pháp So Sánh, Nhân Hóa & Luyện Thi Trạng Nguyên": {
+    "tracing_pool": [
+      {
+        "word": "so sánh",
+        "phonetic": "A như B",
+        "meaning_vi": "đối chiếu 2 sự vật có nét giống nhau",
+        "image_keyword": "star"
+      },
+      {
+        "word": "nhân hóa",
+        "phonetic": "gọi/tả vật như người",
+        "meaning_vi": "làm cho vật, cây cối gần gũi như người",
+        "image_keyword": "sun"
+      },
+      {
+        "word": "chú ong",
+        "phonetic": "từ nhân hóa chỉ vật",
+        "meaning_vi": "dùng từ 'chú' gọi con ong",
+        "image_keyword": "bug"
+      },
+      {
+        "word": "bác gấu",
+        "phonetic": "từ nhân hóa chỉ vật",
+        "meaning_vi": "dùng từ 'bác' gọi con gấu",
+        "image_keyword": "bear"
+      },
+      {
+        "word": "chị gió",
+        "phonetic": "từ nhân hóa tự nhiên",
+        "meaning_vi": "dùng từ 'chị' gọi cơn gió",
+        "image_keyword": "windy"
+      },
+      {
+        "word": "ông mặt trời",
+        "phonetic": "từ nhân hóa tự nhiên",
+        "meaning_vi": "dùng từ 'ông' gọi mặt trời",
+        "image_keyword": "sun"
+      },
+      {
+        "word": "uống nước nhớ nguồn",
+        "phonetic": "tục ngữ lòng biết ơn",
+        "meaning_vi": "biết ơn người làm ra thành quả",
+        "image_keyword": "water"
+      },
+      {
+        "word": "tôn sư trọng đạo",
+        "phonetic": "thành ngữ hiếu học",
+        "meaning_vi": "kính trọng thầy cô giáo",
+        "image_keyword": "teacher"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Trẻ em như búp trên cành",
+        "a": "Biết ăn ngủ, biết học hành là ngoan."
+      },
+      {
+        "q": "Công cha như núi Thái Sơn",
+        "a": "Nghĩa mẹ như nước trong nguồn chảy ra."
+      },
+      {
+        "q": "Ăn quả nhớ kẻ trồng cây",
+        "a": "Uống nước nhớ người đào giếng."
+      },
+      {
+        "q": "Có công mài sắt",
+        "a": "Có ngày nên kim."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Trong câu thơ 'Mặt trời xuống biển như hòn lửa', sự vật nào được so sánh với sự vật nào?",
+        "options": [
+          "Mặt trời được so sánh với hòn lửa",
+          "Biển được so sánh với hòn lửa",
+          "Mặt trời được so sánh với biển",
+          "Không có hình ảnh so sánh"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Sự vật 1 là 'Mặt trời', từ so sánh là 'như', sự vật 2 là 'hòn lửa'."
+      },
+      {
+        "question_stem": "Câu văn 'Ông mặt trời thức dậy, vén màn mây nhìn xuống cánh đồng' đã sử dụng biện pháp nghệ thuật gì?",
+        "options": [
+          "So sánh ngang bằng",
+          "Nhân hóa",
+          "So sánh hơn kém",
+          "Liệt kê"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Gọi mặt trời bằng 'Ông' và dùng các từ chỉ hoạt động của người ('thức dậy, vén màn, nhìn xuống') là phép Nhân hóa."
+      },
+      {
+        "question_stem": "[Trạng Nguyên Tiếng Việt] Điền từ còn thiếu vào câu tục ngữ: 'Gần mực thì đen, gần ______ thì rạng'.",
+        "options": [
+          "đèn",
+          "sáng",
+          "trăng",
+          "nắng"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Câu tục ngữ chuẩn: 'Gần mực thì đen, gần đèn thì rạng' (hoặc sáng)."
+      },
+      {
+        "question_stem": "Trong câu 'Tiếng suối chảy róc rách như tiếng đàn cầm', đây là kiểu so sánh gì?",
+        "options": [
+          "So sánh sự vật với sự vật",
+          "So sánh hoạt động với hoạt động",
+          "So sánh con người với thiên nhiên",
+          "So sánh âm thanh với âm thanh"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'Tiếng suối chảy' và 'tiếng đàn cầm' là phép so sánh âm thanh với âm thanh."
+      },
+      {
+        "question_stem": "Từ nào viết ĐÚNG chính tả trong các từ sau (phân biệt iê / yê / ia)?",
+        "options": [
+          "chim iểng",
+          "chim yểng",
+          "kỉ nịm",
+          "buổi chiều tà (viết: chìu tà)"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Khi không có âm đầu đứng trước, nguyên âm đôi phải viết là 'yê' ('chim yểng', 'yêu thương')."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Trăng tròn _________ (từ so sánh) chiếc đĩa bạc lơ lửng giữa trời đêm.",
+        "correct_word": "như",
+        "first_letter_hint": "n"
+      },
+      {
+        "sentence_with_blank": "Chị _________ (hiện tượng tự nhiên có nhân hóa) xuân nhẹ nhàng đánh thức chồi non.",
+        "correct_word": "gió",
+        "first_letter_hint": "g"
+      },
+      {
+        "sentence_with_blank": "Đi một ngày đàng, học một sàng _________ (hoàn thành tục ngữ).",
+        "correct_word": "khôn",
+        "first_letter_hint": "k"
+      },
+      {
+        "sentence_with_blank": "Anh em như thể tay _________ (hoàn thành tục ngữ), rách lành đùm bọc dở hay đỡ đần.",
+        "correct_word": "chân",
+        "first_letter_hint": "c"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "Công / cha / như / núi / Thái / Sơn / .",
+        "correct_sentence": "Công cha như núi Thái Sơn."
+      },
+      {
+        "scrambled_text": "Những / ngôi / sao / lấp / lánh / như / muôn / ngàn / ánh / nến / .",
+        "correct_sentence": "Những ngôi sao lấp lánh như muôn ngàn ánh nến."
+      },
+      {
+        "scrambled_text": "Bác / gà / trống / dậy / sớm / gáy / vang / đánh / thức / mọi / người / .",
+        "correct_sentence": "Bác gà trống dậy sớm gáy vang đánh thức mọi người."
+      },
+      {
+        "scrambled_text": "Có / công / mài / sắt / có / ngày / nên / kim / .",
+        "correct_sentence": "Có công mài sắt có ngày nên kim."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn văn: Cuộc trò chuyện trong khu vườn nhỏ",
+        "passage_text": "Mùa xuân đến, khu vườn nhỏ rộn ràng hẳn lên. Ông mặt trời tỏa nắng ấm áp như chiếc chăn bông vàng óng. Chị gió xuân bay đi khắp nơi, thì thầm báo tin vui cho muôn loài. Trên cành hồng, cô bướm trắng mặc chiếc áo lụa mỏng manh như cánh hoa đang múa lượn. Dưới gốc cây, chú dế mèn gảy đàn rộn rã đón chào ngày mới.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Tìm 2 hình ảnh so sánh có trong đoạn văn trên.",
+            "answer": "1. Nắng ấm áp như chiếc chăn bông vàng óng. 2. Chiếc áo lụa mỏng manh như cánh hoa."
+          },
+          {
+            "id": 2,
+            "question": "Những con vật và hiện tượng tự nhiên nào trong bài đã được nhân hóa?",
+            "answer": "Ông mặt trời, chị gió xuân, cô bướm trắng và chú dế mèn."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,259 @@
+/* =============================================================================
+   RESPONSIVE LAYOUT — TỐI ƯU HIỂN THỊ TỪ ĐIỆN THOẠI (360px) ĐẾN MÀN 4K (3840px)
+   -----------------------------------------------------------------------------
+   - Khắc phục lỗi 2 cột quảng cáo dạt sát mép màn hình 4K/QHD (bỏ margin:auto
+     trên flex child #a4-scale-viewport để 2 cột ôm gọn cạnh tờ giấy A4).
+   - Mở rộng thanh công cụ & cỡ chữ tương xứng trên màn FHD, QHD và 4K UHD.
+   - Thu gọn khoảng đệm thanh công cụ trên điện thoại để thấy ngay tờ đề A4.
+   - Khi in (@media print): khóa cứng kích thước 1:1 khổ A4, hủy mọi scale màn hình.
+   ============================================================================= */
+
+/* --- Căn giữa cụm [Quảng cáo Trái + Tờ A4 + Quảng cáo Phải] trên mọi màn PC --- */
+.workspace-with-ads {
+    justify-content: center;
+    align-items: flex-start;
+    gap: clamp(14px, 1.8vw, 32px);
+}
+
+.workspace-with-ads > #a4-scale-viewport {
+    margin-inline: 0 !important;
+    flex: 0 0 auto;
+}
+
+/* --- Màn hình Full HD rộng (1700px – 2399px) --- */
+@media (min-width: 1700px) {
+    .teacher-control-wrapper {
+        max-width: min(1680px, 92vw);
+        padding: 14px 22px 18px;
+    }
+
+    .adx-banner {
+        max-width: 1140px;
+    }
+
+    .ad-banner-slot {
+        width: 185px;
+    }
+}
+
+/* --- Màn hình 2K QHD & 4K Scale 150% / 125% (2400px – 3199px) --- */
+@media (min-width: 2400px) {
+    .teacher-control-wrapper {
+        max-width: min(2060px, 88vw);
+        padding: 16px 26px 20px;
+    }
+
+    .brand-logo-title {
+        font-size: 18.5px;
+    }
+
+    .brand-subtitle {
+        font-size: 14.5px;
+    }
+
+    .step-card {
+        padding: 14px 18px;
+        border-radius: 12px;
+    }
+
+    .step-header {
+        font-size: 15px;
+    }
+
+    .step-badge {
+        font-size: 13.5px;
+        padding: 4px 11px;
+    }
+
+    .field-label {
+        font-size: 14.5px;
+    }
+
+    .field-select,
+    .btn-tool {
+        min-height: 52px;
+        font-size: 17.5px;
+        padding: 10px 16px;
+    }
+
+    .field-select {
+        height: 52px;
+    }
+
+    .checkbox-label,
+    .btn-fit-mode {
+        font-size: 14.5px;
+        padding: 7px 12px;
+    }
+
+    .adx-banner {
+        max-width: 1380px;
+    }
+
+    .ad-banner-slot {
+        width: 210px;
+    }
+}
+
+/* --- Màn hình 4K UHD Native 100% (>= 3200px) --- */
+@media (min-width: 3200px) {
+    .teacher-control-wrapper {
+        max-width: min(2520px, 84vw);
+        padding: 20px 32px 24px;
+    }
+
+    .brand-logo-title {
+        font-size: 21px;
+    }
+
+    .brand-subtitle {
+        font-size: 16px;
+    }
+
+    .step-card {
+        padding: 16px 22px;
+        margin-bottom: 14px;
+    }
+
+    .step-header {
+        font-size: 16.5px;
+    }
+
+    .step-badge {
+        font-size: 14.5px;
+        padding: 4px 12px;
+    }
+
+    .selectors-grid {
+        gap: 14px;
+    }
+
+    .field-label {
+        font-size: 15.5px;
+    }
+
+    .field-select,
+    .btn-tool {
+        min-height: 56px;
+        font-size: 18.5px;
+        padding: 11px 18px;
+        border-radius: 10px;
+    }
+
+    .field-select {
+        height: 56px;
+    }
+
+    .checkbox-label,
+    .btn-fit-mode {
+        font-size: 15.5px;
+        padding: 8px 14px;
+    }
+
+    .fit-mode-label,
+    .fit-mode-status {
+        font-size: 14.5px;
+    }
+
+    .adx-banner {
+        max-width: 1560px;
+    }
+
+    .ad-banner-slot {
+        width: 230px;
+    }
+}
+
+/* --- Máy tính bảng dọc & ngang (681px – 1120px) --- */
+@media (min-width: 681px) and (max-width: 1120px) {
+    .teacher-control-wrapper {
+        padding: 10px 14px 14px;
+    }
+
+    .workspace-with-ads {
+        padding: 14px 8px 28px;
+    }
+}
+
+/* --- Điện thoại di động (<= 680px): gọn gàng, thấy ngay tờ đề A4, không tràn ngang --- */
+@media (max-width: 680px) {
+    .top-brand-bar {
+        padding-bottom: 6px;
+        margin-bottom: 8px;
+        gap: 6px;
+    }
+
+    .brand-logo-title {
+        font-size: 14.5px;
+    }
+
+    .top-brand-bar .btn-tool {
+        min-height: 38px;
+        padding: 6px 10px;
+        font-size: 13.5px;
+    }
+
+    .step-card {
+        padding: 8px 10px;
+        margin-bottom: 8px;
+    }
+
+    .step-card.is-collapsed .step-header-toggle {
+        margin-bottom: 0;
+    }
+
+    .step-header {
+        margin-bottom: 6px;
+        font-size: 12px;
+    }
+
+    .btn-tool {
+        min-height: 42px;
+        font-size: 14.5px;
+        padding: 7px 10px;
+    }
+
+    .options-bar,
+    .fit-mode-bar {
+        margin-top: 6px;
+        padding-top: 6px;
+        gap: 6px;
+    }
+
+    .fit-mode-buttons {
+        width: 100%;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .btn-fit-mode {
+        min-height: 36px;
+        font-size: 12.5px;
+        padding: 5px 8px;
+    }
+
+    .workspace-with-ads {
+        padding: 10px 4px 24px;
+    }
+
+    .adx-wrap {
+        padding-top: 14px;
+    }
+}
+
+/* --- Bản in A4: tuyệt đối không dính width/scale của màn hình --- */
+@media print {
+    .workspace-with-ads > #a4-scale-viewport,
+    #a4-scale-viewport {
+        width: auto !important;
+        max-width: none !important;
+        height: auto !important;
+        margin: 0 !important;
+    }
+
+    #a4-sheets-wrapper {
+        transform: none !important;
+        margin: 0 !important;
+    }
+}
+

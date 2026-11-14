@@ -1,0 +1,1756 @@
+{
+  "i-Learn Smart Start|2|Unit 1: Feelings": {
+    "tracing_pool": [
+      {
+        "word": "happy",
+        "phonetic": "/ˈhæp.i/",
+        "meaning_vi": "vui vẻ / hạnh phúc",
+        "image_keyword": "happy"
+      },
+      {
+        "word": "sad",
+        "phonetic": "/sæd/",
+        "meaning_vi": "buồn",
+        "image_keyword": "sad"
+      },
+      {
+        "word": "fine",
+        "phonetic": "/faɪn/",
+        "meaning_vi": "khỏe / ổn",
+        "image_keyword": "fine"
+      },
+      {
+        "word": "great",
+        "phonetic": "/ɡreɪt/",
+        "meaning_vi": "tuyệt vời / rất khỏe",
+        "image_keyword": "great"
+      },
+      {
+        "word": "scared",
+        "phonetic": "/skeəd/",
+        "meaning_vi": "sợ hãi",
+        "image_keyword": "scared"
+      },
+      {
+        "word": "bored",
+        "phonetic": "/bɔːd/",
+        "meaning_vi": "chán nản",
+        "image_keyword": "bored"
+      },
+      {
+        "word": "hungry",
+        "phonetic": "/ˈhʌŋ.ɡri/",
+        "meaning_vi": "đói bụng",
+        "image_keyword": "hungry"
+      },
+      {
+        "word": "thirsty",
+        "phonetic": "/ˈθɜː.sti/",
+        "meaning_vi": "khát nước",
+        "image_keyword": "thirsty"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "How are you?",
+        "a": "I'm happy."
+      },
+      {
+        "q": "What's your name?",
+        "a": "My name's Minh."
+      },
+      {
+        "q": "Look at Kim! She wants some water.",
+        "a": "Kim's thirsty."
+      },
+      {
+        "q": "Look at Bill! He wants a sandwich.",
+        "a": "Bill's hungry."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "How ______ you? - I'm fine, thank you.",
+        "options": [
+          "am",
+          "is",
+          "can",
+          "are"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Mẫu câu hỏi thăm sức khỏe/cảm xúc: 'How are you?'."
+      },
+      {
+        "question_stem": "How are you? - ______ great!",
+        "options": [
+          "It's",
+          "This",
+          "Touch",
+          "I'm"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Trả lời cho 'How are you?' bắt đầu bằng 'I'm...' (I am...)."
+      },
+      {
+        "question_stem": "I want to eat some noodles. I'm ______ (đói bụng).",
+        "options": [
+          "thirsty",
+          "scared",
+          "hungry",
+          "bored"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Muốn ăn mì là đang đói bụng ('hungry')."
+      },
+      {
+        "question_stem": "I want to drink some water. I'm ______ (khát nước).",
+        "options": [
+          "hungry",
+          "thirsty",
+          "sad",
+          "fine"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Muốn uống nước là đang khát nước ('thirsty')."
+      },
+      {
+        "question_stem": "What's your ______? - My name's Lola.",
+        "options": [
+          "name",
+          "old",
+          "color",
+          "book"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Mẫu câu hỏi tên: 'What's your name?'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "How are you? - I'm _________ (vui vẻ).",
+        "correct_word": "happy",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "Ben's _________ (đói bụng). He wants a pizza.",
+        "correct_word": "hungry",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "Lucy's _________ (khát nước). She wants some juice.",
+        "correct_word": "thirsty",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "Oh no! It's a big snake. I'm _________ (sợ hãi).",
+        "correct_word": "scared",
+        "first_letter_hint": "s"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "are / How / you / ?",
+        "correct_sentence": "How are you?"
+      },
+      {
+        "scrambled_text": "am / I / happy / .",
+        "correct_sentence": "I am happy."
+      },
+      {
+        "scrambled_text": "is / Minh / hungry / .",
+        "correct_sentence": "Minh is hungry."
+      },
+      {
+        "scrambled_text": "is / What / your / name / ?",
+        "correct_sentence": "What is your name?"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Tom and his friends",
+        "passage_text": "Hi! My name is Tom. Today I am at the park with my friends. I am very happy! Look at Ben! He is running, so Ben is thirsty. Look at Lucy! She wants a banana because Lucy is hungry.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "How is Tom today?",
+            "answer": "He is very happy."
+          },
+          {
+            "id": 2,
+            "question": "Why does Lucy want a banana?",
+            "answer": "Because she is hungry."
+          }
+        ]
+      }
+    ]
+  },
+  "i-Learn Smart Start|2|Unit 2: Shapes": {
+    "tracing_pool": [
+      {
+        "word": "circle",
+        "phonetic": "/ˈsɜː.kəl/",
+        "meaning_vi": "hình tròn",
+        "image_keyword": "circle"
+      },
+      {
+        "word": "square",
+        "phonetic": "/skweər/",
+        "meaning_vi": "hình vuông",
+        "image_keyword": "square"
+      },
+      {
+        "word": "rectangle",
+        "phonetic": "/ˈrek.tæŋ.ɡəl/",
+        "meaning_vi": "hình chữ nhật",
+        "image_keyword": "rectangle"
+      },
+      {
+        "word": "triangle",
+        "phonetic": "/ˈtraɪ.æŋ.ɡəl/",
+        "meaning_vi": "hình tam giác",
+        "image_keyword": "triangle"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What shape is it?",
+        "a": "It's a circle."
+      },
+      {
+        "q": "What shape is the window?",
+        "a": "It's a square."
+      },
+      {
+        "q": "What shape is the door?",
+        "a": "It's a rectangle."
+      },
+      {
+        "q": "What shape has three sides?",
+        "a": "It's a triangle."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "What ______ is it? - It's a square.",
+        "options": [
+          "name",
+          "color",
+          "shape",
+          "old"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Mẫu câu hỏi hình dạng: 'What shape is it?'."
+      },
+      {
+        "question_stem": "What shape is the ball? - It's a ______ (hình tròn).",
+        "options": [
+          "square",
+          "triangle",
+          "rectangle",
+          "circle"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Quả bóng có dạng hình tròn ('circle')."
+      },
+      {
+        "question_stem": "What shape is it? - ______ a triangle.",
+        "options": [
+          "I'm",
+          "They're",
+          "It's",
+          "Are"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Trả lời cho 'What shape is it?' bắt đầu bằng 'It's a...'."
+      },
+      {
+        "question_stem": "This book has four sides. It's a ______ (hình chữ nhật).",
+        "options": [
+          "circle",
+          "rectangle",
+          "triangle",
+          "happy"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'rectangle' nghĩa là hình chữ nhật."
+      },
+      {
+        "question_stem": "It's a yellow ______ (hình tam giác).",
+        "options": [
+          "hungry",
+          "thirsty",
+          "scared",
+          "triangle"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'triangle' nghĩa là hình tam giác."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "What shape is it? - It's a _________ (hình tròn).",
+        "correct_word": "circle",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "What shape is it? - It's a _________ (hình vuông).",
+        "correct_word": "square",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "What shape is it? - It's a _________ (hình chữ nhật).",
+        "correct_word": "rectangle",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "What shape is it? - It's a _________ (hình tam giác).",
+        "correct_word": "triangle",
+        "first_letter_hint": "t"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "shape / What / is / it / ?",
+        "correct_sentence": "What shape is it?"
+      },
+      {
+        "scrambled_text": "a / It's / circle / .",
+        "correct_sentence": "It's a circle."
+      },
+      {
+        "scrambled_text": "is / It / a / square / .",
+        "correct_sentence": "It is a square."
+      },
+      {
+        "scrambled_text": "a / It's / red / triangle / .",
+        "correct_sentence": "It's a red triangle."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Kim's picture of a house",
+        "passage_text": "Hi! I am Kim. Look at my picture of a house! The roof is a red triangle. The window is a blue square. The door is a brown rectangle. And up in the sky, the sun is a yellow circle!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What shape is the window?",
+            "answer": "It is a blue square."
+          },
+          {
+            "id": 2,
+            "question": "What shape is the sun?",
+            "answer": "It is a yellow circle."
+          }
+        ]
+      }
+    ]
+  },
+  "i-Learn Smart Start|2|Unit 3: Numbers": {
+    "tracing_pool": [
+      {
+        "word": "eleven",
+        "phonetic": "/ɪˈlev.ən/",
+        "meaning_vi": "số 11",
+        "image_keyword": "eleven"
+      },
+      {
+        "word": "twelve",
+        "phonetic": "/twelv/",
+        "meaning_vi": "số 12",
+        "image_keyword": "twelve"
+      },
+      {
+        "word": "thirteen",
+        "phonetic": "/ˌθɜːˈtiːn/",
+        "meaning_vi": "số 13",
+        "image_keyword": "thirteen"
+      },
+      {
+        "word": "fourteen",
+        "phonetic": "/ˌfɔːˈtiːn/",
+        "meaning_vi": "số 14",
+        "image_keyword": "fourteen"
+      },
+      {
+        "word": "fifteen",
+        "phonetic": "/ˌfɪfˈtiːn/",
+        "meaning_vi": "số 15",
+        "image_keyword": "fifteen"
+      },
+      {
+        "word": "sixteen",
+        "phonetic": "/ˌsɪkˈstiːn/",
+        "meaning_vi": "số 16",
+        "image_keyword": "sixteen"
+      },
+      {
+        "word": "eighteen",
+        "phonetic": "/ˌeɪˈtiːn/",
+        "meaning_vi": "số 18",
+        "image_keyword": "eighteen"
+      },
+      {
+        "word": "twenty",
+        "phonetic": "/ˈtwen.ti/",
+        "meaning_vi": "số 20",
+        "image_keyword": "twenty"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "How many circles are there?",
+        "a": "Twelve circles."
+      },
+      {
+        "q": "How many triangles are there?",
+        "a": "There are fifteen triangles."
+      },
+      {
+        "q": "How many flowers are there?",
+        "a": "There are nineteen flowers."
+      },
+      {
+        "q": "What number is ten plus ten?",
+        "a": "Twenty."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "How ______ squares are there? - Fourteen squares.",
+        "options": [
+          "old",
+          "many",
+          "shape",
+          "color"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Mẫu câu hỏi số lượng: 'How many ... are there?'."
+      },
+      {
+        "question_stem": "How many balls are there? - There ______ sixteen balls.",
+        "options": [
+          "is",
+          "am",
+          "are",
+          "have"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'sixteen balls' là danh từ số nhiều nên dùng 'There are'."
+      },
+      {
+        "question_stem": "Ten plus two is ______ (12).",
+        "options": [
+          "twelve",
+          "eleven",
+          "thirteen",
+          "twenty"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "10 cộng 2 bằng 12 ('twelve')."
+      },
+      {
+        "question_stem": "There are seventeen ______ on the table.",
+        "options": [
+          "book",
+          "a book",
+          "books",
+          "an book"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Sau số đếm 'seventeen' (17) cần danh từ số nhiều có '-s' ('books')."
+      },
+      {
+        "question_stem": "Sixteen, seventeen, ______, nineteen, twenty!",
+        "options": [
+          "twelve",
+          "eighteen",
+          "thirteen",
+          "fifteen"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Số đứng giữa 17 ('seventeen') và 19 ('nineteen') là 18 ('eighteen')."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "How many circles are there? - _________ (Mười hai - 12) circles.",
+        "correct_word": "Twelve",
+        "first_letter_hint": "T"
+      },
+      {
+        "sentence_with_blank": "There are _________ (mười lăm - 15) triangles.",
+        "correct_word": "fifteen",
+        "first_letter_hint": "f"
+      },
+      {
+        "sentence_with_blank": "There are _________ (mười tám - 18) pencils in the box.",
+        "correct_word": "eighteen",
+        "first_letter_hint": "e"
+      },
+      {
+        "sentence_with_blank": "There are _________ (hai mươi - 20) rectangles.",
+        "correct_word": "twenty",
+        "first_letter_hint": "t"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "many / How / circles / are / there / ?",
+        "correct_sentence": "How many circles are there?"
+      },
+      {
+        "scrambled_text": "are / There / fourteen / squares / .",
+        "correct_sentence": "There are fourteen squares."
+      },
+      {
+        "scrambled_text": "are / There / twenty / flowers / .",
+        "correct_sentence": "There are twenty flowers."
+      },
+      {
+        "scrambled_text": "twelve / There / are / triangles / .",
+        "correct_sentence": "There are twelve triangles."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about counting shapes in class",
+        "passage_text": "Ben and Lucy are in the classroom. They count the shapes on the board. How many circles are there? There are twelve red circles. How many squares are there? There are fifteen blue squares. And there are twenty yellow stars!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "How many red circles are there?",
+            "answer": "There are twelve red circles."
+          },
+          {
+            "id": 2,
+            "question": "How many blue squares are there?",
+            "answer": "There are fifteen blue squares."
+          }
+        ]
+      }
+    ]
+  },
+  "i-Learn Smart Start|2|Unit 4: Animals": {
+    "tracing_pool": [
+      {
+        "word": "duck",
+        "phonetic": "/dʌk/",
+        "meaning_vi": "con vịt",
+        "image_keyword": "duck"
+      },
+      {
+        "word": "goat",
+        "phonetic": "/ɡəʊt/",
+        "meaning_vi": "con dê",
+        "image_keyword": "goat"
+      },
+      {
+        "word": "pig",
+        "phonetic": "/pɪɡ/",
+        "meaning_vi": "con lợn (heo)",
+        "image_keyword": "pig"
+      },
+      {
+        "word": "cow",
+        "phonetic": "/kaʊ/",
+        "meaning_vi": "con bò sữa",
+        "image_keyword": "cow"
+      },
+      {
+        "word": "farm",
+        "phonetic": "/fɑːm/",
+        "meaning_vi": "nông trại",
+        "image_keyword": "farm"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What's that?",
+        "a": "It's a pig."
+      },
+      {
+        "q": "Is that a cow?",
+        "a": "Yes, it's a black and white cow."
+      },
+      {
+        "q": "What animal says 'Quack, quack'?",
+        "a": "It's a duck."
+      },
+      {
+        "q": "What animal is eating grass?",
+        "a": "It's a white goat."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "What's ______? - It's a goat.",
+        "options": [
+          "these",
+          "that",
+          "are",
+          "am"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Mẫu câu hỏi con vật ở xa: 'What's that?' (Đó là con gì?)."
+      },
+      {
+        "question_stem": "What's that? - It's a pink ______ (con lợn/heo).",
+        "options": [
+          "circle",
+          "square",
+          "twelve",
+          "pig"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'pig' nghĩa là con lợn/heo."
+      },
+      {
+        "question_stem": "Look at the pond! It's a yellow ______ (con vịt).",
+        "options": [
+          "duck",
+          "cow",
+          "goat",
+          "pig"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Bơi dưới ao là con vịt ('duck')."
+      },
+      {
+        "question_stem": "A ______ gives us fresh milk.",
+        "options": [
+          "duck",
+          "bird",
+          "fish",
+          "cow"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Bò sữa ('cow') cho chúng ta sữa tươi."
+      },
+      {
+        "question_stem": "What's that? - ______ a goat.",
+        "options": [
+          "I'm",
+          "It's",
+          "You're",
+          "Are"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Trả lời câu hỏi 'What's that?' bằng 'It's a...'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "What's that? - It's a _________ (con vịt).",
+        "correct_word": "duck",
+        "first_letter_hint": "d"
+      },
+      {
+        "sentence_with_blank": "What's that? - It's a _________ (con dê).",
+        "correct_word": "goat",
+        "first_letter_hint": "g"
+      },
+      {
+        "sentence_with_blank": "What's that? - It's a _________ (con lợn/heo).",
+        "correct_word": "pig",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "What's that? - It's a _________ (con bò).",
+        "correct_word": "cow",
+        "first_letter_hint": "c"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "is / What / that / ?",
+        "correct_sentence": "What is that?"
+      },
+      {
+        "scrambled_text": "a / It's / duck / .",
+        "correct_sentence": "It's a duck."
+      },
+      {
+        "scrambled_text": "is / It / a / pig / .",
+        "correct_sentence": "It is a pig."
+      },
+      {
+        "scrambled_text": "a / It's / big / cow / .",
+        "correct_sentence": "It's a big cow."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about animals on Grandpa's farm",
+        "passage_text": "Tom and Alfie are on Grandpa's farm today. Alfie points and asks: 'What's that, Tom?'. Tom says: 'It's a cow and it's a white goat.' Over there, there is a pink pig and three yellow ducks!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Where are Tom and Alfie today?",
+            "answer": "They are on Grandpa's farm."
+          },
+          {
+            "id": 2,
+            "question": "How many yellow ducks are there?",
+            "answer": "There are three yellow ducks."
+          }
+        ]
+      }
+    ]
+  },
+  "i-Learn Smart Start|2|Unit 5: Free Time Activities": {
+    "tracing_pool": [
+      {
+        "word": "soccer",
+        "phonetic": "/ˈsɒk.ər/",
+        "meaning_vi": "bóng đá",
+        "image_keyword": "soccer"
+      },
+      {
+        "word": "tag",
+        "phonetic": "/tæɡ/",
+        "meaning_vi": "trò chơi đuổi bắt",
+        "image_keyword": "tag"
+      },
+      {
+        "word": "hopscotch",
+        "phonetic": "/ˈhɒp.skɒtʃ/",
+        "meaning_vi": "trò chơi nhảy lò cò",
+        "image_keyword": "hopscotch"
+      },
+      {
+        "word": "hide and seek",
+        "phonetic": "/ˌhaɪd ənd ˈsiːk/",
+        "meaning_vi": "trò chơi trốn tìm",
+        "image_keyword": "hideandseek"
+      },
+      {
+        "word": "ride my bike",
+        "phonetic": "/raɪd maɪ baɪk/",
+        "meaning_vi": "đạp xe đạp",
+        "image_keyword": "bike"
+      },
+      {
+        "word": "read books",
+        "phonetic": "/riːd bʊks/",
+        "meaning_vi": "đọc sách",
+        "image_keyword": "read"
+      },
+      {
+        "word": "listen to music",
+        "phonetic": "/ˈlɪs.ən tuː ˈmjuː.zɪk/",
+        "meaning_vi": "nghe nhạc",
+        "image_keyword": "music"
+      },
+      {
+        "word": "eat snacks",
+        "phonetic": "/iːt snæks/",
+        "meaning_vi": "ăn đồ ăn vặt",
+        "image_keyword": "snacks"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Let's play soccer!",
+        "a": "OK! Let's play."
+      },
+      {
+        "q": "Let's play hide and seek!",
+        "a": "Great! I love hide and seek."
+      },
+      {
+        "q": "What do you do in your free time?",
+        "a": "I ride my bike and read books."
+      },
+      {
+        "q": "What do you do in the evening?",
+        "a": "I listen to music and eat snacks."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "______ play tag! - OK!",
+        "options": [
+          "It's",
+          "I'm",
+          "Are",
+          "Let's"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Mẫu câu rủ bạn cùng chơi trò chơi: 'Let's play...!'."
+      },
+      {
+        "question_stem": "Let's play ______ (trò nhảy lò cò)!",
+        "options": [
+          "books",
+          "hopscotch",
+          "music",
+          "snacks"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'play hopscotch' nghĩa là chơi trò nhảy lò cò."
+      },
+      {
+        "question_stem": "In my free time, I ______ my bike in the park.",
+        "options": [
+          "read",
+          "eat",
+          "ride",
+          "listen"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Cụm từ cố định: 'ride my bike' (đạp xe đạp)."
+      },
+      {
+        "question_stem": "I ______ to music in my bedroom.",
+        "options": [
+          "read",
+          "ride",
+          "play",
+          "listen"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'listen to music' nghĩa là nghe nhạc."
+      },
+      {
+        "question_stem": "I ______ books every day.",
+        "options": [
+          "eat",
+          "ride",
+          "listen",
+          "read"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'read books' nghĩa là đọc sách."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Let's play _________ (bóng đá)!",
+        "correct_word": "soccer",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "Let's play _________ (trốn tìm)!",
+        "correct_word": "hide and seek",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "I _________ (đọc) books in my free time.",
+        "correct_word": "read",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "I eat _________ (đồ ăn vặt) with my sister.",
+        "correct_word": "snacks",
+        "first_letter_hint": "s"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "play / Let's / soccer / !",
+        "correct_sentence": "Let's play soccer!"
+      },
+      {
+        "scrambled_text": "play / Let's / hopscotch / !",
+        "correct_sentence": "Let's play hopscotch!"
+      },
+      {
+        "scrambled_text": "ride / I / my / bike / .",
+        "correct_sentence": "I ride my bike."
+      },
+      {
+        "scrambled_text": "listen / I / to / music / .",
+        "correct_sentence": "I listen to music."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about playtime after school",
+        "passage_text": "After school, Ben, Tom and Lucy are in the yard. Tom says: 'Let's play soccer!'. Ben says: 'OK!'. Lucy says: 'Let's play hopscotch and hide and seek!'. At home in the evening, Tom reads books and listens to music.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What does Tom want to play in the yard?",
+            "answer": "He wants to play soccer."
+          },
+          {
+            "id": 2,
+            "question": "What does Tom do at home in the evening?",
+            "answer": "He reads books and listens to music."
+          }
+        ]
+      }
+    ]
+  },
+  "i-Learn Smart Start|2|Unit 6: Around Town": {
+    "tracing_pool": [
+      {
+        "word": "zoo",
+        "phonetic": "/zuː/",
+        "meaning_vi": "sở thú",
+        "image_keyword": "zoo"
+      },
+      {
+        "word": "beach",
+        "phonetic": "/biːtʃ/",
+        "meaning_vi": "bãi biển",
+        "image_keyword": "beach"
+      },
+      {
+        "word": "park",
+        "phonetic": "/pɑːk/",
+        "meaning_vi": "công viên",
+        "image_keyword": "park"
+      },
+      {
+        "word": "playground",
+        "phonetic": "/ˈpleɪ.ɡraʊnd/",
+        "meaning_vi": "sân chơi",
+        "image_keyword": "playground"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Where do you want to go?",
+        "a": "I want to go to the zoo."
+      },
+      {
+        "q": "It's sunny and hot today.",
+        "a": "I want to go to the beach."
+      },
+      {
+        "q": "Let's ride our bikes!",
+        "a": "I want to go to the park."
+      },
+      {
+        "q": "Let's play on the slide!",
+        "a": "I want to go to the playground."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "I want ______ go to the park.",
+        "options": [
+          "to",
+          "in",
+          "on",
+          "at"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cấu trúc 'I want to go to the...' (Em muốn đi đến...)."
+      },
+      {
+        "question_stem": "I want to go to the ______ (sở thú) to see monkeys and tigers.",
+        "options": [
+          "beach",
+          "playground",
+          "zoo",
+          "classroom"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Xem khỉ và hổ ở sở thú ('zoo')."
+      },
+      {
+        "question_stem": "I want to go to the ______ (bãi biển) to swim in the sea.",
+        "options": [
+          "beach",
+          "zoo",
+          "park",
+          "school"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Tắm biển ở bãi biển ('beach')."
+      },
+      {
+        "question_stem": "I ______ to go to the playground.",
+        "options": [
+          "am",
+          "is",
+          "want",
+          "are"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Chủ ngữ 'I' đi với động từ 'want' (I want to go...)."
+      },
+      {
+        "question_stem": "We play on the swings in the ______ (sân chơi).",
+        "options": [
+          "beach",
+          "cow",
+          "duck",
+          "playground"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'playground' nghĩa là sân chơi."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "I want to go to the _________ (sở thú).",
+        "correct_word": "zoo",
+        "first_letter_hint": "z"
+      },
+      {
+        "sentence_with_blank": "I want to go to the _________ (bãi biển).",
+        "correct_word": "beach",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "I want to go to the _________ (công viên).",
+        "correct_word": "park",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "I want to go to the _________ (sân chơi).",
+        "correct_word": "playground",
+        "first_letter_hint": "p"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "want / I / to / go / to / the / zoo / .",
+        "correct_sentence": "I want to go to the zoo."
+      },
+      {
+        "scrambled_text": "to / I / want / go / to / the / beach / .",
+        "correct_sentence": "I want to go to the beach."
+      },
+      {
+        "scrambled_text": "want / I / to / go / to / the / park / .",
+        "correct_sentence": "I want to go to the park."
+      },
+      {
+        "scrambled_text": "the / I / want / to / go / to / playground / .",
+        "correct_sentence": "I want to go to the playground."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Sunday plans",
+        "passage_text": "Today is Sunday. Mum asks the children: 'Where do you want to go today?'. Kim says: 'I want to go to the zoo to see the bears.' Bill says: 'I want to go to the beach to swim.' And little May says: 'I want to go to the playground!'",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Where does Kim want to go?",
+            "answer": "She wants to go to the zoo."
+          },
+          {
+            "id": 2,
+            "question": "Where does Bill want to go?",
+            "answer": "He wants to go to the beach."
+          }
+        ]
+      }
+    ]
+  },
+  "i-Learn Smart Start|2|Unit 7: Clothes": {
+    "tracing_pool": [
+      {
+        "word": "T-shirt",
+        "phonetic": "/ˈtiː.ʃɜːt/",
+        "meaning_vi": "áo phông / áo thun",
+        "image_keyword": "tshirt"
+      },
+      {
+        "word": "dress",
+        "phonetic": "/dres/",
+        "meaning_vi": "váy liền thân (đầm)",
+        "image_keyword": "dress"
+      },
+      {
+        "word": "hat",
+        "phonetic": "/hæt/",
+        "meaning_vi": "cái mũ",
+        "image_keyword": "hat"
+      },
+      {
+        "word": "shirt",
+        "phonetic": "/ʃɜːt/",
+        "meaning_vi": "áo sơ mi",
+        "image_keyword": "shirt"
+      },
+      {
+        "word": "pants",
+        "phonetic": "/pænts/",
+        "meaning_vi": "quần dài",
+        "image_keyword": "pants"
+      },
+      {
+        "word": "shorts",
+        "phonetic": "/ʃɔːts/",
+        "meaning_vi": "quần đùi",
+        "image_keyword": "shorts"
+      },
+      {
+        "word": "shoes",
+        "phonetic": "/ʃuːz/",
+        "meaning_vi": "đôi giày",
+        "image_keyword": "shoes"
+      },
+      {
+        "word": "socks",
+        "phonetic": "/sɒks/",
+        "meaning_vi": "đôi tất (vớ)",
+        "image_keyword": "socks"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Is this your T-shirt?",
+        "a": "Yes, it is."
+      },
+      {
+        "q": "Is this your dress?",
+        "a": "No, it isn't. It's Lucy's dress."
+      },
+      {
+        "q": "Are these your pants?",
+        "a": "Yes, they are."
+      },
+      {
+        "q": "Are these your socks?",
+        "a": "No, they aren't."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "______ this your hat? - Yes, it is.",
+        "options": [
+          "Are",
+          "Am",
+          "Is",
+          "Do"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'this' và 'your hat' là danh từ số ít nên câu hỏi dùng 'Is'."
+      },
+      {
+        "question_stem": "______ these your shoes? - Yes, they are.",
+        "options": [
+          "Is",
+          "Am",
+          "Can",
+          "Are"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'these' và 'your shoes' là số nhiều nên dùng 'Are'."
+      },
+      {
+        "question_stem": "Is this your shirt? - No, it ______.",
+        "options": [
+          "aren't",
+          "isn't",
+          "don't",
+          "not"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Trả lời phủ định cho 'Is this...?' là 'No, it isn't.'."
+      },
+      {
+        "question_stem": "Are these your shorts? - Yes, ______ are.",
+        "options": [
+          "it",
+          "they",
+          "he",
+          "she"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Trả lời khẳng định cho 'Are these...?' là 'Yes, they are.'."
+      },
+      {
+        "question_stem": "I wear white ______ (đôi tất) and blue shoes.",
+        "options": [
+          "dress",
+          "socks",
+          "hat",
+          "shirt"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'socks' nghĩa là đôi tất/vớ."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Is this your _________ (áo thun)? - Yes, it is.",
+        "correct_word": "T-shirt",
+        "first_letter_hint": "T"
+      },
+      {
+        "sentence_with_blank": "Is this your pink _________ (váy đầm)? - No, it isn't.",
+        "correct_word": "dress",
+        "first_letter_hint": "d"
+      },
+      {
+        "sentence_with_blank": "Are these your _________ (quần dài)? - Yes, they are.",
+        "correct_word": "pants",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "Are these your _________ (đôi giày)? - No, they aren't.",
+        "correct_word": "shoes",
+        "first_letter_hint": "s"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "this / Is / your / T-shirt / ?",
+        "correct_sentence": "Is this your T-shirt?"
+      },
+      {
+        "scrambled_text": "these / Are / your / pants / ?",
+        "correct_sentence": "Are these your pants?"
+      },
+      {
+        "scrambled_text": "is / Yes, / it / .",
+        "correct_sentence": "Yes, it is."
+      },
+      {
+        "scrambled_text": "they / Yes, / are / .",
+        "correct_sentence": "Yes, they are."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Tom's clothes",
+        "passage_text": "Mum is washing the clothes. She asks Tom: 'Is this your blue T-shirt, Tom?'. Tom says: 'Yes, it is!'. Then Mum asks: 'Are these your red shorts and white socks?'. Tom says: 'No, they aren't. They are Ben's shorts and socks!'",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What color is Tom's T-shirt?",
+            "answer": "It is blue."
+          },
+          {
+            "id": 2,
+            "question": "Whose red shorts and white socks are they?",
+            "answer": "They are Ben's shorts and socks."
+          }
+        ]
+      }
+    ]
+  },
+  "i-Learn Smart Start|2|Unit 8: Transportation": {
+    "tracing_pool": [
+      {
+        "word": "bus",
+        "phonetic": "/bʌs/",
+        "meaning_vi": "xe buýt",
+        "image_keyword": "bus"
+      },
+      {
+        "word": "boat",
+        "phonetic": "/bəʊt/",
+        "meaning_vi": "con thuyền",
+        "image_keyword": "boat"
+      },
+      {
+        "word": "plane",
+        "phonetic": "/pleɪn/",
+        "meaning_vi": "máy bay",
+        "image_keyword": "plane"
+      },
+      {
+        "word": "motorbike",
+        "phonetic": "/ˈməʊ.tə.baɪk/",
+        "meaning_vi": "xe máy",
+        "image_keyword": "motorbike"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Can you see the plane in the sky?",
+        "a": "Yes, I can."
+      },
+      {
+        "q": "Can you see the boat on the river?",
+        "a": "No, I can't."
+      },
+      {
+        "q": "What can you see on the road?",
+        "a": "I can see a bus and a motorbike."
+      },
+      {
+        "q": "Can you see the yellow bus?",
+        "a": "Yes, I can."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "______ you see the motorbike? - Yes, I can.",
+        "options": [
+          "Are",
+          "Is",
+          "Can",
+          "Do"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Mẫu câu hỏi bạn có nhìn thấy phương tiện đó không: 'Can you see the...?'."
+      },
+      {
+        "question_stem": "Can you see the boat? - No, I ______.",
+        "options": [
+          "can",
+          "isn't",
+          "aren't",
+          "can't"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Trả lời phủ định cho 'Can you...?' là 'No, I can't.'."
+      },
+      {
+        "question_stem": "Look at the sky! Can you see the ______ (máy bay)?",
+        "options": [
+          "boat",
+          "bus",
+          "plane",
+          "motorbike"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Bay trên bầu trời ('in the sky') là máy bay ('plane')."
+      },
+      {
+        "question_stem": "Look at the water! Can you see the ______ (con thuyền)?",
+        "options": [
+          "bus",
+          "motorbike",
+          "boat",
+          "dress"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Đi trên mặt nước là con thuyền ('boat')."
+      },
+      {
+        "question_stem": "My father rides a ______ (xe máy) to work.",
+        "options": [
+          "plane",
+          "boat",
+          "shirt",
+          "motorbike"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'motorbike' nghĩa là chiếc xe máy."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Can you see the _________ (xe buýt)? - Yes, I can.",
+        "correct_word": "bus",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "Can you see the _________ (con thuyền)? - No, I can't.",
+        "correct_word": "boat",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "Can you see the _________ (máy bay)? - Yes, I can.",
+        "correct_word": "plane",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "Can you see the _________ (xe máy)? - Yes, I can.",
+        "correct_word": "motorbike",
+        "first_letter_hint": "m"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "you / Can / see / the / motorbike / ?",
+        "correct_sentence": "Can you see the motorbike?"
+      },
+      {
+        "scrambled_text": "see / Can / you / the / plane / ?",
+        "correct_sentence": "Can you see the plane?"
+      },
+      {
+        "scrambled_text": "can / Yes, / I / .",
+        "correct_sentence": "Yes, I can."
+      },
+      {
+        "scrambled_text": "can't / No, / I / .",
+        "correct_sentence": "No, I can't."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about looking out of the window",
+        "passage_text": "Alfie and Tom are looking out of the window. On the street, they can see a big yellow bus and a red motorbike. In the sky, Tom asks: 'Can you see the white plane, Alfie?'. Alfie says: 'Yes, I can! And I can see a small boat on the lake, too!'",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What can they see on the street?",
+            "answer": "They can see a big yellow bus and a red motorbike."
+          },
+          {
+            "id": 2,
+            "question": "Can Alfie see the white plane in the sky?",
+            "answer": "Yes, he can."
+          }
+        ]
+      }
+    ]
+  },
+  "i-Learn Smart Start|2|Unit 9: Classroom Activities": {
+    "tracing_pool": [
+      {
+        "word": "eraser",
+        "phonetic": "/ɪˈreɪ.zər/",
+        "meaning_vi": "cục tẩy / gôm",
+        "image_keyword": "eraser"
+      },
+      {
+        "word": "ruler",
+        "phonetic": "/ˈruː.lər/",
+        "meaning_vi": "thước kẻ",
+        "image_keyword": "ruler"
+      },
+      {
+        "word": "crayon",
+        "phonetic": "/ˈkreɪ.ɒn/",
+        "meaning_vi": "bút sáp màu",
+        "image_keyword": "crayon"
+      },
+      {
+        "word": "pencil case",
+        "phonetic": "/ˈpen.səl keɪs/",
+        "meaning_vi": "hộp bút",
+        "image_keyword": "pencilcase"
+      },
+      {
+        "word": "count numbers",
+        "phonetic": "/kaʊnt ˈnʌm.bəz/",
+        "meaning_vi": "đếm số",
+        "image_keyword": "count"
+      },
+      {
+        "word": "draw pictures",
+        "phonetic": "/drɔː ˈpɪk.tʃəz/",
+        "meaning_vi": "vẽ tranh",
+        "image_keyword": "draw"
+      },
+      {
+        "word": "spell words",
+        "phonetic": "/spel wɜːdz/",
+        "meaning_vi": "đánh vần từ",
+        "image_keyword": "spell"
+      },
+      {
+        "word": "sing songs",
+        "phonetic": "/sɪŋ sɒŋz/",
+        "meaning_vi": "hát các bài hát",
+        "image_keyword": "sing"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Pick up your eraser!",
+        "a": "OK, teacher!"
+      },
+      {
+        "q": "What can you do in English class?",
+        "a": "I can spell words and sing songs."
+      },
+      {
+        "q": "What can you do with crayons?",
+        "a": "I can draw pictures."
+      },
+      {
+        "q": "What can you do in math class?",
+        "a": "I can count numbers."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Pick ______ your ruler, please!",
+        "options": [
+          "up",
+          "in",
+          "on",
+          "to"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cấu trúc mệnh lệnh trong lớp học: 'Pick up your...' (Hãy nhặt/cầm... của em lên)."
+      },
+      {
+        "question_stem": "I can ______ numbers from one to twenty.",
+        "options": [
+          "count",
+          "draw",
+          "sing",
+          "pick"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cụm từ cố định: 'count numbers' (đếm số)."
+      },
+      {
+        "question_stem": "I have ten colorful ______ to draw pictures.",
+        "options": [
+          "rulers",
+          "erasers",
+          "numbers",
+          "crayons"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Dùng bút sáp màu ('crayons') để vẽ và tô màu tranh."
+      },
+      {
+        "question_stem": "I can ______ songs in music class.",
+        "options": [
+          "count",
+          "spell",
+          "draw",
+          "sing"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'sing songs' nghĩa là hát các bài hát."
+      },
+      {
+        "question_stem": "I put my pen, ruler and eraser in my ______.",
+        "options": [
+          "crayon",
+          "number",
+          "song",
+          "pencil case"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Đựng bút, thước và tẩy trong hộp bút ('pencil case')."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Pick up your _________ (cục tẩy)!",
+        "correct_word": "eraser",
+        "first_letter_hint": "e"
+      },
+      {
+        "sentence_with_blank": "Pick up your _________ (hộp bút)!",
+        "correct_word": "pencil case",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "I can _________ (vẽ) pictures with my crayons.",
+        "correct_word": "draw",
+        "first_letter_hint": "d"
+      },
+      {
+        "sentence_with_blank": "I can _________ (đánh vần) words in English.",
+        "correct_word": "spell",
+        "first_letter_hint": "s"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "up / Pick / your / ruler / !",
+        "correct_sentence": "Pick up your ruler!"
+      },
+      {
+        "scrambled_text": "can / I / count / numbers / .",
+        "correct_sentence": "I can count numbers."
+      },
+      {
+        "scrambled_text": "can / I / draw / pictures / .",
+        "correct_sentence": "I can draw pictures."
+      },
+      {
+        "scrambled_text": "sing / I / can / songs / .",
+        "correct_sentence": "I can sing songs."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about our fun classroom activities",
+        "passage_text": "Hello! I am Lucy. I love going to school. In my pencil case, I have a ruler, an eraser and six crayons. At school, I can count numbers from one to twenty. I can spell words and sing English songs. And I can draw nice pictures for my teacher!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What does Lucy have in her pencil case?",
+            "answer": "She has a ruler, an eraser and six crayons."
+          },
+          {
+            "id": 2,
+            "question": "What can Lucy do at school?",
+            "answer": "She can count numbers, spell words, sing songs and draw pictures."
+          }
+        ]
+      }
+    ]
+  },
+  "i-Learn Smart Start|2|Unit 10: Days of the Week": {
+    "tracing_pool": [
+      {
+        "word": "Monday",
+        "phonetic": "/ˈmʌn.deɪ/",
+        "meaning_vi": "thứ Hai",
+        "image_keyword": "monday"
+      },
+      {
+        "word": "Tuesday",
+        "phonetic": "/ˈtjuːz.deɪ/",
+        "meaning_vi": "thứ Ba",
+        "image_keyword": "tuesday"
+      },
+      {
+        "word": "Wednesday",
+        "phonetic": "/ˈwenz.deɪ/",
+        "meaning_vi": "thứ Tư",
+        "image_keyword": "wednesday"
+      },
+      {
+        "word": "Thursday",
+        "phonetic": "/ˈθɜːz.deɪ/",
+        "meaning_vi": "thứ Năm",
+        "image_keyword": "thursday"
+      },
+      {
+        "word": "Friday",
+        "phonetic": "/ˈfraɪ.deɪ/",
+        "meaning_vi": "thứ Sáu",
+        "image_keyword": "friday"
+      },
+      {
+        "word": "Saturday",
+        "phonetic": "/ˈsæt.ə.deɪ/",
+        "meaning_vi": "thứ Bảy",
+        "image_keyword": "saturday"
+      },
+      {
+        "word": "Sunday",
+        "phonetic": "/ˈsʌn.deɪ/",
+        "meaning_vi": "Chủ nhật",
+        "image_keyword": "sunday"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What day is it today?",
+        "a": "It's Monday."
+      },
+      {
+        "q": "What do you do on Saturdays?",
+        "a": "I ride my bike on Saturdays."
+      },
+      {
+        "q": "What do you do on Sundays?",
+        "a": "I go to the park on Sundays."
+      },
+      {
+        "q": "Do you go to school on Fridays?",
+        "a": "Yes, I go to school from Monday to Friday."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "What ______ is it today? - It's Wednesday.",
+        "options": [
+          "day",
+          "shape",
+          "name",
+          "color"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Mẫu câu hỏi thứ trong tuần: 'What day is it today?'."
+      },
+      {
+        "question_stem": "I play soccer ______ Saturdays.",
+        "options": [
+          "in",
+          "at",
+          "on",
+          "to"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Trước các thứ trong tuần luôn dùng giới từ 'on' (on Saturdays)."
+      },
+      {
+        "question_stem": "Today is Monday. Tomorrow is ______ (thứ Ba).",
+        "options": [
+          "Thursday",
+          "Friday",
+          "Tuesday",
+          "Sunday"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Hôm nay là thứ Hai ('Monday') thì ngày mai là thứ Ba ('Tuesday')."
+      },
+      {
+        "question_stem": "Monday, Tuesday, ______, Thursday, Friday!",
+        "options": [
+          "Saturday",
+          "Sunday",
+          "crayon",
+          "Wednesday"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Thứ đứng giữa thứ Ba ('Tuesday') và thứ Năm ('Thursday') là thứ Tư ('Wednesday')."
+      },
+      {
+        "question_stem": "We don't go to school on Saturday and ______ (Chủ nhật).",
+        "options": [
+          "Sunday",
+          "Monday",
+          "Tuesday",
+          "Wednesday"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Học sinh được nghỉ cuối tuần vào thứ Bảy ('Saturday') và Chủ nhật ('Sunday')."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "What day is it today? - It's _________ (thứ Hai).",
+        "correct_word": "Monday",
+        "first_letter_hint": "M"
+      },
+      {
+        "sentence_with_blank": "What day is it today? - It's _________ (thứ Năm).",
+        "correct_word": "Thursday",
+        "first_letter_hint": "T"
+      },
+      {
+        "sentence_with_blank": "I read books on _________ (những ngày thứ Sáu).",
+        "correct_word": "Fridays",
+        "first_letter_hint": "F"
+      },
+      {
+        "sentence_with_blank": "I go to the zoo on _________ (những ngày Chủ nhật).",
+        "correct_word": "Sundays",
+        "first_letter_hint": "S"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "day / What / is / it / today / ?",
+        "correct_sentence": "What day is it today?"
+      },
+      {
+        "scrambled_text": "is / It / Tuesday / .",
+        "correct_sentence": "It is Tuesday."
+      },
+      {
+        "scrambled_text": "play / I / tag / on / Saturdays / .",
+        "correct_sentence": "I play tag on Saturdays."
+      },
+      {
+        "scrambled_text": "ride / I / my / bike / on / Sundays / .",
+        "correct_sentence": "I ride my bike on Sundays."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Ben's fun week",
+        "passage_text": "Hi! My name is Ben. Every week is fun! On Mondays and Wednesdays, I sing songs and draw pictures at school. On Fridays, I play soccer with Tom. On Saturdays, I ride my bike in the park. And on Sundays, I eat snacks and read books at home!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What does Ben do on Fridays?",
+            "answer": "He plays soccer with Tom."
+          },
+          {
+            "id": 2,
+            "question": "What does Ben do on Saturdays?",
+            "answer": "He rides his bike in the park."
+          }
+        ]
+      }
+    ]
+  }
+}

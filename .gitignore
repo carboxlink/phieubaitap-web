@@ -1,0 +1,40 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.venv-dev/
+venv/
+
+# Environment & Secrets
+.env
+.env.local
+
+# SQLite Databases & Temporary WAL/SHM/Journal files (NEVER commit .db)
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+databases/*.db*
+databases/**/*.db*
+databases/backups/
+databases/**/.*.tmp
+
+# Audit, Dump & Temporary Reports
+*_audit.txt
+*_dump.txt
+antigravity_tree.txt
+scripts/*.txt
+data/audit_report.txt
+data/exports/
+exports_for_ai/
+*.bak
+_smoke*.py
+_verify*.py
+_audit*.py
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

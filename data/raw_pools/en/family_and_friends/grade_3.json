@@ -1,0 +1,2216 @@
+{
+  "Family and Friends|3|Unit 1: What's this?": {
+    "tracing_pool": [
+      {
+        "word": "pen",
+        "phonetic": "/pen/",
+        "meaning_vi": "bút mực",
+        "image_keyword": "pen"
+      },
+      {
+        "word": "eraser",
+        "phonetic": "/ɪˈreɪ.zər/",
+        "meaning_vi": "cục tẩy / gôm",
+        "image_keyword": "eraser"
+      },
+      {
+        "word": "pencil",
+        "phonetic": "/ˈpen.səl/",
+        "meaning_vi": "bút chì",
+        "image_keyword": "pencil"
+      },
+      {
+        "word": "ruler",
+        "phonetic": "/ˈruː.lər/",
+        "meaning_vi": "thước kẻ",
+        "image_keyword": "ruler"
+      },
+      {
+        "word": "book",
+        "phonetic": "/bʊk/",
+        "meaning_vi": "quyển sách",
+        "image_keyword": "book"
+      },
+      {
+        "word": "bag",
+        "phonetic": "/bæɡ/",
+        "meaning_vi": "cặp sách",
+        "image_keyword": "bag"
+      },
+      {
+        "word": "door",
+        "phonetic": "/dɔːr/",
+        "meaning_vi": "cửa ra vào",
+        "image_keyword": "door"
+      },
+      {
+        "word": "window",
+        "phonetic": "/ˈwɪn.dəʊ/",
+        "meaning_vi": "cửa sổ",
+        "image_keyword": "window"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What's this?",
+        "a": "It's a pencil."
+      },
+      {
+        "q": "Open the book!",
+        "a": "OK, teacher!"
+      },
+      {
+        "q": "Close the door, please!",
+        "a": "Yes, Miss Bell."
+      },
+      {
+        "q": "Is it an eraser?",
+        "a": "Yes, it is."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "What's ______? - It's a ruler.",
+        "options": [
+          "these",
+          "they",
+          "are",
+          "this"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Câu trả lời là 'It's a ruler' (số ít) nên câu hỏi dùng 'What's this?'."
+      },
+      {
+        "question_stem": "What's this? - It's ______ eraser.",
+        "options": [
+          "a",
+          "two",
+          "an",
+          "are"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'eraser' bắt đầu bằng nguyên âm 'e' nên dùng mạo từ 'an'."
+      },
+      {
+        "question_stem": "______ the window, please! It's cold.",
+        "options": [
+          "Book",
+          "Close",
+          "Bag",
+          "Pen"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Câu mệnh lệnh yêu cầu đóng cửa sổ: 'Close the window!'."
+      },
+      {
+        "question_stem": "______ your bag and take out your book.",
+        "options": [
+          "Open",
+          "Stand",
+          "Sit",
+          "Ruler"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'Open your bag' nghĩa là hãy mở cặp sách ra."
+      },
+      {
+        "question_stem": "What's this? - ______ a blue pen.",
+        "options": [
+          "They're",
+          "I'm",
+          "He's",
+          "It's"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Trả lời cho câu hỏi 'What's this?' dùng 'It's a/an...'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "What's this? - It's a _________ (thước kẻ).",
+        "correct_word": "ruler",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "It is an _________ (cục tẩy).",
+        "correct_word": "eraser",
+        "first_letter_hint": "e"
+      },
+      {
+        "sentence_with_blank": "Open the _________ (cửa sổ), please!",
+        "correct_word": "window",
+        "first_letter_hint": "w"
+      },
+      {
+        "sentence_with_blank": "Close your _________ (quyển sách), please!",
+        "correct_word": "book",
+        "first_letter_hint": "b"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "is / What / this / ?",
+        "correct_sentence": "What is this?"
+      },
+      {
+        "scrambled_text": "a / It / is / pencil / .",
+        "correct_sentence": "It is a pencil."
+      },
+      {
+        "scrambled_text": "the / Open / door / !",
+        "correct_sentence": "Open the door!"
+      },
+      {
+        "scrambled_text": "your / Close / bag / .",
+        "correct_sentence": "Close your bag."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Rosy's school bag",
+        "passage_text": "Hi! My name is Rosy. Look at my pink school bag! Let's open the bag. What's this? It's my new pencil case. In my pencil case, I have a blue pen, a yellow pencil, a white eraser and a long ruler.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What color is Rosy's school bag?",
+            "answer": "It is pink."
+          },
+          {
+            "id": 2,
+            "question": "What does Rosy have in her pencil case?",
+            "answer": "She has a blue pen, a yellow pencil, a white eraser and a long ruler."
+          }
+        ]
+      }
+    ]
+  },
+  "Family and Friends|3|Unit 2: Playtime!": {
+    "tracing_pool": [
+      {
+        "word": "doll",
+        "phonetic": "/dɒl/",
+        "meaning_vi": "búp bê",
+        "image_keyword": "doll"
+      },
+      {
+        "word": "ball",
+        "phonetic": "/bɔːl/",
+        "meaning_vi": "quả bóng",
+        "image_keyword": "ball"
+      },
+      {
+        "word": "teddy bear",
+        "phonetic": "/ˈted.i beər/",
+        "meaning_vi": "gấu bông",
+        "image_keyword": "teddy"
+      },
+      {
+        "word": "car",
+        "phonetic": "/kɑːr/",
+        "meaning_vi": "ô tô đồ chơi",
+        "image_keyword": "car"
+      },
+      {
+        "word": "kite",
+        "phonetic": "/kaɪt/",
+        "meaning_vi": "con diều",
+        "image_keyword": "kite"
+      },
+      {
+        "word": "bike",
+        "phonetic": "/baɪk/",
+        "meaning_vi": "xe đạp",
+        "image_keyword": "bike"
+      },
+      {
+        "word": "train",
+        "phonetic": "/treɪn/",
+        "meaning_vi": "tàu hỏa đồ chơi",
+        "image_keyword": "train"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Is this your teddy bear?",
+        "a": "Yes, it is."
+      },
+      {
+        "q": "Is this your kite?",
+        "a": "No, it isn't. It's my bike."
+      },
+      {
+        "q": "What's your favorite toy?",
+        "a": "My favorite toy is a ball."
+      },
+      {
+        "q": "What's your favorite color?",
+        "a": "It's red."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "This is ______ doll. And that is your car.",
+        "options": [
+          "my",
+          "I",
+          "you",
+          "it"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Trước danh từ 'doll' cần một tính từ sở hữu ('my' - của tôi)."
+      },
+      {
+        "question_stem": "Is this ______ ball? - Yes, it is my ball.",
+        "options": [
+          "you",
+          "I",
+          "are",
+          "your"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'Is this your ball?' nghĩa là 'Đây có phải quả bóng của bạn không?'."
+      },
+      {
+        "question_stem": "Is this your train? - No, it ______.",
+        "options": [
+          "is",
+          "not",
+          "isn't",
+          "aren't"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Trả lời phủ định cho 'Is this...?' là 'No, it isn't.'."
+      },
+      {
+        "question_stem": "What's your ______ toy? - It's a teddy bear.",
+        "options": [
+          "name",
+          "color",
+          "open",
+          "favorite"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'What's your favorite toy?' nghĩa là 'Đồ chơi yêu thích của bạn là gì?'."
+      },
+      {
+        "question_stem": "I ride my ______ in the park.",
+        "options": [
+          "bike",
+          "doll",
+          "kite",
+          "puzzle"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'ride my bike' nghĩa là đạp xe đạp của tôi."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "This is my _________ (gấu bông).",
+        "correct_word": "teddy bear",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "Is this your _________ (con diều)? - Yes, it is.",
+        "correct_word": "kite",
+        "first_letter_hint": "k"
+      },
+      {
+        "sentence_with_blank": "My favorite toy is a _________ (tàu hỏa).",
+        "correct_word": "train",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "Is this _________ (của bạn) bike? - No, it isn't.",
+        "correct_word": "your",
+        "first_letter_hint": "y"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "is / This / my / teddy / bear / .",
+        "correct_sentence": "This is my teddy bear."
+      },
+      {
+        "scrambled_text": "this / Is / your / kite / ?",
+        "correct_sentence": "Is this your kite?"
+      },
+      {
+        "scrambled_text": "favorite / What's / your / toy / ?",
+        "correct_sentence": "What's your favorite toy?"
+      },
+      {
+        "scrambled_text": "is / My / favorite / toy / a / car / .",
+        "correct_sentence": "My favorite toy is a car."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Tim and Rosy's toys",
+        "passage_text": "Hello! I am Tim and this is my cousin Rosy. We have many nice toys. My favorite toy is a red car. I also have a big blue ball and a green kite. Rosy's favorite toy is a doll. She also has a brown teddy bear.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What is Tim's favorite toy?",
+            "answer": "His favorite toy is a red car."
+          },
+          {
+            "id": 2,
+            "question": "What toys does Rosy have?",
+            "answer": "She has a doll and a brown teddy bear."
+          }
+        ]
+      }
+    ]
+  },
+  "Family and Friends|3|Unit 3: This is my nose!": {
+    "tracing_pool": [
+      {
+        "word": "arms",
+        "phonetic": "/ɑːmz/",
+        "meaning_vi": "hai cánh tay",
+        "image_keyword": "arms"
+      },
+      {
+        "word": "nose",
+        "phonetic": "/nəʊz/",
+        "meaning_vi": "cái mũi",
+        "image_keyword": "nose"
+      },
+      {
+        "word": "face",
+        "phonetic": "/feɪs/",
+        "meaning_vi": "khuôn mặt",
+        "image_keyword": "face"
+      },
+      {
+        "word": "legs",
+        "phonetic": "/leɡz/",
+        "meaning_vi": "hai cẳng chân",
+        "image_keyword": "legs"
+      },
+      {
+        "word": "ears",
+        "phonetic": "/ɪəz/",
+        "meaning_vi": "đôi tai",
+        "image_keyword": "ears"
+      },
+      {
+        "word": "fingers",
+        "phonetic": "/ˈfɪŋ.ɡəz/",
+        "meaning_vi": "các ngón tay",
+        "image_keyword": "fingers"
+      },
+      {
+        "word": "hands",
+        "phonetic": "/hændz/",
+        "meaning_vi": "đôi bàn tay",
+        "image_keyword": "hands"
+      },
+      {
+        "word": "eyes",
+        "phonetic": "/aɪz/",
+        "meaning_vi": "đôi mắt",
+        "image_keyword": "eyes"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "This is my nose.",
+        "a": "And this is my face."
+      },
+      {
+        "q": "These are my arms.",
+        "a": "And these are my legs."
+      },
+      {
+        "q": "How many fingers do you have?",
+        "a": "I have ten fingers."
+      },
+      {
+        "q": "Wash your hands and face!",
+        "a": "OK, Mum!"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "______ is my nose.",
+        "options": [
+          "These",
+          "This",
+          "They",
+          "Are"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'my nose' là danh từ số ít (1 cái mũi) nên dùng 'This is'."
+      },
+      {
+        "question_stem": "______ are my arms.",
+        "options": [
+          "This",
+          "It",
+          "These",
+          "Is"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'my arms' là danh từ số nhiều có 's' nên dùng 'These are'."
+      },
+      {
+        "question_stem": "These ______ my ten fingers.",
+        "options": [
+          "is",
+          "am",
+          "a",
+          "are"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'These' luôn đi với động từ to be số nhiều 'are'."
+      },
+      {
+        "question_stem": "This is ______ face.",
+        "options": [
+          "my",
+          "these",
+          "legs",
+          "ears"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'This is my face' nghĩa là 'Đây là khuôn mặt của tôi'."
+      },
+      {
+        "question_stem": "I have two ______ and two ears.",
+        "options": [
+          "eyes",
+          "nose",
+          "face",
+          "mouth"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Sau số đếm 'two' cần một danh từ số nhiều có 's' ('eyes')."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "This is my _________ (cái mũi).",
+        "correct_word": "nose",
+        "first_letter_hint": "n"
+      },
+      {
+        "sentence_with_blank": "These are my _________ (hai cánh tay).",
+        "correct_word": "arms",
+        "first_letter_hint": "a"
+      },
+      {
+        "sentence_with_blank": "These are my _________ (các ngón tay).",
+        "correct_word": "fingers",
+        "first_letter_hint": "f"
+      },
+      {
+        "sentence_with_blank": "This is my _________ (khuôn mặt).",
+        "correct_word": "face",
+        "first_letter_hint": "f"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "is / This / my / nose / .",
+        "correct_sentence": "This is my nose."
+      },
+      {
+        "scrambled_text": "are / These / my / legs / .",
+        "correct_sentence": "These are my legs."
+      },
+      {
+        "scrambled_text": "my / These / are / hands / .",
+        "correct_sentence": "These are my hands."
+      },
+      {
+        "scrambled_text": "is / This / my / face / .",
+        "correct_sentence": "This is my face."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Billy's picture",
+        "passage_text": "Look at Billy's picture of a funny monster! The monster says: 'Hello! This is my big green face and this is my red nose. These are my three blue eyes and these are my four long arms. Look at my hands! These are my ten yellow fingers!'",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What color is the monster's nose?",
+            "answer": "It is red."
+          },
+          {
+            "id": 2,
+            "question": "How many arms does the monster have?",
+            "answer": "It has four long arms."
+          }
+        ]
+      }
+    ]
+  },
+  "Family and Friends|3|Unit 4: He's a hero!": {
+    "tracing_pool": [
+      {
+        "word": "teacher",
+        "phonetic": "/ˈtiː.tʃər/",
+        "meaning_vi": "giáo viên",
+        "image_keyword": "teacher"
+      },
+      {
+        "word": "student",
+        "phonetic": "/ˈstjuː.dənt/",
+        "meaning_vi": "học sinh",
+        "image_keyword": "student"
+      },
+      {
+        "word": "firefighter",
+        "phonetic": "/ˈfaɪəˌfaɪ.tər/",
+        "meaning_vi": "lính cứu hỏa",
+        "image_keyword": "firefighter"
+      },
+      {
+        "word": "pilot",
+        "phonetic": "/ˈpaɪ.lət/",
+        "meaning_vi": "phi công",
+        "image_keyword": "pilot"
+      },
+      {
+        "word": "doctor",
+        "phonetic": "/ˈdɒk.tər/",
+        "meaning_vi": "bác sĩ",
+        "image_keyword": "doctor"
+      },
+      {
+        "word": "farmer",
+        "phonetic": "/ˈfɑː.mər/",
+        "meaning_vi": "nông dân",
+        "image_keyword": "farmer"
+      },
+      {
+        "word": "police officer",
+        "phonetic": "/pəˈliːs ˌɒf.ɪ.sər/",
+        "meaning_vi": "cảnh sát",
+        "image_keyword": "police"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Is she a teacher?",
+        "a": "Yes, she is."
+      },
+      {
+        "q": "Is he a pilot?",
+        "a": "No, he isn't. He's a firefighter."
+      },
+      {
+        "q": "What does your grandpa do?",
+        "a": "He's a farmer."
+      },
+      {
+        "q": "Are you a student?",
+        "a": "Yes, I am."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Look at my uncle! ______ is a firefighter.",
+        "options": [
+          "She",
+          "It",
+          "They",
+          "He"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'my uncle' (chú/bác) là nam giới nên dùng đại từ 'He'."
+      },
+      {
+        "question_stem": "This is my mother. ______ is a doctor.",
+        "options": [
+          "She",
+          "He",
+          "I",
+          "We"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'my mother' (mẹ) là nữ giới nên dùng đại từ 'She'."
+      },
+      {
+        "question_stem": "Is she a doctor? - Yes, she ______.",
+        "options": [
+          "is",
+          "isn't",
+          "he",
+          "are"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Câu trả lời khẳng định cho 'Is she...?' là 'Yes, she is.'."
+      },
+      {
+        "question_stem": "Is he a farmer? - No, he ______.",
+        "options": [
+          "is",
+          "not",
+          "aren't",
+          "isn't"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Trả lời phủ định cho 'Is he...?' là 'No, he isn't.'."
+      },
+      {
+        "question_stem": "My father flies big planes. He is a ______.",
+        "options": [
+          "farmer",
+          "doctor",
+          "student",
+          "pilot"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Người lái máy bay là phi công ('pilot')."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "He is a brave _________ (lính cứu hỏa).",
+        "correct_word": "firefighter",
+        "first_letter_hint": "f"
+      },
+      {
+        "sentence_with_blank": "She is an English _________ (giáo viên).",
+        "correct_word": "teacher",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "Is he a _________ (phi công)? - Yes, he is.",
+        "correct_word": "pilot",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "My brother is a _________ (cảnh sát).",
+        "correct_word": "police officer",
+        "first_letter_hint": "p"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "a / He / is / firefighter / .",
+        "correct_sentence": "He is a firefighter."
+      },
+      {
+        "scrambled_text": "she / Is / a / teacher / ?",
+        "correct_sentence": "Is she a teacher?"
+      },
+      {
+        "scrambled_text": "is / She / a / doctor / .",
+        "correct_sentence": "She is a doctor."
+      },
+      {
+        "scrambled_text": "isn't / No, / he / .",
+        "correct_sentence": "No, he isn't."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Tim's family",
+        "passage_text": "Hi! My name is Tim. I am a student. Look at my family! This is my dad. He is a police officer. This is my mum. She is a doctor at a hospital. And that is my grandpa. He is a firefighter. He is a hero!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Is Tim's dad a farmer?",
+            "answer": "No, he isn't. He is a police officer."
+          },
+          {
+            "id": 2,
+            "question": "What does Tim's mum do?",
+            "answer": "She is a doctor."
+          }
+        ]
+      }
+    ]
+  },
+  "Family and Friends|3|Unit 5: Where's the ball?": {
+    "tracing_pool": [
+      {
+        "word": "seesaw",
+        "phonetic": "/ˈsiː.sɔː/",
+        "meaning_vi": "bập bênh",
+        "image_keyword": "seesaw"
+      },
+      {
+        "word": "slide",
+        "phonetic": "/slaɪd/",
+        "meaning_vi": "cầu trượt",
+        "image_keyword": "slide"
+      },
+      {
+        "word": "goal",
+        "phonetic": "/ɡəʊl/",
+        "meaning_vi": "khung thành / cầu môn",
+        "image_keyword": "goal"
+      },
+      {
+        "word": "tree",
+        "phonetic": "/triː/",
+        "meaning_vi": "cái cây",
+        "image_keyword": "tree"
+      },
+      {
+        "word": "pool",
+        "phonetic": "/puːl/",
+        "meaning_vi": "hồ bơi",
+        "image_keyword": "pool"
+      },
+      {
+        "word": "frisbee",
+        "phonetic": "/ˈfrɪz.bi/",
+        "meaning_vi": "đĩa ném đồ chơi",
+        "image_keyword": "frisbee"
+      },
+      {
+        "word": "ice cream",
+        "phonetic": "/ˈaɪs kriːm/",
+        "meaning_vi": "kem",
+        "image_keyword": "icecream"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Where's the ball?",
+        "a": "It's in the goal."
+      },
+      {
+        "q": "Where's the frisbee?",
+        "a": "It's on the slide."
+      },
+      {
+        "q": "Where's Billy?",
+        "a": "He's under the tree."
+      },
+      {
+        "q": "Is the kite on the seesaw?",
+        "a": "Yes, it is."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "______ is the ball? - It's under the seesaw.",
+        "options": [
+          "What",
+          "Where",
+          "Who",
+          "How"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Dùng 'Where' (Ở đâu) để hỏi vị trí của đồ vật."
+      },
+      {
+        "question_stem": "Where's the ball? - It's ______ the goal!",
+        "options": [
+          "in",
+          "to",
+          "who",
+          "what"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'in the goal' nghĩa là ở bên trong khung thành."
+      },
+      {
+        "question_stem": "The cat is sitting ______ the tree.",
+        "options": [
+          "between",
+          "of",
+          "under",
+          "from"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'under the tree' nghĩa là ở dưới gốc cây."
+      },
+      {
+        "question_stem": "Where is the doll? - It's ______ the slide.",
+        "options": [
+          "who",
+          "are",
+          "two",
+          "on"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'on the slide' nghĩa là ở trên cầu trượt."
+      },
+      {
+        "question_stem": "It is hot today. Let's eat an ______ in the park!",
+        "options": [
+          "seesaw",
+          "ice cream",
+          "slide",
+          "tree"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'eat an ice cream' là ăn một cây kem."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Where's the ball? - It's in the _________ (khung thành).",
+        "correct_word": "goal",
+        "first_letter_hint": "g"
+      },
+      {
+        "sentence_with_blank": "The teddy bear is on the _________ (cầu trượt).",
+        "correct_word": "slide",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "The bag is under the _________ (cái cây).",
+        "correct_word": "tree",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "Rosy and Tim are on the _________ (bập bênh).",
+        "correct_word": "seesaw",
+        "first_letter_hint": "s"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "is / Where / the / ball / ?",
+        "correct_sentence": "Where is the ball?"
+      },
+      {
+        "scrambled_text": "in / It / is / the / goal / .",
+        "correct_sentence": "It is in the goal."
+      },
+      {
+        "scrambled_text": "on / It / is / the / slide / .",
+        "correct_sentence": "It is on the slide."
+      },
+      {
+        "scrambled_text": "under / The / frisbee / is / the / tree / .",
+        "correct_sentence": "The frisbee is under the tree."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about playtime in the park",
+        "passage_text": "Today Tim, Rosy and Billy are in the park. They play with a ball and a frisbee. Oh no! Where is the ball now? Look, it is in the goal! And where is the frisbee? It is on the slide. Billy is tired now. He is sitting under a big green tree and eating an ice cream.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Where is the ball?",
+            "answer": "It is in the goal."
+          },
+          {
+            "id": 2,
+            "question": "Where is Billy sitting?",
+            "answer": "He is sitting under a big green tree."
+          }
+        ]
+      }
+    ]
+  },
+  "Family and Friends|3|Unit 6: Billy's teddy bear!": {
+    "tracing_pool": [
+      {
+        "word": "mum",
+        "phonetic": "/mʌm/",
+        "meaning_vi": "mẹ",
+        "image_keyword": "mum"
+      },
+      {
+        "word": "dad",
+        "phonetic": "/dæd/",
+        "meaning_vi": "bố",
+        "image_keyword": "dad"
+      },
+      {
+        "word": "sister",
+        "phonetic": "/ˈsɪs.tər/",
+        "meaning_vi": "chị / em gái",
+        "image_keyword": "sister"
+      },
+      {
+        "word": "brother",
+        "phonetic": "/ˈbrʌð.ər/",
+        "meaning_vi": "anh / em trai",
+        "image_keyword": "brother"
+      },
+      {
+        "word": "grandma",
+        "phonetic": "/ˈɡræn.mɑː/",
+        "meaning_vi": "bà",
+        "image_keyword": "grandma"
+      },
+      {
+        "word": "grandpa",
+        "phonetic": "/ˈɡræn.pɑː/",
+        "meaning_vi": "ông",
+        "image_keyword": "grandpa"
+      },
+      {
+        "word": "aunt",
+        "phonetic": "/ɑːnt/",
+        "meaning_vi": "cô / dì",
+        "image_keyword": "aunt"
+      },
+      {
+        "word": "uncle",
+        "phonetic": "/ˈʌŋ.kəl/",
+        "meaning_vi": "chú / bác / cậu",
+        "image_keyword": "uncle"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Whose book is this?",
+        "a": "It's Mum's book."
+      },
+      {
+        "q": "Is this Billy's teddy bear?",
+        "a": "Yes, it is."
+      },
+      {
+        "q": "Who is this?",
+        "a": "This is my grandma."
+      },
+      {
+        "q": "Whose umbrella is this?",
+        "a": "It's Grandpa's umbrella."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "This is ______ teddy bear.",
+        "options": [
+          "Billy",
+          "he",
+          "you",
+          "Billy's"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Dùng sở hữu cách `'s` sau tên riêng ('Billy's teddy bear' - gấu bông của Billy)."
+      },
+      {
+        "question_stem": "Look at that bag. It's ______ bag.",
+        "options": [
+          "Mum",
+          "she",
+          "they",
+          "Mum's"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'Mum's bag' nghĩa là chiếc túi của mẹ."
+      },
+      {
+        "question_stem": "My mother's brother is my ______.",
+        "options": [
+          "aunt",
+          "uncle",
+          "sister",
+          "grandma"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Anh/em trai của mẹ là cậu/bác ('uncle')."
+      },
+      {
+        "question_stem": "My father's mother is my ______.",
+        "options": [
+          "grandpa",
+          "brother",
+          "grandma",
+          "uncle"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Mẹ của bố là bà nội ('grandma')."
+      },
+      {
+        "question_stem": "This is Rosy's ______ (con diều).",
+        "options": [
+          "kite",
+          "are",
+          "under",
+          "open"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Sau sở hữu cách 'Rosy's' là một danh từ ('kite')."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "This is _________ (của Billy) teddy bear.",
+        "correct_word": "Billy's",
+        "first_letter_hint": "B"
+      },
+      {
+        "sentence_with_blank": "It is _________ (của bố) bag.",
+        "correct_word": "Dad's",
+        "first_letter_hint": "D"
+      },
+      {
+        "sentence_with_blank": "This is my _________ (ông nội/ngoại) and my grandma.",
+        "correct_word": "grandpa",
+        "first_letter_hint": "g"
+      },
+      {
+        "sentence_with_blank": "Tim is Rosy's _________ (anh/em họ).",
+        "correct_word": "cousin",
+        "first_letter_hint": "c"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "is / This / Billy's / teddy / bear / .",
+        "correct_sentence": "This is Billy's teddy bear."
+      },
+      {
+        "scrambled_text": "is / It / Mum's / book / .",
+        "correct_sentence": "It is Mum's book."
+      },
+      {
+        "scrambled_text": "is / This / Grandma's / umbrella / .",
+        "correct_sentence": "This is Grandma's umbrella."
+      },
+      {
+        "scrambled_text": "my / He / is / uncle / .",
+        "correct_sentence": "He is my uncle."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about the family picnic",
+        "passage_text": "Rosy's family is in the park today. Look at the things on the mat! This is Mum's book and that is Dad's blue bag. Where is Grandma's umbrella? It is under the tree. And look at Billy! He has got his favorite brown teddy bear and Rosy's red ball.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What color is Dad's bag?",
+            "answer": "It is blue."
+          },
+          {
+            "id": 2,
+            "question": "Where is Grandma's umbrella?",
+            "answer": "It is under the tree."
+          }
+        ]
+      }
+    ]
+  },
+  "Family and Friends|3|Unit 7: Are these his trousers?": {
+    "tracing_pool": [
+      {
+        "word": "dress",
+        "phonetic": "/dres/",
+        "meaning_vi": "váy liền thân (đầm)",
+        "image_keyword": "dress"
+      },
+      {
+        "word": "socks",
+        "phonetic": "/sɒks/",
+        "meaning_vi": "đôi tất (vớ)",
+        "image_keyword": "socks"
+      },
+      {
+        "word": "T-shirt",
+        "phonetic": "/ˈtiː.ʃɜːt/",
+        "meaning_vi": "áo thun",
+        "image_keyword": "tshirt"
+      },
+      {
+        "word": "pants",
+        "phonetic": "/pænts/",
+        "meaning_vi": "quần dài",
+        "image_keyword": "pants"
+      },
+      {
+        "word": "shorts",
+        "phonetic": "/ʃɔːts/",
+        "meaning_vi": "quần đùi",
+        "image_keyword": "shorts"
+      },
+      {
+        "word": "shoes",
+        "phonetic": "/ʃuːz/",
+        "meaning_vi": "đôi giày",
+        "image_keyword": "shoes"
+      },
+      {
+        "word": "coat",
+        "phonetic": "/kəʊt/",
+        "meaning_vi": "áo choàng / áo khoác",
+        "image_keyword": "coat"
+      },
+      {
+        "word": "hat",
+        "phonetic": "/hæt/",
+        "meaning_vi": "cái mũ",
+        "image_keyword": "hat"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Is this her dress?",
+        "a": "Yes, it is."
+      },
+      {
+        "q": "Are these his shorts?",
+        "a": "No, they aren't. They're Dad's shorts."
+      },
+      {
+        "q": "Are these her socks?",
+        "a": "Yes, they are."
+      },
+      {
+        "q": "Is this his T-shirt?",
+        "a": "No, it isn't."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Look at Rosy! This is ______ pink dress.",
+        "options": [
+          "his",
+          "he",
+          "her",
+          "she"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'Rosy' là nữ giới nên dùng tính từ sở hữu 'her' (của cô ấy)."
+      },
+      {
+        "question_stem": "Look at Billy! These are ______ blue shorts.",
+        "options": [
+          "her",
+          "his",
+          "he",
+          "they"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'Billy' là nam giới nên dùng tính từ sở hữu 'his' (của cậu ấy)."
+      },
+      {
+        "question_stem": "______ these her shoes? - Yes, they are.",
+        "options": [
+          "Is",
+          "Are",
+          "Am",
+          "Do"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'these' và 'her shoes' là số nhiều nên dùng động từ to be 'Are'."
+      },
+      {
+        "question_stem": "Are these his pants? - No, they ______.",
+        "options": [
+          "isn't",
+          "not",
+          "don't",
+          "aren't"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Trả lời phủ định cho 'Are these...?' là 'No, they aren't.'."
+      },
+      {
+        "question_stem": "Is this her hat? - Yes, ______ is.",
+        "options": [
+          "it",
+          "they",
+          "she",
+          "he"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Câu hỏi số ít 'Is this...?' trả lời 'Yes, it is.'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "This is _________ (của cô ấy) dress.",
+        "correct_word": "her",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "These are _________ (của anh ấy) pants.",
+        "correct_word": "his",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "Are these her _________ (đôi tất)? - Yes, they are.",
+        "correct_word": "socks",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "Is this his _________ (áo khoác)? - No, it isn't.",
+        "correct_word": "coat",
+        "first_letter_hint": "c"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "is / This / her / dress / .",
+        "correct_sentence": "This is her dress."
+      },
+      {
+        "scrambled_text": "these / Are / his / shorts / ?",
+        "correct_sentence": "Are these his shorts?"
+      },
+      {
+        "scrambled_text": "aren't / No, / they / .",
+        "correct_sentence": "No, they aren't."
+      },
+      {
+        "scrambled_text": "are / These / her / white / shoes / .",
+        "correct_sentence": "These are her white shoes."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about helping Mum with the clothes",
+        "passage_text": "Mum and Rosy are putting away the clean clothes. Look at this yellow T-shirt and these blue shorts. They are Billy's clothes. Look at that pink dress and these white socks. They are Rosy's clothes. And these big brown pants are Dad's!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What color is Billy's T-shirt?",
+            "answer": "It is yellow."
+          },
+          {
+            "id": 2,
+            "question": "Whose pink dress is it?",
+            "answer": "It is Rosy's dress."
+          }
+        ]
+      }
+    ]
+  },
+  "Family and Friends|3|Unit 8: Where's Grandma?": {
+    "tracing_pool": [
+      {
+        "word": "kitchen",
+        "phonetic": "/ˈkɪtʃ.ən/",
+        "meaning_vi": "phòng bếp",
+        "image_keyword": "kitchen"
+      },
+      {
+        "word": "living room",
+        "phonetic": "/ˈlɪv.ɪŋ ruːm/",
+        "meaning_vi": "phòng khách",
+        "image_keyword": "livingroom"
+      },
+      {
+        "word": "dining room",
+        "phonetic": "/ˈdaɪ.nɪŋ ruːm/",
+        "meaning_vi": "phòng ăn",
+        "image_keyword": "diningroom"
+      },
+      {
+        "word": "bedroom",
+        "phonetic": "/ˈbed.ruːm/",
+        "meaning_vi": "phòng ngủ",
+        "image_keyword": "bedroom"
+      },
+      {
+        "word": "bathroom",
+        "phonetic": "/ˈbɑːθ.ruːm/",
+        "meaning_vi": "phòng tắm",
+        "image_keyword": "bathroom"
+      },
+      {
+        "word": "garden",
+        "phonetic": "/ˈɡɑː.dən/",
+        "meaning_vi": "khu vườn",
+        "image_keyword": "garden"
+      },
+      {
+        "word": "upstairs",
+        "phonetic": "/ˌʌpˈsteəz/",
+        "meaning_vi": "ở tầng trên",
+        "image_keyword": "upstairs"
+      },
+      {
+        "word": "downstairs",
+        "phonetic": "/ˌdaʊnˈsteəz/",
+        "meaning_vi": "ở tầng dưới",
+        "image_keyword": "downstairs"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Where's Grandma?",
+        "a": "She's in the dining room."
+      },
+      {
+        "q": "Is she in the kitchen?",
+        "a": "No, she isn't."
+      },
+      {
+        "q": "Where are Dad and Billy?",
+        "a": "They're in the garden."
+      },
+      {
+        "q": "Are they in the living room?",
+        "a": "Yes, they are."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Where ______ Grandma? - She's in the kitchen.",
+        "options": [
+          "are",
+          "is",
+          "am",
+          "do"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'Grandma' là chủ ngữ số ít nên dùng động từ to be 'is'."
+      },
+      {
+        "question_stem": "Where ______ Rosy and Tim? - They're upstairs.",
+        "options": [
+          "is",
+          "are",
+          "am",
+          "has"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'Rosy and Tim' (2 người) là chủ ngữ số nhiều nên dùng 'are'."
+      },
+      {
+        "question_stem": "Are they in the bedroom? - Yes, they ______.",
+        "options": [
+          "is",
+          "aren't",
+          "do",
+          "are"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Câu trả lời khẳng định cho 'Are they...?' là 'Yes, they are.'."
+      },
+      {
+        "question_stem": "We eat our family meals in the ______.",
+        "options": [
+          "bathroom",
+          "bedroom",
+          "dining room",
+          "upstairs"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Ăn bữa cơm gia đình ở trong phòng ăn ('dining room')."
+      },
+      {
+        "question_stem": "The bedrooms are ______ on the second floor.",
+        "options": [
+          "upstairs",
+          "garden",
+          "kitchen",
+          "shoes"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Ở trên tầng hai là ở tầng trên ('upstairs')."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Where's Grandma? - She's in the _________ (phòng ăn).",
+        "correct_word": "dining room",
+        "first_letter_hint": "d"
+      },
+      {
+        "sentence_with_blank": "Dad and Grandpa are in the _________ (khu vườn).",
+        "correct_word": "garden",
+        "first_letter_hint": "g"
+      },
+      {
+        "sentence_with_blank": "The living room and the kitchen are _________ (ở tầng dưới).",
+        "correct_word": "downstairs",
+        "first_letter_hint": "d"
+      },
+      {
+        "sentence_with_blank": "Is Billy in the _________ (phòng ngủ)? - Yes, he is.",
+        "correct_word": "bedroom",
+        "first_letter_hint": "b"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "is / Where / Grandma / ?",
+        "correct_sentence": "Where is Grandma?"
+      },
+      {
+        "scrambled_text": "in / She / is / the / dining / room / .",
+        "correct_sentence": "She is in the dining room."
+      },
+      {
+        "scrambled_text": "they / Are / in / the / living / room / ?",
+        "correct_sentence": "Are they in the living room?"
+      },
+      {
+        "scrambled_text": "are / They / upstairs / .",
+        "correct_sentence": "They are upstairs."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Rosy's house",
+        "passage_text": "Welcome to my house! Downstairs, there is a big living room, a dining room and a kitchen. Mum and Grandma are in the kitchen now. Upstairs, there are three bedrooms and a bathroom. Billy is in his bedroom. Dad and Tim are outside in the green garden.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Where are Mum and Grandma?",
+            "answer": "They are in the kitchen."
+          },
+          {
+            "id": 2,
+            "question": "How many bedrooms are there upstairs?",
+            "answer": "There are three bedrooms upstairs."
+          }
+        ]
+      }
+    ]
+  },
+  "Family and Friends|3|Unit 9: Lunchtime!": {
+    "tracing_pool": [
+      {
+        "word": "lunchbox",
+        "phonetic": "/ˈlʌntʃ.bɒks/",
+        "meaning_vi": "hộp cơm trưa",
+        "image_keyword": "lunchbox"
+      },
+      {
+        "word": "sandwich",
+        "phonetic": "/ˈsæn.wɪdʒ/",
+        "meaning_vi": "bánh mì kẹp",
+        "image_keyword": "sandwich"
+      },
+      {
+        "word": "drinks",
+        "phonetic": "/drɪŋks/",
+        "meaning_vi": "đồ uống",
+        "image_keyword": "drinks"
+      },
+      {
+        "word": "banana",
+        "phonetic": "/bəˈnɑː.nə/",
+        "meaning_vi": "quả chuối",
+        "image_keyword": "banana"
+      },
+      {
+        "word": "cookie",
+        "phonetic": "/ˈkʊk.i/",
+        "meaning_vi": "bánh quy",
+        "image_keyword": "cookie"
+      },
+      {
+        "word": "tomato",
+        "phonetic": "/təˈmɑː.təʊ/",
+        "meaning_vi": "quả cà chua",
+        "image_keyword": "tomato"
+      },
+      {
+        "word": "pear",
+        "phonetic": "/peər/",
+        "meaning_vi": "quả lê",
+        "image_keyword": "pear"
+      },
+      {
+        "word": "grapes",
+        "phonetic": "/ɡreɪps/",
+        "meaning_vi": "những quả nho",
+        "image_keyword": "grapes"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What do you have in your lunchbox?",
+        "a": "I have two sandwiches and a banana."
+      },
+      {
+        "q": "Do you have an apple?",
+        "a": "No, I don't. I have a pear."
+      },
+      {
+        "q": "I don't have my lunchbox today!",
+        "a": "Here, share my sandwiches!"
+      },
+      {
+        "q": "Do you have a drink?",
+        "a": "Yes, I have some orange juice."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "I ______ two sandwiches in my lunchbox.",
+        "options": [
+          "am",
+          "have",
+          "is",
+          "are"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Dùng 'I have...' để nói mình có món đồ ăn gì trong hộp cơm."
+      },
+      {
+        "question_stem": "I ______ have a banana, but I have an apple.",
+        "options": [
+          "isn't",
+          "aren't",
+          "don't",
+          "not"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Câu phủ định với chủ ngữ 'I' và động từ 'have' là 'I don't have...'."
+      },
+      {
+        "question_stem": "Look! I have ______ apple and a cookie.",
+        "options": [
+          "a",
+          "two",
+          "an",
+          "some"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'apple' bắt đầu bằng nguyên âm 'a' nên dùng mạo từ 'an'."
+      },
+      {
+        "question_stem": "I have ______ sweet grapes for lunchtime.",
+        "options": [
+          "a",
+          "an",
+          "one",
+          "some"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'grapes' là danh từ số nhiều nên dùng 'some'."
+      },
+      {
+        "question_stem": "It's twelve o'clock. Let's open our ______ and eat!",
+        "options": [
+          "bedrooms",
+          "gardens",
+          "shoes",
+          "lunchboxes"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "12 giờ trưa là giờ mở hộp cơm trưa ('lunchboxes') để ăn."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "I have a cheese _________ (bánh mì kẹp) in my lunchbox.",
+        "correct_word": "sandwich",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "I don't have an apple, but I have a _________ (quả lê).",
+        "correct_word": "pear",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "She has two _________ (bánh quy) and a banana.",
+        "correct_word": "cookies",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "I have some _________ (những quả nho) and a drink.",
+        "correct_word": "grapes",
+        "first_letter_hint": "g"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "have / I / two / sandwiches / .",
+        "correct_sentence": "I have two sandwiches."
+      },
+      {
+        "scrambled_text": "don't / I / have / my / lunchbox / .",
+        "correct_sentence": "I don't have my lunchbox."
+      },
+      {
+        "scrambled_text": "have / I / an / apple / and / a / banana / .",
+        "correct_sentence": "I have an apple and a banana."
+      },
+      {
+        "scrambled_text": "have / I / a / yellow / pear / .",
+        "correct_sentence": "I have a yellow pear."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about lunchtime at school",
+        "passage_text": "It is lunchtime at school. Rosy and Tim sit at the table and open their lunchboxes. Rosy says: 'I have an egg sandwich, a red apple, some grapes and a drink.' Tim looks in his school bag and says: 'Oh no! I don't have my lunchbox today!' Rosy is very kind. She shares her food with Tim.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What does Rosy have in her lunchbox?",
+            "answer": "She has an egg sandwich, a red apple, some grapes and a drink."
+          },
+          {
+            "id": 2,
+            "question": "Does Tim have his lunchbox today?",
+            "answer": "No, he doesn't."
+          }
+        ]
+      }
+    ]
+  },
+  "Family and Friends|3|Unit 10: A new friend!": {
+    "tracing_pool": [
+      {
+        "word": "long",
+        "phonetic": "/lɒŋ/",
+        "meaning_vi": "dài",
+        "image_keyword": "long"
+      },
+      {
+        "word": "short",
+        "phonetic": "/ʃɔːt/",
+        "meaning_vi": "ngắn / thấp",
+        "image_keyword": "short"
+      },
+      {
+        "word": "curly",
+        "phonetic": "/ˈkɜː.li/",
+        "meaning_vi": "xoăn",
+        "image_keyword": "curly"
+      },
+      {
+        "word": "straight",
+        "phonetic": "/streɪt/",
+        "meaning_vi": "thẳng",
+        "image_keyword": "straight"
+      },
+      {
+        "word": "square",
+        "phonetic": "/skweər/",
+        "meaning_vi": "hình vuông",
+        "image_keyword": "square"
+      },
+      {
+        "word": "circle",
+        "phonetic": "/ˈsɜː.kəl/",
+        "meaning_vi": "hình tròn",
+        "image_keyword": "circle"
+      },
+      {
+        "word": "triangle",
+        "phonetic": "/ˈtraɪ.æŋ.ɡəl/",
+        "meaning_vi": "hình tam giác",
+        "image_keyword": "triangle"
+      },
+      {
+        "word": "rectangle",
+        "phonetic": "/ˈrek.tæŋ.ɡəl/",
+        "meaning_vi": "hình chữ nhật",
+        "image_keyword": "rectangle"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What does your new friend look like?",
+        "a": "She has long straight hair and brown eyes."
+      },
+      {
+        "q": "Does Billy have curly hair?",
+        "a": "Yes, he does."
+      },
+      {
+        "q": "How many sides does a triangle have?",
+        "a": "It has three sides."
+      },
+      {
+        "q": "How many sides does a square have?",
+        "a": "It has four equal sides."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "This is my new friend, Alice. She ______ long blond hair.",
+        "options": [
+          "have",
+          "is",
+          "has",
+          "are"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Chủ ngữ ngôi thứ ba số ít 'She' đi với động từ 'has'."
+      },
+      {
+        "question_stem": "Billy doesn't have straight hair. He ______ short curly hair.",
+        "options": [
+          "have",
+          "has",
+          "am",
+          "don't"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Chủ ngữ 'He' đi với 'has'."
+      },
+      {
+        "question_stem": "It has got three sides. What shape is it? - It's a ______.",
+        "options": [
+          "square",
+          "circle",
+          "rectangle",
+          "triangle"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Hình có 3 cạnh ('three sides') là hình tam giác ('triangle')."
+      },
+      {
+        "question_stem": "A ______ is round and has no sides.",
+        "options": [
+          "circle",
+          "square",
+          "triangle",
+          "rectangle"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hình tròn ('circle') tròn đều và không có cạnh góc."
+      },
+      {
+        "question_stem": "Rosy ______ have blue eyes. She has brown eyes.",
+        "options": [
+          "don't",
+          "isn't",
+          "doesn't",
+          "aren't"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Phủ định của động từ 'have' với chủ ngữ số ít 'Rosy' dùng 'doesn't have'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "She has long _________ (thẳng) black hair.",
+        "correct_word": "straight",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "He has short _________ (xoăn) hair and blue eyes.",
+        "correct_word": "curly",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "A _________ (hình tam giác) has three sides.",
+        "correct_word": "triangle",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "A _________ (hình vuông) has four equal sides.",
+        "correct_word": "square",
+        "first_letter_hint": "s"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "has / She / blue / eyes / .",
+        "correct_sentence": "She has blue eyes."
+      },
+      {
+        "scrambled_text": "has / He / short / curly / hair / .",
+        "correct_sentence": "He has short curly hair."
+      },
+      {
+        "scrambled_text": "doesn't / She / have / brown / eyes / .",
+        "correct_sentence": "She doesn't have brown eyes."
+      },
+      {
+        "scrambled_text": "is / It / a / big / circle / .",
+        "correct_sentence": "It is a big circle."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Rosy's new friends",
+        "passage_text": "Hi! I am Rosy. I have two new friends at school. This is Alice. She has long blond hair and blue eyes. That is Adam. He is tall. He has short curly hair and brown eyes. In art class today, we draw a picture with four squares, three triangles and two circles!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What does Alice look like?",
+            "answer": "She has long blond hair and blue eyes."
+          },
+          {
+            "id": 2,
+            "question": "How many squares and circles do they draw?",
+            "answer": "They draw four squares and two circles."
+          }
+        ]
+      }
+    ]
+  },
+  "Family and Friends|3|Unit 11: I like monkeys!": {
+    "tracing_pool": [
+      {
+        "word": "elephant",
+        "phonetic": "/ˈel.ɪ.fənt/",
+        "meaning_vi": "con voi",
+        "image_keyword": "elephant"
+      },
+      {
+        "word": "giraffe",
+        "phonetic": "/dʒɪˈrɑːf/",
+        "meaning_vi": "hươu cao cổ",
+        "image_keyword": "giraffe"
+      },
+      {
+        "word": "monkey",
+        "phonetic": "/ˈmʌŋ.ki/",
+        "meaning_vi": "con khỉ",
+        "image_keyword": "monkey"
+      },
+      {
+        "word": "snake",
+        "phonetic": "/sneɪk/",
+        "meaning_vi": "con rắn",
+        "image_keyword": "snake"
+      },
+      {
+        "word": "tiger",
+        "phonetic": "/ˈtaɪ.ɡər/",
+        "meaning_vi": "con hổ",
+        "image_keyword": "tiger"
+      },
+      {
+        "word": "parrot",
+        "phonetic": "/ˈpær.ət/",
+        "meaning_vi": "con vẹt",
+        "image_keyword": "parrot"
+      },
+      {
+        "word": "big",
+        "phonetic": "/bɪɡ/",
+        "meaning_vi": "to lớn",
+        "image_keyword": "big"
+      },
+      {
+        "word": "tall",
+        "phonetic": "/tɔːl/",
+        "meaning_vi": "cao",
+        "image_keyword": "tall"
+      },
+      {
+        "word": "little",
+        "phonetic": "/ˈlɪt.əl/",
+        "meaning_vi": "nhỏ bé",
+        "image_keyword": "little"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "I like monkeys!",
+        "a": "They're little and funny."
+      },
+      {
+        "q": "I don't like snakes!",
+        "a": "They're long and scary."
+      },
+      {
+        "q": "Look at the giraffes!",
+        "a": "They're very tall."
+      },
+      {
+        "q": "Look at the elephants!",
+        "a": "They're big and gray."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "I ______ monkeys because they are funny.",
+        "options": [
+          "like",
+          "am",
+          "is",
+          "tall"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Diễn tả sở thích với các con vật (số nhiều) dùng 'I like + danh từ số nhiều'."
+      },
+      {
+        "question_stem": "I ______ like snakes. They are scary!",
+        "options": [
+          "isn't",
+          "don't",
+          "aren't",
+          "not"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Nói không thích con vật gì dùng 'I don't like...'."
+      },
+      {
+        "question_stem": "Look at the giraffes! They have long necks and they are very ______.",
+        "options": [
+          "little",
+          "tall",
+          "short",
+          "square"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Hươu cao cổ có chiếc cổ dài và rất cao ('tall')."
+      },
+      {
+        "question_stem": "Elephants are very ______. They have big ears and a long trunk.",
+        "options": [
+          "little",
+          "big",
+          "short",
+          "thin"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Loài voi rất to lớn ('big')."
+      },
+      {
+        "question_stem": "Look at the green and red ______! It can talk.",
+        "options": [
+          "snake",
+          "parrot",
+          "giraffe",
+          "elephant"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Loài chim nhiều màu sắc biết nói tiếng người là con vẹt ('parrot')."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "I like _________ (những con khỉ) because they are funny.",
+        "correct_word": "monkeys",
+        "first_letter_hint": "m"
+      },
+      {
+        "sentence_with_blank": "I don't like _________ (những con rắn).",
+        "correct_word": "snakes",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "The _________ (hươu cao cổ) are very tall.",
+        "correct_word": "giraffes",
+        "first_letter_hint": "g"
+      },
+      {
+        "sentence_with_blank": "Elephants are _________ (to lớn), and monkeys are little.",
+        "correct_word": "big",
+        "first_letter_hint": "b"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "like / I / monkeys / !",
+        "correct_sentence": "I like monkeys!"
+      },
+      {
+        "scrambled_text": "don't / I / like / elephants / .",
+        "correct_sentence": "I don't like elephants."
+      },
+      {
+        "scrambled_text": "are / They / big / and / tall / .",
+        "correct_sentence": "They are big and tall."
+      },
+      {
+        "scrambled_text": "are / The / monkeys / little / .",
+        "correct_sentence": "The monkeys are little."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about a day at the zoo",
+        "passage_text": "Billy and his family are at the zoo today. Billy looks at the monkeys in the tree. He says: 'I like monkeys! They are little and funny.' Rosy likes giraffes. They are very tall and have brown spots. Tim likes elephants because they are big, but he doesn't like snakes!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Why does Billy like monkeys?",
+            "answer": "Because they are little and funny."
+          },
+          {
+            "id": 2,
+            "question": "What animals doesn't Tim like?",
+            "answer": "He doesn't like snakes."
+          }
+        ]
+      }
+    ]
+  },
+  "Family and Friends|3|Unit 12: Dinnertime!": {
+    "tracing_pool": [
+      {
+        "word": "rice",
+        "phonetic": "/raɪs/",
+        "meaning_vi": "cơm",
+        "image_keyword": "rice"
+      },
+      {
+        "word": "meat",
+        "phonetic": "/miːt/",
+        "meaning_vi": "thịt",
+        "image_keyword": "meat"
+      },
+      {
+        "word": "carrots",
+        "phonetic": "/ˈkær.əts/",
+        "meaning_vi": "cà rốt",
+        "image_keyword": "carrots"
+      },
+      {
+        "word": "yogurt",
+        "phonetic": "/ˈjɒɡ.ət/",
+        "meaning_vi": "sữa chua",
+        "image_keyword": "yogurt"
+      },
+      {
+        "word": "fish",
+        "phonetic": "/fɪʃ/",
+        "meaning_vi": "cá",
+        "image_keyword": "fish"
+      },
+      {
+        "word": "bread",
+        "phonetic": "/bred/",
+        "meaning_vi": "bánh mì",
+        "image_keyword": "bread"
+      },
+      {
+        "word": "milk",
+        "phonetic": "/mɪlk/",
+        "meaning_vi": "sữa",
+        "image_keyword": "milk"
+      },
+      {
+        "word": "juice",
+        "phonetic": "/dʒuːs/",
+        "meaning_vi": "nước ép trái cây",
+        "image_keyword": "juice"
+      },
+      {
+        "word": "water",
+        "phonetic": "/ˈwɔː.tər/",
+        "meaning_vi": "nước lọc",
+        "image_keyword": "water"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Do you like carrots?",
+        "a": "Yes, I do."
+      },
+      {
+        "q": "Do you like fish?",
+        "a": "No, I don't. I like meat and rice."
+      },
+      {
+        "q": "What do you like?",
+        "a": "I like yogurt and bananas."
+      },
+      {
+        "q": "Would you like some orange juice?",
+        "a": "Yes, please!"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "______ you like yogurt? - Yes, I do.",
+        "options": [
+          "Do",
+          "Are",
+          "Is",
+          "Can"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hỏi ai đó có thích món ăn gì không dùng 'Do you like...?'."
+      },
+      {
+        "question_stem": "Do you like carrots? - No, I ______.",
+        "options": [
+          "do",
+          "isn't",
+          "don't",
+          "aren't"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Trả lời phủ định cho 'Do you like...?' là 'No, I don't.'."
+      },
+      {
+        "question_stem": "What ______ you like? - I like rice and fish.",
+        "options": [
+          "do",
+          "are",
+          "is",
+          "have"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Câu hỏi 'What do you like?' (Bạn thích ăn gì?)."
+      },
+      {
+        "question_stem": "I'm thirsty. I'd like some cold ______, please.",
+        "options": [
+          "bread",
+          "carrots",
+          "water",
+          "meat"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Đang khát nước ('thirsty') nên muốn uống nước ('water')."
+      },
+      {
+        "question_stem": "Do you like bread and milk for breakfast? - Yes, I ______.",
+        "options": [
+          "am",
+          "like",
+          "do",
+          "please"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Trả lời khẳng định cho 'Do you...?' là 'Yes, I do.'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Do you like _________ (sữa chua)? - Yes, I do.",
+        "correct_word": "yogurt",
+        "first_letter_hint": "y"
+      },
+      {
+        "sentence_with_blank": "I like _________ (cơm) and fish for dinner.",
+        "correct_word": "rice",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "Rabbits like eating _________ (cà rốt).",
+        "correct_word": "carrots",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "Would you like some apple _________ (nước ép)? - Yes, please.",
+        "correct_word": "juice",
+        "first_letter_hint": "j"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "you / Do / like / carrots / ?",
+        "correct_sentence": "Do you like carrots?"
+      },
+      {
+        "scrambled_text": "do / What / you / like / ?",
+        "correct_sentence": "What do you like?"
+      },
+      {
+        "scrambled_text": "like / I / rice / and / meat / .",
+        "correct_sentence": "I like rice and meat."
+      },
+      {
+        "scrambled_text": "don't / No, / I / .",
+        "correct_sentence": "No, I don't."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about dinnertime with Billy",
+        "passage_text": "It is dinnertime at Rosy's house. The family is in the dining room. Mum has rice, meat, fish and carrots on the table. Rosy likes rice, fish and orange juice. Billy eats his carrots, and then he has some strawberry yogurt for dessert. Everyone likes the dinner very much!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What does Rosy like for dinner?",
+            "answer": "She likes rice, fish and orange juice."
+          },
+          {
+            "id": 2,
+            "question": "What does Billy have for dessert?",
+            "answer": "He has some strawberry yogurt."
+          }
+        ]
+      }
+    ]
+  }
+}

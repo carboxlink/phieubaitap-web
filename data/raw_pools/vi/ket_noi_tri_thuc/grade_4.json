@@ -1,0 +1,366 @@
+{
+  "Tiếng Việt Tiểu Học (Kết Nối Tri Thức)|4|Tuần 10: Danh Từ, Động Từ, Tính Từ & Chủ Ngữ - Vị Ngữ": {
+    "tracing_pool": [
+      {
+        "word": "danh từ",
+        "phonetic": "chỉ sự vật, hiện tượng",
+        "meaning_vi": "người, vật, thời gian, khái niệm",
+        "image_keyword": "book"
+      },
+      {
+        "word": "danh từ riêng",
+        "phonetic": "viết hoa chữ cái đầu",
+        "meaning_vi": "tên người, tên địa lý (Đà Lạt, Hà Nội)",
+        "image_keyword": "city"
+      },
+      {
+        "word": "động từ",
+        "phonetic": "chỉ hoạt động, trạng thái",
+        "meaning_vi": "đi, chạy, suy nghĩ, ngủ, nở...",
+        "image_keyword": "run"
+      },
+      {
+        "word": "tính từ",
+        "phonetic": "chỉ đặc điểm, tính chất",
+        "meaning_vi": "cao, xanh, thông minh, dũng cảm...",
+        "image_keyword": "tall"
+      },
+      {
+        "word": "chủ ngữ",
+        "phonetic": "trả lời Ai? Cái gì?",
+        "meaning_vi": "thành phần chính thứ nhất của câu",
+        "image_keyword": "student"
+      },
+      {
+        "word": "vị ngữ",
+        "phonetic": "trả lời Làm gì? Thế nào?",
+        "meaning_vi": "thành phần chính thứ hai của câu",
+        "image_keyword": "pencil"
+      },
+      {
+        "word": "trạng ngữ",
+        "phonetic": "thành phần phụ của câu",
+        "meaning_vi": "chỉ thời gian, nơi chốn, nguyên nhân",
+        "image_keyword": "clocks"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Danh từ riêng phải được viết như thế nào?",
+        "a": "Phải viết hoa chữ cái đầu của mỗi tiếng tạo thành tên riêng đó."
+      },
+      {
+        "q": "Trong câu 'Mùa xuân, hoa đào nở rộ', từ 'Mùa xuân' là thành phần gì?",
+        "a": "Là Trạng ngữ chỉ thời gian."
+      },
+      {
+        "q": "Nhóm từ 'học tập, nghiên cứu, bay lượn, suy nghĩ' thuộc từ loại nào?",
+        "a": "Thuộc nhóm Động từ (chỉ hoạt động, trạng thái)."
+      },
+      {
+        "q": "Nhóm từ 'trong lành, mát mẻ, rực rỡ, hiền từ' thuộc từ loại nào?",
+        "a": "Thuộc nhóm Tính từ (chỉ đặc điểm, tính chất)."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Cách viết tên địa lý Việt Nam nào sau đây là ĐÚNG quy tắc viết hoa danh từ riêng?",
+        "options": [
+          "Thành Phố đà lạt, Tỉnh lâm đồng",
+          "thành phố Đà lạt, tỉnh Lâm đồng",
+          "thành phố Đà Lạt, tỉnh Lâm Đồng",
+          "Thành phố đà Lạt, tỉnh lâm Đồng"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Danh từ chung ('thành phố, tỉnh') không viết hoa; danh từ riêng ('Đà Lạt, Lâm Đồng') phải viết hoa tất cả các chữ cái đầu của mỗi tiếng."
+      },
+      {
+        "question_stem": "Trong câu 'Những chú chim én đang chao liệng trên bầu trời mùa xuân', bộ phận Chủ ngữ là:",
+        "options": [
+          "Những chú chim én đang",
+          "đang chao liệng",
+          "Những chú chim én",
+          "trên bầu trời mùa xuân"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'Những chú chim én' là chủ thể thực hiện hành động (trả lời câu hỏi 'Con gì?'), đóng vai trò Chủ ngữ."
+      },
+      {
+        "question_stem": "Từ 'ước mơ' trong câu nào dưới đây là DANH TỪ?",
+        "options": [
+          "Em ước mơ trở thành phi hành gia.",
+          "Những ước mơ của em rất đẹp đẽ.",
+          "Chúng em luôn ước mơ về tương lai.",
+          "Bạn Nam đang ước mơ điều gì đó."
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Khi đứng sau lượng từ 'Những' ('Những ước mơ của em'), từ 'ước mơ' đã chuyển thành Danh từ chỉ khái niệm."
+      },
+      {
+        "question_stem": "Xác định Trạng ngữ trong câu: 'Trên những cành cây cao, đàn chim họa mi cất tiếng hót véo von.'",
+        "options": [
+          "đàn chim họa mi",
+          "cất tiếng hót véo von",
+          "những cành cây cao",
+          "Trên những cành cây cao"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'Trên những cành cây cao' đứng đầu câu, ngăn cách với Chủ - Vị bằng dấu phẩy, là Trạng ngữ chỉ nơi chốn."
+      },
+      {
+        "question_stem": "Dòng nào dưới đây chỉ gồm các TÍNH TỪ?",
+        "options": [
+          "bầu trời, dòng sông, ngọn núi, cánh đồng",
+          "ca hát, nhảy múa, suy nghĩ, mong đợi",
+          "mênh mông, chót vót, vàng tươi, dũng cảm",
+          "cơn mưa, buổi sáng, thời gian, kỷ niệm"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Tất cả các từ ở đáp án A đều chỉ đặc điểm, kích thước, màu sắc, phẩm chất (Tính từ)."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Các từ chỉ người, vật, hiện tượng tự nhiên, khái niệm được gọi là _________ (danh từ / động từ).",
+        "correct_word": "danh từ",
+        "first_letter_hint": "d"
+      },
+      {
+        "sentence_with_blank": "Các từ chỉ hoạt động, trạng thái của sự vật được gọi là _________ (động từ / tính từ).",
+        "correct_word": "động từ",
+        "first_letter_hint": "đ"
+      },
+      {
+        "sentence_with_blank": "Thành phần chính thứ nhất của câu nêu tên sự vật được nói đến gọi là _________ (chủ ngữ / vị ngữ).",
+        "correct_word": "chủ ngữ",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "Thành phần phụ đứng đầu câu bổ sung ý nghĩa về thời gian, nơi chốn gọi là _________ (trạng ngữ).",
+        "correct_word": "trạng ngữ",
+        "first_letter_hint": "t"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "Ngoài / cánh / đồng, / những / bông / lúa / chín / vàng / óng / ả / .",
+        "correct_sentence": "Ngoài cánh đồng, những bông lúa chín vàng óng ả."
+      },
+      {
+        "scrambled_text": "Mùa / xuân / đến, / trăm / hoa / đua / nhau / khoe / sắc / .",
+        "correct_sentence": "Mùa xuân đến, trăm hoa đua nhau khoe sắc."
+      },
+      {
+        "scrambled_text": "Hồ / Xuân / Hương / là / viên / ngọc / xanh / của / thành / phố / Đà / Lạt / .",
+        "correct_sentence": "Hồ Xuân Hương là viên ngọc xanh của thành phố Đà Lạt."
+      },
+      {
+        "scrambled_text": "Nhờ / chăm / chỉ / học / tập, / bạn / Minh / đã / đạt / điểm / cao / .",
+        "correct_sentence": "Nhờ chăm chỉ học tập, bạn Minh đã đạt điểm cao."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn văn: Vẻ đẹp của vịnh Hạ Long",
+        "passage_text": "Vào mùa hè, vịnh Hạ Long đón hàng vạn du khách đến tham quan. Mặt biển xanh biếc, êm ả như một tấm thảm lụa khổng lồ. Hàng nghìn hòn đảo đá vôi nhấp nhô trên sóng nước với muôn hình vạn trạng kỳ thú. Những chiếc thuyền buồm lướt nhẹ trên mặt vịnh trong nắng sớm.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Tìm danh từ riêng có trong đoạn văn và giải thích vì sao từ đó được viết hoa.",
+            "answer": "Danh từ riêng là 'Hạ Long', được viết hoa vì là tên địa lý riêng."
+          },
+          {
+            "id": 2,
+            "question": "Xác định Chủ ngữ và Vị ngữ trong câu: 'Những chiếc thuyền buồm lướt nhẹ trên mặt vịnh trong nắng sớm.'",
+            "answer": "Chủ ngữ: 'Những chiếc thuyền buồm' | Vị ngữ: 'lướt nhẹ trên mặt vịnh trong nắng sớm'."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Việt Tiểu Học (Kết Nối Tri Thức)|4|Tuần 25: Thành Ngữ, Tục Ngữ Trạng Nguyên & Các Kiểu Câu": {
+    "tracing_pool": [
+      {
+        "word": "gan vàng dạ sắt",
+        "phonetic": "thành ngữ lòng dũng cảm",
+        "meaning_vi": "ý chí kiên cường, không sợ nguy hiểm",
+        "image_keyword": "brave"
+      },
+      {
+        "word": "nhường cơm sẻ áo",
+        "phonetic": "thành ngữ nhân hậu",
+        "meaning_vi": "giúp đỡ, đùm bọc nhau lúc khó khăn",
+        "image_keyword": "friendly"
+      },
+      {
+        "word": "thẳng như ruột ngựa",
+        "phonetic": "thành ngữ trung thực",
+        "meaning_vi": "tính tình thẳng thắn, không quanh co",
+        "image_keyword": "horse"
+      },
+      {
+        "word": "kiến tha lâu cũng đầy tổ",
+        "phonetic": "tục ngữ kiên trì",
+        "meaning_vi": "kiên trì tích lũy sẽ thành công",
+        "image_keyword": "bug"
+      },
+      {
+        "word": "lá lành đùm lá rách",
+        "phonetic": "tục ngữ đoàn kết",
+        "meaning_vi": "người đủ đầy giúp người hoạn nạn",
+        "image_keyword": "leaf"
+      },
+      {
+        "word": "câu kể",
+        "phonetic": "kết thúc bằng dấu chấm",
+        "meaning_vi": "dùng để kể, tả hoặc giới thiệu",
+        "image_keyword": "book"
+      },
+      {
+        "word": "câu cảm",
+        "phonetic": "bộc lộ cảm xúc",
+        "meaning_vi": "có từ ôi, chao ôi, biết bao...",
+        "image_keyword": "happy"
+      },
+      {
+        "word": "câu khiến",
+        "phonetic": "nêu yêu cầu, đề nghị",
+        "meaning_vi": "có từ hãy, đừng, chớ, nhé...",
+        "image_keyword": "hand"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Đói cho sạch,",
+        "a": "rách cho thơm."
+      },
+      {
+        "q": "Một cây làm chẳng nên non,",
+        "a": "ba cây chụm lại nên hòn núi cao."
+      },
+      {
+        "q": "Người ta là hoa đất.",
+        "a": "Ca ngợi con người là tinh hoa quý giá nhất của đất trời."
+      },
+      {
+        "q": "Lửa thử vàng, gian nan thử sức.",
+        "a": "Khó khăn thử thách giúp rèn luyện bản lĩnh con người."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "[Trạng Nguyên Tiếng Việt] Thành ngữ nào dưới đây nói về lòng dũng cảm, không chùn bước trước gian nguy?",
+        "options": [
+          "Vào sinh ra tử",
+          "Chân yếu tay mềm",
+          "Cưỡi ngựa xem hoa",
+          "Đứng núi này trông núi nọ"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'Vào sinh ra tử' (và 'Gan vàng dạ sắt') ca ngợi lòng dũng cảm vượt qua hiểm nguy."
+      },
+      {
+        "question_stem": "Câu 'Chúng mình hãy cùng nhau giữ gìn vệ sinh lớp học thật sạch sẽ nhé!' thuộc kiểu câu gì?",
+        "options": [
+          "Câu hỏi (câu nghi vấn)",
+          "Câu kể (câu trần thuật)",
+          "Câu khiến (câu cầu khiến)",
+          "Câu cảm (câu cảm thán)"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Câu có từ cầu khiến 'hãy ... nhé!' dùng để đề nghị, kêu gọi bạn bè cùng làm nên là Câu khiến."
+      },
+      {
+        "question_stem": "Điền dấu hỏi hoặc dấu ngã đúng chính tả: 'Các chiến sĩ biên phòng ______ng cảm bảo vệ biên cương Tổ quốc.'",
+        "options": [
+          "dũng (dấu ngã)",
+          "dủng (dấu hỏi)",
+          "giũng (dấu ngã)",
+          "rũng (dấu ngã)"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Từ Hán Việt 'dũng cảm' viết với âm 'd' và thanh ngã ('dũng')."
+      },
+      {
+        "question_stem": "Tục ngữ nào khuyên chúng ta phải biết ơn những người đã dạy dỗ mình nên người?",
+        "options": [
+          "Tấc đất tấc vàng.",
+          "Tay làm hàm nhai, tay quai miệng trễ.",
+          "Không thầy đố mày làm nên.",
+          "Chuồn chuồn bay thấp thì mưa."
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'Không thầy đố mày làm nên' khuyên học trò khắc ghi công ơn thầy cô giáo."
+      },
+      {
+        "question_stem": "Chuyển câu kể 'Phong cảnh Đà Lạt rất đẹp.' thành câu cảm đúng nhất là:",
+        "options": [
+          "Phong cảnh Đà Lạt có đẹp không?",
+          "Bạn hãy đến thăm Đà Lạt đi!",
+          "Đà Lạt là một thành phố trên cao nguyên.",
+          "Chao ôi, phong cảnh Đà Lạt đẹp biết bao!"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Thêm từ cảm thán 'Chao ôi... biết bao!' và dấu chấm than (!) tạo thành câu cảm."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Thương người như thể thương _________ (hoàn thành câu tục ngữ nhân ái).",
+        "correct_word": "thân",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "_________ (Hãy / Đừng) vứt rác bừa bãi ra công viên!",
+        "correct_word": "Đừng",
+        "first_letter_hint": "Đ"
+      },
+      {
+        "sentence_with_blank": "Có _________ (chí / trí) thì nên, có công mài sắt có ngày nên kim.",
+        "correct_word": "chí",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "Bầu ơi thương lấy bí cùng, tuy rằng khác _________ (giống / dống) nhưng chung một giàn.",
+        "correct_word": "giống",
+        "first_letter_hint": "g"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "Một / cây / làm / chẳng / nên / non / .",
+        "correct_sentence": "Một cây làm chẳng nên non."
+      },
+      {
+        "scrambled_text": "Lửa / thử / vàng, / gian / nan / thử / sức / .",
+        "correct_sentence": "Lửa thử vàng, gian nan thử sức."
+      },
+      {
+        "scrambled_text": "Các / em / hãy / tắt / điện / khi / ra / khỏi / phòng / học / !",
+        "correct_sentence": "Các em hãy tắt điện khi ra khỏi phòng học!"
+      },
+      {
+        "scrambled_text": "Chao / ôi, / đêm / trăng / rằm / mới / sáng / làm / sao / !",
+        "correct_sentence": "Chao ôi, đêm trăng rằm mới sáng làm sao!"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn văn: Bài học về sự kiên trì của Nguyễn Hiền",
+        "passage_text": "Thuở nhỏ, nhà Nguyễn Hiền rất nghèo nên cậu phải nghỉ học giữa chừng. Nhưng với lòng hiếu học, mỗi khi đi chăn trâu, cậu đều đứng ngoài cửa lớp lắng nghe thầy giảng bài. Ban đêm, cậu bắt đom đóm bỏ vào vỏ trứng làm đèn đọc sách. Lưng trâu, nền cát đều trở thành trang vở để cậu luyện viết chữ. Nhờ ý chí kiên trì 'có công mài sắt có ngày nên kim', Nguyễn Hiền đã đỗ Trạng nguyên khi mới mười hai tuổi.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Ban đêm không có tiền mua dầu thắp đèn, Nguyễn Hiền đã làm thế nào để đọc sách?",
+            "answer": "Cậu bắt đom đóm bỏ vào vỏ trứng để làm đèn đọc sách."
+          },
+          {
+            "id": 2,
+            "question": "Nhờ lòng hiếu học và sự kiên trì, Nguyễn Hiền đã đạt được thành tựu gì?",
+            "answer": "Cậu đã đỗ Trạng nguyên khi mới mười hai tuổi."
+          }
+        ]
+      }
+    ]
+  }
+}

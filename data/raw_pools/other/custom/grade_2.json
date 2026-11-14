@@ -1,0 +1,372 @@
+{
+  "Luyện Thi TOEIC & TOEFL (Chuẩn ETS)|2|TOEFL Junior Unit 1: Campus Announcements & Student Emails": {
+    "tracing_pool": [
+      {
+        "word": "auditorium",
+        "phonetic": "/ˌɔː.dɪˈtɔː.ri.əm/",
+        "meaning_vi": "hội trường lớn",
+        "image_keyword": "school"
+      },
+      {
+        "word": "postpone",
+        "phonetic": "/pəʊstˈpəʊn/",
+        "meaning_vi": "hoãn lại / dời lịch",
+        "image_keyword": "calendar"
+      },
+      {
+        "word": "mandatory",
+        "phonetic": "/ˈmæn.də.tər.i/",
+        "meaning_vi": "bắt buộc",
+        "image_keyword": "rule"
+      },
+      {
+        "word": "permission slip",
+        "phonetic": "/pəˈmɪʃ.ən slɪp/",
+        "meaning_vi": "giấy xin phép có chữ ký phụ huynh",
+        "image_keyword": "card"
+      },
+      {
+        "word": "cafeteria",
+        "phonetic": "/ˌkæf.əˈtɪə.ri.ə/",
+        "meaning_vi": "nhà ăn tự phục vụ của trường",
+        "image_keyword": "diningroom"
+      },
+      {
+        "word": "deadline",
+        "phonetic": "/ˈded.laɪn/",
+        "meaning_vi": "hạn chót nộp bài",
+        "image_keyword": "clocks"
+      },
+      {
+        "word": "rehearsal",
+        "phonetic": "/rɪˈhɜː.səl/",
+        "meaning_vi": "buổi diễn tập / tổng duyệt",
+        "image_keyword": "music"
+      },
+      {
+        "word": "scholarship",
+        "phonetic": "/ˈskɒl.ə.ʃɪp/",
+        "meaning_vi": "học bổng",
+        "image_keyword": "present"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What does 'postpone the soccer match' mean?",
+        "a": "To delay it to a later date because of bad weather."
+      },
+      {
+        "q": "What must students hand in before going on the school field trip?",
+        "a": "A signed permission slip from their parents."
+      },
+      {
+        "q": "Where will the school orchestra hold its final rehearsal?",
+        "a": "In the main school auditorium."
+      },
+      {
+        "q": "When is the deadline for the history essay?",
+        "a": "This Friday at 4:00 PM."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "[TOEFL Junior] Due to the heavy rainstorm, tomorrow's outdoor track meet has been ______ until next Wednesday.",
+        "options": [
+          "recycled",
+          "graduated",
+          "performed",
+          "postponed"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Do mưa bão lớn nên giải điền kinh ngoài trời bị hoãn lại ('postponed') sang thứ Tư tuần sau."
+      },
+      {
+        "question_stem": "Attendance at Monday's safety assembly in the auditorium is ______ for all eighth-grade students.",
+        "options": [
+          "mandatory",
+          "optional",
+          "delicious",
+          "portable"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'mandatory' nghĩa là bắt buộc đối với toàn bộ học sinh khối 8."
+      },
+      {
+        "question_stem": "Students who wish to join the museum trip must submit a ______ signed by a parent or guardian.",
+        "options": [
+          "cafeteria",
+          "rehearsal",
+          "microscope",
+          "permission slip"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Học sinh muốn tham gia chuyến dã ngoại bảo tàng phải nộp giấy phép có chữ ký phụ huynh ('permission slip')."
+      },
+      {
+        "question_stem": "Please remember that the ______ for submitting your science project is November 20.",
+        "options": [
+          "auditorium",
+          "scholarship",
+          "deadline",
+          "mechanic"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'deadline' nghĩa là hạn chót nộp bài dự án khoa học."
+      },
+      {
+        "question_stem": "The drama club will have a dress ______ on stage this afternoon before tonight's show.",
+        "options": [
+          "cafeteria",
+          "deadline",
+          "pharmacy",
+          "rehearsal"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'dress rehearsal' nghĩa là buổi tổng duyệt trang phục trên sân khấu trước buổi diễn."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "All students must gather in the main _________ (hội trường) at 9:00 AM.",
+        "correct_word": "auditorium",
+        "first_letter_hint": "a"
+      },
+      {
+        "sentence_with_blank": "The outdoor concert was _________ (bị hoãn lại) because of the rain.",
+        "correct_word": "postponed",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "Don't forget to bring your signed _________ (giấy xin phép) by tomorrow.",
+        "correct_word": "permission slip",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "We have a music _________ (buổi tập dượt) after school today.",
+        "correct_word": "rehearsal",
+        "first_letter_hint": "r"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "was / The / soccer / game / postponed / due / to / rain / .",
+        "correct_sentence": "The soccer game was postponed due to rain."
+      },
+      {
+        "scrambled_text": "meet / Please / in / the / school / auditorium / .",
+        "correct_sentence": "Please meet in the school auditorium."
+      },
+      {
+        "scrambled_text": "is / What / the / deadline / for / the / essay / ?",
+        "correct_sentence": "What is the deadline for the essay?"
+      },
+      {
+        "scrambled_text": "must / You / bring / a / signed / permission / slip / .",
+        "correct_sentence": "You must bring a signed permission slip."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "[TOEFL Junior Announcement] Notice from the Music Department",
+        "passage_text": "Attention all members of the Winter Choir: Today's afternoon rehearsal has been moved from Music Room B to the Main Auditorium because the stage lighting technicians need to test the microphones. Rehearsal will begin promptly at 3:30 PM and end at 5:00 PM. Attendance is mandatory for all performers. Also, please hand in your signed permission slips for next week's city concert to Mr. Davis before Friday's deadline.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Why was the choir rehearsal moved to the Main Auditorium?",
+            "answer": "Because the stage lighting technicians need to test the microphones."
+          },
+          {
+            "id": 2,
+            "question": "What must choir members hand in to Mr. Davis before Friday?",
+            "answer": "They must hand in their signed permission slips for next week's city concert."
+          }
+        ]
+      }
+    ]
+  },
+  "Luyện Thi TOEIC & TOEFL (Chuẩn ETS)|2|TOEFL Junior Unit 2: Academic Science & Environment Passages": {
+    "tracing_pool": [
+      {
+        "word": "photosynthesis",
+        "phonetic": "/ˌfəʊ.təʊˈsɪn.θə.sɪs/",
+        "meaning_vi": "quá trình quang hợp",
+        "image_keyword": "leaf"
+      },
+      {
+        "word": "ecosystem",
+        "phonetic": "/ˈiː.kəʊˌsɪs.təm/",
+        "meaning_vi": "hệ sinh thái",
+        "image_keyword": "forest"
+      },
+      {
+        "word": "hibernate",
+        "phonetic": "/ˈhaɪ.bə.neɪt/",
+        "meaning_vi": "ngủ đông",
+        "image_keyword": "bear"
+      },
+      {
+        "word": "predator",
+        "phonetic": "/ˈpred.ə.tər/",
+        "meaning_vi": "động vật săn mồi",
+        "image_keyword": "tiger"
+      },
+      {
+        "word": "camouflage",
+        "phonetic": "/ˈkæm.ə.flɑːʒ/",
+        "meaning_vi": "sự ngụy trang",
+        "image_keyword": "lizard"
+      },
+      {
+        "word": "evaporate",
+        "phonetic": "/ɪˈvæp.ər.eɪt/",
+        "meaning_vi": "bốc hơi (nước)",
+        "image_keyword": "water"
+      },
+      {
+        "word": "atmosphere",
+        "phonetic": "/ˈæt.mə.sfɪər/",
+        "meaning_vi": "bầu khí quyển",
+        "image_keyword": "sky"
+      },
+      {
+        "word": "renewable",
+        "phonetic": "/rɪˈnjuː.ə.bəl/",
+        "meaning_vi": "có thể tái tạo (năng lượng)",
+        "image_keyword": "sun"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "How do green plants make their own food using sunlight?",
+        "a": "Through the process of photosynthesis."
+      },
+      {
+        "q": "Why do bears and frogs sleep through the cold winter months?",
+        "a": "They hibernate to save energy when food is scarce."
+      },
+      {
+        "q": "How do chameleons and arctic foxes hide from predators?",
+        "a": "They use camouflage to blend in with their surroundings."
+      },
+      {
+        "q": "What happens to water in a lake when the sun heats it up?",
+        "a": "It evaporates into the atmosphere."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "[TOEFL Junior Academic] Green plants absorb sunlight, water, and carbon dioxide to produce oxygen through ______.",
+        "options": [
+          "camouflage",
+          "rehearsal",
+          "photosynthesis",
+          "hibernation"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Quá trình cây xanh hấp thụ ánh sáng, nước và CO2 để tạo ra oxy gọi là quang hợp ('photosynthesis')."
+      },
+      {
+        "question_stem": "Many animals use ______ so that their fur or skin matches the color of the trees and rocks around them.",
+        "options": [
+          "camouflage",
+          "atmosphere",
+          "ecosystem",
+          "deadline"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Động vật dùng sự ngụy trang ('camouflage') để màu lông/da tiệp với môi trường xung quanh."
+      },
+      {
+        "question_stem": "Solar power and wind power are examples of clean, ______ energy sources.",
+        "options": [
+          "mandatory",
+          "renewable",
+          "postponed",
+          "hungry"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Năng lượng mặt trời và gió là nguồn năng lượng tái tạo ('renewable energy')."
+      },
+      {
+        "question_stem": "When the sun heats the ocean surface, liquid water ______ and rises into the sky to form clouds.",
+        "options": [
+          "hibernates",
+          "recycles",
+          "postpones",
+          "evaporates"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Khi mặt trời làm nóng mặt biển, nước bốc hơi ('evaporates') bay lên tạo thành mây."
+      },
+      {
+        "question_stem": "Coral reefs support a rich marine ______ where thousands of fish species live together.",
+        "options": [
+          "auditorium",
+          "ecosystem",
+          "cafeteria",
+          "pharmacy"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'marine ecosystem' nghĩa là hệ sinh thái biển."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Bears _________ (ngủ đông) in caves during the freezing winter.",
+        "correct_word": "hibernate",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "Plants release oxygen into the Earth's _________ (bầu khí quyển).",
+        "correct_word": "atmosphere",
+        "first_letter_hint": "a"
+      },
+      {
+        "sentence_with_blank": "Lions and sharks are powerful _________ (động vật săn mồi).",
+        "correct_word": "predators",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "Sunlight is essential for _________ (quá trình quang hợp) in green leaves.",
+        "correct_word": "photosynthesis",
+        "first_letter_hint": "p"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "use / Animals / camouflage / to / hide / from / predators / .",
+        "correct_sentence": "Animals use camouflage to hide from predators."
+      },
+      {
+        "scrambled_text": "is / Solar / power / a / renewable / energy / source / .",
+        "correct_sentence": "Solar power is a renewable energy source."
+      },
+      {
+        "scrambled_text": "Bears / hibernate / during / the / cold / winter / .",
+        "correct_sentence": "Bears hibernate during the cold winter."
+      },
+      {
+        "scrambled_text": "Water / evaporates / when / it / is / heated / .",
+        "correct_sentence": "Water evaporates when it is heated."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "[TOEFL Junior Science Passage] How Animals Survive the Winter",
+        "passage_text": "When winter arrives in northern ecosystems, temperatures drop sharply and food becomes scarce. Different animal species have evolved remarkable strategies to survive. Some birds migrate thousands of miles south to warmer climates. Other mammals, such as brown bears and groundhogs, hibernate in underground dens; their heart rate and breathing slow down dramatically so they can live off stored body fat. Meanwhile, animals that remain active, like the arctic hare, use camouflage by growing thick white fur that blends seamlessly into the snow to hide from predators.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What happens to a hibernating animal's body in winter?",
+            "answer": "Its heart rate and breathing slow down dramatically so it can live off stored body fat."
+          },
+          {
+            "id": 2,
+            "question": "How does the arctic hare use camouflage in winter?",
+            "answer": "It grows thick white fur that blends into the snow to hide from predators."
+          }
+        ]
+      }
+    ]
+  }
+}

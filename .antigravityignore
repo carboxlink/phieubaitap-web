@@ -1,0 +1,10 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.sqlite3
+*.db
+node_modules/
+layout_tree_audit.txt
+*.log
+.git/

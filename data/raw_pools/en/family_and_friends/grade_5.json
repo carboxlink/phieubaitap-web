@@ -1,0 +1,2222 @@
+{
+  "Family and Friends|5|Unit 1: Jim's day": {
+    "tracing_pool": [
+      {
+        "word": "take a shower",
+        "phonetic": "/teɪk ə ˈʃaʊ.ər/",
+        "meaning_vi": "tắm vòi hoa sen",
+        "image_keyword": "shower"
+      },
+      {
+        "word": "brush my teeth",
+        "phonetic": "/brʌʃ maɪ tiːθ/",
+        "meaning_vi": "đánh răng",
+        "image_keyword": "brushteeth"
+      },
+      {
+        "word": "get dressed",
+        "phonetic": "/ɡet drest/",
+        "meaning_vi": "mặc quần áo",
+        "image_keyword": "dressed"
+      },
+      {
+        "word": "catch the bus",
+        "phonetic": "/kætʃ ðə bʌs/",
+        "meaning_vi": "bắt xe buýt",
+        "image_keyword": "bus"
+      },
+      {
+        "word": "walk to school",
+        "phonetic": "/wɔːk tuː skuːl/",
+        "meaning_vi": "đi bộ đến trường",
+        "image_keyword": "walk"
+      },
+      {
+        "word": "have a snack",
+        "phonetic": "/hæv ə snæk/",
+        "meaning_vi": "ăn bữa phụ / ăn nhẹ",
+        "image_keyword": "snack"
+      },
+      {
+        "word": "do my homework",
+        "phonetic": "/duː maɪ ˈhəʊm.wɜːk/",
+        "meaning_vi": "làm bài tập về nhà",
+        "image_keyword": "homework"
+      },
+      {
+        "word": "ride my bike",
+        "phonetic": "/raɪd maɪ baɪk/",
+        "meaning_vi": "đạp xe đạp",
+        "image_keyword": "bike"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What time does Jim get up?",
+        "a": "He gets up at six o'clock every morning."
+      },
+      {
+        "q": "Does she catch the bus to school?",
+        "a": "No, she doesn't. She walks to school."
+      },
+      {
+        "q": "Do you brush your teeth every morning?",
+        "a": "Yes, I do."
+      },
+      {
+        "q": "What does he do in the afternoon?",
+        "a": "He has a snack and does his homework."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Every morning, Tim ______ a shower and gets dressed.",
+        "options": [
+          "takes",
+          "take",
+          "taking",
+          "to take"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chủ ngữ số ít 'Tim' ở thì hiện tại đơn đi với động từ thêm '-s' ('takes a shower')."
+      },
+      {
+        "question_stem": "My brother ______ his teeth twice a day.",
+        "options": [
+          "brush",
+          "brushing",
+          "brushes",
+          "catch"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Động từ kết thúc bằng '-sh' ('brush') khi đi với chủ ngữ số ít thêm '-es' ('brushes')."
+      },
+      {
+        "question_stem": "______ Rosy catch the bus to school? - Yes, she does.",
+        "options": [
+          "Do",
+          "Is",
+          "Does",
+          "Are"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Câu hỏi thì hiện tại đơn với chủ ngữ số ít 'Rosy' dùng trợ động từ 'Does'."
+      },
+      {
+        "question_stem": "He ______ walk to school. He rides his bike every day.",
+        "options": [
+          "doesn't",
+          "don't",
+          "isn't",
+          "aren't"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Câu phủ định với chủ ngữ 'He' dùng 'doesn't + V nguyên thể'."
+      },
+      {
+        "question_stem": "After school, I ______ a snack and do my homework.",
+        "options": [
+          "have",
+          "has",
+          "catch",
+          "walk"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cụm từ cố định: 'have a snack' (ăn nhẹ)."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "I _________ (đánh) my teeth every morning and every night.",
+        "correct_word": "brush",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "He _________ (bắt) the bus to school at six forty-five.",
+        "correct_word": "catches",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "She gets _________ (mặc quần áo) after taking a shower.",
+        "correct_word": "dressed",
+        "first_letter_hint": "d"
+      },
+      {
+        "sentence_with_blank": "We do our _________ (bài tập về nhà) in the evening.",
+        "correct_word": "homework",
+        "first_letter_hint": "h"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "walks / She / to / school / every / day / .",
+        "correct_sentence": "She walks to school every day."
+      },
+      {
+        "scrambled_text": "he / Does / catch / the / bus / ?",
+        "correct_sentence": "Does he catch the bus?"
+      },
+      {
+        "scrambled_text": "doesn't / He / ride / his / bike / to / school / .",
+        "correct_sentence": "He doesn't ride his bike to school."
+      },
+      {
+        "scrambled_text": "my / I / do / homework / after / dinner / .",
+        "correct_sentence": "I do my homework after dinner."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Minh's busy morning",
+        "passage_text": "Minh gets up early at five forty-five every school day. First, he takes a shower and brushes his teeth. Then he gets dressed in his school uniform and has breakfast with his parents. His school is far from his house, so he doesn't walk to school. He catches the bus at six thirty every morning.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What does Minh do first after getting up?",
+            "answer": "He takes a shower and brushes his teeth."
+          },
+          {
+            "id": 2,
+            "question": "How does he go to school?",
+            "answer": "He catches the bus to school."
+          }
+        ]
+      }
+    ]
+  },
+  "Family and Friends|5|Unit 2: Places to go!": {
+    "tracing_pool": [
+      {
+        "word": "café",
+        "phonetic": "/ˈkæf.eɪ/",
+        "meaning_vi": "quán cà phê / ăn nhẹ",
+        "image_keyword": "cafe"
+      },
+      {
+        "word": "sports center",
+        "phonetic": "/ˈspɔːts ˌsen.tər/",
+        "meaning_vi": "trung tâm thể thao",
+        "image_keyword": "sportscenter"
+      },
+      {
+        "word": "market",
+        "phonetic": "/ˈmɑː.kɪt/",
+        "meaning_vi": "ngôi chợ",
+        "image_keyword": "market"
+      },
+      {
+        "word": "playground",
+        "phonetic": "/ˈpleɪ.ɡraʊnd/",
+        "meaning_vi": "sân chơi",
+        "image_keyword": "playground"
+      },
+      {
+        "word": "shopping mall",
+        "phonetic": "/ˈʃɒp.ɪŋ mɔːl/",
+        "meaning_vi": "trung tâm thương mại",
+        "image_keyword": "mall"
+      },
+      {
+        "word": "swimming pool",
+        "phonetic": "/ˈswɪm.ɪŋ puːl/",
+        "meaning_vi": "hồ bơi",
+        "image_keyword": "pool"
+      },
+      {
+        "word": "movie theater",
+        "phonetic": "/ˈmuː.vi ˌθɪə.tər/",
+        "meaning_vi": "rạp chiếu phim",
+        "image_keyword": "cinema"
+      },
+      {
+        "word": "skatepark",
+        "phonetic": "/ˈskeɪt.pɑːk/",
+        "meaning_vi": "sân trượt ván",
+        "image_keyword": "skatepark"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Do you ever go to the movie theater?",
+        "a": "Yes, I sometimes go to the movie theater on Saturdays."
+      },
+      {
+        "q": "How often does he go to the skatepark?",
+        "a": "He always goes to the skatepark after school."
+      },
+      {
+        "q": "Where does your mum go on Sundays?",
+        "a": "She usually goes to the market."
+      },
+      {
+        "q": "Does Rosy go to the sports center?",
+        "a": "No, she never goes to the sports center."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "We ______ go to the swimming pool in summer. We love swimming! (100%)",
+        "options": [
+          "never",
+          "in",
+          "on",
+          "always"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Mức độ 100% (luôn luôn) dùng trạng từ chỉ tần suất 'always'."
+      },
+      {
+        "question_stem": "He doesn't have a skateboard, so he ______ goes to the skatepark. (0%)",
+        "options": [
+          "always",
+          "never",
+          "usually",
+          "often"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Mức độ 0% (không bao giờ) dùng trạng từ 'never'."
+      },
+      {
+        "question_stem": "My family goes to the shopping mall ______ Sundays.",
+        "options": [
+          "in",
+          "at",
+          "to",
+          "on"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Trước các thứ trong tuần ('Sundays') luôn dùng giới từ 'on'."
+      },
+      {
+        "question_stem": "His birthday is ______ November.",
+        "options": [
+          "on",
+          "at",
+          "in",
+          "from"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Trước tên các tháng trong năm ('November') luôn dùng giới từ 'in'."
+      },
+      {
+        "question_stem": "The concert starts ______ seven thirty in the evening.",
+        "options": [
+          "in",
+          "on",
+          "by",
+          "at"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Trước giờ cụ thể ('seven thirty') luôn dùng giới từ 'at'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "I _________ (thường xuyên - 80%) go to the sports center with my friends.",
+        "correct_word": "usually",
+        "first_letter_hint": "u"
+      },
+      {
+        "sentence_with_blank": "She _________ (thỉnh thoảng - 50%) goes to the café at the weekend.",
+        "correct_word": "sometimes",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "The boys love skateboarding at the _________ (sân trượt ván).",
+        "correct_word": "skatepark",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "We watch cartoons at the _________ (rạp chiếu phim).",
+        "correct_word": "movie theater",
+        "first_letter_hint": "m"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "always / I / go / to / the / playground / on / Saturdays / .",
+        "correct_sentence": "I always go to the playground on Saturdays."
+      },
+      {
+        "scrambled_text": "often / He / goes / to / the / sports / center / .",
+        "correct_sentence": "He often goes to the sports center."
+      },
+      {
+        "scrambled_text": "never / She / goes / to / the / skatepark / .",
+        "correct_sentence": "She never goes to the skatepark."
+      },
+      {
+        "scrambled_text": "sometimes / We / go / to / the / shopping / mall / .",
+        "correct_sentence": "We sometimes go to the shopping mall."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Tim and Billy's weekend places",
+        "passage_text": "At the weekend, Tim and his family go to many fun places. On Saturday mornings, Mum always goes to the market to buy fresh fruit and vegetables. In the afternoon, Tim usually goes to the skatepark or the swimming pool with his friends. On Sunday evenings, the family sometimes goes to a nice café or the movie theater.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Where does Mum always go on Saturday mornings?",
+            "answer": "She always goes to the market."
+          },
+          {
+            "id": 2,
+            "question": "Where does Tim usually go on Saturday afternoons?",
+            "answer": "He usually goes to the skatepark or the swimming pool."
+          }
+        ]
+      }
+    ]
+  },
+  "Family and Friends|5|Unit 3: Could you give me a melon, please?": {
+    "tracing_pool": [
+      {
+        "word": "lemonade",
+        "phonetic": "/ˌlem.əˈneɪd/",
+        "meaning_vi": "nước chanh",
+        "image_keyword": "lemonade"
+      },
+      {
+        "word": "mushrooms",
+        "phonetic": "/ˈmʌʃ.ruːmz/",
+        "meaning_vi": "nấm",
+        "image_keyword": "mushrooms"
+      },
+      {
+        "word": "meat",
+        "phonetic": "/miːt/",
+        "meaning_vi": "thịt",
+        "image_keyword": "meat"
+      },
+      {
+        "word": "melon",
+        "phonetic": "/ˈmel.ən/",
+        "meaning_vi": "quả dưa (dưa lưới/dưa hấu)",
+        "image_keyword": "melon"
+      },
+      {
+        "word": "cucumber",
+        "phonetic": "/ˈkjuː.kʌm.bər/",
+        "meaning_vi": "dưa chuột (dưa leo)",
+        "image_keyword": "cucumber"
+      },
+      {
+        "word": "onion",
+        "phonetic": "/ˈʌn.jən/",
+        "meaning_vi": "hành tây",
+        "image_keyword": "onion"
+      },
+      {
+        "word": "soda",
+        "phonetic": "/ˈsəʊ.də/",
+        "meaning_vi": "nước ngọt có ga",
+        "image_keyword": "soda"
+      },
+      {
+        "word": "ice tea",
+        "phonetic": "/ˌaɪs ˈtiː/",
+        "meaning_vi": "trà đá",
+        "image_keyword": "icetea"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Could you give me a melon, please?",
+        "a": "Sure. Here you are."
+      },
+      {
+        "q": "Could we have some ice tea and lemonade, please?",
+        "a": "Of course."
+      },
+      {
+        "q": "Could you help me wash these cucumbers?",
+        "a": "No, sorry. I'm busy cooking now."
+      },
+      {
+        "q": "What do we need for dinner?",
+        "a": "We need some mushrooms, an onion and some rice."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Could you give me ______ onion, please?",
+        "options": [
+          "a",
+          "some",
+          "an",
+          "two"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'onion' là danh từ đếm được số ít bắt đầu bằng nguyên âm 'o' nên dùng mạo từ 'an'."
+      },
+      {
+        "question_stem": "Could we have ______ lemonade and some meat, please?",
+        "options": [
+          "some",
+          "a",
+          "an",
+          "three"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'lemonade' (nước chanh) là danh từ không đếm được nên đi với 'some'."
+      },
+      {
+        "question_stem": "Could you buy ______ melon at the supermarket, please?",
+        "options": [
+          "an",
+          "some",
+          "a",
+          "many"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'melon' là danh từ đếm được số ít bắt đầu bằng phụ âm 'm' nên dùng 'a'."
+      },
+      {
+        "question_stem": "We need three ______ and some mushrooms to make a salad.",
+        "options": [
+          "cucumber",
+          "meat",
+          "soda",
+          "cucumbers"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Sau số đếm 'three' cần danh từ đếm được số nhiều có '-s' ('cucumbers')."
+      },
+      {
+        "question_stem": "Could I have some ice tea, please? - ______ course.",
+        "options": [
+          "In",
+          "Of",
+          "On",
+          "At"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Cụm từ lịch sự đồng ý lời yêu cầu: 'Of course.' (Tất nhiên rồi)."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Could you give me a _________ (quả dưa), please?",
+        "correct_word": "melon",
+        "first_letter_hint": "m"
+      },
+      {
+        "sentence_with_blank": "Could we have some _________ (nấm) and two onions, please?",
+        "correct_word": "mushrooms",
+        "first_letter_hint": "m"
+      },
+      {
+        "sentence_with_blank": "I'd like a cold glass of _________ (nước chanh), please.",
+        "correct_word": "lemonade",
+        "first_letter_hint": "l"
+      },
+      {
+        "sentence_with_blank": "She needs a green _________ (quả dưa chuột) for the salad.",
+        "correct_word": "cucumber",
+        "first_letter_hint": "c"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "you / Could / give / me / a / melon, / please / ?",
+        "correct_sentence": "Could you give me a melon, please?"
+      },
+      {
+        "scrambled_text": "have / Could / we / some / ice / tea, / please / ?",
+        "correct_sentence": "Could we have some ice tea, please?"
+      },
+      {
+        "scrambled_text": "need / We / some / mushrooms / and / an / onion / .",
+        "correct_sentence": "We need some mushrooms and an onion."
+      },
+      {
+        "scrambled_text": "course / Of / ! / Here / you / are / .",
+        "correct_sentence": "Of course! Here you are."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about shopping at the supermarket",
+        "passage_text": "Mum and Rosy are at the supermarket to buy food for dinner. They want to make a big dish of vegetable noodles. Mum says: 'Could you give me two onions, three cucumbers and some mushrooms, please?' Rosy puts them in the basket. Then Rosy asks: 'Could we have a big melon and some lemonade, Mum?' Mum smiles and says: 'Sure!'",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What do Mum and Rosy want to make for dinner?",
+            "answer": "They want to make a big dish of vegetable noodles."
+          },
+          {
+            "id": 2,
+            "question": "What does Rosy ask for?",
+            "answer": "She asks for a big melon and some lemonade."
+          }
+        ]
+      }
+    ]
+  },
+  "Family and Friends|5|Unit 4: Getting around": {
+    "tracing_pool": [
+      {
+        "word": "electric bike",
+        "phonetic": "/ɪˈlek.trɪk baɪk/",
+        "meaning_vi": "xe đạp điện",
+        "image_keyword": "ebike"
+      },
+      {
+        "word": "motorcycle",
+        "phonetic": "/ˈməʊ.təˌsaɪ.kəl/",
+        "meaning_vi": "xe mô-tô / xe máy",
+        "image_keyword": "motorcycle"
+      },
+      {
+        "word": "scooter",
+        "phonetic": "/ˈskuː.tər/",
+        "meaning_vi": "xe trượt / xe tay ga nhỏ",
+        "image_keyword": "scooter"
+      },
+      {
+        "word": "trolley",
+        "phonetic": "/ˈtrɒl.i/",
+        "meaning_vi": "tàu điện",
+        "image_keyword": "trolley"
+      },
+      {
+        "word": "in the middle of",
+        "phonetic": "/ɪn ðə ˈmɪd.əl əv/",
+        "meaning_vi": "ở chính giữa",
+        "image_keyword": "middle"
+      },
+      {
+        "word": "inside",
+        "phonetic": "/ˌɪnˈsaɪd/",
+        "meaning_vi": "ở bên trong",
+        "image_keyword": "inside"
+      },
+      {
+        "word": "on foot",
+        "phonetic": "/ɒn fʊt/",
+        "meaning_vi": "đi bộ",
+        "image_keyword": "walk"
+      },
+      {
+        "word": "by bus",
+        "phonetic": "/baɪ bʌs/",
+        "meaning_vi": "bằng xe buýt",
+        "image_keyword": "bus"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Was there an electric bike in the photo?",
+        "a": "No, there wasn't."
+      },
+      {
+        "q": "Were there any motorcycles in the street?",
+        "a": "Yes, there were lots of motorcycles."
+      },
+      {
+        "q": "Where is the fountain?",
+        "a": "It's in the middle of the park."
+      },
+      {
+        "q": "Where are the passengers?",
+        "a": "They are inside the bus."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Fifty years ago, there ______ any electric bikes in my town.",
+        "options": [
+          "wasn't",
+          "weren't",
+          "aren't",
+          "isn't"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'electric bikes' là số nhiều và có 'Fifty years ago' (quá khứ) nên dùng 'there weren't'."
+      },
+      {
+        "question_stem": "There ______ a big park in the middle of the city.",
+        "options": [
+          "were",
+          "are",
+          "was",
+          "have"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'a big park' là danh từ số ít nên dùng 'There was'."
+      },
+      {
+        "question_stem": "Look! There is a small island in the ______ of the lake.",
+        "options": [
+          "between",
+          "inside",
+          "middle",
+          "by"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Cụm giới từ cố định: 'in the middle of' (ở chính giữa)."
+      },
+      {
+        "question_stem": "It is raining outside, so the children are playing ______ the house.",
+        "options": [
+          "between",
+          "by",
+          "inside",
+          "on"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Trời mưa ở bên ngoài nên trẻ em chơi ở bên trong nhà ('inside the house')."
+      },
+      {
+        "question_stem": "My sister goes to high school by ______ bike.",
+        "options": [
+          "foot",
+          "middle",
+          "electric",
+          "inside"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'electric bike' nghĩa là xe đạp điện."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "There weren't any _________ (xe đạp điện) fifty years ago.",
+        "correct_word": "electric bikes",
+        "first_letter_hint": "e"
+      },
+      {
+        "sentence_with_blank": "There is a statue in the _________ (chính giữa) of the square.",
+        "correct_word": "middle",
+        "first_letter_hint": "m"
+      },
+      {
+        "sentence_with_blank": "The people are sitting _________ (ở bên trong) the train.",
+        "correct_word": "inside",
+        "first_letter_hint": "i"
+      },
+      {
+        "sentence_with_blank": "My father goes to work by _________ (xe máy) every day.",
+        "correct_word": "motorcycle",
+        "first_letter_hint": "m"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "were / There / lots / of / bicycles / in / the / street / .",
+        "correct_sentence": "There were lots of bicycles in the street."
+      },
+      {
+        "scrambled_text": "wasn't / There / a / train / station / in / my / town / .",
+        "correct_sentence": "There wasn't a train station in my town."
+      },
+      {
+        "scrambled_text": "in / The / table / is / the / middle / of / the / room / .",
+        "correct_sentence": "The table is in the middle of the room."
+      },
+      {
+        "scrambled_text": "goes / She / to / school / by / electric / bike / .",
+        "correct_sentence": "She goes to school by electric bike."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about getting around in Viet Nam",
+        "passage_text": "Today there are many ways to get around in cities in Viet Nam. Many people go to work by motorcycle or by bus. Students often go to school on foot, by bicycle or by electric bike. Eighty years ago, our city was very different. There weren't any electric bikes or modern buses. There was an old trolley in the middle of the main street!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "How do students often go to school today?",
+            "answer": "They often go to school on foot, by bicycle or by electric bike."
+          },
+          {
+            "id": 2,
+            "question": "Were there any electric bikes eighty years ago?",
+            "answer": "No, there weren't."
+          }
+        ]
+      }
+    ]
+  },
+  "Family and Friends|5|Unit 5: They had a long trip": {
+    "tracing_pool": [
+      {
+        "word": "Australia",
+        "phonetic": "/ɒsˈtreɪ.li.ə/",
+        "meaning_vi": "nước Úc",
+        "image_keyword": "australia"
+      },
+      {
+        "word": "Thailand",
+        "phonetic": "/ˈtaɪ.lænd/",
+        "meaning_vi": "Thái Lan",
+        "image_keyword": "thailand"
+      },
+      {
+        "word": "Cambodia",
+        "phonetic": "/kæmˈbəʊ.di.ə/",
+        "meaning_vi": "Cam-pu-chia",
+        "image_keyword": "cambodia"
+      },
+      {
+        "word": "Singapore",
+        "phonetic": "/ˌsɪŋ.əˈpɔːr/",
+        "meaning_vi": "Xinh-ga-po",
+        "image_keyword": "singapore"
+      },
+      {
+        "word": "France",
+        "phonetic": "/frɑːns/",
+        "meaning_vi": "nước Pháp",
+        "image_keyword": "france"
+      },
+      {
+        "word": "Germany",
+        "phonetic": "/ˈdʒɜː.mə.ni/",
+        "meaning_vi": "nước Đức",
+        "image_keyword": "germany"
+      },
+      {
+        "word": "humid",
+        "phonetic": "/ˈhjuː.mɪd/",
+        "meaning_vi": "ẩm ướt",
+        "image_keyword": "humid"
+      },
+      {
+        "word": "stormy",
+        "phonetic": "/ˈstɔː.mi/",
+        "meaning_vi": "có giông bão",
+        "image_keyword": "stormy"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Were they in Thailand last month?",
+        "a": "Yes, they were."
+      },
+      {
+        "q": "Did they have a good trip?",
+        "a": "Yes, they did. They had a wonderful trip!"
+      },
+      {
+        "q": "What was the weather like in Singapore?",
+        "a": "It was hot and humid."
+      },
+      {
+        "q": "Did she have an umbrella when it rained?",
+        "a": "No, she didn't. She was all wet!"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Last summer, my uncle and aunt ______ in France for two weeks.",
+        "options": [
+          "was",
+          "are",
+          "were",
+          "have"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Chủ ngữ số nhiều 'my uncle and aunt' ở thì quá khứ đơn ('Last summer') đi với 'were'."
+      },
+      {
+        "question_stem": "We ______ a great vacation in Cambodia last year.",
+        "options": [
+          "have",
+          "has",
+          "had",
+          "having"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Thì quá khứ đơn ('last year') của động từ 'have' là 'had'."
+      },
+      {
+        "question_stem": "______ you have a good time in Australia? - Yes, we did.",
+        "options": [
+          "Do",
+          "Were",
+          "Was",
+          "Did"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Câu hỏi quá khứ đơn với động từ thường 'have' dùng trợ động từ 'Did'."
+      },
+      {
+        "question_stem": "It was rainy and ______, so the plane couldn't fly.",
+        "options": [
+          "stormy",
+          "sunny",
+          "Thailand",
+          "Germany"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Trời mưa và có bão lớn ('stormy') nên máy bay không thể cất cánh."
+      },
+      {
+        "question_stem": "They ______ have sun hats, so they were very hot on the beach.",
+        "options": [
+          "don't",
+          "weren't",
+          "didn't",
+          "wasn't"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Phủ định quá khứ đơn với động từ 'have' là 'didn't have'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "They _________ (đã có) a long trip to Germany last month.",
+        "correct_word": "had",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "Were you in _________ (Thái Lan) last summer? - Yes, we were.",
+        "correct_word": "Thailand",
+        "first_letter_hint": "T"
+      },
+      {
+        "sentence_with_blank": "The weather was hot and _________ (ẩm ướt).",
+        "correct_word": "humid",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "It was _________ (có sương mù) in the mountains yesterday morning.",
+        "correct_word": "foggy",
+        "first_letter_hint": "f"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "had / They / a / long / trip / to / Australia / .",
+        "correct_sentence": "They had a long trip to Australia."
+      },
+      {
+        "scrambled_text": "you / Did / have / a / good / vacation / ?",
+        "correct_sentence": "Did you have a good vacation?"
+      },
+      {
+        "scrambled_text": "was / The / weather / hot / and / humid / .",
+        "correct_sentence": "The weather was hot and humid."
+      },
+      {
+        "scrambled_text": "didn't / We / have / our / raincoats / .",
+        "correct_sentence": "We didn't have our raincoats."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Linh's trip to Singapore",
+        "passage_text": "Last July, Linh and her parents had a great trip to Singapore. They went there by plane. The flight was two hours long. In Singapore, the weather was hot and humid, and it was cloudy in the afternoon. They visited many beautiful gardens and had delicious food. They had a wonderful time!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Where did Linh and her parents go last July?",
+            "answer": "They went to Singapore."
+          },
+          {
+            "id": 2,
+            "question": "What was the weather like in Singapore?",
+            "answer": "It was hot and humid, and cloudy in the afternoon."
+          }
+        ]
+      }
+    ]
+  },
+  "Family and Friends|5|Unit 6: The Ancient Mayans": {
+    "tracing_pool": [
+      {
+        "word": "start",
+        "phonetic": "/stɑːt/",
+        "meaning_vi": "bắt đầu",
+        "image_keyword": "start"
+      },
+      {
+        "word": "finish",
+        "phonetic": "/ˈfɪn.ɪʃ/",
+        "meaning_vi": "kết thúc / hoàn thành",
+        "image_keyword": "finish"
+      },
+      {
+        "word": "love",
+        "phonetic": "/lʌv/",
+        "meaning_vi": "yêu thích",
+        "image_keyword": "love"
+      },
+      {
+        "word": "hate",
+        "phonetic": "/heɪt/",
+        "meaning_vi": "ghét",
+        "image_keyword": "hate"
+      },
+      {
+        "word": "want",
+        "phonetic": "/wɒnt/",
+        "meaning_vi": "muốn",
+        "image_keyword": "want"
+      },
+      {
+        "word": "use",
+        "phonetic": "/juːz/",
+        "meaning_vi": "sử dụng",
+        "image_keyword": "use"
+      },
+      {
+        "word": "live",
+        "phonetic": "/lɪv/",
+        "meaning_vi": "sinh sống",
+        "image_keyword": "live"
+      },
+      {
+        "word": "cook",
+        "phonetic": "/kʊk/",
+        "meaning_vi": "nấu nướng",
+        "image_keyword": "cook"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Did the Ancient Mayans live in apartments?",
+        "a": "No, they didn't. They lived in small houses."
+      },
+      {
+        "q": "What did they cook on fires?",
+        "a": "They cooked corn, beans and meat."
+      },
+      {
+        "q": "Did you finish your history homework last night?",
+        "a": "Yes, I did."
+      },
+      {
+        "q": "When did the movie start?",
+        "a": "It started at seven o'clock."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Two thousand years ago, the Ancient Mayans ______ in Mexico.",
+        "options": [
+          "live",
+          "living",
+          "lived",
+          "lives"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Sự việc trong quá khứ ('Two thousand years ago') dùng động từ thêm '-d/-ed' ('lived')."
+      },
+      {
+        "question_stem": "They didn't ______ electricity or computers in the past.",
+        "options": [
+          "used",
+          "use",
+          "using",
+          "uses"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Sau trợ động từ phủ định 'didn't' luôn dùng động từ nguyên thể ('use')."
+      },
+      {
+        "question_stem": "______ you watch the football match on TV yesterday? - Yes, I did.",
+        "options": [
+          "Do",
+          "Were",
+          "Are",
+          "Did"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Câu hỏi quá khứ đơn với động từ thường 'watch' dùng trợ động từ 'Did'."
+      },
+      {
+        "question_stem": "What did your mother ______ for dinner yesterday? - She cooked fish and soup.",
+        "options": [
+          "cook",
+          "cooked",
+          "cooking",
+          "cooks"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Trong câu hỏi đã có 'did' nên động từ chính 'cook' giữ nguyên thể."
+      },
+      {
+        "question_stem": "I ______ my homework at eight o'clock and finished it at nine.",
+        "options": [
+          "start",
+          "starting",
+          "started",
+          "to start"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Câu đang ở thì quá khứ đơn ('finished') nên vế đầu cũng chia quá khứ đơn ('started')."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "The Ancient Mayans _________ (đã sống) two thousand years ago.",
+        "correct_word": "lived",
+        "first_letter_hint": "l"
+      },
+      {
+        "sentence_with_blank": "They _________ (đã nấu) delicious hot chocolate.",
+        "correct_word": "cooked",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "I _________ (đã hoàn thành) my project yesterday afternoon.",
+        "correct_word": "finished",
+        "first_letter_hint": "f"
+      },
+      {
+        "sentence_with_blank": "They didn't _________ (sử dụng) cars or planes.",
+        "correct_word": "use",
+        "first_letter_hint": "u"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "lived / They / two / thousand / years / ago / .",
+        "correct_sentence": "They lived two thousand years ago."
+      },
+      {
+        "scrambled_text": "didn't / They / live / in / big / apartments / .",
+        "correct_sentence": "They didn't live in big apartments."
+      },
+      {
+        "scrambled_text": "you / Did / finish / your / homework / ?",
+        "correct_sentence": "Did you finish your homework?"
+      },
+      {
+        "scrambled_text": "cooked / Mum / noodles / yesterday / evening / .",
+        "correct_sentence": "Mum cooked noodles yesterday evening."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about the Ancient Mayans",
+        "passage_text": "The Ancient Mayans lived in Central America about two thousand years ago. They didn't live in tall buildings or use electricity. They lived in small houses and cooked their food on fires. They loved chocolate! They used cocoa beans to make a special hot chocolate drink with chili peppers.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Where did the Ancient Mayans live?",
+            "answer": "They lived in Central America."
+          },
+          {
+            "id": 2,
+            "question": "What did they use cocoa beans for?",
+            "answer": "They used cocoa beans to make a special hot chocolate drink."
+          }
+        ]
+      }
+    ]
+  },
+  "Family and Friends|5|Unit 7: The dinosaur museum": {
+    "tracing_pool": [
+      {
+        "word": "dinosaur",
+        "phonetic": "/ˈdaɪ.nə.sɔːr/",
+        "meaning_vi": "khủng long",
+        "image_keyword": "dinosaur"
+      },
+      {
+        "word": "museum",
+        "phonetic": "/mjuːˈziː.əm/",
+        "meaning_vi": "viện bảo tàng",
+        "image_keyword": "museum"
+      },
+      {
+        "word": "model",
+        "phonetic": "/ˈmɒd.əl/",
+        "meaning_vi": "mô hình",
+        "image_keyword": "model"
+      },
+      {
+        "word": "skeleton",
+        "phonetic": "/ˈskel.ɪ.tən/",
+        "meaning_vi": "bộ xương",
+        "image_keyword": "skeleton"
+      },
+      {
+        "word": "scary",
+        "phonetic": "/ˈskeə.ri/",
+        "meaning_vi": "đáng sợ",
+        "image_keyword": "scary"
+      },
+      {
+        "word": "scream",
+        "phonetic": "/skriːm/",
+        "meaning_vi": "hét lên",
+        "image_keyword": "scream"
+      },
+      {
+        "word": "roar",
+        "phonetic": "/rɔːr/",
+        "meaning_vi": "gầm lên",
+        "image_keyword": "roar"
+      },
+      {
+        "word": "alive",
+        "phonetic": "/əˈlaɪv/",
+        "meaning_vi": "còn sống",
+        "image_keyword": "alive"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Where did you go yesterday?",
+        "a": "We went to the dinosaur museum."
+      },
+      {
+        "q": "What did you see at the museum?",
+        "a": "We saw a huge dinosaur skeleton."
+      },
+      {
+        "q": "What did you buy at the gift shop?",
+        "a": "I bought a dinosaur model and a postcard."
+      },
+      {
+        "q": "Are dinosaurs alive today?",
+        "a": "No, they aren't. They are all dead."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Last Saturday, our class ______ to the science museum.",
+        "options": [
+          "go",
+          "went",
+          "goes",
+          "going"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Quá khứ đơn của động từ bất quy tắc 'go' là 'went'."
+      },
+      {
+        "question_stem": "We ______ a giant T-Rex skeleton at the museum yesterday.",
+        "options": [
+          "saw",
+          "see",
+          "sees",
+          "seen"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Quá khứ đơn của 'see' (nhìn thấy) là 'saw'."
+      },
+      {
+        "question_stem": "What did Rosy buy? - She ______ a small dinosaur model.",
+        "options": [
+          "buy",
+          "bought",
+          "buys",
+          "buying"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Quá khứ đơn của 'buy' (mua) là 'bought'."
+      },
+      {
+        "question_stem": "The robot dinosaur moved and ______ loudly, so Billy screamed!",
+        "options": [
+          "bought",
+          "went",
+          "alive",
+          "roared"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Khủng long rô-bốt chuyển động và gầm lên ('roared') rất to."
+      },
+      {
+        "question_stem": "Did you ______ a good time at the museum? - Yes, we did.",
+        "options": [
+          "had",
+          "have",
+          "has",
+          "having"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Sau trợ động từ 'Did' trong câu hỏi, động từ 'have' giữ nguyên thể."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "We _________ (đã đi) to the dinosaur museum last Friday.",
+        "correct_word": "went",
+        "first_letter_hint": "w"
+      },
+      {
+        "sentence_with_blank": "They _________ (đã nhìn thấy) a big dinosaur skeleton.",
+        "correct_word": "saw",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "Tim _________ (đã mua) a dinosaur model at the museum shop.",
+        "correct_word": "bought",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "Dinosaurs are not _________ (còn sống) today.",
+        "correct_word": "alive",
+        "first_letter_hint": "a"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "went / We / to / the / dinosaur / museum / .",
+        "correct_sentence": "We went to the dinosaur museum."
+      },
+      {
+        "scrambled_text": "did / What / you / see / at / the / museum / ?",
+        "correct_sentence": "What did you see at the museum?"
+      },
+      {
+        "scrambled_text": "saw / I / a / big / dinosaur / skeleton / .",
+        "correct_sentence": "I saw a big dinosaur skeleton."
+      },
+      {
+        "scrambled_text": "bought / She / two / postcards / .",
+        "correct_sentence": "She bought two postcards."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about a trip to the dinosaur museum",
+        "passage_text": "Yesterday, Tim, Rosy and their classmates went to the city dinosaur museum. They didn't see any alive dinosaurs, of course, because dinosaurs lived millions of years ago! Inside the museum, they saw many huge dinosaur skeletons and bones. Suddenly, a big robot dinosaur moved its head and roared loudly! Everyone laughed, and afterwards, Tim bought a cool dinosaur model.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What did the children see inside the museum?",
+            "answer": "They saw many huge dinosaur skeletons, bones and a big robot dinosaur."
+          },
+          {
+            "id": 2,
+            "question": "What did Tim buy afterwards?",
+            "answer": "He bought a cool dinosaur model."
+          }
+        ]
+      }
+    ]
+  },
+  "Family and Friends|5|Unit 8: Mountains high, oceans deep": {
+    "tracing_pool": [
+      {
+        "word": "lake",
+        "phonetic": "/leɪk/",
+        "meaning_vi": "cái hồ",
+        "image_keyword": "lake"
+      },
+      {
+        "word": "mountain",
+        "phonetic": "/ˈmaʊn.tɪn/",
+        "meaning_vi": "ngọn núi",
+        "image_keyword": "mountain"
+      },
+      {
+        "word": "waterfall",
+        "phonetic": "/ˈwɔː.tə.fɔːl/",
+        "meaning_vi": "thác nước",
+        "image_keyword": "waterfall"
+      },
+      {
+        "word": "ocean",
+        "phonetic": "/ˈəʊ.ʃən/",
+        "meaning_vi": "đại dương",
+        "image_keyword": "ocean"
+      },
+      {
+        "word": "wide",
+        "phonetic": "/waɪd/",
+        "meaning_vi": "rộng",
+        "image_keyword": "wide"
+      },
+      {
+        "word": "deep",
+        "phonetic": "/diːp/",
+        "meaning_vi": "sâu",
+        "image_keyword": "deep"
+      },
+      {
+        "word": "high",
+        "phonetic": "/haɪ/",
+        "meaning_vi": "cao",
+        "image_keyword": "high"
+      },
+      {
+        "word": "island",
+        "phonetic": "/ˈaɪ.lənd/",
+        "meaning_vi": "hòn đảo",
+        "image_keyword": "island"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Is Fansipan higher than Langbiang Mountain?",
+        "a": "Yes, it is. Fansipan is very high."
+      },
+      {
+        "q": "Which is deeper, an ocean or a lake?",
+        "a": "An ocean is deeper than a lake."
+      },
+      {
+        "q": "Is a river wider than a small stream?",
+        "a": "Yes, a river is wider."
+      },
+      {
+        "q": "Which animal is faster, a cheetah or a horse?",
+        "a": "A cheetah is faster than a horse."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "An ocean is much ______ than a lake.",
+        "options": [
+          "deep",
+          "high",
+          "tall",
+          "deeper"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Trong câu có 'than' (so sánh hơn) nên tính từ ngắn 'deep' thêm '-er' thành 'deeper'."
+      },
+      {
+        "question_stem": "Mount Everest is ______ than Mount Fuji.",
+        "options": [
+          "higher",
+          "high",
+          "wide",
+          "fast"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "So sánh độ cao của núi dùng 'higher than'."
+      },
+      {
+        "question_stem": "The Mekong River is wider ______ the To Lich River.",
+        "options": [
+          "then",
+          "that",
+          "from",
+          "than"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Cấu trúc so sánh hơn: 'tính từ ngắn + -er + than'."
+      },
+      {
+        "question_stem": "A plane is ______ than a train.",
+        "options": [
+          "faster",
+          "fast",
+          "slow",
+          "deep"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Máy bay nhanh hơn ('faster than') tàu hỏa."
+      },
+      {
+        "question_stem": "Phu Quoc is a beautiful ______ in Viet Nam.",
+        "options": [
+          "island",
+          "waterfall",
+          "mountain",
+          "lake"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Phú Quốc là một hòn đảo ('island') đẹp ở Việt Nam."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "A mountain is _________ (cao hơn) than a hill.",
+        "correct_word": "higher",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "The Pacific Ocean is _________ (sâu hơn) than this lake.",
+        "correct_word": "deeper",
+        "first_letter_hint": "d"
+      },
+      {
+        "sentence_with_blank": "This road is _________ (rộng hơn) than that small street.",
+        "correct_word": "wider",
+        "first_letter_hint": "w"
+      },
+      {
+        "sentence_with_blank": "Ban Gioc is a famous _________ (thác nước) in Viet Nam.",
+        "correct_word": "waterfall",
+        "first_letter_hint": "w"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "is / An / ocean / deeper / than / a / lake / .",
+        "correct_sentence": "An ocean is deeper than a lake."
+      },
+      {
+        "scrambled_text": "is / A / cheetah / faster / than / a / mouse / .",
+        "correct_sentence": "A cheetah is faster than a mouse."
+      },
+      {
+        "scrambled_text": "is / Fansipan / higher / than / Ba / Den / Mountain / .",
+        "correct_sentence": "Fansipan is higher than Ba Den Mountain."
+      },
+      {
+        "scrambled_text": "wider / This / river / is / than / that / stream / .",
+        "correct_sentence": "This river is wider than that stream."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read the geography quiz about Viet Nam",
+        "passage_text": "Let's learn some amazing facts about nature in Viet Nam! Fansipan is the highest mountain in Viet Nam. It is 3,147 meters high! It is much higher than Langbiang Mountain in Da Lat. Phu Quoc is a famous island in the south. It is bigger than Con Dao Island. And Ban Gioc Waterfall in Cao Bang is one of the widest and most beautiful waterfalls in our country!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Is Fansipan higher than Langbiang Mountain?",
+            "answer": "Yes, it is much higher than Langbiang Mountain."
+          },
+          {
+            "id": 2,
+            "question": "Which island is bigger, Phu Quoc or Con Dao?",
+            "answer": "Phu Quoc Island is bigger than Con Dao Island."
+          }
+        ]
+      }
+    ]
+  },
+  "Family and Friends|5|Unit 9: In the park": {
+    "tracing_pool": [
+      {
+        "word": "path",
+        "phonetic": "/pɑːθ/",
+        "meaning_vi": "lối đi / đường mòn",
+        "image_keyword": "path"
+      },
+      {
+        "word": "grass",
+        "phonetic": "/ɡrɑːs/",
+        "meaning_vi": "bãi cỏ",
+        "image_keyword": "grass"
+      },
+      {
+        "word": "garbage can",
+        "phonetic": "/ˈɡɑː.bɪdʒ kæn/",
+        "meaning_vi": "thùng rác",
+        "image_keyword": "trashcan"
+      },
+      {
+        "word": "fountain",
+        "phonetic": "/ˈfaʊn.tɪn/",
+        "meaning_vi": "đài phun nước",
+        "image_keyword": "fountain"
+      },
+      {
+        "word": "litter",
+        "phonetic": "/ˈlɪt.ər/",
+        "meaning_vi": "rác xả bừa bãi",
+        "image_keyword": "litter"
+      },
+      {
+        "word": "quietly",
+        "phonetic": "/ˈkwaɪ.ət.li/",
+        "meaning_vi": "một cách trật tự / khẽ khàng",
+        "image_keyword": "quiet"
+      },
+      {
+        "word": "politely",
+        "phonetic": "/pəˈlaɪt.li/",
+        "meaning_vi": "một cách lịch sự",
+        "image_keyword": "polite"
+      },
+      {
+        "word": "neatly",
+        "phonetic": "/ˈniːt.li/",
+        "meaning_vi": "một cách gọn gàng / sạch đẹp",
+        "image_keyword": "neat"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What must we do in the park?",
+        "a": "We must walk on the path and put litter in the garbage can."
+      },
+      {
+        "q": "What mustn't we do in the park?",
+        "a": "We mustn't pick the flowers or walk on the grass."
+      },
+      {
+        "q": "How should we talk in the library?",
+        "a": "We must talk quietly."
+      },
+      {
+        "q": "How does Mai write in her notebook?",
+        "a": "She writes very neatly."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "You ______ put litter in the garbage can to keep the park clean.",
+        "options": [
+          "mustn't",
+          "can't",
+          "must",
+          "aren't"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Dùng 'must + V' để nói về quy tắc bắt buộc phải làm (phải bỏ rác vào thùng rác)."
+      },
+      {
+        "question_stem": "You ______ pick the flowers or climb the trees in the park!",
+        "options": [
+          "must",
+          "should",
+          "mustn't",
+          "are"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Dùng 'mustn't + V' để chỉ điều bị cấm không được làm."
+      },
+      {
+        "question_stem": "The baby is sleeping. Please talk ______!",
+        "options": [
+          "quietly",
+          "quiet",
+          "loudly",
+          "loud"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Bổ nghĩa cho động từ 'talk' cần trạng từ 'quietly' (nói khẽ/nhỏ nhẹ)."
+      },
+      {
+        "question_stem": "Lan is a good student. She always speaks ______ to her teachers.",
+        "options": [
+          "polite",
+          "loudly",
+          "politely",
+          "slow"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'speaks politely' nghĩa là nói năng một cách lễ phép, lịch sự."
+      },
+      {
+        "question_stem": "The dog ran ______ after the ball and caught it.",
+        "options": [
+          "quick",
+          "quickly",
+          "neatly",
+          "polite"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'ran quickly' nghĩa là chạy một cách nhanh chóng."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "You _________ (phải) walk on the path in the garden.",
+        "correct_word": "must",
+        "first_letter_hint": "m"
+      },
+      {
+        "sentence_with_blank": "You _________ (không được phép) play in the fountain.",
+        "correct_word": "mustn't",
+        "first_letter_hint": "m"
+      },
+      {
+        "sentence_with_blank": "Please put _________ (rác) in the garbage can!",
+        "correct_word": "litter",
+        "first_letter_hint": "l"
+      },
+      {
+        "sentence_with_blank": "He writes very _________ (gọn gàng / nắn nót) in his English notebook.",
+        "correct_word": "neatly",
+        "first_letter_hint": "n"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "must / You / put / litter / in / the / garbage / can / .",
+        "correct_sentence": "You must put litter in the garbage can."
+      },
+      {
+        "scrambled_text": "mustn't / You / walk / on / the / grass / .",
+        "correct_sentence": "You mustn't walk on the grass."
+      },
+      {
+        "scrambled_text": "must / We / talk / quietly / in / the / library / .",
+        "correct_sentence": "We must talk quietly in the library."
+      },
+      {
+        "scrambled_text": "politely / She / speaks / to / her / grandparents / .",
+        "correct_sentence": "She speaks politely to her grandparents."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read the park rules",
+        "passage_text": "Welcome to Green City Park! Everyone loves visiting our park, so please follow these rules to keep it safe and clean. First, you must walk on the path and you mustn't walk on the young grass. Second, you mustn't pick the flowers or play in the fountain. Finally, after having a picnic, you must put all your litter neatly into the garbage can!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Where must you walk in the park?",
+            "answer": "You must walk on the path."
+          },
+          {
+            "id": 2,
+            "question": "Where must you put your litter after having a picnic?",
+            "answer": "You must put your litter into the garbage can."
+          }
+        ]
+      }
+    ]
+  },
+  "Family and Friends|5|Unit 10: What's the matter?": {
+    "tracing_pool": [
+      {
+        "word": "a headache",
+        "phonetic": "/ə ˈhed.eɪk/",
+        "meaning_vi": "bị đau đầu",
+        "image_keyword": "headache"
+      },
+      {
+        "word": "a fever",
+        "phonetic": "/ə ˈfiː.vər/",
+        "meaning_vi": "bị sốt",
+        "image_keyword": "fever"
+      },
+      {
+        "word": "a toothache",
+        "phonetic": "/ə ˈtuːθ.eɪk/",
+        "meaning_vi": "bị đau răng",
+        "image_keyword": "toothache"
+      },
+      {
+        "word": "a cold",
+        "phonetic": "/ə kəʊld/",
+        "meaning_vi": "bị cảm lạnh",
+        "image_keyword": "cold"
+      },
+      {
+        "word": "a cough",
+        "phonetic": "/ə kɒf/",
+        "meaning_vi": "bị ho",
+        "image_keyword": "cough"
+      },
+      {
+        "word": "an earache",
+        "phonetic": "/ən ˈɪə.reɪk/",
+        "meaning_vi": "bị đau tai",
+        "image_keyword": "earache"
+      },
+      {
+        "word": "a stomachache",
+        "phonetic": "/ə ˈstʌm.ək.eɪk/",
+        "meaning_vi": "bị đau bụng",
+        "image_keyword": "stomachache"
+      },
+      {
+        "word": "a sore throat",
+        "phonetic": "/ə ˌsɔː ˈθrəʊt/",
+        "meaning_vi": "bị đau họng",
+        "image_keyword": "sorethroat"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What's the matter with Tim?",
+        "a": "He has a stomachache."
+      },
+      {
+        "q": "I have a bad toothache.",
+        "a": "You should go to the dentist and you shouldn't eat candy."
+      },
+      {
+        "q": "She has a fever and a headache.",
+        "a": "She should stay in bed and take some medicine."
+      },
+      {
+        "q": "He has an earache.",
+        "a": "He shouldn't go swimming today."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "What's the matter? - I have ______ earache.",
+        "options": [
+          "a",
+          "some",
+          "an",
+          "two"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'earache' bắt đầu bằng nguyên âm 'e' nên dùng mạo từ 'an'."
+      },
+      {
+        "question_stem": "You have a sore throat and a cough. You ______ drink warm water with honey.",
+        "options": [
+          "shouldn't",
+          "mustn't",
+          "should",
+          "aren't"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Khuyên nên làm gì tốt cho sức khỏe dùng 'should + V'."
+      },
+      {
+        "question_stem": "Billy has a stomachache. He ______ eat any more chips or candy now.",
+        "options": [
+          "shouldn't",
+          "should",
+          "must",
+          "is"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Đang đau bụng thì khuyên không nên ăn thêm đồ ăn vặt ('shouldn't eat')."
+      },
+      {
+        "question_stem": "She feels very hot. She has a ______.",
+        "options": [
+          "fever",
+          "toothache",
+          "earache",
+          "dentist"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cơ thể nóng sốt là bị sốt ('a fever')."
+      },
+      {
+        "question_stem": "______ I take some medicine, Doctor? - Yes, you should.",
+        "options": [
+          "Should",
+          "Do",
+          "Are",
+          "Did"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Câu trả lời là 'Yes, you should' nên câu hỏi bắt đầu bằng 'Should I...?'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "What's the matter? - I have a _________ (đau bụng).",
+        "correct_word": "stomachache",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "He has an _________ (đau tai), so he shouldn't go swimming.",
+        "correct_word": "earache",
+        "first_letter_hint": "e"
+      },
+      {
+        "sentence_with_blank": "You have a cold. You _________ (nên) rest and drink orange juice.",
+        "correct_word": "should",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "You _________ (không nên) play outside when you have a fever.",
+        "correct_word": "shouldn't",
+        "first_letter_hint": "s"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "the / What's / matter / with / you / ?",
+        "correct_sentence": "What's the matter with you?"
+      },
+      {
+        "scrambled_text": "have / I / a / sore / throat / and / a / cough / .",
+        "correct_sentence": "I have a sore throat and a cough."
+      },
+      {
+        "scrambled_text": "should / You / stay / in / bed / .",
+        "correct_sentence": "You should stay in bed."
+      },
+      {
+        "scrambled_text": "shouldn't / He / eat / too / much / candy / .",
+        "correct_sentence": "He shouldn't eat too much candy."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Rosy taking care of Billy",
+        "passage_text": "Today Billy cannot go to school because he is sick. He has a cold, a cough and a slight fever. Mum takes him to see the doctor. The doctor says: 'Billy should stay in bed for two days and take this medicine. He should drink lots of water and fresh juice, and he shouldn't go outside in the cold wind.'",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What's the matter with Billy?",
+            "answer": "He has a cold, a cough and a slight fever."
+          },
+          {
+            "id": 2,
+            "question": "What should Billy drink?",
+            "answer": "He should drink lots of water and fresh juice."
+          }
+        ]
+      }
+    ]
+  },
+  "Family and Friends|5|Unit 11: Will it really happen?": {
+    "tracing_pool": [
+      {
+        "word": "the future",
+        "phonetic": "/ðə ˈfjuː.tʃər/",
+        "meaning_vi": "tương lai",
+        "image_keyword": "future"
+      },
+      {
+        "word": "travel",
+        "phonetic": "/ˈtræv.əl/",
+        "meaning_vi": "du hành / đi du lịch",
+        "image_keyword": "travel"
+      },
+      {
+        "word": "planet",
+        "phonetic": "/ˈplæn.ɪt/",
+        "meaning_vi": "hành tinh",
+        "image_keyword": "planet"
+      },
+      {
+        "word": "rocket",
+        "phonetic": "/ˈrɒk.ɪt/",
+        "meaning_vi": "tên lửa",
+        "image_keyword": "rocket"
+      },
+      {
+        "word": "astronaut",
+        "phonetic": "/ˈæs.trə.nɔːt/",
+        "meaning_vi": "phi hành gia",
+        "image_keyword": "astronaut"
+      },
+      {
+        "word": "spaceship",
+        "phonetic": "/ˈspeɪs.ʃɪp/",
+        "meaning_vi": "tàu vũ trụ",
+        "image_keyword": "spaceship"
+      },
+      {
+        "word": "sun",
+        "phonetic": "/sʌn/",
+        "meaning_vi": "mặt trời",
+        "image_keyword": "sun"
+      },
+      {
+        "word": "star",
+        "phonetic": "/stɑːr/",
+        "meaning_vi": "ngôi sao",
+        "image_keyword": "star"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Will people travel to other planets in the future?",
+        "a": "Yes, they will. They'll travel by spaceship."
+      },
+      {
+        "q": "Will children go to school in 100 years?",
+        "a": "No, they won't. They'll study at home with robot teachers."
+      },
+      {
+        "q": "When will the astronauts go to the moon?",
+        "a": "They will go there in two months."
+      },
+      {
+        "q": "Will we travel by rocket to the sun?",
+        "a": "No, we won't. The sun is too hot!"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "In the future, people ______ travel to the moon on vacation.",
+        "options": [
+          "will",
+          "did",
+          "were",
+          "are"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Diễn tả dự đoán trong tương lai ('In the future') dùng 'will + V nguyên thể'."
+      },
+      {
+        "question_stem": "Will people live on Mars soon? - No, they ______.",
+        "options": [
+          "will",
+          "won't",
+          "don't",
+          "didn't"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Trả lời phủ định cho 'Will they...?' là 'No, they won't.' (will not)."
+      },
+      {
+        "question_stem": "______ wear special space suits when they travel in space.",
+        "options": [
+          "Doctors",
+          "Farmers",
+          "Astronauts",
+          "Chefs"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Người mặc đồ bảo hộ du hành ngoài không gian là các phi hành gia ('Astronauts')."
+      },
+      {
+        "question_stem": "Our family will go on vacation to Phu Quoc ______ two weeks.",
+        "options": [
+          "on",
+          "at",
+          "ago",
+          "in"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Cấu trúc chỉ thời gian trong tương lai: 'in + khoảng thời gian' ('in two weeks' - 2 tuần nữa)."
+      },
+      {
+        "question_stem": "Astronauts travel into space in a fast ______.",
+        "options": [
+          "trolley",
+          "bicycle",
+          "spaceship",
+          "scooter"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Du hành vào vũ trụ bằng tàu vũ trụ ('spaceship') hoặc tên lửa ('rocket')."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "In the _________ (tương lai), robots will help us cook and clean.",
+        "correct_word": "future",
+        "first_letter_hint": "f"
+      },
+      {
+        "sentence_with_blank": "He wants to be an _________ (phi hành gia) and walk on the moon.",
+        "correct_word": "astronaut",
+        "first_letter_hint": "a"
+      },
+      {
+        "sentence_with_blank": "People will travel into space in a big _________ (tàu vũ trụ).",
+        "correct_word": "spaceship",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "Earth is a blue _________ (hành tinh) that goes around the sun.",
+        "correct_word": "planet",
+        "first_letter_hint": "p"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "will / People / travel / by / spaceship / in / the / future / .",
+        "correct_sentence": "People will travel by spaceship in the future."
+      },
+      {
+        "scrambled_text": "they / Will / go / to / the / moon / ?",
+        "correct_sentence": "Will they go to the moon?"
+      },
+      {
+        "scrambled_text": "won't / We / go / to / school / on / Sundays / .",
+        "correct_sentence": "We won't go to school on Sundays."
+      },
+      {
+        "scrambled_text": "will / The / rocket / leave / in / three / days / .",
+        "correct_sentence": "The rocket will leave in three days."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about life in 100 years",
+        "passage_text": "What will life be like in one hundred years? Many scientists think life will be very exciting! People won't drive normal cars on the roads; they will fly in sky cars! In the future, there will be big hotels on the moon. Families will travel into space by super-fast rockets and spaceships for their summer holidays!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "How will people travel on the roads in one hundred years?",
+            "answer": "They won't drive normal cars; they will fly in sky cars."
+          },
+          {
+            "id": 2,
+            "question": "How will families travel into space for their summer holidays?",
+            "answer": "They will travel into space by super-fast rockets and spaceships."
+          }
+        ]
+      }
+    ]
+  },
+  "Family and Friends|5|Unit 12: Something new to watch!": {
+    "tracing_pool": [
+      {
+        "word": "cartoon",
+        "phonetic": "/kɑːˈtuːn/",
+        "meaning_vi": "phim hoạt hình",
+        "image_keyword": "cartoon"
+      },
+      {
+        "word": "the news",
+        "phonetic": "/ðə njuːz/",
+        "meaning_vi": "bản tin thời sự",
+        "image_keyword": "news"
+      },
+      {
+        "word": "documentary",
+        "phonetic": "/ˌdɒk.jəˈmen.tər.i/",
+        "meaning_vi": "phim tài liệu",
+        "image_keyword": "documentary"
+      },
+      {
+        "word": "channel",
+        "phonetic": "/ˈtʃæn.əl/",
+        "meaning_vi": "kênh truyền hình",
+        "image_keyword": "channel"
+      },
+      {
+        "word": "remote control",
+        "phonetic": "/rɪˌməʊt kənˈtrəʊl/",
+        "meaning_vi": "điều khiển từ xa",
+        "image_keyword": "remote"
+      },
+      {
+        "word": "TV show",
+        "phonetic": "/ˌtiːˈviː ʃəʊ/",
+        "meaning_vi": "chương trình truyền hình",
+        "image_keyword": "tvshow"
+      },
+      {
+        "word": "cell phone",
+        "phonetic": "/ˈsel fəʊn/",
+        "meaning_vi": "điện thoại di động",
+        "image_keyword": "cellphone"
+      },
+      {
+        "word": "stadium",
+        "phonetic": "/ˈsteɪ.di.əm/",
+        "meaning_vi": "sân vận động",
+        "image_keyword": "stadium"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What are you going to watch tonight?",
+        "a": "I'm going to watch a funny cartoon."
+      },
+      {
+        "q": "Is Dad going to watch the soccer match?",
+        "a": "Yes, he is. It's on Channel 3."
+      },
+      {
+        "q": "Where is the remote control?",
+        "a": "It's on the sofa. Pass it to me, please!"
+      },
+      {
+        "q": "Are they going to watch a documentary about animals?",
+        "a": "Yes, they are."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "What are you ______ to do this evening? - I'm going to watch a TV show.",
+        "options": [
+          "go",
+          "goes",
+          "going",
+          "will"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Cấu trúc thì tương lai gần: 'be going to + V nguyên thể'."
+      },
+      {
+        "question_stem": "Is your brother going to watch a cartoon? - No, he ______.",
+        "options": [
+          "aren't",
+          "don't",
+          "won't",
+          "isn't"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Trả lời phủ định cho 'Is he going to...?' là 'No, he isn't.'."
+      },
+      {
+        "question_stem": "Use the ______ control to turn on the TV and change the channel.",
+        "options": [
+          "cartoon",
+          "stadium",
+          "news",
+          "remote"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'remote control' nghĩa là chiếc điều khiển từ xa."
+      },
+      {
+        "question_stem": "My father watches ______ every evening to know what is happening in the world.",
+        "options": [
+          "a cartoon",
+          "a remote",
+          "a stadium",
+          "the news"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Xem bản tin thời sự ('the news') để biết tin tức trên thế giới."
+      },
+      {
+        "question_stem": "I love learning about wild animals, so I'm going to watch a ______ on Channel 5.",
+        "options": [
+          "cell phone",
+          "remote control",
+          "documentary",
+          "factory"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Chương trình khám phá thế giới động vật hoang dã là phim tài liệu ('documentary')."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "I'm going to watch a funny _________ (phim hoạt hình) after dinner.",
+        "correct_word": "cartoon",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "Where is the _________ (điều khiển từ xa)? I want to turn on the TV.",
+        "correct_word": "remote control",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "She is going to watch an interesting _________ (phim tài liệu) about space.",
+        "correct_word": "documentary",
+        "first_letter_hint": "d"
+      },
+      {
+        "sentence_with_blank": "What _________ (kênh truyền hình) is the music show on?",
+        "correct_word": "channel",
+        "first_letter_hint": "c"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "are / What / you / going / to / watch / tonight / ?",
+        "correct_sentence": "What are you going to watch tonight?"
+      },
+      {
+        "scrambled_text": "going / I / am / to / watch / a / cartoon / .",
+        "correct_sentence": "I am going to watch a cartoon."
+      },
+      {
+        "scrambled_text": "he / Is / going / to / watch / the / news / ?",
+        "correct_sentence": "Is he going to watch the news?"
+      },
+      {
+        "scrambled_text": "are / They / going / to / watch / a / documentary / .",
+        "correct_sentence": "They are going to watch a documentary."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about tonight's TV programs",
+        "passage_text": "After dinner tonight, Tim's family is going to watch TV together in the living room. First, at seven o'clock, Dad is going to watch the news on Channel 1. Next, at seven thirty, Tim and Billy are going to watch their favorite cartoon, 'Tom and Jerry', on Channel 2. Then at eight o'clock, Rosy and Mum are going to watch a great documentary about dolphins and whales!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What is Dad going to watch at seven o'clock?",
+            "answer": "He is going to watch the news on Channel 1."
+          },
+          {
+            "id": 2,
+            "question": "What are Rosy and Mum going to watch at eight o'clock?",
+            "answer": "They are going to watch a documentary about dolphins and whales."
+          }
+        ]
+      }
+    ]
+  }
+}

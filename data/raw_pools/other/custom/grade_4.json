@@ -1,0 +1,372 @@
+{
+  "Luyện Thi TOEIC & TOEFL (Chuẩn ETS)|4|TOEIC 650+ Unit 1: Contracts, Negotiations & Human Resources": {
+    "tracing_pool": [
+      {
+        "word": "candidate",
+        "phonetic": "/ˈkæn.dɪ.dət/",
+        "meaning_vi": "ứng viên xin việc",
+        "image_keyword": "student"
+      },
+      {
+        "word": "qualification",
+        "phonetic": "/ˌkwɒl.ɪ.fɪˈkeɪ.ʃən/",
+        "meaning_vi": "bằng cấp / trình độ chuyên môn",
+        "image_keyword": "card"
+      },
+      {
+        "word": "negotiate",
+        "phonetic": "/nɪˈɡəʊ.ʃi.eɪt/",
+        "meaning_vi": "đàm phán / thương lượng",
+        "image_keyword": "friendly"
+      },
+      {
+        "word": "agreement",
+        "phonetic": "/əˈɡriː.mənt/",
+        "meaning_vi": "hợp đồng / thỏa thuận",
+        "image_keyword": "book"
+      },
+      {
+        "word": "promote",
+        "phonetic": "/prəˈməʊt/",
+        "meaning_vi": "thăng chức / quảng bá",
+        "image_keyword": "high"
+      },
+      {
+        "word": "resign",
+        "phonetic": "/rɪˈzaɪn/",
+        "meaning_vi": "từ chức / xin nghỉ việc",
+        "image_keyword": "goodbye"
+      },
+      {
+        "word": "orient",
+        "phonetic": "/ˈɔː.ri.ent/",
+        "meaning_vi": "định hướng hội nhập (nhân viên mới)",
+        "image_keyword": "office"
+      },
+      {
+        "word": "confidential",
+        "phonetic": "/ˌkɒn.fɪˈden.ʃəl/",
+        "meaning_vi": "bảo mật / tuyệt mật",
+        "image_keyword": "locks"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Why did the Human Resources department select Ms. Patel?",
+        "a": "Because she had the strongest qualifications among all candidates."
+      },
+      {
+        "q": "When will the two companies sign the merger agreement?",
+        "a": "As soon as the legal team finishes negotiating the final terms."
+      },
+      {
+        "q": "Can I share this client database with external partners?",
+        "a": "No, all customer records are strictly confidential."
+      },
+      {
+        "q": "Why are we holding a party for Mr. Dawson on Friday?",
+        "a": "He was just promoted to Regional Sales Director."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "[TOEIC Part 5 - Word Family] All job ______ must submit a resume and two letters of recommendation to the HR department.",
+        "options": [
+          "candidacy",
+          "candid",
+          "candidly",
+          "candidates"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Cần một danh từ số nhiều chỉ người làm chủ ngữ cho động từ 'must submit' -> chọn 'candidates' (các ứng viên)."
+      },
+      {
+        "question_stem": "[TOEIC Part 5] After six months of successful ______ , Apex Corp and VietTech signed a five-year supply agreement.",
+        "options": [
+          "negotiate",
+          "negotiated",
+          "negotiations",
+          "negotiating"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Sau tính từ 'successful' và giới từ 'of' cần một danh từ -> 'negotiations' (các cuộc đàm phán)."
+      },
+      {
+        "question_stem": "Please keep the payroll documents in a locked cabinet because employee salary information is strictly ______.",
+        "options": [
+          "complimentary",
+          "renewable",
+          "confidential",
+          "mandatory"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'strictly confidential' nghĩa là tuyệt mật / hoàn toàn bảo mật."
+      },
+      {
+        "question_stem": "Because of her outstanding sales performance this year, Ms. Lan will be ______ to Senior Account Manager.",
+        "options": [
+          "postponed",
+          "promoted",
+          "recycled",
+          "resigned"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'be promoted to + chức vụ' nghĩa là được thăng chức lên vị trí nào."
+      },
+      {
+        "question_stem": "Applicants for the engineering position must possess relevant technical ______ and at least three years of experience.",
+        "options": [
+          "reservations",
+          "qualifications",
+          "destinations",
+          "itineraries"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'technical qualifications' nghĩa là bằng cấp/trình độ chuyên môn kỹ thuật."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "The Human Resources manager interviewed five _________ (ứng viên) this morning.",
+        "correct_word": "candidates",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "Both parties signed the rental _________ (hợp đồng / thỏa thuận) yesterday.",
+        "correct_word": "agreement",
+        "first_letter_hint": "a"
+      },
+      {
+        "sentence_with_blank": "All financial files in this folder are strictly _________ (bảo mật).",
+        "correct_word": "confidential",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "Our legal team is _________ (đang đàm phán) a new contract with the supplier.",
+        "correct_word": "negotiating",
+        "first_letter_hint": "n"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "interviewed / The / manager / three / qualified / candidates / .",
+        "correct_sentence": "The manager interviewed three qualified candidates."
+      },
+      {
+        "scrambled_text": "signed / Both / companies / the / business / agreement / .",
+        "correct_sentence": "Both companies signed the business agreement."
+      },
+      {
+        "scrambled_text": "information / Client / must / remain / strictly / confidential / .",
+        "correct_sentence": "Client information must remain strictly confidential."
+      },
+      {
+        "scrambled_text": "was / She / promoted / to / Sales / Director / .",
+        "correct_sentence": "She was promoted to Sales Director."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "[TOEIC Part 7 HR Email] New Employee Orientation Schedule",
+        "passage_text": "To: New Hires – November Cohort\nFrom: Human Resources Department\nSubject: Mandatory New Employee Orientation\n\nWelcome to Pacific Tech Solutions! Your mandatory orientation session will take place on Monday, November 16, at 8:30 AM in Training Room 204. During the morning session, you will sign your confidentiality agreement and receive your employee ID badge. In the afternoon, department heads will explain your job responsibilities and benefit packages. Please bring copies of your university qualifications and banking details.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What documents will new employees sign during the morning session?",
+            "answer": "They will sign their confidentiality agreement."
+          },
+          {
+            "id": 2,
+            "question": "What must new hires bring with them on Monday?",
+            "answer": "Copies of their university qualifications and banking details."
+          }
+        ]
+      }
+    ]
+  },
+  "Luyện Thi TOEIC & TOEFL (Chuẩn ETS)|4|TOEIC 650+ Unit 2: Customer Service, Warranties & Invoices": {
+    "tracing_pool": [
+      {
+        "word": "invoice",
+        "phonetic": "/ˈɪn.vɔɪs/",
+        "meaning_vi": "hóa đơn thanh toán (bán hàng)",
+        "image_keyword": "card"
+      },
+      {
+        "word": "receipt",
+        "phonetic": "/rɪˈsiːt/",
+        "meaning_vi": "biên lai (đã thu tiền)",
+        "image_keyword": "card"
+      },
+      {
+        "word": "warranty",
+        "phonetic": "/ˈwɒr.ən.ti/",
+        "meaning_vi": "giấy/phiếu bảo hành",
+        "image_keyword": "shield"
+      },
+      {
+        "word": "defective",
+        "phonetic": "/dɪˈfek.tɪv/",
+        "meaning_vi": "bị lỗi (sản phẩm)",
+        "image_keyword": "badly"
+      },
+      {
+        "word": "refund",
+        "phonetic": "/ˈriː.fʌnd/",
+        "meaning_vi": "hoàn tiền",
+        "image_keyword": "luckymoney"
+      },
+      {
+        "word": "replacement",
+        "phonetic": "/rɪˈpleɪs.mənt/",
+        "meaning_vi": "sự thay thế / hàng đổi mới",
+        "image_keyword": "box"
+      },
+      {
+        "word": "shipment",
+        "phonetic": "/ˈʃɪp.mənt/",
+        "meaning_vi": "lô hàng vận chuyển",
+        "image_keyword": "truck"
+      },
+      {
+        "word": "apologize",
+        "phonetic": "/əˈpɒl.ə.dʒaɪz/",
+        "meaning_vi": "xin lỗi",
+        "image_keyword": "polite"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What can customers do if they receive a defective item?",
+        "a": "Request a full refund or a free replacement."
+      },
+      {
+        "q": "What document is required to get a refund at the store?",
+        "a": "The original sales receipt."
+      },
+      {
+        "q": "How long is the manufacturer's warranty on this laptop?",
+        "a": "It covers all repairs for two full years."
+      },
+      {
+        "q": "When is payment due for Invoice #4082?",
+        "a": "Within 30 days of receiving the shipment."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "[TOEIC Part 5] If any electronic device arrives in a ______ condition, we will send a replacement immediately at no extra cost.",
+        "options": [
+          "defective",
+          "defect",
+          "defectively",
+          "defects"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Đứng trước danh từ 'condition' cần một tính từ -> 'defective' (bị lỗi hỏng)."
+      },
+      {
+        "question_stem": "Customers must present their original ______ within 14 days of purchase to receive a full refund.",
+        "options": [
+          "candidate",
+          "colleague",
+          "projector",
+          "receipt"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Khách hàng phải xuất trình biên lai mua hàng gốc ('original receipt') để được hoàn tiền."
+      },
+      {
+        "question_stem": "All home appliances sold at ElectroMart come with a two-year ______ covering parts and labor.",
+        "options": [
+          "itinerary",
+          "departure",
+          "receptionist",
+          "warranty"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'a two-year warranty' nghĩa là chế độ bảo hành 2 năm."
+      },
+      {
+        "question_stem": "Please remit payment within 15 days of receiving the attached ______ for your office furniture order.",
+        "options": [
+          "warranty",
+          "passenger",
+          "invoice",
+          "luggage"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Thanh toán trong vòng 15 ngày kể từ khi nhận được hóa đơn yêu cầu thanh toán ('invoice')."
+      },
+      {
+        "question_stem": "We sincerely ______ for the delay in delivering your shipment and offer a 15% discount on your next order.",
+        "options": [
+          "negotiate",
+          "promote",
+          "apologize",
+          "hibernate"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Cấu trúc chuẩn TOEIC: 'apologize for + Noun' (xin lỗi về sự chậm trễ)."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "The company offered a full _________ (hoàn tiền) for the damaged printer.",
+        "correct_word": "refund",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "This camera comes with a one-year _________ (bảo hành) against defects.",
+        "correct_word": "warranty",
+        "first_letter_hint": "w"
+      },
+      {
+        "sentence_with_blank": "Please keep your _________ (biên lai thu tiền) as proof of purchase.",
+        "correct_word": "receipt",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "The _________ (lô hàng) of monitors will arrive at the warehouse tomorrow.",
+        "correct_word": "shipment",
+        "first_letter_hint": "s"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "comes / This / laptop / with / a / two-year / warranty / .",
+        "correct_sentence": "This laptop comes with a two-year warranty."
+      },
+      {
+        "scrambled_text": "keep / Please / your / receipt / for / a / refund / .",
+        "correct_sentence": "Please keep your receipt for a refund."
+      },
+      {
+        "scrambled_text": "replaced / We / the / defective / part / free / of / charge / .",
+        "correct_sentence": "We replaced the defective part free of charge."
+      },
+      {
+        "scrambled_text": "apologize / We / for / the / delayed / shipment / .",
+        "correct_sentence": "We apologize for the delayed shipment."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "[TOEIC Part 7 Customer Service Email] Order #88291 Replacement",
+        "passage_text": "Dear Mr. Hoanh,\nThank you for contacting Apex Electronics Customer Support. We sincerely apologize that the wireless monitor in your recent shipment (Order #88291) arrived with a defective screen. Because your product is covered under our one-year standard warranty, we have already dispatched a brand-new replacement unit via express courier at no charge. You do not need to pay the previous invoice until the new monitor arrives and is tested.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What was the problem with Mr. Hoanh's wireless monitor?",
+            "answer": "It arrived with a defective screen."
+          },
+          {
+            "id": 2,
+            "question": "How did Apex Electronics resolve the issue?",
+            "answer": "They dispatched a brand-new replacement unit via express courier at no charge."
+          }
+        ]
+      }
+    ]
+  }
+}

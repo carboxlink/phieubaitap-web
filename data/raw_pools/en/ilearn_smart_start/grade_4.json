@@ -1,0 +1,1485 @@
+{
+  "i-Learn Smart Start|4|Unit 1: Animals": {
+    "tracing_pool": [
+      {
+        "word": "snake",
+        "phonetic": "/sneɪk/",
+        "meaning_vi": "con rắn",
+        "image_keyword": "snake"
+      },
+      {
+        "word": "monkey",
+        "phonetic": "/ˈmʌŋ.ki/",
+        "meaning_vi": "con khỉ",
+        "image_keyword": "monkey"
+      },
+      {
+        "word": "camel",
+        "phonetic": "/ˈkæm.əl/",
+        "meaning_vi": "lạc đà",
+        "image_keyword": "camel"
+      },
+      {
+        "word": "hippo",
+        "phonetic": "/ˈhɪp.əʊ/",
+        "meaning_vi": "hà mã",
+        "image_keyword": "hippo"
+      },
+      {
+        "word": "rhino",
+        "phonetic": "/ˈraɪ.nəʊ/",
+        "meaning_vi": "tê giác",
+        "image_keyword": "rhino"
+      },
+      {
+        "word": "panda",
+        "phonetic": "/ˈpæn.də/",
+        "meaning_vi": "gấu trúc",
+        "image_keyword": "panda"
+      },
+      {
+        "word": "dolphin",
+        "phonetic": "/ˈdɒl.fɪn/",
+        "meaning_vi": "cá heo",
+        "image_keyword": "dolphin"
+      },
+      {
+        "word": "feathers",
+        "phonetic": "/ˈfeð.əz/",
+        "meaning_vi": "lông vũ",
+        "image_keyword": "feathers"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What's this?",
+        "a": "It's a rhino."
+      },
+      {
+        "q": "What are those?",
+        "a": "They're monkeys."
+      },
+      {
+        "q": "What do birds have?",
+        "a": "They have feathers, two wings and two legs."
+      },
+      {
+        "q": "What do lions have?",
+        "a": "They have brown fur and a long tail."
+      },
+      {
+        "q": "Is that a camel?",
+        "a": "Yes, it is."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "______ is a panda.",
+        "options": [
+          "These",
+          "Those",
+          "This",
+          "They"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'a panda' là danh từ số ít nên dùng đại từ chỉ định số ít 'This' (hoặc 'That')."
+      },
+      {
+        "question_stem": "______ are hippos.",
+        "options": [
+          "This",
+          "These",
+          "That",
+          "It"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'hippos' là danh từ số nhiều nên dùng 'These' (hoặc 'Those')."
+      },
+      {
+        "question_stem": "Birds have two ______, two legs and feathers.",
+        "options": [
+          "fins",
+          "furs",
+          "wings",
+          "hands"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Loài chim có 2 cánh ('two wings'), 2 chân và lông vũ."
+      },
+      {
+        "question_stem": "Sharks and dolphins use their ______ and tails to swim.",
+        "options": [
+          "feathers",
+          "wings",
+          "fins",
+          "claws"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Cá mập và cá heo dùng vây ('fins') và đuôi để bơi."
+      },
+      {
+        "question_stem": "Monkeys use their arms, legs and ______ to move from tree to tree.",
+        "options": [
+          "tails",
+          "fins",
+          "wings",
+          "feathers"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Khỉ dùng tay, chân và đuôi ('tails') để chuyền từ cây này sang cây khác."
+      },
+      {
+        "question_stem": "What are these? - ______ snakes.",
+        "options": [
+          "They're",
+          "It's",
+          "This is",
+          "That is"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Câu hỏi số nhiều 'What are these?' trả lời bằng 'They're...'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "This is a _________ (gấu trúc). It is black and white.",
+        "correct_word": "panda",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "Those are _________ (những con lạc đà) in the desert.",
+        "correct_word": "camels",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "Tigers have orange and black _________ (bộ lông) and sharp claws.",
+        "correct_word": "fur",
+        "first_letter_hint": "f"
+      },
+      {
+        "sentence_with_blank": "Parrots have colourful _________ (lông vũ) and two wings.",
+        "correct_word": "feathers",
+        "first_letter_hint": "f"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "is / This / a / monkey / .",
+        "correct_sentence": "This is a monkey."
+      },
+      {
+        "scrambled_text": "are / These / rhinos / .",
+        "correct_sentence": "These are rhinos."
+      },
+      {
+        "scrambled_text": "have / Birds / feathers / and / two / wings / .",
+        "correct_sentence": "Birds have feathers and two wings."
+      },
+      {
+        "scrambled_text": "use / Fish / their / fins / to / swim / .",
+        "correct_sentence": "Fish use their fins to swim."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about wild animals",
+        "passage_text": "Animals have different body parts. Lions and tigers have four legs, fur and sharp claws. They use their legs to run fast. Birds have feathers and two wings. They use their wings to fly in the sky. Dolphins and sharks live in the sea. They use their fins and tails to swim.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What do birds use their wings for?",
+            "answer": "They use their wings to fly in the sky."
+          },
+          {
+            "id": 2,
+            "question": "What do dolphins and sharks use to swim?",
+            "answer": "They use their fins and tails to swim."
+          }
+        ]
+      }
+    ]
+  },
+  "i-Learn Smart Start|4|Unit 2: What I Can Do": {
+    "tracing_pool": [
+      {
+        "word": "play the keyboard",
+        "phonetic": "/pleɪ ðə ˈkiː.bɔːd/",
+        "meaning_vi": "chơi đàn phím điện tử",
+        "image_keyword": "keyboard"
+      },
+      {
+        "word": "play the drums",
+        "phonetic": "/pleɪ ðə drʌmz/",
+        "meaning_vi": "đánh trống",
+        "image_keyword": "drums"
+      },
+      {
+        "word": "do gymnastics",
+        "phonetic": "/duː dʒɪmˈnæs.tɪks/",
+        "meaning_vi": "tập thể dục dụng cụ",
+        "image_keyword": "gymnastics"
+      },
+      {
+        "word": "make spring rolls",
+        "phonetic": "/meɪk sprɪŋ rəʊlz/",
+        "meaning_vi": "làm món nem cuốn / chả giò",
+        "image_keyword": "springrolls"
+      },
+      {
+        "word": "make pancakes",
+        "phonetic": "/meɪk ˈpæn.keɪks/",
+        "meaning_vi": "làm bánh kếp",
+        "image_keyword": "pancakes"
+      },
+      {
+        "word": "make pasta",
+        "phonetic": "/meɪk ˈpæs.tə/",
+        "meaning_vi": "nấu mì Ý",
+        "image_keyword": "pasta"
+      },
+      {
+        "word": "climb a tree",
+        "phonetic": "/klaɪm ə triː/",
+        "meaning_vi": "trèo cây",
+        "image_keyword": "climb"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Can Lucy hop?",
+        "a": "Yes, she can."
+      },
+      {
+        "q": "Can Tom and Ben play the drums?",
+        "a": "No, they can't."
+      },
+      {
+        "q": "What can you do?",
+        "a": "I can play the keyboard and paint."
+      },
+      {
+        "q": "What can your sister do?",
+        "a": "She can make spring rolls and salad."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Can your brother drive a car? - No, he ______.",
+        "options": [
+          "can",
+          "isn't",
+          "doesn't",
+          "can't"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Trả lời phủ định cho 'Can your brother...?' là 'No, he can't.'."
+      },
+      {
+        "question_stem": "What can your friends do? - They can ______ gymnastics.",
+        "options": [
+          "play",
+          "make",
+          "ride",
+          "do"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Cụm từ cố định: 'do gymnastics' (tập thể dục dụng cụ)."
+      },
+      {
+        "question_stem": "My mother can ______ delicious spring rolls and soup.",
+        "options": [
+          "play",
+          "do",
+          "make",
+          "drive"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Nấu/làm các món ăn (soup, salad, pasta, spring rolls) dùng động từ 'make'."
+      },
+      {
+        "question_stem": "Can your sister play ______ piano? - Yes, she can.",
+        "options": [
+          "the",
+          "a",
+          "an",
+          "in"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Trước tên nhạc cụ (piano, guitar, drums, keyboard) luôn dùng mạo từ 'the'."
+      },
+      {
+        "question_stem": "Birds can ______, but they can't drive a car.",
+        "options": [
+          "flying",
+          "flies",
+          "fly",
+          "to fly"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Sau động từ khuyết thiếu 'can' dùng động từ nguyên thể ('fly')."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "What can you do? - I can play the _________ (trống).",
+        "correct_word": "drums",
+        "first_letter_hint": "d"
+      },
+      {
+        "sentence_with_blank": "She can do _________ (thể dục dụng cụ) very well.",
+        "correct_word": "gymnastics",
+        "first_letter_hint": "g"
+      },
+      {
+        "sentence_with_blank": "My grandmother can make _________ (nem cuốn / chả giò).",
+        "correct_word": "spring rolls",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "Can he _________ (trèo) a tree? - No, he can't.",
+        "correct_word": "climb",
+        "first_letter_hint": "c"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "can / What / your / brother / do / ?",
+        "correct_sentence": "What can your brother do?"
+      },
+      {
+        "scrambled_text": "can / He / play / the / keyboard / .",
+        "correct_sentence": "He can play the keyboard."
+      },
+      {
+        "scrambled_text": "she / Can / make / pancakes / ?",
+        "correct_sentence": "Can she make pancakes?"
+      },
+      {
+        "scrambled_text": "can / They / do / gymnastics / .",
+        "correct_sentence": "They can do gymnastics."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Tom's talented family",
+        "passage_text": "Hi! My name is Tom. Everyone in my family can do different things. My father can drive a car and play the guitar. My mother can make pasta, salad and spring rolls. My sister Lucy can play the keyboard and do gymnastics. And I can play the drums and ride a bike!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What food can Tom's mother make?",
+            "answer": "She can make pasta, salad and spring rolls."
+          },
+          {
+            "id": 2,
+            "question": "What can Lucy do?",
+            "answer": "She can play the keyboard and do gymnastics."
+          }
+        ]
+      }
+    ]
+  },
+  "i-Learn Smart Start|4|Unit 3: Weather": {
+    "tracing_pool": [
+      {
+        "word": "sunny",
+        "phonetic": "/ˈsʌn.i/",
+        "meaning_vi": "có nắng",
+        "image_keyword": "sunny"
+      },
+      {
+        "word": "rainy",
+        "phonetic": "/ˈreɪ.ni/",
+        "meaning_vi": "có mưa",
+        "image_keyword": "rainy"
+      },
+      {
+        "word": "snowy",
+        "phonetic": "/ˈsnəʊ.i/",
+        "meaning_vi": "có tuyết rơi",
+        "image_keyword": "snowy"
+      },
+      {
+        "word": "foggy",
+        "phonetic": "/ˈfɒɡ.i/",
+        "meaning_vi": "có sương mù",
+        "image_keyword": "foggy"
+      },
+      {
+        "word": "stormy",
+        "phonetic": "/ˈstɔː.mi/",
+        "meaning_vi": "có bão",
+        "image_keyword": "stormy"
+      },
+      {
+        "word": "freezing",
+        "phonetic": "/ˈfriː.zɪŋ/",
+        "meaning_vi": "lạnh cóng / băng giá",
+        "image_keyword": "freezing"
+      },
+      {
+        "word": "raincoat",
+        "phonetic": "/ˈreɪn.kəʊt/",
+        "meaning_vi": "áo mưa",
+        "image_keyword": "raincoat"
+      },
+      {
+        "word": "sunglasses",
+        "phonetic": "/ˈsʌnˌɡlɑː.sɪz/",
+        "meaning_vi": "kính râm",
+        "image_keyword": "sunglasses"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What's the weather like today?",
+        "a": "It's sunny and hot."
+      },
+      {
+        "q": "It's rainy today.",
+        "a": "Bring your umbrella and raincoat because it's rainy."
+      },
+      {
+        "q": "It's snowy and freezing outside.",
+        "a": "Bring your coat and gloves."
+      },
+      {
+        "q": "What do you like doing when it's windy?",
+        "a": "I like flying a kite."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "What's the ______ like today? - It's cloudy and cool.",
+        "options": [
+          "weather",
+          "season",
+          "time",
+          "animal"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'What's the weather like today?' dùng để hỏi thời tiết hôm nay thế nào."
+      },
+      {
+        "question_stem": "Bring your ______ because it's rainy today.",
+        "options": [
+          "sunglasses",
+          "kite",
+          "sun",
+          "raincoat"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Trời mưa ('rainy') nên cần mang theo áo mưa ('raincoat')."
+      },
+      {
+        "question_stem": "Bring your sunglasses ______ it's sunny today.",
+        "options": [
+          "because",
+          "but",
+          "or",
+          "so"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cấu trúc 'Bring your ... because it's ...' (Hãy mang theo ... bởi vì trời ...)."
+      },
+      {
+        "question_stem": "What do you like doing ______ it's hot? - I like going swimming.",
+        "options": [
+          "where",
+          "who",
+          "what",
+          "when"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'when it's hot' nghĩa là khi trời nóng."
+      },
+      {
+        "question_stem": "It's very cold and snowy. Don't forget to bring your warm ______.",
+        "options": [
+          "sunglasses",
+          "raincoat",
+          "shorts",
+          "gloves"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Trời lạnh và có tuyết nên cần mang găng tay ấm ('gloves')."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "What's the weather like today? - It's _________ (có sương mù).",
+        "correct_word": "foggy",
+        "first_letter_hint": "f"
+      },
+      {
+        "sentence_with_blank": "Bring your _________ (kính râm) because it's sunny today.",
+        "correct_word": "sunglasses",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "Bring your _________ (áo mưa) because it's rainy.",
+        "correct_word": "raincoat",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "I like making a snowman when it's _________ (có tuyết).",
+        "correct_word": "snowy",
+        "first_letter_hint": "s"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "the / What / is / weather / like / today / ?",
+        "correct_sentence": "What is the weather like today?"
+      },
+      {
+        "scrambled_text": "your / Bring / umbrella / because / it's / rainy / .",
+        "correct_sentence": "Bring your umbrella because it's rainy."
+      },
+      {
+        "scrambled_text": "do / What / you / like / doing / when / it's / cool / ?",
+        "correct_sentence": "What do you like doing when it's cool?"
+      },
+      {
+        "scrambled_text": "like / I / going / for / a / walk / .",
+        "correct_sentence": "I like going for a walk."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about the weather in different places",
+        "passage_text": "Hello! I am Minh. Today the weather in Ho Chi Minh City is sunny and hot. I bring my cap and sunglasses when I go out. When it's hot, I like going swimming with my brother. My cousin Lan lives in Sa Pa. Today it is foggy and very cold there. She brings her coat and gloves to school.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What does Minh like doing when it's hot?",
+            "answer": "He likes going swimming with his brother."
+          },
+          {
+            "id": 2,
+            "question": "What is the weather like in Sa Pa today?",
+            "answer": "It is foggy and very cold."
+          }
+        ]
+      }
+    ]
+  },
+  "i-Learn Smart Start|4|Unit 4: Activities": {
+    "tracing_pool": [
+      {
+        "word": "play a board game",
+        "phonetic": "/pleɪ ə bɔːd ɡeɪm/",
+        "meaning_vi": "chơi cờ bàn",
+        "image_keyword": "boardgame"
+      },
+      {
+        "word": "do a puzzle",
+        "phonetic": "/duː ə ˈpʌz.əl/",
+        "meaning_vi": "chơi ghép hình / giải đố",
+        "image_keyword": "puzzle"
+      },
+      {
+        "word": "read a comic book",
+        "phonetic": "/riːd ə ˈkɒm.ɪk bʊk/",
+        "meaning_vi": "đọc truyện tranh",
+        "image_keyword": "comic"
+      },
+      {
+        "word": "eat snacks",
+        "phonetic": "/iːt snæks/",
+        "meaning_vi": "ăn đồ ăn vặt",
+        "image_keyword": "snacks"
+      },
+      {
+        "word": "do martial arts",
+        "phonetic": "/duː ˈmɑː.ʃəl ɑːts/",
+        "meaning_vi": "tập võ thuật",
+        "image_keyword": "martialarts"
+      },
+      {
+        "word": "stadium",
+        "phonetic": "/ˈsteɪ.di.əm/",
+        "meaning_vi": "sân vận động",
+        "image_keyword": "stadium"
+      },
+      {
+        "word": "water park",
+        "phonetic": "/ˈwɔː.tə pɑːk/",
+        "meaning_vi": "công viên nước",
+        "image_keyword": "waterpark"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Are you reading a comic book?",
+        "a": "Yes, I am."
+      },
+      {
+        "q": "Are they playing video games?",
+        "a": "No, they aren't. They're doing a puzzle."
+      },
+      {
+        "q": "What is he doing?",
+        "a": "He's doing martial arts at the stadium."
+      },
+      {
+        "q": "What are they doing?",
+        "a": "They're swimming at the water park."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Are you eating snacks? - Yes, I ______.",
+        "options": [
+          "are",
+          "am",
+          "is",
+          "do"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Câu hỏi 'Are you + V-ing?' trả lời khẳng định là 'Yes, I am.'."
+      },
+      {
+        "question_stem": "What is Ben doing? - He's ______ a comic book at the library.",
+        "options": [
+          "doing",
+          "playing",
+          "reading",
+          "eating"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'reading a comic book' nghĩa là đang đọc truyện tranh."
+      },
+      {
+        "question_stem": "What are Nam and Minh doing? - They're ______ martial arts.",
+        "options": [
+          "doing",
+          "playing",
+          "taking",
+          "listening"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cụm từ cố định: 'do martial arts' -> 'doing martial arts' (đang tập võ)."
+      },
+      {
+        "question_stem": "Is she taking photos in the park? - No, she ______.",
+        "options": [
+          "aren't",
+          "am not",
+          "isn't",
+          "doesn't"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Trả lời phủ định cho 'Is she...?' là 'No, she isn't.'."
+      },
+      {
+        "question_stem": "We are playing soccer at the ______.",
+        "options": [
+          "library",
+          "market",
+          "bookshop",
+          "stadium"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Chơi bóng đá tại sân vận động ('stadium')."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Are you reading a _________ (truyện tranh)? - Yes, I am.",
+        "correct_word": "comic book",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "They are doing a _________ (trò ghép hình) in the living room.",
+        "correct_word": "puzzle",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "He is doing _________ (võ thuật) at the sports centre.",
+        "correct_word": "martial arts",
+        "first_letter_hint": "m"
+      },
+      {
+        "sentence_with_blank": "We are swimming at the _________ (công viên nước).",
+        "correct_word": "water park",
+        "first_letter_hint": "w"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "you / Are / playing / a / board / game / ?",
+        "correct_sentence": "Are you playing a board game?"
+      },
+      {
+        "scrambled_text": "are / What / they / doing / ?",
+        "correct_sentence": "What are they doing?"
+      },
+      {
+        "scrambled_text": "reading / She / is / at / the / library / .",
+        "correct_sentence": "She is reading at the library."
+      },
+      {
+        "scrambled_text": "eating / We / are / snacks / in / the / park / .",
+        "correct_sentence": "We are eating snacks in the park."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Saturday afternoon activities",
+        "passage_text": "It is Saturday afternoon. The children are doing many fun activities. Alfie and Tom are in the living room. They are playing a board game and eating snacks. Lucy is at the library. She is reading a comic book. Ben is at the stadium. He is doing martial arts with his friends.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What are Alfie and Tom doing in the living room?",
+            "answer": "They are playing a board game and eating snacks."
+          },
+          {
+            "id": 2,
+            "question": "Where is Lucy reading a comic book?",
+            "answer": "She is reading a comic book at the library."
+          }
+        ]
+      }
+    ]
+  },
+  "i-Learn Smart Start|4|Unit 5: Getting Around": {
+    "tracing_pool": [
+      {
+        "word": "do not enter",
+        "phonetic": "/duː nɒt ˈen.tər/",
+        "meaning_vi": "cấm vào",
+        "image_keyword": "noentry"
+      },
+      {
+        "word": "no parking",
+        "phonetic": "/nəʊ ˈpɑː.kɪŋ/",
+        "meaning_vi": "cấm đỗ xe",
+        "image_keyword": "noparking"
+      },
+      {
+        "word": "turn left",
+        "phonetic": "/tɜːn left/",
+        "meaning_vi": "rẽ trái",
+        "image_keyword": "left"
+      },
+      {
+        "word": "turn right",
+        "phonetic": "/tɜːn raɪt/",
+        "meaning_vi": "rẽ phải",
+        "image_keyword": "right"
+      },
+      {
+        "word": "go over",
+        "phonetic": "/ɡəʊ ˈəʊ.vər/",
+        "meaning_vi": "đi qua (cầu)",
+        "image_keyword": "bridge"
+      },
+      {
+        "word": "on the corner",
+        "phonetic": "/ɒn ðə ˈkɔː.nər/",
+        "meaning_vi": "ở góc đường",
+        "image_keyword": "corner"
+      },
+      {
+        "word": "by subway",
+        "phonetic": "/baɪ ˈsʌb.weɪ/",
+        "meaning_vi": "bằng tàu điện ngầm",
+        "image_keyword": "subway"
+      },
+      {
+        "word": "on foot",
+        "phonetic": "/ɒn fʊt/",
+        "meaning_vi": "đi bộ",
+        "image_keyword": "walk"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What does that sign mean?",
+        "a": "It means 'Do not enter'."
+      },
+      {
+        "q": "Where's the post office?",
+        "a": "It's opposite the library."
+      },
+      {
+        "q": "How do I get to the museum?",
+        "a": "Go straight, then turn right at the traffic lights."
+      },
+      {
+        "q": "How do you go to the market?",
+        "a": "I go to the market on foot."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "What does that sign ______? - It means 'No parking'.",
+        "options": [
+          "means",
+          "mean",
+          "do",
+          "go"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Cấu trúc hỏi ý nghĩa biển báo: 'What does that sign mean?'."
+      },
+      {
+        "question_stem": "Go ______ the bridge, then turn left. The zoo is on your right.",
+        "options": [
+          "between",
+          "next",
+          "over",
+          "parking"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'Go over the bridge' nghĩa là đi qua cầu."
+      },
+      {
+        "question_stem": "The bakery is ______ the corner of Green Street.",
+        "options": [
+          "in",
+          "by",
+          "on",
+          "to"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Cụm từ cố định: 'on the corner' (ở ngay góc đường)."
+      },
+      {
+        "question_stem": "How do you go to school? - I go to school ______ motorbike with my dad.",
+        "options": [
+          "on",
+          "by",
+          "in",
+          "with"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Đi bằng phương tiện giao thông dùng 'by + tên phương tiện' (by motorbike, by bus, by subway)."
+      },
+      {
+        "question_stem": "The school is near my house, so I go to school ______ foot.",
+        "options": [
+          "on",
+          "by",
+          "at",
+          "in"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Riêng cụm 'đi bộ' dùng giới từ 'on' ('on foot')."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "What does that sign _________ (có nghĩa là)? - It means 'Stop'.",
+        "correct_word": "mean",
+        "first_letter_hint": "m"
+      },
+      {
+        "sentence_with_blank": "The sign means 'No _________' (Cấm đỗ xe).",
+        "correct_word": "parking",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "Go _________ (qua) the bridge and turn right.",
+        "correct_word": "over",
+        "first_letter_hint": "o"
+      },
+      {
+        "sentence_with_blank": "They go to the library by _________ (tàu điện ngầm).",
+        "correct_word": "subway",
+        "first_letter_hint": "s"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "does / What / that / sign / mean / ?",
+        "correct_sentence": "What does that sign mean?"
+      },
+      {
+        "scrambled_text": "means / It / 'Do / not / enter' / .",
+        "correct_sentence": "It means 'Do not enter'."
+      },
+      {
+        "scrambled_text": "do / How / I / get / to / the / hospital / ?",
+        "correct_sentence": "How do I get to the hospital?"
+      },
+      {
+        "scrambled_text": "go / I / to / school / on / foot / .",
+        "correct_sentence": "I go to school on foot."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about how to get to Lucy's house",
+        "passage_text": "Hi Tom! Let me tell you how to get to my house from the subway station. First, go straight along Main Street and go over the bridge. Then, turn left at the traffic lights. My house is next to the bakery and opposite the park. You can go there on foot in five minutes!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Where is Lucy's house?",
+            "answer": "It is next to the bakery and opposite the park."
+          },
+          {
+            "id": 2,
+            "question": "How long does it take to go there on foot?",
+            "answer": "It takes five minutes."
+          }
+        ]
+      }
+    ]
+  },
+  "i-Learn Smart Start|4|Unit 6: Describing People": {
+    "tracing_pool": [
+      {
+        "word": "strong",
+        "phonetic": "/strɒŋ/",
+        "meaning_vi": "khỏe mạnh",
+        "image_keyword": "strong"
+      },
+      {
+        "word": "slim",
+        "phonetic": "/slɪm/",
+        "meaning_vi": "thon thả / mảnh khảnh",
+        "image_keyword": "slim"
+      },
+      {
+        "word": "mustache",
+        "phonetic": "/məˈstɑːʃ/",
+        "meaning_vi": "ria mép",
+        "image_keyword": "mustache"
+      },
+      {
+        "word": "beard",
+        "phonetic": "/bɪəd/",
+        "meaning_vi": "râu quai nón / râu cằm",
+        "image_keyword": "beard"
+      },
+      {
+        "word": "curly hair",
+        "phonetic": "/ˈkɜː.li heər/",
+        "meaning_vi": "tóc xoăn",
+        "image_keyword": "curly"
+      },
+      {
+        "word": "straight hair",
+        "phonetic": "/streɪt heər/",
+        "meaning_vi": "tóc thẳng",
+        "image_keyword": "straight"
+      },
+      {
+        "word": "blond hair",
+        "phonetic": "/blɒnd heər/",
+        "meaning_vi": "tóc vàng",
+        "image_keyword": "blond"
+      },
+      {
+        "word": "handsome",
+        "phonetic": "/ˈhæn.səm/",
+        "meaning_vi": "đẹp trai",
+        "image_keyword": "handsome"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What does your father look like?",
+        "a": "He's tall and handsome. He has short black hair."
+      },
+      {
+        "q": "Does your grandfather have a beard?",
+        "a": "Yes, he does. He has a white beard and a mustache."
+      },
+      {
+        "q": "Is your sister tall or short?",
+        "a": "She's tall and slim."
+      },
+      {
+        "q": "What does your teacher look like?",
+        "a": "She's young and pretty. She has long straight hair."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Does your uncle have a beard? - No, he ______, but he has a mustache.",
+        "options": [
+          "don't",
+          "isn't",
+          "doesn't",
+          "can't"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Trả lời phủ định cho 'Does your uncle...?' là 'No, he doesn't.'."
+      },
+      {
+        "question_stem": "My mother has long, ______ black hair.",
+        "options": [
+          "straight",
+          "beard",
+          "mustache",
+          "tall"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'long, straight black hair' nghĩa là mái tóc đen, dài và thẳng."
+      },
+      {
+        "question_stem": "Is your brother strong ______ weak? - He's very strong.",
+        "options": [
+          "and",
+          "but",
+          "because",
+          "or"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Câu hỏi lựa chọn (A hay B) dùng liên từ 'or'."
+      },
+      {
+        "question_stem": "My father is thirty-five years old. He is very ______.",
+        "options": [
+          "pretty",
+          "beard",
+          "handsome",
+          "hair"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Dùng 'handsome' (đẹp trai) để miêu tả nam giới."
+      },
+      {
+        "question_stem": "My baby sister is two years old. She is very ______ and has big eyes.",
+        "options": [
+          "cute",
+          "mustache",
+          "beard",
+          "old"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Em bé 2 tuổi rất dễ thương ('cute')."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "My grandfather has a white _________ (bộ râu) and a mustache.",
+        "correct_word": "beard",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "She has short, _________ (xoăn) brown hair.",
+        "correct_word": "curly",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "My father is tall and _________ (đẹp trai).",
+        "correct_word": "handsome",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "My aunt is young and _________ (xinh đẹp).",
+        "correct_word": "pretty",
+        "first_letter_hint": "p"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "does / What / your / mother / look / like / ?",
+        "correct_sentence": "What does your mother look like?"
+      },
+      {
+        "scrambled_text": "has / She / long, / straight / black / hair / .",
+        "correct_sentence": "She has long, straight black hair."
+      },
+      {
+        "scrambled_text": "your / Does / father / have / a / mustache / ?",
+        "correct_sentence": "Does your father have a mustache?"
+      },
+      {
+        "scrambled_text": "is / He / tall / and / strong / .",
+        "correct_sentence": "He is tall and strong."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Jill's family appearance",
+        "passage_text": "Hi! My name is Jill. Look at this picture of my family! My father is tall and strong. He is very handsome and has short brown hair and a mustache. My mother is slim and pretty. She has long, curly blond hair and blue eyes. My little brother Sam is short and very cute!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What does Jill's father look like?",
+            "answer": "He is tall, strong and handsome. He has short brown hair and a mustache."
+          },
+          {
+            "id": 2,
+            "question": "What kind of hair does Jill's mother have?",
+            "answer": "She has long, curly blond hair."
+          }
+        ]
+      }
+    ]
+  },
+  "i-Learn Smart Start|4|Unit 7: My Family": {
+    "tracing_pool": [
+      {
+        "word": "cashier",
+        "phonetic": "/kæˈʃɪər/",
+        "meaning_vi": "nhân viên thu ngân",
+        "image_keyword": "cashier"
+      },
+      {
+        "word": "waiter",
+        "phonetic": "/ˈweɪ.tər/",
+        "meaning_vi": "nhân viên phục vụ bàn",
+        "image_keyword": "waiter"
+      },
+      {
+        "word": "factory worker",
+        "phonetic": "/ˈfæk.tər.i ˈwɜː.kər/",
+        "meaning_vi": "công nhân nhà máy",
+        "image_keyword": "worker"
+      },
+      {
+        "word": "sweep the floor",
+        "phonetic": "/swiːp ðə flɔːr/",
+        "meaning_vi": "quét nhà",
+        "image_keyword": "sweep"
+      },
+      {
+        "word": "set the table",
+        "phonetic": "/set ðə ˈteɪ.bəl/",
+        "meaning_vi": "dọn bàn ăn",
+        "image_keyword": "table"
+      },
+      {
+        "word": "take out the trash",
+        "phonetic": "/teɪk aʊt ðə træʃ/",
+        "meaning_vi": "đổ rác",
+        "image_keyword": "trash"
+      },
+      {
+        "word": "put away groceries",
+        "phonetic": "/pʊt əˈweɪ ˈɡrəʊ.sər.iz/",
+        "meaning_vi": "cất đồ mua từ siêu thị",
+        "image_keyword": "groceries"
+      },
+      {
+        "word": "feed the cat",
+        "phonetic": "/fiːd ðə kæt/",
+        "meaning_vi": "cho mèo ăn",
+        "image_keyword": "cat"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What does your mother do?",
+        "a": "She's a cashier."
+      },
+      {
+        "q": "Where does your mother work?",
+        "a": "She works at a store."
+      },
+      {
+        "q": "Where does a waiter work?",
+        "a": "At a restaurant."
+      },
+      {
+        "q": "How do you help at home?",
+        "a": "I set the table and take out the trash."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "My uncle is a waiter. He works at a ______.",
+        "options": [
+          "restaurant",
+          "hospital",
+          "farm",
+          "factory"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Nhân viên phục vụ bàn ('waiter') làm việc tại nhà hàng ('restaurant')."
+      },
+      {
+        "question_stem": "My aunt is a cashier. She works at a ______.",
+        "options": [
+          "farm",
+          "store",
+          "field",
+          "bedroom"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Nhân viên thu ngân ('cashier') làm việc tại cửa hàng/siêu thị ('store')."
+      },
+      {
+        "question_stem": "How do you ______ at home? - I sweep the floor and wash the dishes.",
+        "options": [
+          "work",
+          "live",
+          "look",
+          "help"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Cấu trúc 'How do you help at home?' (Bạn giúp đỡ việc nhà như thế nào?)."
+      },
+      {
+        "question_stem": "Before dinner, my sister and I ______ the table.",
+        "options": [
+          "set",
+          "feed",
+          "take",
+          "sweep"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Trước bữa tối, dọn bát đũa lên bàn ăn dùng cụm 'set the table'."
+      },
+      {
+        "question_stem": "How does your brother help at home? - He ______ the cat every day.",
+        "options": [
+          "feeds",
+          "feed",
+          "sweeps",
+          "sets"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'cho mèo ăn' là 'feed the cat', chia theo chủ ngữ 'He' là 'feeds'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "What does your brother do? - He's a _________ (nhân viên phục vụ) at a restaurant.",
+        "correct_word": "waiter",
+        "first_letter_hint": "w"
+      },
+      {
+        "sentence_with_blank": "My sister is a _________ (thu ngân) at a big store.",
+        "correct_word": "cashier",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "How do you help at home? - I _________ (quét) the floor.",
+        "correct_word": "sweep",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "My brother takes out the _________ (rác) every evening.",
+        "correct_word": "trash",
+        "first_letter_hint": "t"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "does / Where / your / father / work / ?",
+        "correct_sentence": "Where does your father work?"
+      },
+      {
+        "scrambled_text": "works / He / at / an / office / .",
+        "correct_sentence": "He works at an office."
+      },
+      {
+        "scrambled_text": "do / How / you / help / at / home / ?",
+        "correct_sentence": "How do you help at home?"
+      },
+      {
+        "scrambled_text": "set / I / the / table / and / wash / the / dishes / .",
+        "correct_sentence": "I set the table and wash the dishes."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about how Minh and Lan help at home",
+        "passage_text": "Minh's parents are very busy. His father is an office worker and his mother is a cashier at a store. Every day after school, Minh and his sister Lan help their parents at home. Minh sweeps the floor, takes out the trash and feeds the dog. Lan sets the table before dinner and washes the dishes after dinner.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Where does Minh's mother work?",
+            "answer": "She works at a store."
+          },
+          {
+            "id": 2,
+            "question": "How does Minh help at home?",
+            "answer": "He sweeps the floor, takes out the trash and feeds the dog."
+          }
+        ]
+      }
+    ]
+  },
+  "i-Learn Smart Start|4|Unit 8: My Friends and Food": {
+    "tracing_pool": [
+      {
+        "word": "cereal",
+        "phonetic": "/ˈsɪə.ri.əl/",
+        "meaning_vi": "ngũ cốc",
+        "image_keyword": "cereal"
+      },
+      {
+        "word": "noodles",
+        "phonetic": "/ˈnuː.dəlz/",
+        "meaning_vi": "mì sợi / phở",
+        "image_keyword": "noodles"
+      },
+      {
+        "word": "meatballs",
+        "phonetic": "/ˈmiːt.bɔːlz/",
+        "meaning_vi": "thịt viên",
+        "image_keyword": "meatballs"
+      },
+      {
+        "word": "sausage",
+        "phonetic": "/ˈsɒs.ɪdʒ/",
+        "meaning_vi": "xúc xích",
+        "image_keyword": "sausage"
+      },
+      {
+        "word": "flour",
+        "phonetic": "/flaʊər/",
+        "meaning_vi": "bột mì",
+        "image_keyword": "flour"
+      },
+      {
+        "word": "sugar",
+        "phonetic": "/ˈʃʊɡ.ər/",
+        "meaning_vi": "đường",
+        "image_keyword": "sugar"
+      },
+      {
+        "word": "butter",
+        "phonetic": "/ˈbʌt.ər/",
+        "meaning_vi": "bơ",
+        "image_keyword": "butter"
+      },
+      {
+        "word": "chocolate",
+        "phonetic": "/ˈtʃɒk.lət/",
+        "meaning_vi": "sô-cô-la",
+        "image_keyword": "chocolate"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Put the butter in the cupboard.",
+        "a": "OK, Mum!"
+      },
+      {
+        "q": "Are there any tomatoes in the fridge?",
+        "a": "Yes, there are some tomatoes."
+      },
+      {
+        "q": "Is there any milk on the table?",
+        "a": "No, there isn't."
+      },
+      {
+        "q": "What does Ben need to make cupcakes?",
+        "a": "He needs some flour, sugar, butter and two eggs."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Is there ______ milk in the bottle? - Yes, there is a little milk.",
+        "options": [
+          "some",
+          "a",
+          "any",
+          "many"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Trong câu hỏi nghi vấn 'Is there...?' dùng 'any'."
+      },
+      {
+        "question_stem": "Are there any eggs? - Yes, there are ______ eggs on the table.",
+        "options": [
+          "any",
+          "a",
+          "some",
+          "an"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Trong câu khẳng định dùng 'some' trước danh từ đếm được số nhiều ('eggs')."
+      },
+      {
+        "question_stem": "What does Lucy ______ to make a cake? - She needs some flour and butter.",
+        "options": [
+          "needs",
+          "needing",
+          "to need",
+          "need"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Trong câu hỏi đã có trợ động từ 'does' nên động từ 'need' giữ nguyên thể."
+      },
+      {
+        "question_stem": "What does he need? - He ______ a big potato and some onions.",
+        "options": [
+          "needs",
+          "need",
+          "is",
+          "are"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chủ ngữ 'He' ở câu khẳng định thì hiện tại đơn chia động từ 'needs'."
+      },
+      {
+        "question_stem": "There is a ______ sugar in the bowl.",
+        "options": [
+          "few",
+          "many",
+          "little",
+          "two"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'sugar' (đường) là danh từ không đếm được nên đi với 'a little' (một ít)."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "I usually have a bowl of _________ (ngũ cốc) and milk for breakfast.",
+        "correct_word": "cereal",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "She needs some _________ (bột mì) and sugar to make cookies.",
+        "correct_word": "flour",
+        "first_letter_hint": "f"
+      },
+      {
+        "sentence_with_blank": "He needs some _________ (bơ) and eggs to make pancakes.",
+        "correct_word": "butter",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "Would you like some spaghetti with _________ (thịt viên)?",
+        "correct_word": "meatballs",
+        "first_letter_hint": "m"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "does / What / she / need / ?",
+        "correct_sentence": "What does she need?"
+      },
+      {
+        "scrambled_text": "needs / She / some / flour / and / sugar / .",
+        "correct_sentence": "She needs some flour and sugar."
+      },
+      {
+        "scrambled_text": "there / Is / any / milk / in / the / fridge / ?",
+        "correct_sentence": "Is there any milk in the fridge?"
+      },
+      {
+        "scrambled_text": "are / There / a / few / potatoes / on / the / table / .",
+        "correct_sentence": "There are a few potatoes on the table."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about making chocolate cupcakes",
+        "passage_text": "Today is Sunday. Jill and Ben want to make chocolate cupcakes for their mother's birthday. They look in the kitchen. There are some eggs and there is a lot of milk in the fridge. However, there isn't any flour or chocolate. So they go to the supermarket. They need some flour, some butter, a little sugar and some chocolate!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What do Jill and Ben want to make?",
+            "answer": "They want to make chocolate cupcakes for their mother's birthday."
+          },
+          {
+            "id": 2,
+            "question": "What do they need to buy at the supermarket?",
+            "answer": "They need some flour, some butter, a little sugar and some chocolate."
+          }
+        ]
+      }
+    ]
+  }
+}

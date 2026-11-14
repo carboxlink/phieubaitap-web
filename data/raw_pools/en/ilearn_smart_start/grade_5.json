@@ -1,0 +1,1482 @@
+{
+  "i-Learn Smart Start|5|Unit 1: School": {
+    "tracing_pool": [
+      {
+        "word": "geography",
+        "phonetic": "/dʒiˈɒɡ.rə.fi/",
+        "meaning_vi": "môn Địa lý",
+        "image_keyword": "geography"
+      },
+      {
+        "word": "history",
+        "phonetic": "/ˈhɪs.tər.i/",
+        "meaning_vi": "môn Lịch sử",
+        "image_keyword": "history"
+      },
+      {
+        "word": "science",
+        "phonetic": "/ˈsaɪ.əns/",
+        "meaning_vi": "môn Khoa học",
+        "image_keyword": "science"
+      },
+      {
+        "word": "ethics",
+        "phonetic": "/ˈeθ.ɪks/",
+        "meaning_vi": "môn Đạo đức",
+        "image_keyword": "ethics"
+      },
+      {
+        "word": "solving problems",
+        "phonetic": "/ˈsɒl.vɪŋ ˈprɒb.ləmz/",
+        "meaning_vi": "giải toán / giải quyết vấn đề",
+        "image_keyword": "math"
+      },
+      {
+        "word": "doing experiments",
+        "phonetic": "/ˈduː.ɪŋ ɪkˈsper.ɪ.mənts/",
+        "meaning_vi": "làm thí nghiệm",
+        "image_keyword": "experiment"
+      },
+      {
+        "word": "always",
+        "phonetic": "/ˈɔːl.weɪz/",
+        "meaning_vi": "luôn luôn (100%)",
+        "image_keyword": "always"
+      },
+      {
+        "word": "rarely",
+        "phonetic": "/ˈreə.li/",
+        "meaning_vi": "hiếm khi (10%)",
+        "image_keyword": "rarely"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Which subject do you like?",
+        "a": "I like science."
+      },
+      {
+        "q": "Why do you like science?",
+        "a": "Because I like doing experiments."
+      },
+      {
+        "q": "What time does your English class start?",
+        "a": "It starts at a quarter past eight."
+      },
+      {
+        "q": "What do you do in P.E. class?",
+        "a": "I always play sports and run."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Which ______ do you like? - I like history and geography.",
+        "options": [
+          "time",
+          "experiment",
+          "holiday",
+          "subject"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'Which subject do you like?' dùng để hỏi bạn thích môn học nào."
+      },
+      {
+        "question_stem": "Why do you like I.T.? - Because I like ______ computers.",
+        "options": [
+          "use",
+          "using",
+          "uses",
+          "used"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Sau động từ 'like' dùng động từ thêm '-ing' ('using computers')."
+      },
+      {
+        "question_stem": "Why does he like science? - Because he likes doing ______.",
+        "options": [
+          "stories",
+          "experiments",
+          "computers",
+          "languages"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Trong môn Khoa học ('science'), học sinh thích làm các thí nghiệm ('doing experiments')."
+      },
+      {
+        "question_stem": "What time does your math class start? - It ______ at eight o'clock.",
+        "options": [
+          "start",
+          "starting",
+          "starts",
+          "to start"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Chủ ngữ số ít 'It' ở thì hiện tại đơn đi với động từ thêm '-s' ('starts')."
+      },
+      {
+        "question_stem": "I ______ use computers in Vietnamese class. (0%)",
+        "options": [
+          "always",
+          "usually",
+          "never",
+          "often"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Mức độ 0% (không bao giờ) dùng trạng từ chỉ tần suất 'never'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Which _________ (môn học) do you like? - I like ethics.",
+        "correct_word": "subject",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "I like math because I like solving _________ (các bài toán).",
+        "correct_word": "problems",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "She likes science because she likes doing _________ (thí nghiệm).",
+        "correct_word": "experiments",
+        "first_letter_hint": "e"
+      },
+      {
+        "sentence_with_blank": "He _________ (luôn luôn) learns new words in English class.",
+        "correct_word": "always",
+        "first_letter_hint": "a"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "subject / Which / do / you / like / ?",
+        "correct_sentence": "Which subject do you like?"
+      },
+      {
+        "scrambled_text": "like / Why / do / you / math / ?",
+        "correct_sentence": "Why do you like math?"
+      },
+      {
+        "scrambled_text": "like / Because / I / solving / problems / .",
+        "correct_sentence": "Because I like solving problems."
+      },
+      {
+        "scrambled_text": "starts / It / at / half / past / seven / .",
+        "correct_sentence": "It starts at half past seven."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Tom and Lucy's favorite subjects",
+        "passage_text": "Hi! My name is Tom. My favorite subject at school is science because I really like doing experiments. My science class starts at a quarter past nine on Tuesdays. My sister Lucy likes history because she loves reading stories about the past. In history class, she always listens to the teacher carefully.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Why does Tom like science?",
+            "answer": "Because he really likes doing experiments."
+          },
+          {
+            "id": 2,
+            "question": "What time does his science class start on Tuesdays?",
+            "answer": "It starts at a quarter past nine."
+          }
+        ]
+      }
+    ]
+  },
+  "i-Learn Smart Start|5|Unit 2: Holidays": {
+    "tracing_pool": [
+      {
+        "word": "Halloween",
+        "phonetic": "/ˌhæl.əʊˈiːn/",
+        "meaning_vi": "Lễ hội Hóa trang",
+        "image_keyword": "halloween"
+      },
+      {
+        "word": "New Year's Eve",
+        "phonetic": "/ˌnjuː jɪəz ˈiːv/",
+        "meaning_vi": "Đêm Giao thừa",
+        "image_keyword": "newyear"
+      },
+      {
+        "word": "Lunar New Year",
+        "phonetic": "/ˌluː.nər ˌnjuː ˈjɪər/",
+        "meaning_vi": "Tết Nguyên đán",
+        "image_keyword": "tet"
+      },
+      {
+        "word": "Christmas",
+        "phonetic": "/ˈkrɪs.məs/",
+        "meaning_vi": "Lễ Giáng sinh",
+        "image_keyword": "christmas"
+      },
+      {
+        "word": "wear costumes",
+        "phonetic": "/weər ˈkɒs.tjuːmz/",
+        "meaning_vi": "mặc trang phục hóa trang",
+        "image_keyword": "costume"
+      },
+      {
+        "word": "give lucky money",
+        "phonetic": "/ɡɪv ˈlʌk.i ˈmʌn.i/",
+        "meaning_vi": "lì xì (tặng tiền mừng tuổi)",
+        "image_keyword": "luckymoney"
+      },
+      {
+        "word": "watch the lion dance",
+        "phonetic": "/wɒtʃ ðə ˈlaɪ.ən dɑːns/",
+        "meaning_vi": "xem múa lân",
+        "image_keyword": "liondance"
+      },
+      {
+        "word": "put up a Christmas tree",
+        "phonetic": "/pʊt ʌp ə ˈkrɪs.məs triː/",
+        "meaning_vi": "dựng cây thông Noel",
+        "image_keyword": "christmastree"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What's your favorite holiday?",
+        "a": "It's Lunar New Year."
+      },
+      {
+        "q": "When's Christmas Day?",
+        "a": "It's on December twenty-fifth."
+      },
+      {
+        "q": "Could you blow up the balloons?",
+        "a": "Yes, sure."
+      },
+      {
+        "q": "What do people do to celebrate Lunar New Year?",
+        "a": "They watch the lion dance and give lucky money."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "When's Children's Day? - It's ______ June first.",
+        "options": [
+          "in",
+          "at",
+          "to",
+          "on"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Trước ngày cụ thể (có cả tháng và ngày: June first) luôn dùng giới từ 'on'."
+      },
+      {
+        "question_stem": "Could you ______ the house for the party? - Yes, sure.",
+        "options": [
+          "decorating",
+          "decorate",
+          "decorates",
+          "decorated"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Mẫu câu nhờ vả lịch sự: 'Could you + V nguyên thể...?'."
+      },
+      {
+        "question_stem": "On Halloween, children like wearing funny ______.",
+        "options": [
+          "fireworks",
+          "trees",
+          "costumes",
+          "balloons"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Vào lễ Halloween, trẻ em mặc đồ hóa trang ('wear costumes')."
+      },
+      {
+        "question_stem": "At Lunar New Year, parents and grandparents give children ______.",
+        "options": [
+          "costumes",
+          "Christmas trees",
+          "snow",
+          "lucky money"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Vào dịp Tết Nguyên đán, người lớn lì xì ('give lucky money') cho trẻ em."
+      },
+      {
+        "question_stem": "Could you wrap the presents? - ______, sure.",
+        "options": [
+          "Yes",
+          "No",
+          "Don't",
+          "Not"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Đồng ý lời nhờ vả 'Could you...?' dùng 'Yes, sure.'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "What's your favorite _________ (ngày lễ)? - It's Christmas.",
+        "correct_word": "holiday",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "Could you blow up the _________ (những quả bóng bay)? - Yes, sure.",
+        "correct_word": "balloons",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "People put up a _________ (cây thông Noel) at Christmas.",
+        "correct_word": "Christmas tree",
+        "first_letter_hint": "C"
+      },
+      {
+        "sentence_with_blank": "On New Year's Eve, we watch _________ (pháo hoa) at midnight.",
+        "correct_word": "fireworks",
+        "first_letter_hint": "f"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "your / What / is / favorite / holiday / ?",
+        "correct_sentence": "What is your favorite holiday?"
+      },
+      {
+        "scrambled_text": "is / When / Teachers' / Day / ?",
+        "correct_sentence": "When is Teachers' Day?"
+      },
+      {
+        "scrambled_text": "you / Could / wrap / the / presents / ?",
+        "correct_sentence": "Could you wrap the presents?"
+      },
+      {
+        "scrambled_text": "wear / People / costumes / on / Halloween / .",
+        "correct_sentence": "People wear costumes on Halloween."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Lunar New Year in Vietnam",
+        "passage_text": "Lunar New Year, or Tet, is the biggest holiday in Vietnam. It is usually in January or February. Before Tet, people clean and decorate their houses with yellow apricot blossoms or pink peach blossoms. During Tet, children wear new clothes, watch the exciting lion dance and get lucky money from their parents and grandparents.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "When is Lunar New Year in Vietnam?",
+            "answer": "It is usually in January or February."
+          },
+          {
+            "id": 2,
+            "question": "What do children do during Tet?",
+            "answer": "They wear new clothes, watch the lion dance and get lucky money."
+          }
+        ]
+      }
+    ]
+  },
+  "i-Learn Smart Start|5|Unit 3: My Friends and I": {
+    "tracing_pool": [
+      {
+        "word": "slowly",
+        "phonetic": "/ˈsləʊ.li/",
+        "meaning_vi": "một cách chậm chạp",
+        "image_keyword": "slow"
+      },
+      {
+        "word": "fast",
+        "phonetic": "/fɑːst/",
+        "meaning_vi": "nhanh",
+        "image_keyword": "fast"
+      },
+      {
+        "word": "well",
+        "phonetic": "/wel/",
+        "meaning_vi": "tốt / giỏi / hay",
+        "image_keyword": "well"
+      },
+      {
+        "word": "badly",
+        "phonetic": "/ˈbæd.li/",
+        "meaning_vi": "dở / tệ",
+        "image_keyword": "badly"
+      },
+      {
+        "word": "delicious",
+        "phonetic": "/dɪˈlɪʃ.əs/",
+        "meaning_vi": "ngon miệng",
+        "image_keyword": "delicious"
+      },
+      {
+        "word": "scary",
+        "phonetic": "/ˈskeə.ri/",
+        "meaning_vi": "đáng sợ",
+        "image_keyword": "scary"
+      },
+      {
+        "word": "bake cupcakes",
+        "phonetic": "/beɪk ˈkʌp.keɪks/",
+        "meaning_vi": "nướng bánh cupcake",
+        "image_keyword": "bake"
+      },
+      {
+        "word": "paint a picture",
+        "phonetic": "/peɪnt ə ˈpɪk.tʃər/",
+        "meaning_vi": "vẽ một bức tranh",
+        "image_keyword": "paint"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Does Tom run fast?",
+        "a": "Yes, he does. He runs very fast."
+      },
+      {
+        "q": "Where were you yesterday evening?",
+        "a": "I was at the movie theater. The movie was scary."
+      },
+      {
+        "q": "Were your friends at the mall last night?",
+        "a": "No, they weren't. They were at the arcade."
+      },
+      {
+        "q": "What did you do last weekend?",
+        "a": "I baked cupcakes with my sister."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Lucy is a great singer. She sings very ______.",
+        "options": [
+          "good",
+          "bad",
+          "slow",
+          "well"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Bổ nghĩa cho động từ thường 'sings' cần dùng trạng từ 'well' (hát rất hay)."
+      },
+      {
+        "question_stem": "Where ______ you last night? - I was at the restaurant.",
+        "options": [
+          "were",
+          "was",
+          "are",
+          "did"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Thì quá khứ đơn ('last night') với chủ ngữ 'you' dùng 'were'."
+      },
+      {
+        "question_stem": "I was at the restaurant yesterday. The food was very ______.",
+        "options": [
+          "noisy",
+          "delicious",
+          "scary",
+          "slowly"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Thức ăn ở nhà hàng rất ngon ('delicious')."
+      },
+      {
+        "question_stem": "What did you do yesterday? - I ______ some flowers in the garden.",
+        "options": [
+          "plant",
+          "planting",
+          "plants",
+          "planted"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Thì quá khứ đơn ('yesterday') động từ 'plant' thêm '-ed' thành 'planted'."
+      },
+      {
+        "question_stem": "Ben studies very ______ at school.",
+        "options": [
+          "delicious",
+          "hard",
+          "scary",
+          "noisy"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'study hard' nghĩa là học tập chăm chỉ."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "My brother plays soccer very _________ (giỏi/tốt).",
+        "correct_word": "well",
+        "first_letter_hint": "w"
+      },
+      {
+        "sentence_with_blank": "The tortoise walks _________ (chậm chạp), but the hare runs fast.",
+        "correct_word": "slowly",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "Where were you yesterday? - I was at the bakery. The cakes were _________ (ngon).",
+        "correct_word": "delicious",
+        "first_letter_hint": "d"
+      },
+      {
+        "sentence_with_blank": "Last Sunday, Mai _________ (đã vẽ) a nice picture.",
+        "correct_word": "painted",
+        "first_letter_hint": "p"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "sings / She / very / well / .",
+        "correct_sentence": "She sings very well."
+      },
+      {
+        "scrambled_text": "were / Where / you / yesterday / morning / ?",
+        "correct_sentence": "Where were you yesterday morning?"
+      },
+      {
+        "scrambled_text": "was / The / movie / very / scary / .",
+        "correct_sentence": "The movie was very scary."
+      },
+      {
+        "scrambled_text": "baked / I / cupcakes / last / weekend / .",
+        "correct_sentence": "I baked cupcakes last weekend."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Jill's busy weekend",
+        "passage_text": "Last weekend was very fun for Jill and her friends. On Saturday morning, Jill was at home. She planted some flowers in the yard and baked cupcakes with her mom. The cupcakes were delicious! On Sunday afternoon, Jill and Lucy were at the stadium. They watched a soccer game. Tom played very well and ran fast!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What did Jill do on Saturday morning?",
+            "answer": "She planted some flowers in the yard and baked cupcakes with her mom."
+          },
+          {
+            "id": 2,
+            "question": "Where were Jill and Lucy on Sunday afternoon?",
+            "answer": "They were at the stadium."
+          }
+        ]
+      }
+    ]
+  },
+  "i-Learn Smart Start|5|Unit 4: Travel": {
+    "tracing_pool": [
+      {
+        "word": "mountain",
+        "phonetic": "/ˈmaʊn.tɪn/",
+        "meaning_vi": "ngọn núi",
+        "image_keyword": "mountain"
+      },
+      {
+        "word": "ocean",
+        "phonetic": "/ˈəʊ.ʃən/",
+        "meaning_vi": "đại dương",
+        "image_keyword": "ocean"
+      },
+      {
+        "word": "forest",
+        "phonetic": "/ˈfɒr.ɪst/",
+        "meaning_vi": "khu rừng",
+        "image_keyword": "forest"
+      },
+      {
+        "word": "ferry",
+        "phonetic": "/ˈfer.i/",
+        "meaning_vi": "chiếc phà",
+        "image_keyword": "ferry"
+      },
+      {
+        "word": "helicopter",
+        "phonetic": "/ˈhel.ɪˌkɒp.tər/",
+        "meaning_vi": "máy bay trực thăng",
+        "image_keyword": "helicopter"
+      },
+      {
+        "word": "minibus",
+        "phonetic": "/ˈmɪn.i.bʌs/",
+        "meaning_vi": "xe buýt nhỏ",
+        "image_keyword": "minibus"
+      },
+      {
+        "word": "speedboat",
+        "phonetic": "/ˈspiːd.bəʊt/",
+        "meaning_vi": "tàu cao tốc",
+        "image_keyword": "speedboat"
+      },
+      {
+        "word": "South Korea",
+        "phonetic": "/ˌsaʊθ kəˈriː.ə/",
+        "meaning_vi": "Hàn Quốc",
+        "image_keyword": "korea"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Did you go to the mountains last summer?",
+        "a": "No, I didn't. I went to the beach."
+      },
+      {
+        "q": "What did you do at the beach?",
+        "a": "I swam in the ocean and ate seafood."
+      },
+      {
+        "q": "Where did she go on vacation?",
+        "a": "She went to South Korea."
+      },
+      {
+        "q": "How did they get to the island?",
+        "a": "They went by ferry."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "I didn't go to the river. I ______ to the forest with my dad.",
+        "options": [
+          "go",
+          "went",
+          "goes",
+          "going"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Quá khứ đơn của động từ bất quy tắc 'go' là 'went'."
+      },
+      {
+        "question_stem": "Last month, we went to the beach and ______ in the ocean.",
+        "options": [
+          "swim",
+          "swimming",
+          "swims",
+          "swam"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Quá khứ đơn của 'swim' (bơi) là 'swam'."
+      },
+      {
+        "question_stem": "How did you get to Canada? - We went ______ plane.",
+        "options": [
+          "on",
+          "by",
+          "in",
+          "to"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Đi bằng phương tiện giao thông nào dùng 'by + phương tiện' (by plane, by ferry, by minibus)."
+      },
+      {
+        "question_stem": "Did they go to France last year? - Yes, they ______.",
+        "options": [
+          "do",
+          "did",
+          "were",
+          "went"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Câu hỏi 'Did they...?' trả lời khẳng định là 'Yes, they did.'."
+      },
+      {
+        "question_stem": "We went to a restaurant and ______ some delicious noodles.",
+        "options": [
+          "eat",
+          "eats",
+          "eating",
+          "ate"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Quá khứ đơn của 'eat' (ăn) là 'ate'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "I didn't go to the lake. I went to the _________ (ngọn núi).",
+        "correct_word": "mountain",
+        "first_letter_hint": "m"
+      },
+      {
+        "sentence_with_blank": "We _________ (đã bơi) in the ocean yesterday afternoon.",
+        "correct_word": "swam",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "How did they get to the island? - They went by _________ (tàu cao tốc).",
+        "correct_word": "speedboat",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "Last summer, my family went to _________ (Hàn Quốc) by plane.",
+        "correct_word": "South Korea",
+        "first_letter_hint": "S"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "didn't / I / go / to / the / forest / .",
+        "correct_sentence": "I didn't go to the forest."
+      },
+      {
+        "scrambled_text": "went / We / to / the / beach / last / weekend / .",
+        "correct_sentence": "We went to the beach last weekend."
+      },
+      {
+        "scrambled_text": "did / How / you / get / there / ?",
+        "correct_sentence": "How did you get there?"
+      },
+      {
+        "scrambled_text": "went / They / by / helicopter / .",
+        "correct_sentence": "They went by helicopter."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Minh's summer vacation",
+        "passage_text": "Last July, Minh and his family went on vacation to Phu Quoc Island. First, they went to the airport by minibus, and then they flew to the island by plane. At the beach, Minh swam in the blue ocean and saw many colorful fish. In the evening, his family ate delicious seafood at a restaurant.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "How did Minh's family get to the airport?",
+            "answer": "They went to the airport by minibus."
+          },
+          {
+            "id": 2,
+            "question": "What did Minh do at the beach?",
+            "answer": "He swam in the blue ocean and saw many colorful fish."
+          }
+        ]
+      }
+    ]
+  },
+  "i-Learn Smart Start|5|Unit 5: Health": {
+    "tracing_pool": [
+      {
+        "word": "toothache",
+        "phonetic": "/ˈtuːθ.eɪk/",
+        "meaning_vi": "đau răng",
+        "image_keyword": "toothache"
+      },
+      {
+        "word": "stomachache",
+        "phonetic": "/ˈstʌm.ək.eɪk/",
+        "meaning_vi": "đau bụng",
+        "image_keyword": "stomachache"
+      },
+      {
+        "word": "headache",
+        "phonetic": "/ˈhed.eɪk/",
+        "meaning_vi": "đau đầu",
+        "image_keyword": "headache"
+      },
+      {
+        "word": "earache",
+        "phonetic": "/ˈɪə.reɪk/",
+        "meaning_vi": "đau tai",
+        "image_keyword": "earache"
+      },
+      {
+        "word": "cough",
+        "phonetic": "/kɒf/",
+        "meaning_vi": "bị ho",
+        "image_keyword": "cough"
+      },
+      {
+        "word": "take some medicine",
+        "phonetic": "/teɪk sʌm ˈmed.ɪ.sən/",
+        "meaning_vi": "uống thuốc",
+        "image_keyword": "medicine"
+      },
+      {
+        "word": "stay up late",
+        "phonetic": "/steɪ ʌp leɪt/",
+        "meaning_vi": "thức khuya",
+        "image_keyword": "late"
+      },
+      {
+        "word": "take a bath",
+        "phonetic": "/teɪk ə bɑːθ/",
+        "meaning_vi": "tắm bồn",
+        "image_keyword": "bath"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What's the matter?",
+        "a": "I have an earache."
+      },
+      {
+        "q": "How do you feel?",
+        "a": "I feel weak and tired."
+      },
+      {
+        "q": "I have a bad headache.",
+        "a": "You should get some rest and shouldn't stay up late."
+      },
+      {
+        "q": "What should I do to be healthy?",
+        "a": "You should exercise every day and eat vegetables."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "What's the matter with Ben? - He ______ a stomachache.",
+        "options": [
+          "have",
+          "feel",
+          "has",
+          "is"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Chủ ngữ ngôi thứ ba số ít 'He' đi với động từ 'has' (He has a stomachache)."
+      },
+      {
+        "question_stem": "How do you ______ today? - I feel sleepy and weak.",
+        "options": [
+          "matter",
+          "feel",
+          "should",
+          "have"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Cấu trúc 'How do you feel?' dùng để hỏi cảm giác trong người."
+      },
+      {
+        "question_stem": "You feel sleepy. You ______ stay up late at night.",
+        "options": [
+          "should",
+          "are",
+          "do",
+          "shouldn't"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Khuyên không nên thức khuya dùng 'You shouldn't stay up late.'."
+      },
+      {
+        "question_stem": "She has a fever and a cough. She should ______ some medicine.",
+        "options": [
+          "eat",
+          "skip",
+          "stay",
+          "take"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Uống thuốc trong tiếng Anh dùng cụm 'take some medicine'."
+      },
+      {
+        "question_stem": "You shouldn't ______ breakfast because it is the most important meal of the day.",
+        "options": [
+          "skip",
+          "eat",
+          "have",
+          "make"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'skip breakfast' nghĩa là bỏ bữa sáng."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "What's the matter? - I have an _________ (đau tai).",
+        "correct_word": "earache",
+        "first_letter_hint": "e"
+      },
+      {
+        "sentence_with_blank": "How do you feel? - I feel _________ (mệt yếu / suy nhược).",
+        "correct_word": "weak",
+        "first_letter_hint": "w"
+      },
+      {
+        "sentence_with_blank": "You have a fever. You should take some _________ (thuốc).",
+        "correct_word": "medicine",
+        "first_letter_hint": "m"
+      },
+      {
+        "sentence_with_blank": "You _________ (không nên) eat too much fast food.",
+        "correct_word": "shouldn't",
+        "first_letter_hint": "s"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "do / How / you / feel / ?",
+        "correct_sentence": "How do you feel?"
+      },
+      {
+        "scrambled_text": "feel / I / weak / and / sleepy / .",
+        "correct_sentence": "I feel weak and sleepy."
+      },
+      {
+        "scrambled_text": "shouldn't / You / stay / up / late / .",
+        "correct_sentence": "You shouldn't stay up late."
+      },
+      {
+        "scrambled_text": "should / What / I / do / to / be / healthy / ?",
+        "correct_sentence": "What should I do to be healthy?"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read Dr. Brown's health advice",
+        "passage_text": "Many students feel tired and sleepy at school because they stay up late playing video games and skip breakfast in the morning. To stay healthy and strong, Dr. Brown says you should go to bed early and get enough rest. You should eat healthy food like fruit and vegetables, and you shouldn't eat too much fast food or candy.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Why do many students feel tired and sleepy at school?",
+            "answer": "Because they stay up late playing video games and skip breakfast."
+          },
+          {
+            "id": 2,
+            "question": "What shouldn't you eat too much?",
+            "answer": "You shouldn't eat too much fast food or candy."
+          }
+        ]
+      }
+    ]
+  },
+  "i-Learn Smart Start|5|Unit 6: Food and Drinks": {
+    "tracing_pool": [
+      {
+        "word": "flour",
+        "phonetic": "/flaʊər/",
+        "meaning_vi": "bột mì",
+        "image_keyword": "flour"
+      },
+      {
+        "word": "sugar",
+        "phonetic": "/ˈʃʊɡ.ər/",
+        "meaning_vi": "đường",
+        "image_keyword": "sugar"
+      },
+      {
+        "word": "butter",
+        "phonetic": "/ˈbʌt.ər/",
+        "meaning_vi": "bơ",
+        "image_keyword": "butter"
+      },
+      {
+        "word": "oil",
+        "phonetic": "/ɔɪl/",
+        "meaning_vi": "dầu ăn",
+        "image_keyword": "oil"
+      },
+      {
+        "word": "chocolate chips",
+        "phonetic": "/ˈtʃɒk.lət tʃɪps/",
+        "meaning_vi": "hạt sô-cô-la",
+        "image_keyword": "chocolate"
+      },
+      {
+        "word": "a carton of",
+        "phonetic": "/ə ˈkɑː.tən əv/",
+        "meaning_vi": "một hộp giấy (sữa/trứng)",
+        "image_keyword": "carton"
+      },
+      {
+        "word": "a bottle of",
+        "phonetic": "/ə ˈbɒt.əl əv/",
+        "meaning_vi": "một chai (nước/dầu)",
+        "image_keyword": "bottle"
+      },
+      {
+        "word": "smoothie",
+        "phonetic": "/ˈsmuː.ði/",
+        "meaning_vi": "sinh tố",
+        "image_keyword": "smoothie"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "How much sugar do we need?",
+        "a": "We need half a bag of sugar."
+      },
+      {
+        "q": "How many eggs do we have?",
+        "a": "We have a carton of eggs."
+      },
+      {
+        "q": "What will you bring to the picnic?",
+        "a": "I'll bring some soda and sandwiches."
+      },
+      {
+        "q": "What do people in Vietnam usually eat for breakfast?",
+        "a": "They usually eat rice noodles (pho) or bread."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "How ______ flour do we need? - We need a bag of flour.",
+        "options": [
+          "much",
+          "many",
+          "often",
+          "far"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'flour' (bột mì) là danh từ không đếm được nên dùng 'How much'."
+      },
+      {
+        "question_stem": "How ______ lemons do we have? - We have six lemons.",
+        "options": [
+          "much",
+          "many",
+          "long",
+          "old"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'lemons' là danh từ đếm được số nhiều nên dùng 'How many'."
+      },
+      {
+        "question_stem": "We need a ______ of oil and two cartons of milk.",
+        "options": [
+          "plate",
+          "slice",
+          "piece",
+          "bottle"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Dầu ăn ('oil') được đựng trong chai ('a bottle of oil')."
+      },
+      {
+        "question_stem": "Will you bring steaks to the party? - Yes, I ______.",
+        "options": [
+          "do",
+          "am",
+          "can",
+          "will"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Câu hỏi bắt đầu bằng 'Will you...?' trả lời 'Yes, I will.'."
+      },
+      {
+        "question_stem": "I'll ______ some mango smoothies and lemonade for the picnic.",
+        "options": [
+          "makes",
+          "make",
+          "making",
+          "made"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Sau 'I'll' (I will) dùng động từ nguyên thể ('make')."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "How _________ (bao nhiêu) butter do we have?",
+        "correct_word": "much",
+        "first_letter_hint": "m"
+      },
+      {
+        "sentence_with_blank": "We have a _________ (hộp giấy) of milk in the fridge.",
+        "correct_word": "carton",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "Please buy a _________ (túi/bao) of sugar at the supermarket.",
+        "correct_word": "bag",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "What will you bring? - I'll bring a _________ (can/lon) of lemonade.",
+        "correct_word": "can",
+        "first_letter_hint": "c"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "much / How / milk / do / we / need / ?",
+        "correct_sentence": "How much milk do we need?"
+      },
+      {
+        "scrambled_text": "need / We / two / cartons / of / milk / .",
+        "correct_sentence": "We need two cartons of milk."
+      },
+      {
+        "scrambled_text": "you / Will / bring / hamburgers / ?",
+        "correct_sentence": "Will you bring hamburgers?"
+      },
+      {
+        "scrambled_text": "bring / I / will / some / orange / juice / .",
+        "correct_sentence": "I will bring some orange juice."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about preparing for the class party",
+        "passage_text": "Class 5B is going to have a big party this Friday. First, Lucy and Jill want to make some chocolate chip cookies. They need a bag of flour, half a bag of sugar, some butter and a carton of eggs. For the party, Tom will bring two bottles of cola and some cans of lemonade. Ben will bring a big plate of sandwiches!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What do Lucy and Jill need to make chocolate chip cookies?",
+            "answer": "They need a bag of flour, half a bag of sugar, some butter and a carton of eggs."
+          },
+          {
+            "id": 2,
+            "question": "What will Tom bring to the party?",
+            "answer": "He will bring two bottles of cola and some cans of lemonade."
+          }
+        ]
+      }
+    ]
+  },
+  "i-Learn Smart Start|5|Unit 7: Jobs": {
+    "tracing_pool": [
+      {
+        "word": "scientist",
+        "phonetic": "/ˈsaɪən.tɪst/",
+        "meaning_vi": "nhà khoa học",
+        "image_keyword": "scientist"
+      },
+      {
+        "word": "pilot",
+        "phonetic": "/ˈpaɪ.lət/",
+        "meaning_vi": "phi công",
+        "image_keyword": "pilot"
+      },
+      {
+        "word": "tour guide",
+        "phonetic": "/tʊər ɡaɪd/",
+        "meaning_vi": "hướng dẫn viên du lịch",
+        "image_keyword": "tourguide"
+      },
+      {
+        "word": "businessperson",
+        "phonetic": "/ˈbɪz.nɪsˌpɜː.sən/",
+        "meaning_vi": "doanh nhân",
+        "image_keyword": "business"
+      },
+      {
+        "word": "hairdresser",
+        "phonetic": "/ˈheəˌdres.ər/",
+        "meaning_vi": "thợ làm tóc",
+        "image_keyword": "hairdresser"
+      },
+      {
+        "word": "designer",
+        "phonetic": "/dɪˈzaɪ.nər/",
+        "meaning_vi": "nhà thiết kế",
+        "image_keyword": "designer"
+      },
+      {
+        "word": "engineer",
+        "phonetic": "/ˌen.dʒɪˈnɪər/",
+        "meaning_vi": "kỹ sư",
+        "image_keyword": "engineer"
+      },
+      {
+        "word": "biologist",
+        "phonetic": "/baɪˈɒl.ə.dʒɪst/",
+        "meaning_vi": "nhà sinh vật học",
+        "image_keyword": "biologist"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What would you like to be when you grow up?",
+        "a": "I'd like to be a scientist."
+      },
+      {
+        "q": "Does Tom like being a tour guide?",
+        "a": "Yes, he does. He loves traveling."
+      },
+      {
+        "q": "Why would you like to be a vet?",
+        "a": "Because I'd like to help sick animals."
+      },
+      {
+        "q": "What will you do in the future?",
+        "a": "I think I'll be an engineer and build bridges."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "What would you like to be when you ______ up? - I'd like to be a pilot.",
+        "options": [
+          "go",
+          "get",
+          "grow",
+          "wake"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Cụm từ cố định: 'when you grow up' (khi bạn lớn lên)."
+      },
+      {
+        "question_stem": "Why would she like to be a ______? - Because she likes designing clothes.",
+        "options": [
+          "pilot",
+          "tour guide",
+          "vet",
+          "designer"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Thích thiết kế quần áo ('designing clothes') phù hợp với nghề nhà thiết kế ('designer')."
+      },
+      {
+        "question_stem": "He loves animals and science. He'd like to be a ______.",
+        "options": [
+          "hairdresser",
+          "driver",
+          "biologist",
+          "singer"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Yêu động vật và khoa học phù hợp với nghề nhà sinh vật học ('biologist')."
+      },
+      {
+        "question_stem": "My brother likes flying planes. He wants to be a ______.",
+        "options": [
+          "chef",
+          "cashier",
+          "dentist",
+          "pilot"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Lái máy bay ('flying planes') là công việc của phi công ('pilot')."
+      },
+      {
+        "question_stem": "I like science. I think I'll ______ a scientist in the future.",
+        "options": [
+          "be",
+          "am",
+          "being",
+          "been"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Sau 'I'll' (I will) dùng động từ nguyên thể 'be'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "What would you like to be when you _________ (lớn lên) up?",
+        "correct_word": "grow",
+        "first_letter_hint": "g"
+      },
+      {
+        "sentence_with_blank": "I'd like to be a _________ (phi công) and fly planes.",
+        "correct_word": "pilot",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "She'd like to be a _________ (hướng dẫn viên du lịch) because she likes traveling.",
+        "correct_word": "tour guide",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "He likes math and art. He thinks he'll be an _________ (kỹ sư).",
+        "correct_word": "engineer",
+        "first_letter_hint": "e"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "would / What / you / like / to / be / when / you / grow / up / ?",
+        "correct_sentence": "What would you like to be when you grow up?"
+      },
+      {
+        "scrambled_text": "like / I'd / to / be / a / tour / guide / .",
+        "correct_sentence": "I'd like to be a tour guide."
+      },
+      {
+        "scrambled_text": "would / Why / you / like / to / be / a / chef / ?",
+        "correct_sentence": "Why would you like to be a chef?"
+      },
+      {
+        "scrambled_text": "think / I / I'll / be / a / scientist / .",
+        "correct_sentence": "I think I'll be a scientist."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about our dream jobs",
+        "passage_text": "In our English class today, we talk about our dream jobs when we grow up. Minh loves planes and traveling around the world, so he would like to be a pilot. Lan loves animals and nature. She thinks she'll be a biologist or a vet to take care of animals. And Nam likes art and clothes. He'd like to be a famous fashion designer!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Why would Minh like to be a pilot?",
+            "answer": "Because he loves planes and traveling around the world."
+          },
+          {
+            "id": 2,
+            "question": "What does Lan think she'll be in the future?",
+            "answer": "She thinks she'll be a biologist or a vet."
+          }
+        ]
+      }
+    ]
+  },
+  "i-Learn Smart Start|5|Unit 8: Weather": {
+    "tracing_pool": [
+      {
+        "word": "tonight",
+        "phonetic": "/təˈnaɪt/",
+        "meaning_vi": "tối nay",
+        "image_keyword": "tonight"
+      },
+      {
+        "word": "tomorrow",
+        "phonetic": "/təˈmɒr.əʊ/",
+        "meaning_vi": "ngày mai",
+        "image_keyword": "tomorrow"
+      },
+      {
+        "word": "humid",
+        "phonetic": "/ˈhjuː.mɪd/",
+        "meaning_vi": "ẩm ướt",
+        "image_keyword": "humid"
+      },
+      {
+        "word": "dry",
+        "phonetic": "/draɪ/",
+        "meaning_vi": "khô ráo",
+        "image_keyword": "dry"
+      },
+      {
+        "word": "calm",
+        "phonetic": "/kɑːm/",
+        "meaning_vi": "lặng gió / êm ả",
+        "image_keyword": "calm"
+      },
+      {
+        "word": "breeze",
+        "phonetic": "/briːz/",
+        "meaning_vi": "gió nhẹ",
+        "image_keyword": "breeze"
+      },
+      {
+        "word": "clear",
+        "phonetic": "/klɪər/",
+        "meaning_vi": "quang đãng / trong xanh",
+        "image_keyword": "clear"
+      },
+      {
+        "word": "rainstorm",
+        "phonetic": "/ˈreɪn.stɔːm/",
+        "meaning_vi": "mưa bão",
+        "image_keyword": "rainstorm"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What's the weather going to be like tomorrow?",
+        "a": "It's going to be sunny and dry."
+      },
+      {
+        "q": "Look at those dark gray clouds!",
+        "a": "It's going to rain soon."
+      },
+      {
+        "q": "What are you going to do next weekend?",
+        "a": "I'm going to visit the beach if it's sunny."
+      },
+      {
+        "q": "Is it going to be humid tonight?",
+        "a": "Yes, it is."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "It's ______ to be rainy and humid tomorrow morning.",
+        "options": [
+          "go",
+          "going",
+          "goes",
+          "will"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Cấu trúc dự báo thời tiết: 'It's going to be + tính từ thời tiết'."
+      },
+      {
+        "question_stem": "The sky is blue and ______. There are no clouds today.",
+        "options": [
+          "gray",
+          "humid",
+          "rainstorm",
+          "clear"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Không có mây, bầu trời xanh và quang đãng ('clear')."
+      },
+      {
+        "question_stem": "There is a nice cool ______ at the beach today.",
+        "options": [
+          "humid",
+          "breeze",
+          "dry",
+          "clear"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'a cool breeze' nghĩa là một làn gió nhẹ mát mẻ."
+      },
+      {
+        "question_stem": "What will you do if it's sunny tomorrow? - I ______ go for a walk in the park.",
+        "options": [
+          "going",
+          "will",
+          "am",
+          "did"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Câu điều kiện loại 1 diễn tả dự định: 'If it's..., I will + V'."
+      },
+      {
+        "question_stem": "There's going to be a big ______ tonight, so stay inside the house!",
+        "options": [
+          "breeze",
+          "clear",
+          "calm",
+          "rainstorm"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Cần ở trong nhà vì tối nay sắp có một cơn mưa bão lớn ('rainstorm')."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "It's going to be sunny and _________ (khô ráo) tomorrow.",
+        "correct_word": "dry",
+        "first_letter_hint": "d"
+      },
+      {
+        "sentence_with_blank": "Look at the dark _________ (màu xám) clouds! It's going to rain.",
+        "correct_word": "gray",
+        "first_letter_hint": "g"
+      },
+      {
+        "sentence_with_blank": "There is a cool _________ (làn gió nhẹ) by the lake.",
+        "correct_word": "breeze",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "The sky is _________ (quang đãng) and blue today.",
+        "correct_word": "clear",
+        "first_letter_hint": "c"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "is / It / going / to / be / humid / tomorrow / .",
+        "correct_sentence": "It is going to be humid tomorrow."
+      },
+      {
+        "scrambled_text": "sky / The / is / clear / and / blue / .",
+        "correct_sentence": "The sky is clear and blue."
+      },
+      {
+        "scrambled_text": "there / Is / going / to / be / a / snowstorm / ?",
+        "correct_sentence": "Is there going to be a snowstorm?"
+      },
+      {
+        "scrambled_text": "will / I / go / to / the / park / if / it's / sunny / .",
+        "correct_sentence": "I will go to the park if it's sunny."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read the weekend weather forecast",
+        "passage_text": "Good morning! Here is the weather forecast for this weekend. Tomorrow morning in Hanoi, it is going to be cool and dry with a light breeze. The sky will be clear in the afternoon, so it is a great day to go to the park. In Ho Chi Minh City, it is going to be hot and humid. Tomorrow evening, there are going to be gray clouds and a rainstorm.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What is the weather going to be like in Hanoi tomorrow morning?",
+            "answer": "It is going to be cool and dry with a light breeze."
+          },
+          {
+            "id": 2,
+            "question": "What is going to happen in Ho Chi Minh City tomorrow evening?",
+            "answer": "There are going to be gray clouds and a rainstorm."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,1887 @@
+{
+  "Tiếng Hàn Tổng Hợp & TOPIK|1|Bài 1: Giới thiệu (소개 - Làm quen)": {
+    "tracing_pool": [
+      {
+        "word": "안녕하세요",
+        "phonetic": "annyeong-haseyo",
+        "meaning_vi": "xin chào",
+        "image_keyword": "hello"
+      },
+      {
+        "word": "학생",
+        "phonetic": "haksaeng",
+        "meaning_vi": "học sinh, sinh viên",
+        "image_keyword": "student"
+      },
+      {
+        "word": "선생님",
+        "phonetic": "seonsaengnim",
+        "meaning_vi": "giáo viên",
+        "image_keyword": "teacher"
+      },
+      {
+        "word": "회사원",
+        "phonetic": "hoesawon",
+        "meaning_vi": "nhân viên công ty",
+        "image_keyword": "worker"
+      },
+      {
+        "word": "베트남",
+        "phonetic": "Beteunam",
+        "meaning_vi": "Việt Nam",
+        "image_keyword": "vietnam"
+      },
+      {
+        "word": "한국",
+        "phonetic": "Hanguk",
+        "meaning_vi": "Hàn Quốc",
+        "image_keyword": "korea"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "안녕하세요?",
+        "a": "네, 안녕하세요! (Vâng, xin chào!)"
+      },
+      {
+        "q": "어느 나라 사람입니까? (Bạn là người nước nào?)",
+        "a": "베트남 사람입니다. (Tôi là người Việt Nam.)"
+      },
+      {
+        "q": "직업이 무엇입니까? (Nghề nghiệp của bạn là gì?)",
+        "a": "저는 학생입니다. (Tôi là sinh viên.)"
+      },
+      {
+        "q": "처음 뵙겠습니다. (Lần đầu được gặp bạn.)",
+        "a": "만나서 반갑습니다. (Rất vui được gặp bạn.)"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "저______ 베트남 사람입니다. (Tôi là người Việt Nam).",
+        "options": [
+          "는",
+          "은",
+          "이",
+          "을"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'저' kết thúc bằng nguyên âm (không có patchim) nên đi với tiểu từ chủ ngữ '는'."
+      },
+      {
+        "question_stem": "이름______ 무엇입니까? (Tên của bạn là gì?)",
+        "options": [
+          "가",
+          "는",
+          "이",
+          "을"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'이름' có patchim 'ㅁ' ở cuối nên đi với tiểu từ '이'."
+      },
+      {
+        "question_stem": "박민수 씨는 의사______? (Anh Park Minsu là bác sĩ phải không?)",
+        "options": [
+          "입니까",
+          "입니다",
+          "있습니다",
+          "합니다"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Đuôi câu hỏi trang trọng của '이다' (là) là '입니까?'."
+      },
+      {
+        "question_stem": "Từ nào sau đây có nghĩa là 'Giáo viên' trong tiếng Hàn?",
+        "options": [
+          "학생",
+          "회사원",
+          "은행원",
+          "선생님"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'선생님' (seonsaengnim) là thầy/cô giáo."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "저는 _________ 사람입니다. (Tôi là người Việt Nam).",
+        "correct_word": "베트남",
+        "first_letter_hint": "베"
+      },
+      {
+        "sentence_with_blank": "저는 대학교 _________입니다. (Tôi là sinh viên đại học).",
+        "correct_word": "학생",
+        "first_letter_hint": "학"
+      },
+      {
+        "sentence_with_blank": "만나서 _________! (Rất vui được gặp bạn!)",
+        "correct_word": "반갑습니다",
+        "first_letter_hint": "반"
+      },
+      {
+        "sentence_with_blank": "김유진 씨는 한국어 _________입니다. (Cô Kim Yujin là giáo viên tiếng Hàn).",
+        "correct_word": "선생님",
+        "first_letter_hint": "선"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "저는 / 사람입니다 / 베트남 / .",
+        "correct_sentence": "저는 베트남 사람입니다."
+      },
+      {
+        "scrambled_text": "학생입니까 / 씨는 / 남 / ?",
+        "correct_sentence": "남 씨는 학생입니까?"
+      },
+      {
+        "scrambled_text": "만나서 / 반갑습니다 / 아주 / .",
+        "correct_sentence": "만나서 아주 반갑습니다."
+      },
+      {
+        "scrambled_text": "저는 / 선생님 / 입니다 / .",
+        "correct_sentence": "저는 선생님입니다."
+      },
+      {
+        "scrambled_text": "어느 / 나라 / 사람입니까 / ?",
+        "correct_sentence": "어느 나라 사람입니까?"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn văn tiếng Hàn và trả lời câu hỏi",
+        "passage_text": "안녕하세요? 제 이름은 화(Hoa)입니다. 저는 베트남 사람입니다. 지금 서울대학교 학생입니다. 한국어 공부가 아주 재미있습니다.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "화 씨는 어느 나라 사람입니까? (Bạn Hoa là người nước nào?)",
+            "answer": "베트남 사람입니다. (Là người Việt Nam.)"
+          },
+          {
+            "id": 2,
+            "question": "화 씨는 직업이 무엇입니까? (Nghề nghiệp của Hoa là gì?)",
+            "answer": "서울대학교 학생입니다. (Là sinh viên Đại học Quốc gia Seoul.)"
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Hàn Tổng Hợp & TOPIK|1|Bài 2: Trường học và Đồ vật (학교 - Trường học)": {
+    "tracing_pool": [
+      {
+        "word": "학교",
+        "phonetic": "hak-gyo",
+        "meaning_vi": "trường học",
+        "image_keyword": "school"
+      },
+      {
+        "word": "교실",
+        "phonetic": "gyo-sil",
+        "meaning_vi": "phòng học / lớp học",
+        "image_keyword": "classroom"
+      },
+      {
+        "word": "도서관",
+        "phonetic": "do-seo-gwan",
+        "meaning_vi": "thư viện",
+        "image_keyword": "library"
+      },
+      {
+        "word": "책상",
+        "phonetic": "chaek-sang",
+        "meaning_vi": "cái bàn học",
+        "image_keyword": "desk"
+      },
+      {
+        "word": "의자",
+        "phonetic": "ui-ja",
+        "meaning_vi": "cái ghế",
+        "image_keyword": "chair"
+      },
+      {
+        "word": "가방",
+        "phonetic": "ga-bang",
+        "meaning_vi": "cặp sách / túi xách",
+        "image_keyword": "bag"
+      },
+      {
+        "word": "컴퓨터",
+        "phonetic": "keom-pyu-teo",
+        "meaning_vi": "máy vi tính",
+        "image_keyword": "computer"
+      },
+      {
+        "word": "시계",
+        "phonetic": "si-gye",
+        "meaning_vi": "đồng hồ",
+        "image_keyword": "clocks"
+      },
+      {
+        "word": "창문",
+        "phonetic": "chang-mun",
+        "meaning_vi": "cửa sổ",
+        "image_keyword": "window"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "이것은 무엇입니까?",
+        "a": "그것은 한국어 책입니다."
+      },
+      {
+        "q": "여기가 어디입니까?",
+        "a": "여기는 도서관입니다."
+      },
+      {
+        "q": "교실에 컴퓨터가 있습니까?",
+        "a": "네, 책상 위에 컴퓨터가 있습니다."
+      },
+      {
+        "q": "그것은 사전입니까?",
+        "a": "아니요, 사전이 아닙니다. 공책입니다."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "이것은 책상______.(Đây là cái bàn học)",
+        "options": [
+          "있습니다",
+          "합니다",
+          "갑니다",
+          "입니다"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Đuôi câu 'Danh từ + 입니다' nghĩa là 'là + Danh từ'."
+      },
+      {
+        "question_stem": "교실에 의자______ 있습니다.(Trong lớp học có cái ghế)",
+        "options": [
+          "이",
+          "가",
+          "은",
+          "를"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'의자' kết thúc bằng nguyên âm (không có patchim) nên đi với tiểu từ chủ ngữ '가' trước '있습니다'."
+      },
+      {
+        "question_stem": "이것은 시계가 ______.(Cái này không phải là đồng hồ)",
+        "options": [
+          "없습니다",
+          "모릅니다",
+          "아닙니까",
+          "아닙니다"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Cấu trúc phủ định 'Không phải là...': 'Danh từ + 이/가 아닙니다'."
+      },
+      {
+        "question_stem": "여기는 책을 읽는 ______입니다.(Đây là thư viện nơi đọc sách)",
+        "options": [
+          "화장실",
+          "도서관",
+          "식당",
+          "병원"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Nơi đọc sách là thư viện ('도서관')."
+      },
+      {
+        "question_stem": "교실______ 학생이 있습니다.(Ở trong lớp học có học sinh)",
+        "options": [
+          "을",
+          "는",
+          "과",
+          "에"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Tiểu từ '에' gắn sau danh từ chỉ địa điểm kết hợp với '있습니다/없습니다' để chỉ vị trí tồn tại."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "여기는 우리 _________ (trường học - hak-gyo) 입니다.",
+        "correct_word": "학교",
+        "first_letter_hint": "학"
+      },
+      {
+        "sentence_with_blank": "_________ (Phòng học - gyo-sil) 에 책상과 의자가 있습니다.",
+        "correct_word": "교실",
+        "first_letter_hint": "교"
+      },
+      {
+        "sentence_with_blank": "책상 위에 _________ (máy tính - keom-pyu-teo) 가 있습니다.",
+        "correct_word": "컴퓨터",
+        "first_letter_hint": "컴"
+      },
+      {
+        "sentence_with_blank": "_________ (Cặp sách - ga-bang) 안에 책이 있습니다.",
+        "correct_word": "가방",
+        "first_letter_hint": "가"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "이것은 / 무엇 / 입니까 / ?",
+        "correct_sentence": "이것은 무엇입니까?"
+      },
+      {
+        "scrambled_text": "여기는 / 도서관 / 입니다 / .",
+        "correct_sentence": "여기는 도서관입니다."
+      },
+      {
+        "scrambled_text": "교실에 / 시계가 / 있습니다 / .",
+        "correct_sentence": "교실에 시계가 있습니다."
+      },
+      {
+        "scrambled_text": "그것은 / 가방이 / 아닙니다 / .",
+        "correct_sentence": "그것은 가방이 아닙니다."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn văn giới thiệu lớp học tiếng Hàn",
+        "passage_text": "여기는 한국대학교입니다. 여기는 우리 한국어 교실입니다. 교실에 책상과 의자가 있습니다. 책상 위에 컴퓨터와 한국어 책이 있습니다. 교실에 시계와 큰 창문도 있습니다. 텔레비전은 없습니다.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Trên bàn học (책상 위에) có những gì?",
+            "answer": "Trên bàn có máy tính và sách tiếng Hàn (컴퓨터와 한국어 책이 있습니다)."
+          },
+          {
+            "id": 2,
+            "question": "Trong lớp học có ti-vi (텔레비전) không?",
+            "answer": "Không, trong lớp không có ti-vi (텔레비전은 없습니다)."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Hàn Tổng Hợp & TOPIK|1|Bài 3: Sinh hoạt hằng ngày (일상생활 - Sinh hoạt)": {
+    "tracing_pool": [
+      {
+        "word": "가다",
+        "phonetic": "ga-da",
+        "meaning_vi": "đi",
+        "image_keyword": "walk"
+      },
+      {
+        "word": "오다",
+        "phonetic": "o-da",
+        "meaning_vi": "đến",
+        "image_keyword": "run"
+      },
+      {
+        "word": "자다",
+        "phonetic": "ja-da",
+        "meaning_vi": "ngủ",
+        "image_keyword": "sleeping"
+      },
+      {
+        "word": "먹다",
+        "phonetic": "meok-da",
+        "meaning_vi": "ăn",
+        "image_keyword": "rice"
+      },
+      {
+        "word": "마시다",
+        "phonetic": "ma-si-da",
+        "meaning_vi": "uống",
+        "image_keyword": "water"
+      },
+      {
+        "word": "읽다",
+        "phonetic": "ik-da",
+        "meaning_vi": "đọc",
+        "image_keyword": "read"
+      },
+      {
+        "word": "공부하다",
+        "phonetic": "gong-bu-ha-da",
+        "meaning_vi": "học tập",
+        "image_keyword": "student"
+      },
+      {
+        "word": "운동하다",
+        "phonetic": "un-dong-ha-da",
+        "meaning_vi": "tập thể dục",
+        "image_keyword": "football"
+      },
+      {
+        "word": "우유",
+        "phonetic": "u-yu",
+        "meaning_vi": "sữa tươi",
+        "image_keyword": "milk"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "지금 무엇을 합니까?",
+        "a": "한국어를 공부합니다."
+      },
+      {
+        "q": "어디에서 운동합니까?",
+        "a": "공원에서 운동합니다."
+      },
+      {
+        "q": "아침에 무엇을 마십니까?",
+        "a": "우유나 커피를 마십니다."
+      },
+      {
+        "q": "오늘 어디에 갑니까?",
+        "a": "도서관에 갑니다."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "저는 매일 한국어______ 공부합니다.(Tôi học tiếng Hàn mỗi ngày)",
+        "options": [
+          "를",
+          "을",
+          "에",
+          "가"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'한국어' không có patchim nên đi với tiểu từ tân ngữ '를'."
+      },
+      {
+        "question_stem": "도서관______ 책을 읽습니다.(Tôi đọc sách ở thư viện)",
+        "options": [
+          "에",
+          "를",
+          "은",
+          "에서"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Thực hiện hành động ('읽습니다' - đọc) tại địa điểm nào thì dùng tiểu từ '에서'."
+      },
+      {
+        "question_stem": "지금 학교______ 갑니다.(Bây giờ tôi đi đến trường)",
+        "options": [
+          "에서",
+          "에",
+          "을",
+          "이"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Với động từ di chuyển ('갑니다 / 옵니다'), dùng tiểu từ chỉ hướng đích đến là '에'."
+      },
+      {
+        "question_stem": "Khi chia động từ '마시다' (uống) sang đuôi thân mật lịch sự '-아요/어요' thì dạng đúng là gì?",
+        "options": [
+          "마시어요",
+          "마사요",
+          "마해요",
+          "마셔요"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Gốc '마시-' kết hợp với '-어요' rút gọn thành '마셔요'."
+      },
+      {
+        "question_stem": "아침에 빵______ 먹습니다.(Buổi sáng tôi ăn bánh mì)",
+        "options": [
+          "를",
+          "이",
+          "을",
+          "가"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'빵' có patchim 'ㅇ' nên đi với tiểu từ tân ngữ '을'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "저는 아침에 _________ (sữa - u-yu) 를 마십니다.",
+        "correct_word": "우유",
+        "first_letter_hint": "우"
+      },
+      {
+        "sentence_with_blank": "공원에서 _________ (tập thể dục - un-dong-ha-da) 합니다.",
+        "correct_word": "운동",
+        "first_letter_hint": "운"
+      },
+      {
+        "sentence_with_blank": "도서관에서 책을 _________ (đọc - ik-seum-ni-da).",
+        "correct_word": "읽습니다",
+        "first_letter_hint": "읽"
+      },
+      {
+        "sentence_with_blank": "열한 시에 방에서 _________ (ngủ - jam-ni-da).",
+        "correct_word": "잡니다",
+        "first_letter_hint": "잡"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "저는 / 한국어를 / 공부합니다 / .",
+        "correct_sentence": "저는 한국어를 공부합니다."
+      },
+      {
+        "scrambled_text": "도서관에서 / 책을 / 읽어요 / .",
+        "correct_sentence": "도서관에서 책을 읽어요."
+      },
+      {
+        "scrambled_text": "아침에 / 커피를 / 마셔요 / .",
+        "correct_sentence": "아침에 커피를 마셔요."
+      },
+      {
+        "scrambled_text": "친구가 / 집에서 / 자요 / .",
+        "correct_sentence": "친구가 집에서 자요."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn văn về buổi sáng của Nam",
+        "passage_text": "저는 남입니다. 아침에 공원에서 운동합니다. 그리고 집에서 빵과 과일을 먹습니다. 따뜻한 커피도 마십니다. 오전 아홉 시에 학교에 갑니다. 교실에서 친구들과 한국어를 공부합니다.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Buổi sáng Nam tập thể dục ở đâu?",
+            "answer": "Cậu ấy tập thể dục ở công viên (공원에서 운동합니다)."
+          },
+          {
+            "id": 2,
+            "question": "Buổi sáng Nam ăn gì và uống gì ở nhà?",
+            "answer": "Cậu ấy ăn bánh mì và trái cây, uống cà phê ấm."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Hàn Tổng Hợp & TOPIK|1|Bài 4: Ngày tháng và Thứ trong tuần (날짜와 요일)": {
+    "tracing_pool": [
+      {
+        "word": "월요일",
+        "phonetic": "wol-yo-il",
+        "meaning_vi": "thứ Hai",
+        "image_keyword": "monday"
+      },
+      {
+        "word": "화요일",
+        "phonetic": "hwa-yo-il",
+        "meaning_vi": "thứ Ba",
+        "image_keyword": "tuesday"
+      },
+      {
+        "word": "수요일",
+        "phonetic": "su-yo-il",
+        "meaning_vi": "thứ Tư",
+        "image_keyword": "wednesday"
+      },
+      {
+        "word": "목요일",
+        "phonetic": "mog-yo-il",
+        "meaning_vi": "thứ Năm",
+        "image_keyword": "thursday"
+      },
+      {
+        "word": "금요일",
+        "phonetic": "geum-yo-il",
+        "meaning_vi": "thứ Sáu",
+        "image_keyword": "friday"
+      },
+      {
+        "word": "토요일",
+        "phonetic": "to-yo-il",
+        "meaning_vi": "thứ Bảy",
+        "image_keyword": "saturday"
+      },
+      {
+        "word": "일요일",
+        "phonetic": "il-yo-il",
+        "meaning_vi": "Chủ nhật",
+        "image_keyword": "sunday"
+      },
+      {
+        "word": "생일",
+        "phonetic": "saeng-il",
+        "meaning_vi": "ngày sinh nhật",
+        "image_keyword": "cake"
+      },
+      {
+        "word": "언제",
+        "phonetic": "eon-je",
+        "meaning_vi": "khi nào / bao giờ",
+        "image_keyword": "calendar"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "오늘이 무슨 요일입니까?",
+        "a": "오늘은 화요일입니다."
+      },
+      {
+        "q": "오늘이 몇 월 며칠입니까?",
+        "a": "10월 24일 (시월 이십사일) 입니다."
+      },
+      {
+        "q": "생일이 언제입니까?",
+        "a": "제 생일은 2월 2일입니다."
+      },
+      {
+        "q": "언제 한국어 시험이 있어요?",
+        "a": "금요일에 시험이 있어요."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "오늘이 ______ 요일입니까? - 오늘은 수요일입니다.",
+        "options": [
+          "며칠",
+          "언제",
+          "어디",
+          "무슨"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Mẫu câu hỏi thứ trong tuần: '무슨 요일입니까?' (Là thứ mấy?)."
+      },
+      {
+        "question_stem": "일요일______ 친구를 만납니다.(Vào Chủ nhật tôi gặp bạn)",
+        "options": [
+          "에서",
+          "을",
+          "에",
+          "가"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Sau danh từ chỉ thời gian (thứ, ngày, giờ) dùng tiểu từ '에' (riêng 오늘, 내일, 어제, 언제 không gắn '에')."
+      },
+      {
+        "question_stem": "Cách viết và đọc đúng của 'Tháng 6' và 'Tháng 10' trong tiếng Hàn là gì?",
+        "options": [
+          "육월 (6월) - 십월 (10월)",
+          "유월 (6월) - 십월 (10월)",
+          "유월 (6월) - 시월 (10월)",
+          "육월 (6월) - 시월 (10월)"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Tháng 6 và Tháng 10 là 2 tháng bất quy tắc, bỏ patchim đọc là '유월' và '시월'."
+      },
+      {
+        "question_stem": "언제 한국에 갑니까? - ______ 갑니다.(Ngày mai tôi đi)",
+        "options": [
+          "내일에",
+          "어제",
+          "작년",
+          "내일"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Động từ ở hiện tại/tương lai ('갑니다') chọn '내일' (ngày mai), và từ '내일' không bao giờ cộng với '에'."
+      },
+      {
+        "question_stem": "오늘이 몇 월 ______입니까? (Hôm nay là ngày mấy tháng mấy?)",
+        "options": [
+          "몇일",
+          "며칠",
+          "무슨",
+          "언제"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Hỏi ngày mấy luôn viết chuẩn chính tả là '며칠' (myeo-chil)."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "오늘은 _________ (thứ Hai - wol-yo-il) 입니다.",
+        "correct_word": "월요일",
+        "first_letter_hint": "월"
+      },
+      {
+        "sentence_with_blank": "내일은 _________ (Chủ nhật - il-yo-il) 입니다.",
+        "correct_word": "일요일",
+        "first_letter_hint": "일"
+      },
+      {
+        "sentence_with_blank": "민수 씨의 _________ (sinh nhật - saeng-il) 은 5월 10일입니다.",
+        "correct_word": "생일",
+        "first_letter_hint": "생"
+      },
+      {
+        "sentence_with_blank": "_________ (Khi nào - eon-je) 고향에 갑니까?",
+        "correct_word": "언제",
+        "first_letter_hint": "언"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "오늘이 / 무슨 / 요일 / 입니까 / ?",
+        "correct_sentence": "오늘이 무슨 요일입니까?"
+      },
+      {
+        "scrambled_text": "생일이 / 언제 / 에요 / ?",
+        "correct_sentence": "생일이 언제예요?"
+      },
+      {
+        "scrambled_text": "토요일에 / 영화를 / 봅니다 / .",
+        "correct_sentence": "토요일에 영화를 봅니다."
+      },
+      {
+        "scrambled_text": "오늘은 / 시월 / 이십사일 / 입니다 / .",
+        "correct_sentence": "오늘은 시월 이십사일입니다."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc lịch hoạt động trong tuần của Hương",
+        "passage_text": "저는 흐엉입니다. 월요일부터 금요일까지 학교에서 한국어를 공부합니다. 수요일에는 도서관에서 책을 빌립니다. 이번 주 토요일은 10월 24일입니다. 토요일은 제 생일입니다. 그래서 집에서 가족들과 생일 파티를 합니다.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Hương học tiếng Hàn ở trường từ thứ mấy đến thứ mấy?",
+            "answer": "Từ thứ Hai đến thứ Sáu (월요일부터 금요일까지)."
+          },
+          {
+            "id": 2,
+            "question": "Thứ Bảy ngày 24 tháng 10 là ngày gì của Hương?",
+            "answer": "Đó là ngày sinh nhật của Hương (토요일은 제 생일입니다)."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Hàn Tổng Hợp & TOPIK|1|Bài 5: Công việc trong ngày (하루 일과 - Giờ giấc)": {
+    "tracing_pool": [
+      {
+        "word": "일어나다",
+        "phonetic": "il-eo-na-da",
+        "meaning_vi": "thức dậy",
+        "image_keyword": "getup"
+      },
+      {
+        "word": "세수하다",
+        "phonetic": "se-su-ha-da",
+        "meaning_vi": "rửa mặt",
+        "image_keyword": "face"
+      },
+      {
+        "word": "이를 닦다",
+        "phonetic": "i-reul dak-da",
+        "meaning_vi": "đánh răng",
+        "image_keyword": "brushteeth"
+      },
+      {
+        "word": "출근하다",
+        "phonetic": "chul-geun-ha-da",
+        "meaning_vi": "đi làm",
+        "image_keyword": "office"
+      },
+      {
+        "word": "퇴근하다",
+        "phonetic": "toe-geun-ha-da",
+        "meaning_vi": "tan làm",
+        "image_keyword": "home"
+      },
+      {
+        "word": "오전",
+        "phonetic": "o-jeon",
+        "meaning_vi": "buổi sáng (AM)",
+        "image_keyword": "sun"
+      },
+      {
+        "word": "오후",
+        "phonetic": "o-hu",
+        "meaning_vi": "buổi chiều (PM)",
+        "image_keyword": "tonight"
+      },
+      {
+        "word": "시",
+        "phonetic": "si",
+        "meaning_vi": "giờ (dùng số thuần Hàn)",
+        "image_keyword": "clocks"
+      },
+      {
+        "word": "분",
+        "phonetic": "bun",
+        "meaning_vi": "phút (dùng số Hán Hàn)",
+        "image_keyword": "clocks"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "지금 몇 시입니까?",
+        "a": "오전 여덟 시 삼십 분입니다."
+      },
+      {
+        "q": "아침 몇 시에 일어납니까?",
+        "a": "여섯 시에 일어납니다."
+      },
+      {
+        "q": "아버지는 몇 시에 출근하십니까?",
+        "a": "오전 일곱 시 반에 출근하십니다."
+      },
+      {
+        "q": "오늘 저녁에 숙제를 합니까?",
+        "a": "네, 저녁 일곱 시에 숙제를 합니다."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "지금 ______ 시입니까? - 오후 두 시입니다.",
+        "options": [
+          "무슨",
+          "며칠",
+          "몇",
+          "어디"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Hỏi mấy giờ dùng '몇 시입니까?' (Mấy giờ rồi?)."
+      },
+      {
+        "question_stem": "Cách đọc đúng của '2 giờ 30 phút' trong tiếng Hàn là gì?",
+        "options": [
+          "이 시 삼십 분",
+          "두 시 서른 분",
+          "두 시 삼십 분",
+          "둘 시 삼십 분"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Giờ ('시') đi với số Thuần Hàn rút gọn ('두 시'), còn Phút ('분') đi với số Hán Hàn ('삼십 분')."
+      },
+      {
+        "question_stem": "저는 텔레비전을 ______ 봅니다.(Tôi không xem ti-vi)",
+        "options": [
+          "안",
+          "못",
+          "없지",
+          "아니"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Phó từ phủ định '안' đứng ngay trước động từ ('안 봅니다' - không xem)."
+      },
+      {
+        "question_stem": "선생님께서 교실에서 한국어를 ______.(Thầy giáo dạy tiếng Hàn ở trong lớp - Kính ngữ)",
+        "options": [
+          "가르치십니다",
+          "가르칩니다",
+          "배우십니다",
+          "배웁니다"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chủ ngữ là '선생님께서' (Thầy giáo) nên động từ thêm vĩ tố kính ngữ '-(으)시-' thành '가르치십니다'."
+      },
+      {
+        "question_stem": "오후 여섯 시에 회사에서 집으로 ______.(Tôi tan làm từ công ty về nhà lúc 6 giờ chiều)",
+        "options": [
+          "출근합니다",
+          "일어납니다",
+          "퇴근합니다",
+          "세수합니다"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Tan làm lúc 6 giờ chiều là '퇴근합니다'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "저는 매일 아침 6시에 _________ (thức dậy - il-eo-na-yo).",
+        "correct_word": "일어나요",
+        "first_letter_hint": "일"
+      },
+      {
+        "sentence_with_blank": "오전 8시에 회사에 _________ (đi làm - chul-geun-ha-da) 합니다.",
+        "correct_word": "출근",
+        "first_letter_hint": "출"
+      },
+      {
+        "sentence_with_blank": "오후 5시에 _________ (tan làm - toe-geun-ha-da) 합니다.",
+        "correct_word": "퇴근",
+        "first_letter_hint": "퇴"
+      },
+      {
+        "sentence_with_blank": "아침에 일어나서 _________ (rửa mặt - se-su) 해요.",
+        "correct_word": "세수",
+        "first_letter_hint": "세"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "지금 / 몇 / 시 / 에요 / ?",
+        "correct_sentence": "지금 몇 시예요?"
+      },
+      {
+        "scrambled_text": "아침 / 여섯 시에 / 일어납니다 / .",
+        "correct_sentence": "아침 여섯 시에 일어납니다."
+      },
+      {
+        "scrambled_text": "저는 / 오늘 / 운동을 / 안 해요 / .",
+        "correct_sentence": "저는 오늘 운동을 안 해요."
+      },
+      {
+        "scrambled_text": "오후 / 다섯 시에 / 퇴근합니다 / .",
+        "correct_sentence": "오후 다섯 시에 퇴근합니다."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn văn về lịch trình một ngày của Tuấn",
+        "passage_text": "투안 씨는 매일 아침 여섯 시에 일어납니다. 세수를 하고 아침을 먹습니다. 오전 일곱 시 반에 공장에 출근합니다. 낮 열두 시에 식당에서 점심을 먹습니다. 오후 다섯 시 반에 퇴근합니다. 저녁에는 집에서 쉬고 열한 시에 잡니다.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Tuấn đi làm đến nhà máy (공장에 출근합니다) lúc mấy giờ sáng?",
+            "answer": "Anh ấy đi làm lúc 7 giờ 30 phút sáng (오전 일곱 시 반에 출근합니다)."
+          },
+          {
+            "id": 2,
+            "question": "Buổi chiều Tuấn tan làm lúc mấy giờ?",
+            "answer": "Anh ấy tan làm lúc 5 giờ 30 phút chiều (오후 다섯 시 반에 퇴근합니다)."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Hàn Tổng Hợp & TOPIK|1|Bài 6: Cuối tuần (주말 - Hoạt động quá khứ)": {
+    "tracing_pool": [
+      {
+        "word": "주말",
+        "phonetic": "ju-mal",
+        "meaning_vi": "cuối tuần",
+        "image_keyword": "saturday"
+      },
+      {
+        "word": "산",
+        "phonetic": "san",
+        "meaning_vi": "ngọn núi",
+        "image_keyword": "mountain"
+      },
+      {
+        "word": "바다",
+        "phonetic": "ba-da",
+        "meaning_vi": "biển",
+        "image_keyword": "sea"
+      },
+      {
+        "word": "여행하다",
+        "phonetic": "yeo-haeng-ha-da",
+        "meaning_vi": "đi du lịch",
+        "image_keyword": "travel"
+      },
+      {
+        "word": "등산하다",
+        "phonetic": "deung-san-ha-da",
+        "meaning_vi": "leo núi",
+        "image_keyword": "mountain"
+      },
+      {
+        "word": "구경하다",
+        "phonetic": "gu-gyeong-ha-da",
+        "meaning_vi": "ngắm cảnh / dạo xem",
+        "image_keyword": "eyes"
+      },
+      {
+        "word": "쉬다",
+        "phonetic": "swi-da",
+        "meaning_vi": "nghỉ ngơi",
+        "image_keyword": "rest"
+      },
+      {
+        "word": "청소하다",
+        "phonetic": "cheong-so-ha-da",
+        "meaning_vi": "dọn dẹp vệ sinh",
+        "image_keyword": "mops"
+      },
+      {
+        "word": "빨래하다",
+        "phonetic": "ppal-lae-ha-da",
+        "meaning_vi": "giặt giũ quần áo",
+        "image_keyword": "washing"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "주말에 무엇을 했습니까?",
+        "a": "집에서 청소하고 쉬었습니다."
+      },
+      {
+        "q": "어제 어디에 갔어요?",
+        "a": "친구와 같이 산에 등산하러 갔어요."
+      },
+      {
+        "q": "지난주에 영화를 봤습니까?",
+        "a": "네, 재미있는 한국 영화를 봤습니다."
+      },
+      {
+        "q": "일요일에 무엇을 했어요?",
+        "a": "방에서 책하고 신문을 읽었어요."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "지난 주말에 가족과 같이 다낭에 ______.(Cuối tuần trước tôi đã đi Đà Nẵng cùng gia đình)",
+        "options": [
+          "갑니다",
+          "갈 겁니다",
+          "가세요",
+          "갔습니다"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'지난 주말' (cuối tuần trước) là quá khứ nên chia động từ ở thì quá khứ '-았/었습니다' ('갔습니다')."
+      },
+      {
+        "question_stem": "식탁 위에 사과______ 바나나가 있습니다.(Trên bàn ăn có táo và chuối)",
+        "options": [
+          "에서",
+          "하고",
+          "에게",
+          "부터"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Tiểu từ nối hai danh từ ('A và B') trong văn nói thông dụng nhất là '하고'."
+      },
+      {
+        "question_stem": "어제 저녁에 집에서 한국어를 ______.(Tối hôm qua tôi đã học tiếng Hàn ở nhà)",
+        "options": [
+          "공부했어요",
+          "공부해요",
+          "공부할 거예요",
+          "공부하세요"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'어제 저녁' (tối hôm qua) dùng thì quá khứ '공부했어요'."
+      },
+      {
+        "question_stem": "일요일에 방을 깨끗하게 ______.(Vào Chủ nhật tôi đã dọn phòng sạch sẽ)",
+        "options": [
+          "등산했습니다",
+          "출근했습니다",
+          "생각했습니다",
+          "청소했습니다"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Dọn dẹp căn phòng sạch sẽ dùng '청소했습니다'."
+      },
+      {
+        "question_stem": "날씨가 좋아서 산에 ______ 갔어요.(Vì thời tiết đẹp nên tôi đã đi leo núi)",
+        "options": [
+          "등산하러",
+          "빨래하러",
+          "세수하러",
+          "청소하러"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Đi lên núi ('산') để leo núi ('등산하러')."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "지난 _________ (cuối tuần - ju-mal) 에 무엇을 했습니까?",
+        "correct_word": "주말",
+        "first_letter_hint": "주"
+      },
+      {
+        "sentence_with_blank": "어제 집에서 방을 _________ (dọn dẹp - cheong-so) 했어요.",
+        "correct_word": "청소",
+        "first_letter_hint": "청"
+      },
+      {
+        "sentence_with_blank": "토요일에 옷을 _________ (giặt giũ - ppal-lae) 했습니다.",
+        "correct_word": "빨래",
+        "first_letter_hint": "빨"
+      },
+      {
+        "sentence_with_blank": "일요일에 집에서 편하게 _________ (đã nghỉ ngơi - swi-eoss-eo-yo).",
+        "correct_word": "쉬었어요",
+        "first_letter_hint": "쉬"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "주말에 / 무엇을 / 했습니까 / ?",
+        "correct_sentence": "주말에 무엇을 했습니까?"
+      },
+      {
+        "scrambled_text": "어제 / 집에서 / 청소하고 / 빨래했어요 / .",
+        "correct_sentence": "어제 집에서 청소하고 빨래했어요."
+      },
+      {
+        "scrambled_text": "지난주에 / 친구와 / 산에 / 갔습니다 / .",
+        "correct_sentence": "지난주에 친구와 산에 갔습니다."
+      },
+      {
+        "scrambled_text": "백화점에서 / 옷하고 / 구두를 / 샀어요 / .",
+        "correct_sentence": "백화점에서 옷하고 구두를 샀어요."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn văn về kỳ nghỉ cuối tuần của Min-su",
+        "passage_text": "민수 씨는 지난 주말에 아주 바빴습니다. 토요일 오전에는 집에서 방을 청소하고 빨래를 했습니다. 오후에는 시장에 가서 과일하고 야채를 샀습니다. 일요일에는 친구들과 같이 산에 등산을 갔습니다. 경치가 아주 아름다웠습니다.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Sáng thứ Bảy Min-su đã làm gì ở nhà?",
+            "answer": "Cậu ấy đã dọn phòng và giặt quần áo (방을 청소하고 빨래를 했습니다)."
+          },
+          {
+            "id": 2,
+            "question": "Chủ nhật Min-su đã đi đâu cùng các bạn?",
+            "answer": "Cậu ấy đã đi leo núi cùng các bạn (친구들과 같이 산에 등산을 갔습니다)."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Hàn Tổng Hợp & TOPIK|1|Bài 7: Mua sắm và Đơn vị đếm (물건 사기 - Mua đồ)": {
+    "tracing_pool": [
+      {
+        "word": "사과",
+        "phonetic": "sa-gwa",
+        "meaning_vi": "quả táo",
+        "image_keyword": "apple"
+      },
+      {
+        "word": "오렌지",
+        "phonetic": "o-ren-ji",
+        "meaning_vi": "quả cam",
+        "image_keyword": "juice"
+      },
+      {
+        "word": "우유",
+        "phonetic": "u-yu",
+        "meaning_vi": "sữa",
+        "image_keyword": "milk"
+      },
+      {
+        "word": "얼마",
+        "phonetic": "eol-ma",
+        "meaning_vi": "bao nhiêu (tiền)",
+        "image_keyword": "luckymoney"
+      },
+      {
+        "word": "원",
+        "phonetic": "won",
+        "meaning_vi": "Won (đơn vị tiền Hàn Quốc)",
+        "image_keyword": "card"
+      },
+      {
+        "word": "비싸다",
+        "phonetic": "bi-ssa-da",
+        "meaning_vi": "đắt",
+        "image_keyword": "high"
+      },
+      {
+        "word": "싸다",
+        "phonetic": "ssa-da",
+        "meaning_vi": "rẻ",
+        "image_keyword": "little"
+      },
+      {
+        "word": "개",
+        "phonetic": "gae",
+        "meaning_vi": "quả / cái / chiếc (đơn vị đếm)",
+        "image_keyword": "apple"
+      },
+      {
+        "word": "병",
+        "phonetic": "byeong",
+        "meaning_vi": "chai / lọ (đơn vị đếm)",
+        "image_keyword": "bottle"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "사과 한 개에 얼마예요?",
+        "a": "한 개에 이천 원이에요."
+      },
+      {
+        "q": "무엇을 드릴까요?",
+        "a": "오렌지 다섯 개하고 우유 두 병 주세요."
+      },
+      {
+        "q": "이 가방이 비쌉니까?",
+        "a": "아니요, 안 비쌉니다. 아주 쌉니다."
+      },
+      {
+        "q": "모두 얼마입니까?",
+        "a": "모두 만 오천 원입니다."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "이 운동화는 ______입니까? - 오만 원입니다.",
+        "options": [
+          "얼마",
+          "몇",
+          "언제",
+          "누구"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hỏi giá tiền dùng '얼마입니까?' / '얼마예요?' (Bao nhiêu tiền?)."
+      },
+      {
+        "question_stem": "사과 세 ______하고 물 한 병 주세요.(Cho tôi 3 quả táo và 1 chai nước)",
+        "options": [
+          "권",
+          "명",
+          "대",
+          "개"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Đơn vị đếm quả táo/đồ vật nói chung là '개' (세 개 - 3 quả)."
+      },
+      {
+        "question_stem": "저는 한국어 책 두 ______을 샀습니다.(Tôi đã mua 2 quyển sách tiếng Hàn)",
+        "options": [
+          "병",
+          "권",
+          "잔",
+          "마리"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Đơn vị đếm sách vở là '권' (두 권 - 2 quyển)."
+      },
+      {
+        "question_stem": "이 옷이 너무 ______. 좀 깎아 주세요!(Bộ quần áo này đắt quá. Hãy bớt giá cho tôi một chút!)",
+        "options": [
+          "싸요",
+          "비싸요",
+          "좋아요",
+          "작아요"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Xin bớt giá ('깎아 주세요') vì món đồ đắt quá ('비싸요')."
+      },
+      {
+        "question_stem": "Khi tính từ '크다' (to/lớn) có nguyên âm 'ㅡ' chia sang đuôi '-아요/어요' thì viết thế nào?",
+        "options": [
+          "커요",
+          "크어요",
+          "카요",
+          "키요"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Bất quy tắc của 'ㅡ': bỏ 'ㅡ' và cộng '-어요' thành '커요'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "이 모자는 _________ (bao nhiêu tiền - eol-ma) 예요?",
+        "correct_word": "얼마",
+        "first_letter_hint": "얼"
+      },
+      {
+        "sentence_with_blank": "오렌지 다섯 _________ (quả/cái - gae) 주세요.",
+        "correct_word": "개",
+        "first_letter_hint": "개"
+      },
+      {
+        "sentence_with_blank": "주스 두 _________ (chai - byeong) 주세요.",
+        "correct_word": "병",
+        "first_letter_hint": "병"
+      },
+      {
+        "sentence_with_blank": "이 시계는 안 비싸요. 아주 _________ (rẻ - ssa-yo).",
+        "correct_word": "싸요",
+        "first_letter_hint": "싸"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "사과 / 세 개 / 주세요 / .",
+        "correct_sentence": "사과 세 개 주세요."
+      },
+      {
+        "scrambled_text": "이 / 가방은 / 얼마 / 입니까 / ?",
+        "correct_sentence": "이 가방은 얼마입니까?"
+      },
+      {
+        "scrambled_text": "우유 / 한 병하고 / 빵을 / 샀어요 / .",
+        "correct_sentence": "우유 한 병하고 빵을 샀어요."
+      },
+      {
+        "scrambled_text": "이 / 옷은 / 아주 / 예뻐요 / .",
+        "correct_sentence": "이 옷은 아주 예뻐요."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn hội thoại mua trái cây ở siêu thị",
+        "passage_text": "주인: 어서 오세요! 무엇을 드릴까요?\n수진: 사과하고 오렌지가 있어요?\n주인: 네, 오늘 과일이 아주 신선해요.\n수진: 사과 한 개에 얼마예요?\n주인: 한 개에 천 원이에요. 오렌지는 한 개에 이천 원이에요.\n수진: 그럼 사과 네 개하고 오렌지 세 개 주세요. 그리고 우유 한 병도 주세요.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Một quả táo giá bao nhiêu tiền?",
+            "answer": "Một quả táo giá 1.000 Won (한 개에 천 원이에요)."
+          },
+          {
+            "id": 2,
+            "question": "Su-jin đã mua mấy quả táo và mấy quả cam?",
+            "answer": "Cô ấy mua 4 quả táo và 3 quả cam (사과 네 개하고 오렌지 세 개)."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Hàn Tổng Hợp & TOPIK|1|Bài 8: Ẩm thực và Gọi món (음식 - Nhà hàng)": {
+    "tracing_pool": [
+      {
+        "word": "비빔밥",
+        "phonetic": "bi-bim-bap",
+        "meaning_vi": "cơm trộn Hàn Quốc",
+        "image_keyword": "rice"
+      },
+      {
+        "word": "김밥",
+        "phonetic": "gim-bap",
+        "meaning_vi": "cơm cuộn rong biển",
+        "image_keyword": "rice"
+      },
+      {
+        "word": "국수",
+        "phonetic": "guk-su",
+        "meaning_vi": "mì nước / bún",
+        "image_keyword": "noodles"
+      },
+      {
+        "word": "김치",
+        "phonetic": "gim-chi",
+        "meaning_vi": "kim chi",
+        "image_keyword": "vegetables"
+      },
+      {
+        "word": "맛있다",
+        "phonetic": "mas-iss-da",
+        "meaning_vi": "ngon",
+        "image_keyword": "delicious"
+      },
+      {
+        "word": "맛없다",
+        "phonetic": "mas-eobs-da",
+        "meaning_vi": "không ngon",
+        "image_keyword": "badly"
+      },
+      {
+        "word": "달다",
+        "phonetic": "dal-da",
+        "meaning_vi": "ngọt",
+        "image_keyword": "candy"
+      },
+      {
+        "word": "맵다",
+        "phonetic": "maep-da",
+        "meaning_vi": "cay",
+        "image_keyword": "hot"
+      },
+      {
+        "word": "숟가락",
+        "phonetic": "sut-ga-rak",
+        "meaning_vi": "cái thìa (muỗng)",
+        "image_keyword": "cup"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "무엇을 드시겠습니까?",
+        "a": "야채 비빔밥하고 김밥을 주세요."
+      },
+      {
+        "q": "한국 음식이 어떻습니까?",
+        "a": "조금 맵지만 아주 맛있습니다."
+      },
+      {
+        "q": "오늘 저녁에 무엇을 먹을까요?",
+        "a": "따뜻한 국수를 먹읍시다."
+      },
+      {
+        "q": "여기 물 좀 더 주세요!",
+        "a": "네, 잠깐만 기다리세요."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "저는 오늘 점심에 야채 김밥을 ______.(Trưa nay tôi định sẽ ăn cơm cuộn rau củ)",
+        "options": [
+          "먹었어요",
+          "먹으세요",
+          "먹지 마세요",
+          "먹겠어요"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Vĩ tố '-겠-' gắn sau gốc động từ dùng để thể hiện ý định của người nói ('먹겠어요' - tôi sẽ ăn)."
+      },
+      {
+        "question_stem": "날씨가 더워요. 시원한 주스를 ______!(Trời nóng quá. Chúng ta hãy cùng uống nước ép mát nhé!)",
+        "options": [
+          "마셨습니다",
+          "마시지 마세요",
+          "마십시다",
+          "마십니까"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Đuôi câu đề nghị cùng làm gì: 'V-(으)ㅂ시다' ('마십시다' - chúng ta hãy cùng uống)."
+      },
+      {
+        "question_stem": "저는 매운 음식을 ______ 먹어요.(Tôi không ăn đồ ăn cay)",
+        "options": [
+          "않",
+          "안",
+          "없",
+          "비"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'안 + Động từ' nghĩa là không làm hành động đó."
+      },
+      {
+        "question_stem": "이 수박은 정말 ______ 맛있어요!(Quả dưa hấu này thực sự ngọt và ngon!)",
+        "options": [
+          "맵고",
+          "짜고",
+          "달고",
+          "쓰고"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Dưa hấu ngon có vị ngọt ('달다' -> '달고 맛있어요')."
+      },
+      {
+        "question_stem": "식당에 사람이 많아서 자리가 ______.(Vì nhà hàng đông người nên không có chỗ ngồi)",
+        "options": [
+          "있어요",
+          "없어요",
+          "아파요",
+          "기뻐요"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Không có chỗ ngồi là '자리가 없어요'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "이 식당의 야채 _________ (cơm trộn - bi-bim-bap) 이 아주 맛있어요.",
+        "correct_word": "비빔밥",
+        "first_letter_hint": "비"
+      },
+      {
+        "sentence_with_blank": "김치는 조금 _________ (cay - maep-ji-man) 맛있습니다.",
+        "correct_word": "맵지만",
+        "first_letter_hint": "맵"
+      },
+      {
+        "sentence_with_blank": "저기요, _________ (cái thìa - sut-ga-rak) 하고 젓가락 좀 주세요.",
+        "correct_word": "숟가락",
+        "first_letter_hint": "숟"
+      },
+      {
+        "sentence_with_blank": "음식이 정말 _________ (ngon - mas-iss-eo-yo)!",
+        "correct_word": "맛있어요",
+        "first_letter_hint": "맛"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "야채 / 김밥 / 두 줄 / 주세요 / .",
+        "correct_sentence": "야채 김밥 두 줄 주세요."
+      },
+      {
+        "scrambled_text": "이 / 음식은 / 아주 / 맛있습니다 / .",
+        "correct_sentence": "이 음식은 아주 맛있습니다."
+      },
+      {
+        "scrambled_text": "차는 / 마시지만 / 커피는 / 안 마셔요 / .",
+        "correct_sentence": "차는 마시지만 커피는 안 마셔요."
+      },
+      {
+        "scrambled_text": "우리 / 같이 / 비빔밥을 / 먹읍시다 / .",
+        "correct_sentence": "우리 같이 비빔밥을 먹읍시다."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn văn về bữa trưa ở nhà hàng Hàn Quốc",
+        "passage_text": "오늘 점심에 친구와 같이 학교 앞 식당에 갔습니다. 식당에 사람이 아주 많았습니다. 저는 야채 비빔밥을 시키고 친구는 따뜻한 국수를 시켰습니다. 반찬으로 김치와 나물이 나왔습니다. 비빔밥이 조금 매웠지만 정말 맛있었습니다. 식사 후에 우리는 시원한 오렌지 주스를 마셨습니다.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Người viết và người bạn đã gọi món gì cho bữa trưa?",
+            "answer": "Người viết gọi cơm trộn rau củ (야채 비빔밥) và người bạn gọi mì nước ấm (따뜻한 국수)."
+          },
+          {
+            "id": 2,
+            "question": "Sau bữa ăn họ đã uống gì?",
+            "answer": "Họ đã uống nước cam ép mát (시원한 오렌지 주스를 마셨습니다)."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Hàn Tổng Hợp & TOPIK|1|Bài 9: Nhà cửa và Gia đình (집과 가족 - Vị trí)": {
+    "tracing_pool": [
+      {
+        "word": "부모님",
+        "phonetic": "bu-mo-nim",
+        "meaning_vi": "bố mẹ",
+        "image_keyword": "family"
+      },
+      {
+        "word": "할머니",
+        "phonetic": "hal-meo-ni",
+        "meaning_vi": "bà (nội/ngoại)",
+        "image_keyword": "grandma"
+      },
+      {
+        "word": "아내",
+        "phonetic": "a-nae",
+        "meaning_vi": "vợ",
+        "image_keyword": "mother"
+      },
+      {
+        "word": "딸",
+        "phonetic": "ttal",
+        "meaning_vi": "con gái",
+        "image_keyword": "girl"
+      },
+      {
+        "word": "남동생",
+        "phonetic": "nam-dong-saeng",
+        "meaning_vi": "em trai",
+        "image_keyword": "brother"
+      },
+      {
+        "word": "거실",
+        "phonetic": "geo-sil",
+        "meaning_vi": "phòng khách",
+        "image_keyword": "livingroom"
+      },
+      {
+        "word": "부엌",
+        "phonetic": "bu-eok",
+        "meaning_vi": "phòng bếp",
+        "image_keyword": "kitchen"
+      },
+      {
+        "word": "위",
+        "phonetic": "wi",
+        "meaning_vi": "phía trên",
+        "image_keyword": "above"
+      },
+      {
+        "word": "옆",
+        "phonetic": "yeop",
+        "meaning_vi": "bên cạnh",
+        "image_keyword": "beside"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "가족이 몇 명입니까?",
+        "a": "아내하고 딸하고 저, 세 명입니다."
+      },
+      {
+        "q": "부모님은 어디에 사십니까?",
+        "a": "달랏 (Đà Lạt) 에 사십니다."
+      },
+      {
+        "q": "우체국이 어디에 있어요?",
+        "a": "은행하고 약국 사이에 있어요."
+      },
+      {
+        "q": "어머니께서는 어디에 계십니까?",
+        "a": "거실에 계십니다."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "할머니______ 방에서 주무십니다.(Bà đang ngủ ở trong phòng - Kính ngữ)",
+        "options": [
+          "이",
+          "가",
+          "를",
+          "께서"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Kính ngữ của tiểu từ chủ ngữ '이/가' khi nói về ông bà, cha mẹ, thầy cô là '께서'."
+      },
+      {
+        "question_stem": "부모님께서는 베트남에 ______.(Bố mẹ tôi đang sống ở Việt Nam - Kính ngữ của 살다)",
+        "options": [
+          "살십니다",
+          "사십니다",
+          "삽니다",
+          "계십니다"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Động từ '살다' (sống) có patchim 'ㄹ', khi kết hợp với kính ngữ '-시-' phải lược bỏ 'ㄹ' thành '사십니다'."
+      },
+      {
+        "question_stem": "우리 집은 학교하고 슈퍼마켓 ______에 있어요.(Nhà tôi nằm ở giữa trường học và siêu thị)",
+        "options": [
+          "아래",
+          "사이",
+          "안에",
+          "뒤에"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'A 하고 B 사이에' nghĩa là ở giữa A và B."
+      },
+      {
+        "question_stem": "제 남동생은 지금 나트랑______ 살아요.(Em trai tôi hiện đang sống ở Nha Trang)",
+        "options": [
+          "에",
+          "을",
+          "를",
+          "과"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Động từ '살다' (sống ở đâu) đi với tiểu từ '에' (hoặc '에서')."
+      },
+      {
+        "question_stem": "Dạng kính ngữ của từ '나이' (tuổi) và '집' (nhà) trong tiếng Hàn là gì?",
+        "options": [
+          "성함 - 말씀",
+          "진지 - 생신",
+          "분 - 계시다",
+          "연세 - 댁"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Kính ngữ của '나이' (tuổi) là '연세', kính ngữ của '집' (nhà) là '댁'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "우리 _________ (bố mẹ - bu-mo-nim) 께서는 달랏에 사십니다.",
+        "correct_word": "부모님",
+        "first_letter_hint": "부"
+      },
+      {
+        "sentence_with_blank": "책상 _________ (phía trên - wi) 에 가족사진이 있습니다.",
+        "correct_word": "위",
+        "first_letter_hint": "위"
+      },
+      {
+        "sentence_with_blank": "은행 _________ (bên cạnh - yeop) 에 꽃집이 있어요.",
+        "correct_word": "옆",
+        "first_letter_hint": "옆"
+      },
+      {
+        "sentence_with_blank": "할머니께서 _________ (phòng khách - geo-sil) 에 계십니다.",
+        "correct_word": "거실",
+        "first_letter_hint": "거"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "가족이 / 모두 / 몇 명 / 입니까 / ?",
+        "correct_sentence": "가족이 모두 몇 명입니까?"
+      },
+      {
+        "scrambled_text": "부모님께서는 / 고향에 / 계십니다 / .",
+        "correct_sentence": "부모님께서는 고향에 계십니다."
+      },
+      {
+        "scrambled_text": "우체국은 / 은행 / 옆에 / 있어요 / .",
+        "correct_sentence": "우체국은 은행 옆에 있어요."
+      },
+      {
+        "scrambled_text": "가방 / 안에 / 지갑이 / 있습니다 / .",
+        "correct_sentence": "가방 안에 지갑이 있습니다."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn văn giới thiệu về gia đình và ngôi nhà",
+        "passage_text": "제 이름은 호안입니다. 저는 아름다운 달랏에 삽니다. 우리 집에는 아내와 귀여운 딸, 그리고 제가 삽니다. 우리 집에는 거실과 방이 세 개 있습니다. 집 앞에는 작은 정원이 있고, 주차장도 있습니다. 부모님 댁은 우리 집에서 가깝습니다. 그리고 제 남동생은 바다가 있는 나트랑에 삽니다.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Ngôi nhà của người viết có mấy phòng và phía trước nhà có gì?",
+            "answer": "Có phòng khách và 3 phòng ngủ; phía trước nhà có khu vườn nhỏ và chỗ đậu xe."
+          },
+          {
+            "id": 2,
+            "question": "Em trai của người viết (남동생) sống ở đâu?",
+            "answer": "Cậu ấy sống ở thành phố biển Nha Trang (나트랑에 삽니다)."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Hàn Tổng Hợp & TOPIK|1|Bài 10: Giao thông và An toàn (교통과 안전 - EPS-TOPIK)": {
+    "tracing_pool": [
+      {
+        "word": "자동차",
+        "phonetic": "ja-dong-cha",
+        "meaning_vi": "xe ô tô",
+        "image_keyword": "car"
+      },
+      {
+        "word": "오토바이",
+        "phonetic": "o-to-ba-i",
+        "meaning_vi": "xe máy",
+        "image_keyword": "motorbike"
+      },
+      {
+        "word": "버스",
+        "phonetic": "beo-seu",
+        "meaning_vi": "xe buýt",
+        "image_keyword": "bus"
+      },
+      {
+        "word": "지하철",
+        "phonetic": "ji-ha-cheol",
+        "meaning_vi": "tàu điện ngầm",
+        "image_keyword": "train"
+      },
+      {
+        "word": "비행기",
+        "phonetic": "bi-haeng-gi",
+        "meaning_vi": "máy bay",
+        "image_keyword": "plane"
+      },
+      {
+        "word": "타다",
+        "phonetic": "ta-da",
+        "meaning_vi": "đi / lên (xe, tàu)",
+        "image_keyword": "bus"
+      },
+      {
+        "word": "안전모",
+        "phonetic": "an-jeon-mo",
+        "meaning_vi": "mũ bảo hộ / mũ bảo hiểm (EPS)",
+        "image_keyword": "hat"
+      },
+      {
+        "word": "안전화",
+        "phonetic": "an-jeon-hwa",
+        "meaning_vi": "giày bảo hộ lao động (EPS)",
+        "image_keyword": "shoes"
+      },
+      {
+        "word": "신호등",
+        "phonetic": "sin-ho-deung",
+        "meaning_vi": "đèn tín hiệu giao thông",
+        "image_keyword": "road"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "집에서 회사까지 어떻게 갑니까?",
+        "a": "자동차를 타고 갑니다."
+      },
+      {
+        "q": "학교까지 시간이 얼마나 걸립니까?",
+        "a": "버스로 십오 분쯤 걸립니다."
+      },
+      {
+        "q": "작업장에서 무엇을 써야 합니까? (EPS-TOPIK)",
+        "a": "안전모를 꼭 써야 합니다."
+      },
+      {
+        "q": "여기에서 사진을 찍어도 됩니까?",
+        "a": "아니요, 사진을 찍으면 안 됩니다."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "저는 매일 자동차______ 회사에 갑니다.(Hằng ngày tôi đi đến công ty bằng xe ô tô)",
+        "options": [
+          "으로",
+          "를",
+          "로",
+          "가"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Chỉ phương tiện giao thông dùng tiểu từ '(으)로'; '자동차' không có patchim nên cộng với '로' ('자동차로')."
+      },
+      {
+        "question_stem": "서울역에서 부산역까지 KTX 기차______ 갑니다.(Tôi đi bằng tàu KTX từ ga Seoul đến ga Busan)",
+        "options": [
+          "에서",
+          "까지",
+          "부터",
+          "로"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Cấu trúc 'Địa điểm A 에서 Địa điểm B 까지 + Phương tiện (으)로 가다'."
+      },
+      {
+        "question_stem": "집에서 시장까지 걸어서 십 분______ 걸려요.(Từ nhà đến chợ đi bộ mất khoảng 10 phút)",
+        "options": [
+          "마다",
+          "부터",
+          "밖에",
+          "쯤"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'쯤' gắn sau danh từ chỉ thời gian/số lượng nghĩa là 'khoảng chừng'."
+      },
+      {
+        "question_stem": "[EPS-TOPIK] 공사장에서는 머리를 보호하기 위해 반드시 ______를 써야 합니다.(Ở công trường xây dựng bắt buộc phải đội mũ bảo hộ để bảo vệ đầu)",
+        "options": [
+          "안전화",
+          "안전모",
+          "보안경",
+          "귀마개"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Đội lên đầu ('머리를 보호하기 위해 ... 써야 합니다') là mũ bảo hộ an toàn ('안전모')."
+      },
+      {
+        "question_stem": "도서관 안에서 크게 이야기______.(Không được nói chuyện lớn tiếng trong thư viện)",
+        "options": [
+          "하면 안 됩니다",
+          "해야 합니다",
+          "해도 됩니다",
+          "하고 싶습니다"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cấu trúc cấm đoán 'Không được phép làm gì': 'V-(으)면 안 됩니다'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "저는 _________ (xe ô tô - ja-dong-cha) 를 운전해서 다닙니다.",
+        "correct_word": "자동차",
+        "first_letter_hint": "자"
+      },
+      {
+        "sentence_with_blank": "집에서 공항까지 _________ (xe buýt - beo-seu) 로 갑니다.",
+        "correct_word": "버스",
+        "first_letter_hint": "버"
+      },
+      {
+        "sentence_with_blank": "공장에서는 _________ (mũ bảo hộ - an-jeon-mo) 를 꼭 쓰십시오.",
+        "correct_word": "안전모",
+        "first_letter_hint": "안"
+      },
+      {
+        "sentence_with_blank": "횡단보도를 건널 때 _________ (đèn giao thông - sin-ho-deung) 을 보세요.",
+        "correct_word": "신호등",
+        "first_letter_hint": "신"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "회사에 / 어떻게 / 갑니까 / ?",
+        "correct_sentence": "회사에 어떻게 갑니까?"
+      },
+      {
+        "scrambled_text": "버스를 / 타고 / 학교에 / 가요 / .",
+        "correct_sentence": "버스를 타고 학교에 가요."
+      },
+      {
+        "scrambled_text": "집에서 / 역까지 / 이십 분 / 걸립니다 / .",
+        "correct_sentence": "집에서 역까지 이십 분 걸립니다."
+      },
+      {
+        "scrambled_text": "작업장에서 / 안전모를 / 써야 합니다 / .",
+        "correct_sentence": "작업장에서 안전모를 써야 합니다."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn văn về giao thông và quy tắc an toàn nơi làm việc",
+        "passage_text": "투안 씨는 한국 가구 공장에서 일합니다. 기숙사에서 공장까지 가까워서 매일 자전거를 타고 출근합니다. 십 분쯤 걸립니다. 공장 안에서는 안전 규칙을 꼭 지켜야 합니다. 일할 때 머리에 안전모를 쓰고 발에는 안전화를 신어야 합니다. 그리고 작업장 안에서 담배를 피우면 안 됩니다.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Tuấn đi từ ký túc xá đến nhà máy bằng phương tiện gì và mất bao lâu?",
+            "answer": "Anh ấy đi bằng xe đạp và mất khoảng 10 phút (자전거를 타고 출근합니다. 십 분쯤 걸립니다)."
+          },
+          {
+            "id": 2,
+            "question": "Khi làm việc trong nhà máy, Tuấn phải đội gì và đi giày gì?",
+            "answer": "Anh ấy phải đội mũ bảo hộ (안전모) và đi giày bảo hộ (안전화)."
+          }
+        ]
+      }
+    ]
+  }
+}

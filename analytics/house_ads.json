@@ -1,0 +1,94 @@
+{
+  "_huong_dan": [
+    "Quảng cáo nhà: hiển thị khi CHƯA cấu hình ADSENSE_CLIENT, hoặc ở các ô chưa có mã slot AdSense.",
+    "Sửa file này là có hiệu lực ngay, không cần khởi động lại server.",
+    "url: THAY bằng link affiliate của bạn (Shopee Affiliate / Lazada / Tiki...). Link hiện tại chỉ là trang tìm kiếm, CHƯA có hoa hồng.",
+    "slots: home_top, home_bottom, side, qr_top, qr_mid, qr_bottom, list. Bỏ trống = mọi vị trí.",
+    "langs: en, zh, ja, ko, vi (theo bộ sách của đề đang mở). Bỏ trống = mọi ngôn ngữ.",
+    "weight: số lớn hơn = xuất hiện thường xuyên hơn. active=false để tạm tắt.",
+    "Thống kê lượt nhấp: bảng site_settings trong databases/core_system.db, key 'adclick:<id>'."
+  ],
+  "ads": [
+    {
+      "id": "vip-upsell",
+      "icon": "👑",
+      "title": "Tắt quảng cáo, mở khóa đề AI theo yêu cầu",
+      "desc": "Gói VIP: in logo trường/lớp lên phiếu, tạo đề AI không giới hạn.",
+      "cta": "Xem gói VIP",
+      "url": "/pricing",
+      "weight": 2
+    },
+    {
+      "id": "en-flashcard",
+      "icon": "🃏",
+      "title": "Flashcard Tiếng Anh tiểu học có hình",
+      "desc": "Bộ thẻ từ vựng theo SGK Global Success, Smart Start, Family and Friends.",
+      "cta": "Xem trên Shopee",
+      "url": "https://shopee.vn/search?keyword=flashcard%20ti%E1%BA%BFng%20anh%20ti%E1%BB%83u%20h%E1%BB%8Dc",
+      "langs": ["en"],
+      "weight": 3
+    },
+    {
+      "id": "en-workbook",
+      "icon": "📚",
+      "title": "Sách bài tập bổ trợ Tiếng Anh lớp 1–5",
+      "desc": "Luyện thêm ở nhà theo đúng chương trình trên lớp.",
+      "cta": "Xem sách",
+      "url": "https://shopee.vn/search?keyword=s%C3%A1ch%20b%C3%A0i%20t%E1%BA%ADp%20ti%E1%BA%BFng%20anh%20l%E1%BB%9Bp",
+      "langs": ["en"],
+      "weight": 3
+    },
+    {
+      "id": "en-reading-pen",
+      "icon": "🖊️",
+      "title": "Bút chấm đọc phát âm chuẩn bản xứ",
+      "desc": "Bé tự học phát âm tại nhà, không cần điện thoại.",
+      "cta": "Xem ngay",
+      "url": "https://shopee.vn/search?keyword=b%C3%BAt%20ch%E1%BA%A5m%20%C4%91%E1%BB%8Dc%20ti%E1%BA%BFng%20anh",
+      "langs": ["en"],
+      "slots": ["side", "home_bottom", "qr_mid", "qr_bottom"],
+      "weight": 2
+    },
+    {
+      "id": "zh-hsk-books",
+      "icon": "🏮",
+      "title": "Giáo trình Hán ngữ & đề luyện HSK",
+      "desc": "Bộ sách luyện thi HSK 1–4 kèm file nghe.",
+      "cta": "Xem sách",
+      "url": "https://shopee.vn/search?keyword=gi%C3%A1o%20tr%C3%ACnh%20h%C3%A1n%20ng%E1%BB%AF%20hsk",
+      "langs": ["zh"],
+      "weight": 3
+    },
+    {
+      "id": "ja-minna-books",
+      "icon": "🌸",
+      "title": "Sách Minna no Nihongo & luyện JLPT N5–N4",
+      "desc": "Trọn bộ giáo trình và đề luyện kèm audio.",
+      "cta": "Xem sách",
+      "url": "https://shopee.vn/search?keyword=minna%20no%20nihongo",
+      "langs": ["ja"],
+      "weight": 3
+    },
+    {
+      "id": "ko-topik-books",
+      "icon": "🌺",
+      "title": "Giáo trình Tiếng Hàn tổng hợp & TOPIK I",
+      "desc": "Sách học và đề luyện TOPIK sơ cấp.",
+      "cta": "Xem sách",
+      "url": "https://shopee.vn/search?keyword=gi%C3%A1o%20tr%C3%ACnh%20ti%E1%BA%BFng%20h%C3%A0n%20t%E1%BB%95ng%20h%E1%BB%A3p",
+      "langs": ["ko"],
+      "weight": 3
+    },
+    {
+      "id": "vi-luyen-chu",
+      "icon": "✍️",
+      "title": "Vở luyện viết chữ đẹp tiểu học",
+      "desc": "Vở ô li luyện chữ theo mẫu chữ của Bộ GD&ĐT.",
+      "cta": "Xem ngay",
+      "url": "https://shopee.vn/search?keyword=v%E1%BB%9F%20luy%E1%BB%87n%20vi%E1%BA%BFt%20ch%E1%BB%AF%20%C4%91%E1%BA%B9p",
+      "langs": ["vi"],
+      "weight": 3
+    }
+  ]
+}
+

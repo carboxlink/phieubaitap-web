@@ -1,0 +1,939 @@
+{
+  "Tiếng Trung HSK & Hán Ngữ|1|Bài 11: Bây giờ là mấy giờ? (现在几点 - Xiànzài jǐ diǎn)": {
+    "tracing_pool": [
+      {
+        "word": "现在",
+        "phonetic": "xiànzài",
+        "meaning_vi": "bây giờ / hiện tại",
+        "image_keyword": "clocks"
+      },
+      {
+        "word": "点",
+        "phonetic": "diǎn",
+        "meaning_vi": "giờ (đồng hồ)",
+        "image_keyword": "clocks"
+      },
+      {
+        "word": "分",
+        "phonetic": "fēn",
+        "meaning_vi": "phút",
+        "image_keyword": "clocks"
+      },
+      {
+        "word": "中午",
+        "phonetic": "zhōngwǔ",
+        "meaning_vi": "buổi trưa",
+        "image_keyword": "sun"
+      },
+      {
+        "word": "吃饭",
+        "phonetic": "chīfàn",
+        "meaning_vi": "ăn cơm",
+        "image_keyword": "rice"
+      },
+      {
+        "word": "时候",
+        "phonetic": "shíhou",
+        "meaning_vi": "lúc / khi",
+        "image_keyword": "calendar"
+      },
+      {
+        "word": "回",
+        "phonetic": "huí",
+        "meaning_vi": "quay về / trở về",
+        "image_keyword": "home"
+      },
+      {
+        "word": "电影",
+        "phonetic": "diànyǐng",
+        "meaning_vi": "phim / điện ảnh",
+        "image_keyword": "cinema"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "现在几点？",
+        "a": "现在十点十分。"
+      },
+      {
+        "q": "中午几点吃饭？",
+        "a": "十二点吃饭。"
+      },
+      {
+        "q": "爸爸什么时候回家？",
+        "a": "他下午五点回家。"
+      },
+      {
+        "q": "我们去看电影，好吗？",
+        "a": "太好了！"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "现在______点？ - 现在八点半。",
+        "options": [
+          "几",
+          "什么",
+          "谁",
+          "哪"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hỏi mấy giờ dùng '几点？' (jǐ diǎn)."
+      },
+      {
+        "question_stem": "你什么______去北京？ - 我明天去。",
+        "options": [
+          "时候",
+          "时间",
+          "名字",
+          "星期"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cụm từ cố định hỏi thời gian: '什么时候' (shénme shíhou - khi nào / lúc nào)."
+      },
+      {
+        "question_stem": "中午十二______我们去吃饭。",
+        "options": [
+          "岁",
+          "口",
+          "本",
+          "点"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Đơn vị chỉ giờ trên đồng hồ là '点' (diǎn)."
+      },
+      {
+        "question_stem": "你在北京住______天？ - 住三天。",
+        "options": [
+          "几",
+          "哪",
+          "谁",
+          "吗"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'住几天' nghĩa là ở lại mấy ngày."
+      },
+      {
+        "question_stem": "Từ '电影' (diànyǐng) có nghĩa là gì?",
+        "options": [
+          "máy tính",
+          "ti-vi",
+          "buổi trưa",
+          "bộ phim"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'电影' nghĩa là phim / điện ảnh."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "_________ (Bây giờ - xiànzài) 是上午九点。",
+        "correct_word": "现在",
+        "first_letter_hint": "现"
+      },
+      {
+        "sentence_with_blank": "我们中午十二点_________ (ăn cơm - chīfàn)。",
+        "correct_word": "吃饭",
+        "first_letter_hint": "吃"
+      },
+      {
+        "sentence_with_blank": "你什么_________ (lúc/khi - shíhou) 回家？",
+        "correct_word": "时候",
+        "first_letter_hint": "时"
+      },
+      {
+        "sentence_with_blank": "晚上我们去看_________ (phim - diànyǐng)。",
+        "correct_word": "电影",
+        "first_letter_hint": "电"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "现在 / 十点 / 三十 / 分 / 。",
+        "correct_sentence": "现在十点三十分。"
+      },
+      {
+        "scrambled_text": "你 / 什么 / 时候 / 回家 / ？",
+        "correct_sentence": "你什么时候回家？"
+      },
+      {
+        "scrambled_text": "中午 / 几点 / 吃饭 / ？",
+        "correct_sentence": "中午几点吃饭？"
+      },
+      {
+        "scrambled_text": "我们 / 六点 / 去看 / 电影 / 。",
+        "correct_sentence": "我们六点去看电影。"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc lịch trình một ngày của Đại Vệ",
+        "passage_text": "我现在在学校学习汉语。上午八点上课，中午十二点我和同学在学校吃饭。下午五点我回家。今天晚上七点半，我和朋友去电影院看中国电影。",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Buổi trưa Đại Vệ ăn cơm lúc mấy giờ?",
+            "answer": "Anh ấy ăn cơm lúc 12 giờ trưa (中午十二点吃饭)."
+          },
+          {
+            "id": 2,
+            "question": "Tối nay 7 giờ rưỡi Đại Vệ làm gì?",
+            "answer": "Anh ấy đi xem phim Trung Quốc cùng bạn bè."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Trung HSK & Hán Ngữ|1|Bài 12: Ngày mai thời tiết thế nào? (明天天气怎么样)": {
+    "tracing_pool": [
+      {
+        "word": "天气",
+        "phonetic": "tiānqì",
+        "meaning_vi": "thời tiết",
+        "image_keyword": "sky"
+      },
+      {
+        "word": "怎么样",
+        "phonetic": "zěnmeyàng",
+        "meaning_vi": "như thế nào",
+        "image_keyword": "question"
+      },
+      {
+        "word": "太",
+        "phonetic": "tài",
+        "meaning_vi": "quá / lắm",
+        "image_keyword": "great"
+      },
+      {
+        "word": "热",
+        "phonetic": "rè",
+        "meaning_vi": "nóng",
+        "image_keyword": "hot"
+      },
+      {
+        "word": "冷",
+        "phonetic": "lěng",
+        "meaning_vi": "lạnh",
+        "image_keyword": "cold"
+      },
+      {
+        "word": "下雨",
+        "phonetic": "xià yǔ",
+        "meaning_vi": "mưa / trời mưa",
+        "image_keyword": "rainy"
+      },
+      {
+        "word": "身体",
+        "phonetic": "shēntǐ",
+        "meaning_vi": "sức khỏe / cơ thể",
+        "image_keyword": "strong"
+      },
+      {
+        "word": "水果",
+        "phonetic": "shuǐguǒ",
+        "meaning_vi": "hoa quả / trái cây",
+        "image_keyword": "apple"
+      },
+      {
+        "word": "水",
+        "phonetic": "shuǐ",
+        "meaning_vi": "nước",
+        "image_keyword": "water"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "明天天气怎么样？",
+        "a": "明天天气很好，不冷也不热。"
+      },
+      {
+        "q": "今天下雨吗？",
+        "a": "今天不下雨。"
+      },
+      {
+        "q": "你爸爸身体怎么样？",
+        "a": "他身体很好，谢谢！"
+      },
+      {
+        "q": "天太热了，你想吃什么？",
+        "a": "我想多喝水和吃水果。"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "今天北京的天气______？ - 今天太冷了。",
+        "options": [
+          "什么",
+          "哪儿",
+          "怎么样",
+          "多少"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Dùng đại từ nghi vấn '怎么样' (zěnmeyàng - như thế nào) để hỏi tình trạng thời tiết hoặc sức khỏe."
+      },
+      {
+        "question_stem": "今天______热了，我想喝冷水！(Hôm nay nóng quá rồi!)",
+        "options": [
+          "太",
+          "不",
+          "没",
+          "吗"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cấu trúc cảm thán: '太 + Tính từ + 了' (Quá ... rồi!)."
+      },
+      {
+        "question_stem": "明天会______雨吗？(Ngày mai trời có mưa không?)",
+        "options": [
+          "上",
+          "去",
+          "下",
+          "回"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Cụm từ cố định chỉ trời mưa là '下雨' (xià yǔ)."
+      },
+      {
+        "question_stem": "医生说我们要多喝水，多吃______。(Bác sĩ nói chúng ta cần uống nhiều nước, ăn nhiều trái cây)",
+        "options": [
+          "水果",
+          "天气",
+          "身体",
+          "电影"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'水果' (shuǐguǒ) nghĩa là hoa quả / trái cây."
+      },
+      {
+        "question_stem": "Từ trái nghĩa với '热' (rè - nóng) là từ nào?",
+        "options": [
+          "水",
+          "太",
+          "冷",
+          "雨"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Trái nghĩa với '热' (nóng) là '冷' (lěng - lạnh)."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "今天_________ (thời tiết - tiānqì) 很好。",
+        "correct_word": "天气",
+        "first_letter_hint": "天"
+      },
+      {
+        "sentence_with_blank": "外面太_________ (lạnh - lěng) 了。",
+        "correct_word": "冷",
+        "first_letter_hint": "冷"
+      },
+      {
+        "sentence_with_blank": "今天下午会_________ (mưa - xià yǔ)。",
+        "correct_word": "下雨",
+        "first_letter_hint": "下"
+      },
+      {
+        "sentence_with_blank": "我爱吃新鲜的_________ (trái cây - shuǐguǒ)。",
+        "correct_word": "水果",
+        "first_letter_hint": "水"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "明天 / 天气 / 怎么样 / ？",
+        "correct_sentence": "明天天气怎么样？"
+      },
+      {
+        "scrambled_text": "今天 / 天气 / 不冷 / 也不热 / 。",
+        "correct_sentence": "今天天气不冷也不热。"
+      },
+      {
+        "scrambled_text": "你 / 身体 / 怎么样 / ？",
+        "correct_sentence": "你身体怎么样？"
+      },
+      {
+        "scrambled_text": "今天 / 太 / 热 / 了 / 。",
+        "correct_sentence": "今天太热了。"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn văn về thời tiết và sức khỏe",
+        "passage_text": "今天星期六，外面下雨了，天气有点儿冷。王老师今天不去学校，她在家看书和喝热茶。她妈妈说天冷的时候要多喝温水，多吃水果，身体才会好。",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Thời tiết hôm nay thứ Bảy như thế nào?",
+            "answer": "Bên ngoài trời mưa và hơi lạnh (外面下雨了，天气有点儿冷)."
+          },
+          {
+            "id": 2,
+            "question": "Cô Vương ở nhà làm gì?",
+            "answer": "Cô ấy ở nhà đọc sách và uống trà nóng (在家看书和喝热茶)."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Trung HSK & Hán Ngữ|1|Bài 13: Anh ấy đang học nấu món Trung Quốc (他在学做中国菜呢)": {
+    "tracing_pool": [
+      {
+        "word": "喂",
+        "phonetic": "wéi",
+        "meaning_vi": "a-lô (nghe điện thoại)",
+        "image_keyword": "cellphone"
+      },
+      {
+        "word": "睡觉",
+        "phonetic": "shuìjiào",
+        "meaning_vi": "ngủ",
+        "image_keyword": "sleeping"
+      },
+      {
+        "word": "电视",
+        "phonetic": "diànshì",
+        "meaning_vi": "ti-vi / truyền hình",
+        "image_keyword": "tvshow"
+      },
+      {
+        "word": "喜欢",
+        "phonetic": "xǐhuan",
+        "meaning_vi": "thích",
+        "image_keyword": "love"
+      },
+      {
+        "word": "给",
+        "phonetic": "gěi",
+        "meaning_vi": "cho (giới từ)",
+        "image_keyword": "hand"
+      },
+      {
+        "word": "打电话",
+        "phonetic": "dǎ diànhuà",
+        "meaning_vi": "gọi điện thoại",
+        "image_keyword": "cellphone"
+      },
+      {
+        "word": "吧",
+        "phonetic": "ba",
+        "meaning_vi": "nhé / đi (trợ từ ngữ khí)",
+        "image_keyword": "happy"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "喂，你在做什么呢？",
+        "a": "我在看书呢。"
+      },
+      {
+        "q": "大卫在睡觉吗？",
+        "a": "他没睡觉，他在学做中国菜呢。"
+      },
+      {
+        "q": "你喜欢看电视吗？",
+        "a": "我不喜欢看电视，我喜欢看电影。"
+      },
+      {
+        "q": "你在给谁打电话呢？",
+        "a": "我在给妈妈打电话。"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "喂，你在做什么______？ - 我在听音乐呢。",
+        "options": [
+          "吗",
+          "吧",
+          "的",
+          "呢"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Cấu trúc tiếp diễn '在 + Động từ + 呢' biểu thị hành động đang diễn ra."
+      },
+      {
+        "question_stem": "昨天晚上我______看电视，我在学习。(Tối qua tôi đã không xem tivi)",
+        "options": [
+          "不",
+          "没",
+          "太",
+          "很"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Phủ định cho hành động đã hoặc đang diễn ra dùng '没' (hoặc '没有') trước động từ."
+      },
+      {
+        "question_stem": "下午我______李老师打电话。(Buổi chiều tôi gọi điện thoại cho cô Lý)",
+        "options": [
+          "给",
+          "在",
+          "去",
+          "回"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cấu trúc '给 + Ai đó + 打电话' nghĩa là gọi điện thoại cho ai đó."
+      },
+      {
+        "question_stem": "现在十一点了，我们______吧！(Bây giờ 11 giờ đêm rồi, chúng ta đi ngủ thôi!)",
+        "options": [
+          "睡觉",
+          "做饭",
+          "上课",
+          "买书"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "11 giờ đêm là giờ đi ngủ ('睡觉' - shuìjiào)."
+      },
+      {
+        "question_stem": "Từ '喜欢' (xǐhuan) có nghĩa là gì?",
+        "options": [
+          "thích",
+          "ghét",
+          "ngủ",
+          "gọi điện"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'喜欢' nghĩa là yêu thích."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "他在学做中国菜_________ (đang... đấy - ne)。",
+        "correct_word": "呢",
+        "first_letter_hint": "呢"
+      },
+      {
+        "sentence_with_blank": "弟弟在家看_________ (ti-vi - diànshì) 呢。",
+        "correct_word": "电视",
+        "first_letter_hint": "电"
+      },
+      {
+        "sentence_with_blank": "我_________ (thích - xǐhuan) 喝热茶。",
+        "correct_word": "喜欢",
+        "first_letter_hint": "喜"
+      },
+      {
+        "sentence_with_blank": "妈妈在给爸爸_________ (gọi điện thoại - dǎ diànhuà)。",
+        "correct_word": "打电话",
+        "first_letter_hint": "打"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "你 / 在 / 做什么 / 呢 / ？",
+        "correct_sentence": "你在做什么呢？"
+      },
+      {
+        "scrambled_text": "他 / 在 / 学 / 做 / 中国菜 / 呢 / 。",
+        "correct_sentence": "他在学做中国菜呢。"
+      },
+      {
+        "scrambled_text": "我 / 给 / 朋友 / 打电话 / 。",
+        "correct_sentence": "我给朋友打电话。"
+      },
+      {
+        "scrambled_text": "她 / 没 / 看 / 电视 / 。",
+        "correct_sentence": "她没看电视。"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn hội thoại qua điện thoại",
+        "passage_text": "李月给大卫打电话。\n李月：喂，大卫，你在做什么呢？在睡觉吗？\n大卫：我没睡觉，我在看电视呢。你呢？\n李月：我在家学习汉语呢。下午我们一起去书店买书吧！\n大卫：好啊！",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Lúc Lý Nguyệt gọi điện thì Đại Vệ đang làm gì?",
+            "answer": "Anh ấy không ngủ mà đang xem ti-vi (我没睡觉，我在看电视呢)."
+          },
+          {
+            "id": 2,
+            "question": "Buổi chiều hai người hẹn nhau đi đâu?",
+            "answer": "Họ hẹn nhau cùng đi hiệu sách mua sách (去书店买书)."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Trung HSK & Hán Ngữ|1|Bài 14: Cô ấy đã mua không ít quần áo (她买了不少衣服)": {
+    "tracing_pool": [
+      {
+        "word": "东西",
+        "phonetic": "dōngxi",
+        "meaning_vi": "đồ đạc / đồ vật",
+        "image_keyword": "bag"
+      },
+      {
+        "word": "一点儿",
+        "phonetic": "yìdiǎnr",
+        "meaning_vi": "một chút / một ít",
+        "image_keyword": "once"
+      },
+      {
+        "word": "苹果",
+        "phonetic": "píngguǒ",
+        "meaning_vi": "quả táo",
+        "image_keyword": "apple"
+      },
+      {
+        "word": "看见",
+        "phonetic": "kànjiàn",
+        "meaning_vi": "nhìn thấy",
+        "image_keyword": "eyes"
+      },
+      {
+        "word": "先生",
+        "phonetic": "xiānsheng",
+        "meaning_vi": "ông / ngài / chồng",
+        "image_keyword": "father"
+      },
+      {
+        "word": "开车",
+        "phonetic": "kāichē",
+        "meaning_vi": "lái xe ô tô",
+        "image_keyword": "car"
+      },
+      {
+        "word": "衣服",
+        "phonetic": "yīfu",
+        "meaning_vi": "quần áo",
+        "image_keyword": "shirt"
+      },
+      {
+        "word": "漂亮",
+        "phonetic": "piàoliang",
+        "meaning_vi": "xinh đẹp",
+        "image_keyword": "pretty"
+      },
+      {
+        "word": "不少",
+        "phonetic": "bù shǎo",
+        "meaning_vi": "không ít / nhiều",
+        "image_keyword": "many"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "昨天你去商店买什么了？",
+        "a": "我买了一点儿苹果和不少衣服。"
+      },
+      {
+        "q": "你看见张先生了吗？",
+        "a": "看见了，他去学开车了。"
+      },
+      {
+        "q": "王明什么时候回来？",
+        "a": "他四十分钟后回来。"
+      },
+      {
+        "q": "这件新衣服怎么样？",
+        "a": "非常漂亮！"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "昨天我去商店买______不少漂亮衣服。",
+        "options": [
+          "吗",
+          "了",
+          "呢",
+          "吧"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Trợ từ động thái '了' (le) đứng sau động từ biểu thị hành động đã hoàn thành ('买了' - đã mua)."
+      },
+      {
+        "question_stem": "我想吃______苹果。(Tôi muốn ăn một chút táo)",
+        "options": [
+          "不少",
+          "怎么",
+          "一点儿",
+          "时候"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'一点儿' (yìdiǎnr) đứng trước danh từ nghĩa là một chút, một ít."
+      },
+      {
+        "question_stem": "你______我的小狗了吗？(Bạn có nhìn thấy chú chó nhỏ của tôi không?)",
+        "options": [
+          "看见",
+          "听见",
+          "开车",
+          "睡觉"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'看见' (kànjiàn) nghĩa là nhìn thấy."
+      },
+      {
+        "question_stem": "李先生会______车吗？ - 他会开车。",
+        "options": [
+          "开",
+          "打",
+          "做",
+          "写"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Lái xe ô tô dùng động từ '开' ('开车' - kāichē)."
+      },
+      {
+        "question_stem": "Cụm từ '不少' (bù shǎo - không ít) có nghĩa tương đương với từ nào?",
+        "options": [
+          "一点儿 (một ít)",
+          "没有 (không có)",
+          "很多 (rất nhiều)",
+          "太小 (quá nhỏ)"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'不少' (không ít) đồng nghĩa với '很多' (rất nhiều)."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "她买了不少新_________ (quần áo - yīfu)。",
+        "correct_word": "衣服",
+        "first_letter_hint": "衣"
+      },
+      {
+        "sentence_with_blank": "桌子上放着几个红_________ (quả táo - píngguǒ)。",
+        "correct_word": "苹果",
+        "first_letter_hint": "苹"
+      },
+      {
+        "sentence_with_blank": "姐姐的裙子很_________ (xinh đẹp - piàoliang)。",
+        "correct_word": "漂亮",
+        "first_letter_hint": "漂"
+      },
+      {
+        "sentence_with_blank": "爸爸每天_________ (lái xe - kāichē) 去医院工作。",
+        "correct_word": "开车",
+        "first_letter_hint": "开"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "她 / 买了 / 不少 / 衣服 / 。",
+        "correct_sentence": "她买了不少衣服。"
+      },
+      {
+        "scrambled_text": "我 / 买了 / 一点儿 / 苹果 / 。",
+        "correct_sentence": "我买了一点儿苹果。"
+      },
+      {
+        "scrambled_text": "你 / 看见 / 张先生 / 了 / 吗 / ？",
+        "correct_sentence": "你看见张先生了吗？"
+      },
+      {
+        "scrambled_text": "他 / 去 / 学 / 开车 / 了 / 。",
+        "correct_sentence": "他去学开车了。"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn văn về buổi đi mua sắm cuối tuần",
+        "passage_text": "昨天是星期日，张先生开车带我们去大商店买东西。妈妈买了不少漂亮的衣服。我买了一点儿苹果、香蕉和两本汉语书。中午十二点半我们一起回家吃饭。",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Ông Trương (张先生) đưa mọi người đi cửa hàng bằng phương tiện gì?",
+            "answer": "Ông ấy lái xe ô tô đưa mọi người đi (张先生开车带我们去)."
+          },
+          {
+            "id": 2,
+            "question": "Mẹ đã mua gì ở cửa hàng?",
+            "answer": "Mẹ đã mua không ít quần áo đẹp (妈妈买了不少漂亮的衣服)."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Trung HSK & Hán Ngữ|1|Bài 15: Tôi đi máy bay đến đây (我是坐飞机来的)": {
+    "tracing_pool": [
+      {
+        "word": "认识",
+        "phonetic": "rènshi",
+        "meaning_vi": "quen biết",
+        "image_keyword": "friendly"
+      },
+      {
+        "word": "年",
+        "phonetic": "nián",
+        "meaning_vi": "năm",
+        "image_keyword": "calendar"
+      },
+      {
+        "word": "大学",
+        "phonetic": "dàxué",
+        "meaning_vi": "trường đại học",
+        "image_keyword": "school"
+      },
+      {
+        "word": "饭店",
+        "phonetic": "fàndiàn",
+        "meaning_vi": "khách sạn / nhà hàng",
+        "image_keyword": "building"
+      },
+      {
+        "word": "出租车",
+        "phonetic": "chūzūchē",
+        "meaning_vi": "xe tắc-xi",
+        "image_keyword": "taxi"
+      },
+      {
+        "word": "一起",
+        "phonetic": "yìqǐ",
+        "meaning_vi": "cùng nhau",
+        "image_keyword": "group"
+      },
+      {
+        "word": "高兴",
+        "phonetic": "gāoxìng",
+        "meaning_vi": "vui mừng / phấn khởi",
+        "image_keyword": "happy"
+      },
+      {
+        "word": "听",
+        "phonetic": "tīng",
+        "meaning_vi": "nghe",
+        "image_keyword": "ears"
+      },
+      {
+        "word": "飞机",
+        "phonetic": "fēijī",
+        "meaning_vi": "máy bay",
+        "image_keyword": "plane"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "你们是怎么来北京的？",
+        "a": "我们是坐飞机来的。"
+      },
+      {
+        "q": "你们是什么时候认识的？",
+        "a": "我们是二零二二年九月在大学认识的。"
+      },
+      {
+        "q": "今天你是怎么去饭店的？",
+        "a": "我是坐出租车去的。"
+      },
+      {
+        "q": "认识你很高兴！",
+        "a": "认识你我也很高兴！"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "我是______飞机来越南的。(Tôi đi máy bay đến Việt Nam)",
+        "options": [
+          "开",
+          "打",
+          "买",
+          "坐"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Đi bằng tàu hỏa, máy bay, xe buýt, taxi trong tiếng Trung dùng động từ '坐' (zuò - ngồi): '坐飞机'."
+      },
+      {
+        "question_stem": "Cấu trúc nhấn mạnh thời gian, địa điểm, cách thức của hành động đã xảy ra trong tiếng Trung là gì?",
+        "options": [
+          "在 ... 呢",
+          "太 ... 了",
+          "会 ... 吗",
+          "是 ... 的"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Cấu trúc '是 ... 的' dùng để nhấn mạnh thời gian, địa điểm hoặc phương tiện của hành động trong quá khứ (我是坐飞机来的)."
+      },
+      {
+        "question_stem": "______你很高兴！(Rất vui được làm quen với bạn!)",
+        "options": [
+          "看见",
+          "认识",
+          "喜欢",
+          "工作"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'认识你很高兴' là câu chào kinh điển khi mới quen biết ai đó."
+      },
+      {
+        "question_stem": "我们是坐______去北京饭店的。(Chúng tôi đi xe taxi đến khách sạn Bắc Kinh)",
+        "options": [
+          "电视",
+          "电脑",
+          "衣服",
+          "出租车"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'出租车' (chūzūchē) nghĩa là xe taxi."
+      },
+      {
+        "question_stem": "请大家______老师说话！(Xin mọi người hãy lắng nghe thầy giáo nói!)",
+        "options": [
+          "听",
+          "吃",
+          "喝",
+          "买"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'听' (tīng) nghĩa là nghe."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "我是坐_________ (máy bay - fēijī) 来河内的。",
+        "correct_word": "飞机",
+        "first_letter_hint": "飞"
+      },
+      {
+        "sentence_with_blank": "_________ (Quen biết - rènshi) 你很高兴！",
+        "correct_word": "认识",
+        "first_letter_hint": "认"
+      },
+      {
+        "sentence_with_blank": "我们_________ (cùng nhau - yìqǐ) 去喝茶吧。",
+        "correct_word": "一起",
+        "first_letter_hint": "一"
+      },
+      {
+        "sentence_with_blank": "他是坐_________ (xe tắc-xi - chūzūchē) 来的。",
+        "correct_word": "出租车",
+        "first_letter_hint": "出"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "我 / 是 / 坐 / 飞机 / 来 / 的 / 。",
+        "correct_sentence": "我是坐飞机来的。"
+      },
+      {
+        "scrambled_text": "认识 / 你 / 我 / 很 / 高兴 / ！",
+        "correct_sentence": "认识你我很高兴！"
+      },
+      {
+        "scrambled_text": "你们 / 是 / 怎么 / 去 / 饭店 / 的 / ？",
+        "correct_sentence": "你们是怎么去饭店的？"
+      },
+      {
+        "scrambled_text": "我们 / 是 / 在 / 大学 / 认识 / 的 / 。",
+        "correct_sentence": "我们是在大学认识的。"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn văn về chuyến đi của cô Lý và Đại Vệ",
+        "passage_text": "李月和大卫是好朋友。他们是二零二三年在北京大学认识的。昨天他们一起来越南旅游。他们是坐飞机来的。今天上午，他们坐出租车去饭店吃了很多好吃的越南菜，非常高兴！",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Lý Nguyệt và Đại Vệ quen biết nhau ở đâu?",
+            "answer": "Họ quen biết nhau ở Đại học Bắc Kinh (在北京大学认识的)."
+          },
+          {
+            "id": 2,
+            "question": "Họ đến Việt Nam bằng phương tiện gì?",
+            "answer": "Họ đi máy bay đến (他们是坐飞机来的)."
+          }
+        ]
+      }
+    ]
+  }
+}

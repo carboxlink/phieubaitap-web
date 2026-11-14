@@ -1,0 +1,2540 @@
+{
+  "Global Success|1|Unit 1: In the school playground": {
+    "tracing_pool": [
+      {
+        "word": "ball",
+        "phonetic": "/bɔːl/",
+        "meaning_vi": "quả bóng",
+        "image_keyword": "ball"
+      },
+      {
+        "word": "bike",
+        "phonetic": "/baɪk/",
+        "meaning_vi": "xe đạp",
+        "image_keyword": "bike"
+      },
+      {
+        "word": "book",
+        "phonetic": "/bʊk/",
+        "meaning_vi": "quyển sách",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Bill",
+        "phonetic": "/bɪl/",
+        "meaning_vi": "bạn Bill",
+        "image_keyword": "boy"
+      },
+      {
+        "word": "bye",
+        "phonetic": "/baɪ/",
+        "meaning_vi": "tạm biệt",
+        "image_keyword": "bye"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Hi, I'm Bill.",
+        "a": "Hi, Bill. I'm Ba."
+      },
+      {
+        "q": "Bye, Bill.",
+        "a": "Bye, Ba."
+      },
+      {
+        "q": "What is it?",
+        "a": "It's a ball."
+      },
+      {
+        "q": "Is it a bike?",
+        "a": "Yes, it is a bike."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Hi, I ______ Bill.",
+        "options": [
+          "am",
+          "is",
+          "are",
+          "be"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chủ ngữ 'I' đi với động từ to be 'am' (I'm Bill)."
+      },
+      {
+        "question_stem": "______b, ball! (Điền chữ cái đầu)",
+        "options": [
+          "c",
+          "b",
+          "a",
+          "d"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Từ 'ball' (quả bóng) bắt đầu bằng chữ 'b'."
+      },
+      {
+        "question_stem": "I have a ______ (quyển sách).",
+        "options": [
+          "bye",
+          "hi",
+          "book",
+          "am"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'book' nghĩa là quyển sách."
+      },
+      {
+        "question_stem": "Hi, Ba. - ______, Bill.",
+        "options": [
+          "Book",
+          "Hi",
+          "Bike",
+          "Ball"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Đáp lại lời chào 'Hi' bằng 'Hi'."
+      },
+      {
+        "question_stem": "Look at my ______ (xe đạp).",
+        "options": [
+          "bike",
+          "bye",
+          "am",
+          "hi"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'bike' nghĩa là chiếc xe đạp."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Hi, I'm _________ (bạn Bill).",
+        "correct_word": "Bill",
+        "first_letter_hint": "B"
+      },
+      {
+        "sentence_with_blank": "This is a _________ (quả bóng).",
+        "correct_word": "ball",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "This is a _________ (quyển sách).",
+        "correct_word": "book",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "This is a _________ (xe đạp).",
+        "correct_word": "bike",
+        "first_letter_hint": "b"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "I'm / Hi, / Bill / .",
+        "correct_sentence": "Hi, I'm Bill."
+      },
+      {
+        "scrambled_text": "a / It's / ball / .",
+        "correct_sentence": "It's a ball."
+      },
+      {
+        "scrambled_text": "a / It's / book / .",
+        "correct_sentence": "It's a book."
+      },
+      {
+        "scrambled_text": "Bill / Bye, / .",
+        "correct_sentence": "Bye, Bill."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Bill in the playground",
+        "passage_text": "Hi, I am Bill. I am in the school playground. Look! This is my bike. It is blue. And this is my ball and my book. Hi, Ba! Let's play with the ball!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Where is Bill?",
+            "answer": "He is in the school playground."
+          },
+          {
+            "id": 2,
+            "question": "What does Bill have?",
+            "answer": "He has a bike, a ball and a book."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|1|Unit 2: In the dining room": {
+    "tracing_pool": [
+      {
+        "word": "cake",
+        "phonetic": "/keɪk/",
+        "meaning_vi": "bánh ngọt",
+        "image_keyword": "cake"
+      },
+      {
+        "word": "car",
+        "phonetic": "/kɑːr/",
+        "meaning_vi": "ô tô",
+        "image_keyword": "car"
+      },
+      {
+        "word": "cat",
+        "phonetic": "/kæt/",
+        "meaning_vi": "con mèo",
+        "image_keyword": "cat"
+      },
+      {
+        "word": "cup",
+        "phonetic": "/kʌp/",
+        "meaning_vi": "cái tách / cốc",
+        "image_keyword": "cup"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What do you have?",
+        "a": "I have a car."
+      },
+      {
+        "q": "Do you have a cake?",
+        "a": "Yes, I have a cake."
+      },
+      {
+        "q": "What is on the table?",
+        "a": "A cup and a cake."
+      },
+      {
+        "q": "Is it a cat?",
+        "a": "Yes, it is a cute cat."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "I ______ a car.",
+        "options": [
+          "have",
+          "am",
+          "is",
+          "hi"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Mẫu câu 'I have a...' nghĩa là 'Em có một...'."
+      },
+      {
+        "question_stem": "I have a ______ (bánh ngọt).",
+        "options": [
+          "car",
+          "cat",
+          "cake",
+          "cup"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'cake' nghĩa là chiếc bánh ngọt."
+      },
+      {
+        "question_stem": "Look! I have a little ______ (con mèo).",
+        "options": [
+          "cup",
+          "cake",
+          "cat",
+          "book"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'cat' nghĩa là con mèo."
+      },
+      {
+        "question_stem": "The words 'cake, car, cat, cup' start with letter ______.",
+        "options": [
+          "b",
+          "c",
+          "a",
+          "d"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Các từ này đều bắt đầu bằng chữ cái 'c'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "I have a _________ (bánh ngọt).",
+        "correct_word": "cake",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "I have a _________ (ô tô).",
+        "correct_word": "car",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "I have a _________ (con mèo).",
+        "correct_word": "cat",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "I have a _________ (cái cốc).",
+        "correct_word": "cup",
+        "first_letter_hint": "c"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "have / I / a / car / .",
+        "correct_sentence": "I have a car."
+      },
+      {
+        "scrambled_text": "a / I / have / cake / .",
+        "correct_sentence": "I have a cake."
+      },
+      {
+        "scrambled_text": "have / I / a / cup / .",
+        "correct_sentence": "I have a cup."
+      },
+      {
+        "scrambled_text": "a / I / have / cat / .",
+        "correct_sentence": "I have a cat."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about the dining room",
+        "passage_text": "Hi! I am Ba. I am in the dining room. Look at the table! I have a cake and a cup. I also have a toy car and a white cat. I love my cat!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What does Ba have on the table?",
+            "answer": "He has a cake and a cup."
+          },
+          {
+            "id": 2,
+            "question": "What color is his cat?",
+            "answer": "It is white."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|1|Unit 3: At the street market": {
+    "tracing_pool": [
+      {
+        "word": "apple",
+        "phonetic": "/ˈæp.əl/",
+        "meaning_vi": "quả táo",
+        "image_keyword": "apple"
+      },
+      {
+        "word": "bag",
+        "phonetic": "/bæɡ/",
+        "meaning_vi": "cái túi / cặp",
+        "image_keyword": "bag"
+      },
+      {
+        "word": "can",
+        "phonetic": "/kæn/",
+        "meaning_vi": "lon (nước)",
+        "image_keyword": "can"
+      },
+      {
+        "word": "hat",
+        "phonetic": "/hæt/",
+        "meaning_vi": "cái mũ",
+        "image_keyword": "hat"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What's this?",
+        "a": "This is my bag."
+      },
+      {
+        "q": "Is this your hat?",
+        "a": "Yes, this is my hat."
+      },
+      {
+        "q": "What is in the bag?",
+        "a": "A red apple."
+      },
+      {
+        "q": "What is on the table?",
+        "a": "A can of juice."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "______ is my bag.",
+        "options": [
+          "This",
+          "I",
+          "Am",
+          "Have"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Mẫu câu giới thiệu đồ vật: 'This is my...' (Đây là... của em)."
+      },
+      {
+        "question_stem": "This is my ______ (quả táo).",
+        "options": [
+          "hat",
+          "apple",
+          "bag",
+          "can"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'apple' nghĩa là quả táo."
+      },
+      {
+        "question_stem": "I have ______ red apple.",
+        "options": [
+          "a",
+          "are",
+          "is",
+          "am"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'a red apple' nghĩa là một quả táo đỏ."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "This is my _________ (quả táo).",
+        "correct_word": "apple",
+        "first_letter_hint": "a"
+      },
+      {
+        "sentence_with_blank": "This is my _________ (cái túi).",
+        "correct_word": "bag",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "This is my _________ (cái mũ).",
+        "correct_word": "hat",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "This is my _________ (lon nước).",
+        "correct_word": "can",
+        "first_letter_hint": "c"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "is / This / my / bag / .",
+        "correct_sentence": "This is my bag."
+      },
+      {
+        "scrambled_text": "my / This / is / hat / .",
+        "correct_sentence": "This is my hat."
+      },
+      {
+        "scrambled_text": "is / This / my / apple / .",
+        "correct_sentence": "This is my apple."
+      },
+      {
+        "scrambled_text": "my / This / is / can / .",
+        "correct_sentence": "This is my can."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Ann at the market",
+        "passage_text": "Hi, I am Ann. I am at the street market with my mum. This is my new bag and this is my yellow hat. In my bag, I have a red apple and a can.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Where is Ann?",
+            "answer": "She is at the street market."
+          },
+          {
+            "id": 2,
+            "question": "What does she have in her bag?",
+            "answer": "She has a red apple and a can."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|1|Unit 4: In the bedroom": {
+    "tracing_pool": [
+      {
+        "word": "desk",
+        "phonetic": "/desk/",
+        "meaning_vi": "bàn học",
+        "image_keyword": "desk"
+      },
+      {
+        "word": "dog",
+        "phonetic": "/dɒɡ/",
+        "meaning_vi": "con chó",
+        "image_keyword": "dog"
+      },
+      {
+        "word": "door",
+        "phonetic": "/dɔːr/",
+        "meaning_vi": "cửa ra vào",
+        "image_keyword": "door"
+      },
+      {
+        "word": "duck",
+        "phonetic": "/dʌk/",
+        "meaning_vi": "con vịt",
+        "image_keyword": "duck"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What's this?",
+        "a": "This is a desk."
+      },
+      {
+        "q": "Is this a dog?",
+        "a": "Yes, this is a dog."
+      },
+      {
+        "q": "Look at the door!",
+        "a": "It is brown."
+      },
+      {
+        "q": "What toy is on the desk?",
+        "a": "A yellow duck."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "This ______ a dog.",
+        "options": [
+          "am",
+          "is",
+          "are",
+          "have"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Chủ ngữ số ít 'This' đi với động từ to be 'is'."
+      },
+      {
+        "question_stem": "This is a ______ (bàn học).",
+        "options": [
+          "dog",
+          "desk",
+          "duck",
+          "door"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'desk' nghĩa là chiếc bàn học."
+      },
+      {
+        "question_stem": "This is a yellow ______ (con vịt).",
+        "options": [
+          "duck",
+          "desk",
+          "door",
+          "apple"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'duck' nghĩa là con vịt."
+      },
+      {
+        "question_stem": "The words 'desk, dog, door, duck' start with letter ______.",
+        "options": [
+          "b",
+          "c",
+          "d",
+          "a"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Tất cả các từ này đều bắt đầu bằng chữ 'd'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "This is a _________ (bàn học).",
+        "correct_word": "desk",
+        "first_letter_hint": "d"
+      },
+      {
+        "sentence_with_blank": "This is a _________ (con chó).",
+        "correct_word": "dog",
+        "first_letter_hint": "d"
+      },
+      {
+        "sentence_with_blank": "This is a _________ (cửa ra vào).",
+        "correct_word": "door",
+        "first_letter_hint": "d"
+      },
+      {
+        "sentence_with_blank": "This is a _________ (con vịt).",
+        "correct_word": "duck",
+        "first_letter_hint": "d"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "is / This / a / dog / .",
+        "correct_sentence": "This is a dog."
+      },
+      {
+        "scrambled_text": "a / This / is / desk / .",
+        "correct_sentence": "This is a desk."
+      },
+      {
+        "scrambled_text": "is / This / a / door / .",
+        "correct_sentence": "This is a door."
+      },
+      {
+        "scrambled_text": "a / This / is / duck / .",
+        "correct_sentence": "This is a duck."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Dan's bedroom",
+        "passage_text": "Hi, I am Dan. I am in my bedroom. Look! This is a big door and this is my desk. On the desk, I have a book and a toy duck. Near the desk, this is my little dog!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What is on Dan's desk?",
+            "answer": "He has a book and a toy duck on the desk."
+          },
+          {
+            "id": 2,
+            "question": "Where is his little dog?",
+            "answer": "It is near the desk."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|1|Unit 5: At the food stall": {
+    "tracing_pool": [
+      {
+        "word": "chips",
+        "phonetic": "/tʃɪps/",
+        "meaning_vi": "khoai tây chiên",
+        "image_keyword": "chips"
+      },
+      {
+        "word": "milk",
+        "phonetic": "/mɪlk/",
+        "meaning_vi": "sữa",
+        "image_keyword": "milk"
+      },
+      {
+        "word": "bread",
+        "phonetic": "/bred/",
+        "meaning_vi": "bánh mì",
+        "image_keyword": "bread"
+      },
+      {
+        "word": "juice",
+        "phonetic": "/dʒuːs/",
+        "meaning_vi": "nước ép trái cây",
+        "image_keyword": "juice"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What do you like?",
+        "a": "I like milk and chips."
+      },
+      {
+        "q": "Do you like bread?",
+        "a": "Yes, I like bread."
+      },
+      {
+        "q": "What drink do you like?",
+        "a": "I like apple juice."
+      },
+      {
+        "q": "Is it milk?",
+        "a": "Yes, it is white milk."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "I ______ milk and chips.",
+        "options": [
+          "am",
+          "is",
+          "like",
+          "this"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Mẫu câu nói món ăn/thức uống yêu thích: 'I like...'."
+      },
+      {
+        "question_stem": "I like ______ (khoai tây chiên).",
+        "options": [
+          "desk",
+          "door",
+          "bike",
+          "chips"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'chips' nghĩa là khoai tây chiên."
+      },
+      {
+        "question_stem": "I drink ______ (sữa) every morning.",
+        "options": [
+          "chips",
+          "bag",
+          "milk",
+          "hat"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'milk' nghĩa là sữa."
+      },
+      {
+        "question_stem": "What letter is in 'ch_ps' and 'm_lk'?",
+        "options": [
+          "a",
+          "b",
+          "i",
+          "c"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Cả hai từ 'chips' và 'milk' đều chứa nguyên âm 'i'."
+      },
+      {
+        "question_stem": "I like ______ (bánh mì) and milk.",
+        "options": [
+          "bread",
+          "car",
+          "dog",
+          "door"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'bread' nghĩa là bánh mì."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "I like _________ (sữa).",
+        "correct_word": "milk",
+        "first_letter_hint": "m"
+      },
+      {
+        "sentence_with_blank": "I like _________ (khoai tây chiên).",
+        "correct_word": "chips",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "I like _________ (bánh mì).",
+        "correct_word": "bread",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "I like _________ (nước ép).",
+        "correct_word": "juice",
+        "first_letter_hint": "j"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "like / I / milk / .",
+        "correct_sentence": "I like milk."
+      },
+      {
+        "scrambled_text": "chips / I / like / .",
+        "correct_sentence": "I like chips."
+      },
+      {
+        "scrambled_text": "bread / I / like / and / milk / .",
+        "correct_sentence": "I like bread and milk."
+      },
+      {
+        "scrambled_text": "apple / I / like / juice / .",
+        "correct_sentence": "I like apple juice."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Bill and Ba's food",
+        "passage_text": "Bill and Ba are at the food stall. Bill says: 'I like chips and apple juice.' Ba says: 'I like bread, cake and milk.' The food is very good!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What does Bill like?",
+            "answer": "He likes chips and apple juice."
+          },
+          {
+            "id": 2,
+            "question": "What does Ba like?",
+            "answer": "He likes bread, cake and milk."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|1|Unit 6: In the classroom": {
+    "tracing_pool": [
+      {
+        "word": "bell",
+        "phonetic": "/bel/",
+        "meaning_vi": "cái chuông",
+        "image_keyword": "bell"
+      },
+      {
+        "word": "pen",
+        "phonetic": "/pen/",
+        "meaning_vi": "bút mực",
+        "image_keyword": "pen"
+      },
+      {
+        "word": "pencil",
+        "phonetic": "/ˈpen.səl/",
+        "meaning_vi": "bút chì",
+        "image_keyword": "pencil"
+      },
+      {
+        "word": "red",
+        "phonetic": "/red/",
+        "meaning_vi": "màu đỏ",
+        "image_keyword": "red"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What color is the pen?",
+        "a": "It's a red pen."
+      },
+      {
+        "q": "What do you have on the desk?",
+        "a": "I have a pencil and a book."
+      },
+      {
+        "q": "Is it a bell?",
+        "a": "Yes, it's a yellow bell."
+      },
+      {
+        "q": "What color is the apple?",
+        "a": "It's red."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "It's a ______ (màu đỏ) pen.",
+        "options": [
+          "bell",
+          "pencil",
+          "desk",
+          "red"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'a red pen' nghĩa là một chiếc bút màu đỏ."
+      },
+      {
+        "question_stem": "I have a red ______ (bút chì).",
+        "options": [
+          "milk",
+          "chips",
+          "pencil",
+          "bye"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'pencil' nghĩa là bút chì."
+      },
+      {
+        "question_stem": "Listen to the school ______ (cái chuông)!",
+        "options": [
+          "pen",
+          "bell",
+          "red",
+          "bag"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'bell' nghĩa là cái chuông."
+      },
+      {
+        "question_stem": "What vowel is in 'b_ll', 'p_n' and 'r_d'?",
+        "options": [
+          "e",
+          "a",
+          "i",
+          "o"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Các từ 'bell, pen, red' đều có chữ cái 'e'."
+      },
+      {
+        "question_stem": "______ is a red pencil.",
+        "options": [
+          "Am",
+          "Are",
+          "It",
+          "Have"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'It is a red pencil' (Đó là một chiếc bút chì màu đỏ)."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "It's a _________ (màu đỏ) pen.",
+        "correct_word": "red",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "This is my _________ (bút chì).",
+        "correct_word": "pencil",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "This is a _________ (cái chuông).",
+        "correct_word": "bell",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "I have a _________ (bút mực).",
+        "correct_word": "pen",
+        "first_letter_hint": "p"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "a / It's / red / pen / .",
+        "correct_sentence": "It's a red pen."
+      },
+      {
+        "scrambled_text": "is / It / a / red / pencil / .",
+        "correct_sentence": "It is a red pencil."
+      },
+      {
+        "scrambled_text": "a / It's / bell / .",
+        "correct_sentence": "It's a bell."
+      },
+      {
+        "scrambled_text": "have / I / a / red / bag / .",
+        "correct_sentence": "I have a red bag."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Ben's classroom",
+        "passage_text": "Hi, I am Ben. I am in the classroom. Look at my desk! This is a yellow bell. I have a red pen, a red pencil and a red book in my bag.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Where is Ben?",
+            "answer": "He is in the classroom."
+          },
+          {
+            "id": 2,
+            "question": "What color are his pen and pencil?",
+            "answer": "They are red."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|1|Unit 7: In the garden": {
+    "tracing_pool": [
+      {
+        "word": "garden",
+        "phonetic": "/ˈɡɑː.dən/",
+        "meaning_vi": "khu vườn",
+        "image_keyword": "garden"
+      },
+      {
+        "word": "gate",
+        "phonetic": "/ɡeɪt/",
+        "meaning_vi": "cái cổng",
+        "image_keyword": "gate"
+      },
+      {
+        "word": "girl",
+        "phonetic": "/ɡɜːl/",
+        "meaning_vi": "cô bé / bé gái",
+        "image_keyword": "girl"
+      },
+      {
+        "word": "goat",
+        "phonetic": "/ɡəʊt/",
+        "meaning_vi": "con dê",
+        "image_keyword": "goat"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What is in the garden?",
+        "a": "There's a garden and a gate."
+      },
+      {
+        "q": "Who is in the garden?",
+        "a": "There's a girl in the garden."
+      },
+      {
+        "q": "Is there a goat?",
+        "a": "Yes, there's a white goat."
+      },
+      {
+        "q": "What color is the gate?",
+        "a": "The gate is green."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "______ is a garden.",
+        "options": [
+          "I",
+          "Am",
+          "Have",
+          "There"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Cấu trúc 'There is a...' (Có một...)."
+      },
+      {
+        "question_stem": "There's a ______ (cái cổng) and a garden.",
+        "options": [
+          "gate",
+          "pen",
+          "bell",
+          "cup"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'gate' nghĩa là cái cổng."
+      },
+      {
+        "question_stem": "There's a little ______ (con dê) in the garden.",
+        "options": [
+          "gate",
+          "desk",
+          "car",
+          "goat"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'goat' nghĩa là con dê."
+      },
+      {
+        "question_stem": "Look at that ______ (bé gái)! She is Mai.",
+        "options": [
+          "goat",
+          "girl",
+          "gate",
+          "garden"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'girl' nghĩa là cô bé / bé gái."
+      },
+      {
+        "question_stem": "The words 'garden, gate, girl, goat' start with letter ______.",
+        "options": [
+          "e",
+          "d",
+          "c",
+          "g"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Các từ này đều bắt đầu bằng chữ cái 'g'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "There's a _________ (khu vườn).",
+        "correct_word": "garden",
+        "first_letter_hint": "g"
+      },
+      {
+        "sentence_with_blank": "There's a _________ (cái cổng).",
+        "correct_word": "gate",
+        "first_letter_hint": "g"
+      },
+      {
+        "sentence_with_blank": "There's a _________ (bé gái) in the garden.",
+        "correct_word": "girl",
+        "first_letter_hint": "g"
+      },
+      {
+        "sentence_with_blank": "There's a _________ (con dê) near the gate.",
+        "correct_word": "goat",
+        "first_letter_hint": "g"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "a / There's / garden / .",
+        "correct_sentence": "There's a garden."
+      },
+      {
+        "scrambled_text": "a / There's / gate / .",
+        "correct_sentence": "There's a gate."
+      },
+      {
+        "scrambled_text": "is / There / a / girl / .",
+        "correct_sentence": "There is a girl."
+      },
+      {
+        "scrambled_text": "a / There's / goat / .",
+        "correct_sentence": "There's a goat."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about the green garden",
+        "passage_text": "Look! There is a big garden and there is a green gate. In the garden, there is a girl. She has a red hat. And look over there! There is a cute white goat!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What color is the gate?",
+            "answer": "It is green."
+          },
+          {
+            "id": 2,
+            "question": "Who is in the garden?",
+            "answer": "There is a girl in the garden."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|1|Unit 8: In the park": {
+    "tracing_pool": [
+      {
+        "word": "hair",
+        "phonetic": "/heər/",
+        "meaning_vi": "mái tóc",
+        "image_keyword": "hair"
+      },
+      {
+        "word": "hand",
+        "phonetic": "/hænd/",
+        "meaning_vi": "bàn tay",
+        "image_keyword": "hand"
+      },
+      {
+        "word": "head",
+        "phonetic": "/hed/",
+        "meaning_vi": "cái đầu",
+        "image_keyword": "head"
+      },
+      {
+        "word": "horse",
+        "phonetic": "/hɔːs/",
+        "meaning_vi": "con ngựa",
+        "image_keyword": "horse"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Touch your hair!",
+        "a": "OK! This is my hair."
+      },
+      {
+        "q": "Touch your head!",
+        "a": "OK! This is my head."
+      },
+      {
+        "q": "Touch your hand!",
+        "a": "Here is my hand."
+      },
+      {
+        "q": "What animal is in the park?",
+        "a": "There's a brown horse."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "______ your hair!",
+        "options": [
+          "There",
+          "Touch",
+          "Have",
+          "Am"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Mẫu câu mệnh lệnh: 'Touch your...' (Hãy chạm vào...)."
+      },
+      {
+        "question_stem": "Touch your ______ (cái đầu)!",
+        "options": [
+          "horse",
+          "gate",
+          "head",
+          "pen"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'head' nghĩa là cái đầu."
+      },
+      {
+        "question_stem": "Wash your ______ (bàn tay)!",
+        "options": [
+          "horse",
+          "book",
+          "bag",
+          "hand"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'hand' nghĩa là bàn tay."
+      },
+      {
+        "question_stem": "There is a fast ______ (con ngựa) in the park.",
+        "options": [
+          "hair",
+          "horse",
+          "hand",
+          "head"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'horse' nghĩa là con ngựa."
+      },
+      {
+        "question_stem": "The words 'hair, hand, head, horse' start with letter ______.",
+        "options": [
+          "g",
+          "b",
+          "h",
+          "d"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Các từ này đều bắt đầu bằng chữ cái 'h'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Touch your _________ (mái tóc)!",
+        "correct_word": "hair",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "Touch your _________ (bàn tay)!",
+        "correct_word": "hand",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "Touch your _________ (cái đầu)!",
+        "correct_word": "head",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "There is a _________ (con ngựa).",
+        "correct_word": "horse",
+        "first_letter_hint": "h"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "your / Touch / hair / !",
+        "correct_sentence": "Touch your hair!"
+      },
+      {
+        "scrambled_text": "your / Touch / head / !",
+        "correct_sentence": "Touch your head!"
+      },
+      {
+        "scrambled_text": "hand / Touch / your / !",
+        "correct_sentence": "Touch your hand!"
+      },
+      {
+        "scrambled_text": "a / It's / horse / .",
+        "correct_sentence": "It's a horse."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about playing in the park",
+        "passage_text": "Hoa and Ba are in the park. There is a brown horse in the park. Hoa says: 'Touch your head, Ba!'. Ba says: 'Touch your hair and your hand, Hoa!'. They have fun in the park!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What animal is in the park?",
+            "answer": "There is a brown horse."
+          },
+          {
+            "id": 2,
+            "question": "What does Hoa say to Ba?",
+            "answer": "She says: 'Touch your head, Ba!'."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|1|Unit 9: In the shop": {
+    "tracing_pool": [
+      {
+        "word": "clocks",
+        "phonetic": "/klɒks/",
+        "meaning_vi": "những chiếc đồng hồ",
+        "image_keyword": "clocks"
+      },
+      {
+        "word": "locks",
+        "phonetic": "/lɒks/",
+        "meaning_vi": "những ổ khóa",
+        "image_keyword": "locks"
+      },
+      {
+        "word": "mops",
+        "phonetic": "/mɒps/",
+        "meaning_vi": "những cây lau nhà",
+        "image_keyword": "mops"
+      },
+      {
+        "word": "pots",
+        "phonetic": "/pɒts/",
+        "meaning_vi": "những cái nồi / chậu",
+        "image_keyword": "pots"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "How many clocks?",
+        "a": "Two clocks."
+      },
+      {
+        "q": "How many locks?",
+        "a": "Three locks."
+      },
+      {
+        "q": "How many mops?",
+        "a": "Four mops."
+      },
+      {
+        "q": "How many pots?",
+        "a": "Five pots."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "How ______ clocks? - Two clocks.",
+        "options": [
+          "many",
+          "am",
+          "is",
+          "like"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cấu trúc hỏi số lượng: 'How many...?' (Có bao nhiêu...?)."
+      },
+      {
+        "question_stem": "How many ______ (đồng hồ)? - Three.",
+        "options": [
+          "clocks",
+          "clock",
+          "a clock",
+          "is"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Sau 'How many' luôn dùng danh từ số nhiều có '-s' ('clocks')."
+      },
+      {
+        "question_stem": "How many mops? - ______ mops.",
+        "options": [
+          "A",
+          "An",
+          "One",
+          "Four"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'mops' là số nhiều nên đi với số đếm từ 2 trở lên ('Four')."
+      },
+      {
+        "question_stem": "There are five ______ (cái nồi) in the shop.",
+        "options": [
+          "pot",
+          "a pot",
+          "touch",
+          "pots"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'five pots' nghĩa là 5 cái nồi."
+      },
+      {
+        "question_stem": "What vowel is in 'cl_cks', 'l_cks', 'm_ps' and 'p_ts'?",
+        "options": [
+          "o",
+          "a",
+          "e",
+          "i"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Tất cả các từ này đều chứa nguyên âm 'o'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "How many _________ (đồng hồ)? - Two.",
+        "correct_word": "clocks",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "How many _________ (ổ khóa)? - Three.",
+        "correct_word": "locks",
+        "first_letter_hint": "l"
+      },
+      {
+        "sentence_with_blank": "How many _________ (cây lau nhà)? - Four.",
+        "correct_word": "mops",
+        "first_letter_hint": "m"
+      },
+      {
+        "sentence_with_blank": "How many _________ (cái nồi)? - Five.",
+        "correct_word": "pots",
+        "first_letter_hint": "p"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "many / How / clocks / ?",
+        "correct_sentence": "How many clocks?"
+      },
+      {
+        "scrambled_text": "many / How / locks / ?",
+        "correct_sentence": "How many locks?"
+      },
+      {
+        "scrambled_text": "mops / Four / .",
+        "correct_sentence": "Four mops."
+      },
+      {
+        "scrambled_text": "pots / Five / .",
+        "correct_sentence": "Five pots."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about things in the shop",
+        "passage_text": "Ben and Mum are in the shop. Let's count the things! How many clocks? Two clocks. How many locks? Three locks. How many mops? Four mops. And there are five big pots!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "How many clocks are in the shop?",
+            "answer": "There are two clocks."
+          },
+          {
+            "id": 2,
+            "question": "How many pots are there?",
+            "answer": "There are five big pots."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|1|Unit 10: At the zoo": {
+    "tracing_pool": [
+      {
+        "word": "mango",
+        "phonetic": "/ˈmæŋ.ɡəʊ/",
+        "meaning_vi": "quả xoài",
+        "image_keyword": "mango"
+      },
+      {
+        "word": "monkey",
+        "phonetic": "/ˈmʌŋ.ki/",
+        "meaning_vi": "con khỉ",
+        "image_keyword": "monkey"
+      },
+      {
+        "word": "mother",
+        "phonetic": "/ˈmʌð.ər/",
+        "meaning_vi": "mẹ",
+        "image_keyword": "mother"
+      },
+      {
+        "word": "mouse",
+        "phonetic": "/maʊs/",
+        "meaning_vi": "con chuột",
+        "image_keyword": "mouse"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Who's that?",
+        "a": "That's my mother."
+      },
+      {
+        "q": "What animal is that in the tree?",
+        "a": "That's a monkey."
+      },
+      {
+        "q": "What fruit do you have?",
+        "a": "I have a sweet mango."
+      },
+      {
+        "q": "Is that a little mouse?",
+        "a": "Yes, that's a mouse."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "______ is a monkey.",
+        "options": [
+          "That",
+          "These",
+          "Am",
+          "Are"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chỉ vào vật/con vật ở xa dùng 'That is a...' (Đó là một...)."
+      },
+      {
+        "question_stem": "That's my ______ (mẹ).",
+        "options": [
+          "mango",
+          "clocks",
+          "locks",
+          "mother"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'mother' nghĩa là mẹ."
+      },
+      {
+        "question_stem": "The monkey likes eating a yellow ______ (quả xoài).",
+        "options": [
+          "mouse",
+          "mother",
+          "mango",
+          "mop"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'mango' nghĩa là quả xoài."
+      },
+      {
+        "question_stem": "Look! That's a small ______ (con chuột).",
+        "options": [
+          "mouse",
+          "mother",
+          "mango",
+          "pot"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'mouse' nghĩa là con chuột."
+      },
+      {
+        "question_stem": "The words 'mango, monkey, mother, mouse' start with letter ______.",
+        "options": [
+          "o",
+          "h",
+          "g",
+          "m"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Tất cả các từ này đều bắt đầu bằng chữ 'm'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "That's a _________ (con khỉ).",
+        "correct_word": "monkey",
+        "first_letter_hint": "m"
+      },
+      {
+        "sentence_with_blank": "That's my _________ (mẹ).",
+        "correct_word": "mother",
+        "first_letter_hint": "m"
+      },
+      {
+        "sentence_with_blank": "That's a _________ (con chuột).",
+        "correct_word": "mouse",
+        "first_letter_hint": "m"
+      },
+      {
+        "sentence_with_blank": "I have a yellow _________ (quả xoài).",
+        "correct_word": "mango",
+        "first_letter_hint": "m"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "a / That's / monkey / .",
+        "correct_sentence": "That's a monkey."
+      },
+      {
+        "scrambled_text": "my / That's / mother / .",
+        "correct_sentence": "That's my mother."
+      },
+      {
+        "scrambled_text": "a / That's / mango / .",
+        "correct_sentence": "That's a mango."
+      },
+      {
+        "scrambled_text": "is / That / a / mouse / .",
+        "correct_sentence": "That is a mouse."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about a day at the zoo",
+        "passage_text": "Hi! I am at the zoo with my mother. Look! That is a funny monkey in the tree. The monkey has a yellow mango. And over there, that is a little white mouse!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Who is at the zoo with the child?",
+            "answer": "The mother is at the zoo with the child."
+          },
+          {
+            "id": 2,
+            "question": "What does the monkey have?",
+            "answer": "The monkey has a yellow mango."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|1|Unit 11: At the bus stop": {
+    "tracing_pool": [
+      {
+        "word": "bus",
+        "phonetic": "/bʌs/",
+        "meaning_vi": "xe buýt",
+        "image_keyword": "bus"
+      },
+      {
+        "word": "run",
+        "phonetic": "/rʌn/",
+        "meaning_vi": "chạy",
+        "image_keyword": "run"
+      },
+      {
+        "word": "sun",
+        "phonetic": "/sʌn/",
+        "meaning_vi": "mặt trời",
+        "image_keyword": "sun"
+      },
+      {
+        "word": "truck",
+        "phonetic": "/trʌk/",
+        "meaning_vi": "xe tải",
+        "image_keyword": "truck"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What is the boy doing?",
+        "a": "He's running."
+      },
+      {
+        "q": "What is the girl doing?",
+        "a": "She's running to the bus."
+      },
+      {
+        "q": "Look at the sky!",
+        "a": "There's the yellow sun."
+      },
+      {
+        "q": "What is on the road?",
+        "a": "A big bus and a truck."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Look at Bill! ______ is running.",
+        "options": [
+          "She",
+          "He",
+          "Am",
+          "Are"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'Bill' là bạn nam nên dùng đại từ 'He'."
+      },
+      {
+        "question_stem": "Look at Mai! ______ is running.",
+        "options": [
+          "He",
+          "It",
+          "I",
+          "She"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'Mai' là bạn nữ nên dùng đại từ 'She'."
+      },
+      {
+        "question_stem": "There is a big ______ (xe buýt) at the bus stop.",
+        "options": [
+          "bus",
+          "sun",
+          "run",
+          "mango"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'bus' nghĩa là chiếc xe buýt."
+      },
+      {
+        "question_stem": "That is a big ______ (xe tải) on the street.",
+        "options": [
+          "sun",
+          "truck",
+          "mouse",
+          "pen"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'truck' nghĩa là chiếc xe tải."
+      },
+      {
+        "question_stem": "What vowel is in 'b_s', 'r_n', 's_n' and 'tr_ck'?",
+        "options": [
+          "o",
+          "i",
+          "e",
+          "u"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Tất cả các từ này đều chứa nguyên âm 'u'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "He's _________ (đang chạy).",
+        "correct_word": "running",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "This is a _________ (xe buýt).",
+        "correct_word": "bus",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "That is a _________ (xe tải).",
+        "correct_word": "truck",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "Look at the _________ (mặt trời)!",
+        "correct_word": "sun",
+        "first_letter_hint": "s"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "is / He / running / .",
+        "correct_sentence": "He is running."
+      },
+      {
+        "scrambled_text": "running / She / is / .",
+        "correct_sentence": "She is running."
+      },
+      {
+        "scrambled_text": "a / It's / big / bus / .",
+        "correct_sentence": "It's a big bus."
+      },
+      {
+        "scrambled_text": "a / That's / truck / .",
+        "correct_sentence": "That's a truck."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about the bus stop",
+        "passage_text": "The sun is shining. Ba and Hoa are at the bus stop. Look! There is a blue truck and a yellow bus on the road. Ba is running to the bus. Hoa is running, too!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Where are Ba and Hoa?",
+            "answer": "They are at the bus stop."
+          },
+          {
+            "id": 2,
+            "question": "What are Ba and Hoa doing?",
+            "answer": "They are running to the bus."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|1|Unit 12: At the lake": {
+    "tracing_pool": [
+      {
+        "word": "lake",
+        "phonetic": "/leɪk/",
+        "meaning_vi": "cái hồ",
+        "image_keyword": "lake"
+      },
+      {
+        "word": "leaf",
+        "phonetic": "/liːf/",
+        "meaning_vi": "chiếc lá",
+        "image_keyword": "leaf"
+      },
+      {
+        "word": "lemons",
+        "phonetic": "/ˈlem.ənz/",
+        "meaning_vi": "những quả chanh vàng",
+        "image_keyword": "lemons"
+      },
+      {
+        "word": "Lucy",
+        "phonetic": "/ˈluː.si/",
+        "meaning_vi": "bạn Lucy",
+        "image_keyword": "girl"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Look at Lucy!",
+        "a": "She is at the lake."
+      },
+      {
+        "q": "Look at the lemons!",
+        "a": "They are yellow."
+      },
+      {
+        "q": "Look at the leaf!",
+        "a": "It is green."
+      },
+      {
+        "q": "Look at the lake!",
+        "a": "It is big and blue."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Look ______ the lake!",
+        "options": [
+          "in",
+          "at",
+          "on",
+          "to"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Cấu trúc 'Look at...' nghĩa là 'Hãy nhìn vào...'."
+      },
+      {
+        "question_stem": "Look at the yellow ______ (những quả chanh)!",
+        "options": [
+          "lemons",
+          "lake",
+          "Lucy",
+          "bus"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'lemons' nghĩa là những quả chanh vàng."
+      },
+      {
+        "question_stem": "Look at the green ______ (chiếc lá) on the tree!",
+        "options": [
+          "lake",
+          "truck",
+          "sun",
+          "leaf"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'leaf' nghĩa là chiếc lá."
+      },
+      {
+        "question_stem": "We are at the ______ (cái hồ).",
+        "options": [
+          "leaf",
+          "lake",
+          "lemons",
+          "locks"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'at the lake' nghĩa là ở bên hồ."
+      },
+      {
+        "question_stem": "The words 'lake, leaf, lemons, Lucy' start with letter ______.",
+        "options": [
+          "m",
+          "u",
+          "l",
+          "h"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Các từ này đều bắt đầu bằng chữ cái 'l'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Look at the _________ (cái hồ)!",
+        "correct_word": "lake",
+        "first_letter_hint": "l"
+      },
+      {
+        "sentence_with_blank": "Look at the _________ (những quả chanh)!",
+        "correct_word": "lemons",
+        "first_letter_hint": "l"
+      },
+      {
+        "sentence_with_blank": "Look at the green _________ (chiếc lá)!",
+        "correct_word": "leaf",
+        "first_letter_hint": "l"
+      },
+      {
+        "sentence_with_blank": "Look at _________ (bạn Lucy)!",
+        "correct_word": "Lucy",
+        "first_letter_hint": "L"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "at / Look / the / lake / !",
+        "correct_sentence": "Look at the lake!"
+      },
+      {
+        "scrambled_text": "the / Look / at / lemons / !",
+        "correct_sentence": "Look at the lemons!"
+      },
+      {
+        "scrambled_text": "at / Look / the / leaf / !",
+        "correct_sentence": "Look at the leaf!"
+      },
+      {
+        "scrambled_text": "at / Look / Lucy / !",
+        "correct_sentence": "Look at Lucy!"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Lucy at the lake",
+        "passage_text": "Hi! This is my friend, Lucy. Today we are at the lake. Look at the lake! It is very nice. Look at the green leaf on the tree! In her bag, Lucy has some yellow lemons.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Where is Lucy today?",
+            "answer": "She is at the lake."
+          },
+          {
+            "id": 2,
+            "question": "What does Lucy have in her bag?",
+            "answer": "She has some yellow lemons."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|1|Unit 13: In the school canteen": {
+    "tracing_pool": [
+      {
+        "word": "bananas",
+        "phonetic": "/bəˈnɑː.nəz/",
+        "meaning_vi": "những quả chuối",
+        "image_keyword": "bananas"
+      },
+      {
+        "word": "noodles",
+        "phonetic": "/ˈnuː.dəlz/",
+        "meaning_vi": "mì sợi / phở",
+        "image_keyword": "noodles"
+      },
+      {
+        "word": "nuts",
+        "phonetic": "/nʌts/",
+        "meaning_vi": "các loại hạt",
+        "image_keyword": "nuts"
+      },
+      {
+        "word": "Nick",
+        "phonetic": "/nɪk/",
+        "meaning_vi": "bạn Nick",
+        "image_keyword": "boy"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What's Nick having?",
+        "a": "He's having noodles."
+      },
+      {
+        "q": "What's she having?",
+        "a": "She's having bananas."
+      },
+      {
+        "q": "Is he having nuts?",
+        "a": "Yes, he's having nuts."
+      },
+      {
+        "q": "Do you like noodles?",
+        "a": "Yes, I like vegetable noodles."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Look at Nick! He's ______ noodles.",
+        "options": [
+          "having",
+          "have",
+          "am",
+          "are"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Mẫu câu 'He's having...' nghĩa là 'Cậu ấy đang ăn...'."
+      },
+      {
+        "question_stem": "She's having yellow ______ (những quả chuối).",
+        "options": [
+          "clocks",
+          "mops",
+          "bananas",
+          "desks"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'bananas' nghĩa là những quả chuối."
+      },
+      {
+        "question_stem": "He's having ______ (các loại hạt).",
+        "options": [
+          "bags",
+          "doors",
+          "pens",
+          "nuts"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'nuts' nghĩa là các loại hạt."
+      },
+      {
+        "question_stem": "I am in the school canteen. I like ______ (mì sợi).",
+        "options": [
+          "bikes",
+          "noodles",
+          "gates",
+          "locks"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'noodles' nghĩa là món mì."
+      },
+      {
+        "question_stem": "The words 'noodles, nuts, Nick' start with letter ______.",
+        "options": [
+          "n",
+          "l",
+          "m",
+          "b"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Các từ này đều bắt đầu bằng chữ cái 'n'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "He's having _________ (mì sợi).",
+        "correct_word": "noodles",
+        "first_letter_hint": "n"
+      },
+      {
+        "sentence_with_blank": "She's having _________ (những quả chuối).",
+        "correct_word": "bananas",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "He's having _________ (các loại hạt).",
+        "correct_word": "nuts",
+        "first_letter_hint": "n"
+      },
+      {
+        "sentence_with_blank": "Look at _________ (bạn Nick) in the canteen!",
+        "correct_word": "Nick",
+        "first_letter_hint": "N"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "having / He's / noodles / .",
+        "correct_sentence": "He's having noodles."
+      },
+      {
+        "scrambled_text": "having / She's / bananas / .",
+        "correct_sentence": "She's having bananas."
+      },
+      {
+        "scrambled_text": "is / He / having / nuts / .",
+        "correct_sentence": "He is having nuts."
+      },
+      {
+        "scrambled_text": "like / I / bananas / and / nuts / .",
+        "correct_sentence": "I like bananas and nuts."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about lunch in the school canteen",
+        "passage_text": "It is lunchtime. Nick and Lucy are in the school canteen. Look at Nick! He is having a bowl of noodles and some nuts. Look at Lucy! She is having bread, milk and two bananas.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What is Nick having?",
+            "answer": "He is having a bowl of noodles and some nuts."
+          },
+          {
+            "id": 2,
+            "question": "What is Lucy having?",
+            "answer": "She is having bread, milk and two bananas."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|1|Unit 14: In the toy shop": {
+    "tracing_pool": [
+      {
+        "word": "teddy bear",
+        "phonetic": "/ˈted.i beər/",
+        "meaning_vi": "gấu bông",
+        "image_keyword": "teddy"
+      },
+      {
+        "word": "tiger",
+        "phonetic": "/ˈtaɪ.ɡər/",
+        "meaning_vi": "con hổ",
+        "image_keyword": "tiger"
+      },
+      {
+        "word": "top",
+        "phonetic": "/tɒp/",
+        "meaning_vi": "con quay",
+        "image_keyword": "top"
+      },
+      {
+        "word": "turtle",
+        "phonetic": "/ˈtɜː.təl/",
+        "meaning_vi": "con rùa",
+        "image_keyword": "turtle"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What can you see in the toy shop?",
+        "a": "I can see a teddy bear."
+      },
+      {
+        "q": "Can you see a tiger?",
+        "a": "Yes, I can see a toy tiger."
+      },
+      {
+        "q": "What is spinning on the table?",
+        "a": "I can see a top."
+      },
+      {
+        "q": "Is it a green turtle?",
+        "a": "Yes, I can see a turtle."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "I ______ see a teddy bear.",
+        "options": [
+          "am",
+          "is",
+          "are",
+          "can"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Mẫu câu 'I can see a...' nghĩa là 'Em có thể nhìn thấy một...'."
+      },
+      {
+        "question_stem": "I can see a brown ______ (gấu bông).",
+        "options": [
+          "noodles",
+          "teddy bear",
+          "bananas",
+          "milk"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'teddy bear' nghĩa là gấu bông."
+      },
+      {
+        "question_stem": "I can see an orange ______ (con hổ).",
+        "options": [
+          "turtle",
+          "top",
+          "tiger",
+          "cup"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'tiger' nghĩa là con hổ."
+      },
+      {
+        "question_stem": "I can see a green ______ (con rùa).",
+        "options": [
+          "tiger",
+          "teddy bear",
+          "turtle",
+          "apple"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'turtle' nghĩa là con rùa."
+      },
+      {
+        "question_stem": "The words 'teddy bear, tiger, top, turtle' start with letter ______.",
+        "options": [
+          "n",
+          "t",
+          "l",
+          "m"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Các từ này đều bắt đầu bằng chữ cái 't'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "I can see a _________ (gấu bông).",
+        "correct_word": "teddy bear",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "I can see a _________ (con hổ).",
+        "correct_word": "tiger",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "I can see a _________ (con quay).",
+        "correct_word": "top",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "I can see a _________ (con rùa).",
+        "correct_word": "turtle",
+        "first_letter_hint": "t"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "can / I / see / a / tiger / .",
+        "correct_sentence": "I can see a tiger."
+      },
+      {
+        "scrambled_text": "see / I / can / a / teddy / bear / .",
+        "correct_sentence": "I can see a teddy bear."
+      },
+      {
+        "scrambled_text": "can / I / see / a / turtle / .",
+        "correct_sentence": "I can see a turtle."
+      },
+      {
+        "scrambled_text": "a / I / can / see / top / .",
+        "correct_sentence": "I can see a top."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Tony in the toy shop",
+        "passage_text": "Tony is in the toy shop with his dad. There are many toys! Tony says: 'Look! I can see a big brown teddy bear and a toy tiger. Over there, I can see a red top and a green turtle!'",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Where is Tony?",
+            "answer": "He is in the toy shop."
+          },
+          {
+            "id": 2,
+            "question": "What color is the turtle?",
+            "answer": "It is green."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|1|Unit 15: At the football match": {
+    "tracing_pool": [
+      {
+        "word": "face",
+        "phonetic": "/feɪs/",
+        "meaning_vi": "khuôn mặt",
+        "image_keyword": "face"
+      },
+      {
+        "word": "father",
+        "phonetic": "/ˈfɑː.ðər/",
+        "meaning_vi": "bố / cha",
+        "image_keyword": "father"
+      },
+      {
+        "word": "foot",
+        "phonetic": "/fʊt/",
+        "meaning_vi": "bàn chân",
+        "image_keyword": "foot"
+      },
+      {
+        "word": "football",
+        "phonetic": "/ˈfʊt.bɔːl/",
+        "meaning_vi": "bóng đá",
+        "image_keyword": "football"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Point to your face!",
+        "a": "This is my face."
+      },
+      {
+        "q": "Point to your foot!",
+        "a": "This is my foot."
+      },
+      {
+        "q": "Point to your father!",
+        "a": "That is my father."
+      },
+      {
+        "q": "What game is it?",
+        "a": "It is a football match."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "______ to your hand!",
+        "options": [
+          "See",
+          "Have",
+          "Am",
+          "Point"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Mẫu câu mệnh lệnh: 'Point to...' (Hãy chỉ vào...)."
+      },
+      {
+        "question_stem": "Point to your ______ (bố)!",
+        "options": [
+          "football",
+          "top",
+          "father",
+          "lake"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'father' nghĩa là bố/cha."
+      },
+      {
+        "question_stem": "We kick the ball with our ______ (bàn chân) in football.",
+        "options": [
+          "face",
+          "hand",
+          "foot",
+          "hair"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Trong môn bóng đá, chúng ta đá bóng bằng bàn chân ('foot')."
+      },
+      {
+        "question_stem": "Wash your ______ (khuôn mặt) every morning!",
+        "options": [
+          "father",
+          "football",
+          "bus",
+          "face"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'face' nghĩa là khuôn mặt."
+      },
+      {
+        "question_stem": "The words 'face, father, foot, football' start with letter ______.",
+        "options": [
+          "t",
+          "n",
+          "f",
+          "l"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Các từ này đều bắt đầu bằng chữ cái 'f'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Point to your _________ (khuôn mặt)!",
+        "correct_word": "face",
+        "first_letter_hint": "f"
+      },
+      {
+        "sentence_with_blank": "Point to your _________ (bàn chân)!",
+        "correct_word": "foot",
+        "first_letter_hint": "f"
+      },
+      {
+        "sentence_with_blank": "That is my _________ (bố).",
+        "correct_word": "father",
+        "first_letter_hint": "f"
+      },
+      {
+        "sentence_with_blank": "I like playing _________ (bóng đá).",
+        "correct_word": "football",
+        "first_letter_hint": "f"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "to / Point / your / face / !",
+        "correct_sentence": "Point to your face!"
+      },
+      {
+        "scrambled_text": "your / Point / to / foot / !",
+        "correct_sentence": "Point to your foot!"
+      },
+      {
+        "scrambled_text": "to / Point / your / father / !",
+        "correct_sentence": "Point to your father!"
+      },
+      {
+        "scrambled_text": "like / I / football / .",
+        "correct_sentence": "I like football."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about the football match",
+        "passage_text": "Today Bill and his father are at the football match. Look! The boys are running and playing football. Bill kicks the ball with his foot. He is very happy!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Where are Bill and his father?",
+            "answer": "They are at the football match."
+          },
+          {
+            "id": 2,
+            "question": "What does Bill kick the ball with?",
+            "answer": "He kicks the ball with his foot."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|1|Unit 16: At home": {
+    "tracing_pool": [
+      {
+        "word": "washing",
+        "phonetic": "/ˈwɒʃ.ɪŋ/",
+        "meaning_vi": "đang rửa / giặt",
+        "image_keyword": "washing"
+      },
+      {
+        "word": "water",
+        "phonetic": "/ˈwɔː.tər/",
+        "meaning_vi": "nước lọc",
+        "image_keyword": "water"
+      },
+      {
+        "word": "window",
+        "phonetic": "/ˈwɪn.dəʊ/",
+        "meaning_vi": "cửa sổ",
+        "image_keyword": "window"
+      },
+      {
+        "word": "Wendy",
+        "phonetic": "/ˈwen.di/",
+        "meaning_vi": "bạn Wendy",
+        "image_keyword": "girl"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "How many windows can you see?",
+        "a": "I can see two windows."
+      },
+      {
+        "q": "What is Wendy doing?",
+        "a": "She is washing her hands."
+      },
+      {
+        "q": "What do you want to drink?",
+        "a": "I want some water."
+      },
+      {
+        "q": "How many tigers can you see?",
+        "a": "I can see three tigers."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "How many ______ can you see? - I can see two windows.",
+        "options": [
+          "window",
+          "water",
+          "windows",
+          "washing"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Sau 'How many' luôn dùng danh từ đếm được số nhiều ('windows')."
+      },
+      {
+        "question_stem": "Wendy is ______ her hands with water.",
+        "options": [
+          "window",
+          "water",
+          "point",
+          "washing"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'washing her hands' nghĩa là đang rửa tay."
+      },
+      {
+        "question_stem": "I like drinking clean ______ (nước lọc).",
+        "options": [
+          "window",
+          "washing",
+          "water",
+          "pen"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'water' nghĩa là nước."
+      },
+      {
+        "question_stem": "How many pens ______ you see? - Four pens.",
+        "options": [
+          "is",
+          "am",
+          "are",
+          "can"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Cấu trúc 'How many ... can you see?'."
+      },
+      {
+        "question_stem": "The words 'washing, water, Wendy, window' start with letter ______.",
+        "options": [
+          "f",
+          "w",
+          "t",
+          "m"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Các từ này đều bắt đầu bằng chữ cái 'w'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "How many _________ (cửa sổ) can you see?",
+        "correct_word": "windows",
+        "first_letter_hint": "w"
+      },
+      {
+        "sentence_with_blank": "Wendy is _________ (đang rửa) the apples.",
+        "correct_word": "washing",
+        "first_letter_hint": "w"
+      },
+      {
+        "sentence_with_blank": "I have a cup of _________ (nước lọc).",
+        "correct_word": "water",
+        "first_letter_hint": "w"
+      },
+      {
+        "sentence_with_blank": "Look at _________ (bạn Wendy) at home!",
+        "correct_word": "Wendy",
+        "first_letter_hint": "W"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "many / How / windows / can / you / see / ?",
+        "correct_sentence": "How many windows can you see?"
+      },
+      {
+        "scrambled_text": "can / I / see / two / windows / .",
+        "correct_sentence": "I can see two windows."
+      },
+      {
+        "scrambled_text": "is / Wendy / washing / her / hands / .",
+        "correct_sentence": "Wendy is washing her hands."
+      },
+      {
+        "scrambled_text": "like / I / water / .",
+        "correct_sentence": "I like water."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Wendy at home",
+        "passage_text": "Hi! This is Wendy. She is at home with her mother. In the room, you can see two big windows. Wendy has some red apples. She is washing the apples with clean water!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "How many windows can you see in the room?",
+            "answer": "You can see two big windows."
+          },
+          {
+            "id": 2,
+            "question": "What is Wendy doing with the apples?",
+            "answer": "She is washing the apples with clean water."
+          }
+        ]
+      }
+    ]
+  }
+}

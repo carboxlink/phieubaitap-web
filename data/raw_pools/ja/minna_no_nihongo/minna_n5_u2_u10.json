@@ -1,0 +1,1709 @@
+{
+  "Tiếng Nhật Minna no Nihongo|5|Bài 2: Cái này là cái gì? (これは なんですか)": {
+    "tracing_pool": [
+      {
+        "word": "これ",
+        "phonetic": "kore",
+        "meaning_vi": "cái này (gần người nói)",
+        "image_keyword": "hand"
+      },
+      {
+        "word": "それ",
+        "phonetic": "sore",
+        "meaning_vi": "cái đó (gần người nghe)",
+        "image_keyword": "point"
+      },
+      {
+        "word": "あれ",
+        "phonetic": "are",
+        "meaning_vi": "cái kia (xa cả hai)",
+        "image_keyword": "point"
+      },
+      {
+        "word": "本 (ほん)",
+        "phonetic": "hon",
+        "meaning_vi": "quyển sách",
+        "image_keyword": "book"
+      },
+      {
+        "word": "辞書 (じしょ)",
+        "phonetic": "jisho",
+        "meaning_vi": "từ điển",
+        "image_keyword": "book"
+      },
+      {
+        "word": "時計 (とけい)",
+        "phonetic": "tokei",
+        "meaning_vi": "đồng hồ",
+        "image_keyword": "clocks"
+      },
+      {
+        "word": "傘 (かさ)",
+        "phonetic": "kasa",
+        "meaning_vi": "cái ô (dù)",
+        "image_keyword": "raincoat"
+      },
+      {
+        "word": "かばん",
+        "phonetic": "kaban",
+        "meaning_vi": "cặp sách / túi xách",
+        "image_keyword": "bag"
+      },
+      {
+        "word": "鍵 (かぎ)",
+        "phonetic": "kagi",
+        "meaning_vi": "chìa khóa",
+        "image_keyword": "locks"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "これは なんですか。",
+        "a": "それは 日本語の 本です。"
+      },
+      {
+        "q": "それは あなたの かさですか。",
+        "a": "いいえ、ちがいます。ミラーさんのです。"
+      },
+      {
+        "q": "この かばんは だれのですか。",
+        "a": "わたしの かばんです。"
+      },
+      {
+        "q": "それは ボールペンですか、シャープペンシルですか。",
+        "a": "ボールペンです。"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "これ______ なんですか。 - それは じしょです。",
+        "options": [
+          "の",
+          "も",
+          "か",
+          "は"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Trợ từ 'は' (wa) dùng để đánh dấu chủ đề của câu ('これは なんですか')."
+      },
+      {
+        "question_stem": "______ かばんは わたしのです。(Chiếc cặp này là của tôi)",
+        "options": [
+          "この",
+          "これ",
+          "それ",
+          "あれ"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Đứng trực tiếp trước danh từ ('かばん') phải dùng 'この / その / あの', không dùng 'これ / それ / あれ'."
+      },
+      {
+        "question_stem": "あれは だれ______ かさですか。 - 佐藤さんの かさです。",
+        "options": [
+          "は",
+          "も",
+          "と",
+          "の"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Trợ từ 'の' biểu thị quyền sở hữu: 'だれのかさ' (chiếc ô của ai)."
+      },
+      {
+        "question_stem": "Cách đọc Hiragana đúng của chữ Kanji '時計' (đồng hồ) là gì?",
+        "options": [
+          "じしょ",
+          "とけい",
+          "しんぶん",
+          "ざっし"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'時計' đọc là 'とけい' (tokei)."
+      },
+      {
+        "question_stem": "A: ほんとうですか。 - B: はい、______。(Vâng, đúng vậy)",
+        "options": [
+          "ちがいます",
+          "ありません",
+          "そうです",
+          "知りません"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Trả lời xác nhận đúng với danh từ dùng 'はい、そうです。'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "これは 日本語の _________ (quyển sách - hon) です。",
+        "correct_word": "本",
+        "first_letter_hint": "本"
+      },
+      {
+        "sentence_with_blank": "その _________ (từ điển - jisho) は わたしのです。",
+        "correct_word": "辞書",
+        "first_letter_hint": "辞"
+      },
+      {
+        "sentence_with_blank": "これは 車の _________ (chìa khóa - kagi) です。",
+        "correct_word": "鍵",
+        "first_letter_hint": "鍵"
+      },
+      {
+        "sentence_with_blank": "あれは だれの _________ (cái ô - kasa) ですか。",
+        "correct_word": "傘",
+        "first_letter_hint": "傘"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "これ / は / なん / ですか",
+        "correct_sentence": "これは なんですか。"
+      },
+      {
+        "scrambled_text": "この / かばん / は / わたしの / です",
+        "correct_sentence": "この かばんは わたしのです。"
+      },
+      {
+        "scrambled_text": "それ / は / 日本語の / 本 / です",
+        "correct_sentence": "それは 日本語の 本です。"
+      },
+      {
+        "scrambled_text": "あれ / は / だれの / 傘 / ですか",
+        "correct_sentence": "あれは だれの 傘ですか。"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn văn về các đồ vật trên bàn của Yamada",
+        "passage_text": "わたしは 山田です。これは わたしの つくえです。つくえの うえに 本と 辞書と 時計が あります。この 本は 日本語の 本です。その 辞書は 英語の 辞書です。あの 黒い かばんも わたしのです。",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Quyển sách này là sách tiếng gì (この本は何の本ですか)?",
+            "answer": "Đó là sách tiếng Nhật (日本語の本です)."
+          },
+          {
+            "id": 2,
+            "question": "Chiếc cặp màu đen đằng kia là của ai?",
+            "answer": "Là của Yamada (山田さんのです / わたしのです)."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Nhật Minna no Nihongo|5|Bài 3: Chỗ này là đâu? (ここは どこですか)": {
+    "tracing_pool": [
+      {
+        "word": "ここ",
+        "phonetic": "koko",
+        "meaning_vi": "chỗ này / đây",
+        "image_keyword": "here"
+      },
+      {
+        "word": "そこ",
+        "phonetic": "soko",
+        "meaning_vi": "chỗ đó / đó",
+        "image_keyword": "point"
+      },
+      {
+        "word": "あそこ",
+        "phonetic": "asoko",
+        "meaning_vi": "chỗ kia / đằng kia",
+        "image_keyword": "point"
+      },
+      {
+        "word": "教室 (きょうしつ)",
+        "phonetic": "kyoushitsu",
+        "meaning_vi": "lớp học / phòng học",
+        "image_keyword": "classroom"
+      },
+      {
+        "word": "食堂 (しょくどう)",
+        "phonetic": "shokudou",
+        "meaning_vi": "nhà ăn / căng-tin",
+        "image_keyword": "diningroom"
+      },
+      {
+        "word": "事務所 (じむしょ)",
+        "phonetic": "jimusho",
+        "meaning_vi": "văn phòng",
+        "image_keyword": "office"
+      },
+      {
+        "word": "トイレ",
+        "phonetic": "toire",
+        "meaning_vi": "nhà vệ sinh",
+        "image_keyword": "bathroom"
+      },
+      {
+        "word": "いくら",
+        "phonetic": "ikura",
+        "meaning_vi": "bao nhiêu tiền",
+        "image_keyword": "luckymoney"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "すみません、トイレは どこですか。",
+        "a": "あそこです。"
+      },
+      {
+        "q": "ここは なんの 教室ですか。",
+        "a": "日本語の 教室です。"
+      },
+      {
+        "q": "この ネクタイは いくらですか。",
+        "a": "1,500円 (せんごひゃくえん) です。"
+      },
+      {
+        "q": "その カメラは どこの カメラですか。",
+        "a": "日本の カメラです。"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "すみません、事務所は ______ですか。 - あそこです。",
+        "options": [
+          "だれ",
+          "どこ",
+          "なん",
+          "いつ"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Hỏi vị trí 'ở đâu' dùng từ để hỏi 'どこ' (doko) hoặc lịch sự là 'どちら' (dochira)."
+      },
+      {
+        "question_stem": "この 時計は ______ですか。 - 3,000円です。",
+        "options": [
+          "どこ",
+          "だれ",
+          "なん",
+          "いくら"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Hỏi giá tiền 'bao nhiêu tiền' dùng 'いくら' (ikura)."
+      },
+      {
+        "question_stem": "これ______ ください。(Cho tôi lấy cái này)",
+        "options": [
+          "は",
+          "の",
+          "に",
+          "を"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Mẫu câu mua hàng: 'Danh từ + を ください' (Cho tôi mua/lấy...)."
+      },
+      {
+        "question_stem": "Cách đọc Hiragana của chữ Kanji '食堂' (nhà ăn) là gì?",
+        "options": [
+          "きょうしつ",
+          "じむしょ",
+          "うけつけ",
+          "しょくどう"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'食堂' đọc là 'しょくどう' (shokudou)."
+      },
+      {
+        "question_stem": "Dạng lịch sự của 'どこ' (ở đâu) trong tiếng Nhật là gì?",
+        "options": [
+          "どなた",
+          "どちら",
+          "どの",
+          "どれ"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'どちら' (dochira) là dạng lịch sự của 'どこ' (ở đâu)."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "ここは 日本語の _________ (phòng học - kyoushitsu) です。",
+        "correct_word": "教室",
+        "first_letter_hint": "教"
+      },
+      {
+        "sentence_with_blank": "山田さんは _________ (nhà ăn - shokudou) に います。",
+        "correct_word": "食堂",
+        "first_letter_hint": "食"
+      },
+      {
+        "sentence_with_blank": "この かばんは _________ (bao nhiêu tiền - ikura) ですか。",
+        "correct_word": "いくら",
+        "first_letter_hint": "い"
+      },
+      {
+        "sentence_with_blank": "すみません、_________ (nhà vệ sinh - toire) は どこですか。",
+        "correct_word": "トイレ",
+        "first_letter_hint": "ト"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "ここ / は / 食堂 / です",
+        "correct_sentence": "ここは 食堂です。"
+      },
+      {
+        "scrambled_text": "トイレ / は / どこ / ですか",
+        "correct_sentence": "トイレは どこですか。"
+      },
+      {
+        "scrambled_text": "この / 靴 / は / いくら / ですか",
+        "correct_sentence": "この 靴は いくらですか。"
+      },
+      {
+        "scrambled_text": "その / 時計 / を / ください",
+        "correct_sentence": "その 時計を ください。"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn hội thoại tại quầy bán đồng hồ trong trung tâm thương mại",
+        "passage_text": "マリア：すみません。時計うりばは どこですか。\n店員：地下1階 (ちかいっかい) です。\n（地下1階で）\nマリア：すみません。その 白い 時計を 見せて ください。\n店員：はい、どうぞ。\nマリア：これは どこの 時計ですか。\n店員：日本の 時計です。\nマリア：いくらですか。\n店員：4,800円です。\nマリア：じゃ、これを ください。",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Chiếc đồng hồ màu trắng đó là của nước nào sản xuất?",
+            "answer": "Đó là đồng hồ của Nhật Bản (日本の時計です)."
+          },
+          {
+            "id": 2,
+            "question": "Chiếc đồng hồ có giá bao nhiêu tiền?",
+            "answer": "Giá 4.800 yên (4,800円です)."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Nhật Minna no Nihongo|5|Bài 4: Bây giờ là mấy giờ? (いま なんじですか)": {
+    "tracing_pool": [
+      {
+        "word": "起きます (おきます)",
+        "phonetic": "okimasu",
+        "meaning_vi": "thức dậy",
+        "image_keyword": "getup"
+      },
+      {
+        "word": "寝ます (ねます)",
+        "phonetic": "nemasu",
+        "meaning_vi": "ngủ / đi ngủ",
+        "image_keyword": "sleeping"
+      },
+      {
+        "word": "働きます (はたらきます)",
+        "phonetic": "hatarakimasu",
+        "meaning_vi": "làm việc",
+        "image_keyword": "worker"
+      },
+      {
+        "word": "休みます (やすみます)",
+        "phonetic": "yasumimasu",
+        "meaning_vi": "nghỉ ngơi",
+        "image_keyword": "rest"
+      },
+      {
+        "word": "勉強します (べんきょうします)",
+        "phonetic": "benkyoushimasu",
+        "meaning_vi": "học tập",
+        "image_keyword": "read"
+      },
+      {
+        "word": "今 (いま)",
+        "phonetic": "ima",
+        "meaning_vi": "bây giờ",
+        "image_keyword": "clocks"
+      },
+      {
+        "word": "午前 (ごぜん)",
+        "phonetic": "gozen",
+        "meaning_vi": "buổi sáng (AM)",
+        "image_keyword": "sun"
+      },
+      {
+        "word": "午後 (ごご)",
+        "phonetic": "gogo",
+        "meaning_vi": "buổi chiều (PM)",
+        "image_keyword": "tonight"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "いま なんじですか。",
+        "a": "ごぜん 8じ半 (はちじはん) です。"
+      },
+      {
+        "q": "毎朝、なんじに おきますか。",
+        "a": "6じに おきます。"
+      },
+      {
+        "q": "銀行は なんじから なんじまでですか。",
+        "a": "9じから 3じまでです。"
+      },
+      {
+        "q": "きのうの 晩、勉強しましたか。",
+        "a": "はい、勉強しました。"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "わたしは 毎朝 6じ______ 起きます。(Tôi thức dậy lúc 6 giờ mỗi sáng)",
+        "options": [
+          "を",
+          "へ",
+          "に",
+          "で"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Trước mốc thời gian có con số cụ thể ('6じ') luôn dùng trợ từ 'に'."
+      },
+      {
+        "question_stem": "きのうの 晩、10じまで 勉強______。(Tối hôm qua tôi đã học bài đến 10 giờ)",
+        "options": [
+          "します",
+          "しません",
+          "しました",
+          "ですか"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'きのうの晩' (tối hôm qua) là quá khứ nên chia động từ ở đuôi '～ました' ('勉強しました')."
+      },
+      {
+        "question_stem": "わたしは 9じ______ 5じまで 働きます。(Tôi làm việc từ 9 giờ đến 5 giờ)",
+        "options": [
+          "まで",
+          "に",
+          "から",
+          "の"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Cấu trúc 'A から B まで' nghĩa là 'từ A đến B'."
+      },
+      {
+        "question_stem": "昼休みは 12じ______です。(Giờ nghỉ trưa bắt đầu từ 12 giờ)",
+        "options": [
+          "を",
+          "も",
+          "と",
+          "から"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'12じから' nghĩa là từ 12 giờ."
+      },
+      {
+        "question_stem": "Cách đọc đúng của '4 giờ' (四時) trong tiếng Nhật là gì?",
+        "options": [
+          "しじ",
+          "よんじ",
+          "くじ",
+          "よじ"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'4 giờ' là trường hợp đặc biệt, đọc là 'よじ' (yoji), không đọc là shiji hay yonji."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "毎朝 6時に _________ (thức dậy - okimasu)。",
+        "correct_word": "起きます",
+        "first_letter_hint": "起"
+      },
+      {
+        "sentence_with_blank": "毎晩 11時に _________ (đi ngủ - nemasu)。",
+        "correct_word": "寝ます",
+        "first_letter_hint": "寝"
+      },
+      {
+        "sentence_with_blank": "月曜日から 金曜日まで _________ (làm việc - hatarakimasu)。",
+        "correct_word": "働きます",
+        "first_letter_hint": "働"
+      },
+      {
+        "sentence_with_blank": "日曜日は _________ (nghỉ ngơi - yasumimasu)。",
+        "correct_word": "休みます",
+        "first_letter_hint": "休"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "わたし / は / 6時に / 起きます",
+        "correct_sentence": "わたしは 6時に 起きます。"
+      },
+      {
+        "scrambled_text": "いま / 午後 / 4時 / です",
+        "correct_sentence": "いま 午後 4時です。"
+      },
+      {
+        "scrambled_text": "9時から / 5時まで / 働きます / わたしは",
+        "correct_sentence": "わたしは 9時から 5時まで 働きます。"
+      },
+      {
+        "scrambled_text": "きのう / 日本語を / 勉強 / しました",
+        "correct_sentence": "きのう 日本語を 勉強しました。"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn văn về lịch sinh hoạt hằng ngày của anh Miller",
+        "passage_text": "ミラーさんは 毎朝 6時半に 起きます。午前 9時から 午後 5時まで 会社で 働きます。昼休みは 12時から 1時までです。土曜日と 日曜日は 働きません。毎晩 9時から 10時半まで 日本語を 勉強します。11時半に 寝ます。",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Mỗi sáng anh Miller thức dậy lúc mấy giờ?",
+            "answer": "Anh ấy thức dậy lúc 6 giờ rưỡi (6時半に 起きます)."
+          },
+          {
+            "id": 2,
+            "question": "Mỗi tối anh ấy học tiếng Nhật từ mấy giờ đến mấy giờ?",
+            "answer": "Từ 9 giờ đến 10 giờ rưỡi tối (9時から 10時半まで)."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Nhật Minna no Nihongo|5|Bài 5: Tôi đi Nhật Bản (にほんへ いきます)": {
+    "tracing_pool": [
+      {
+        "word": "行きます (いきます)",
+        "phonetic": "ikimasu",
+        "meaning_vi": "đi",
+        "image_keyword": "walk"
+      },
+      {
+        "word": "来ます (きます)",
+        "phonetic": "kimasu",
+        "meaning_vi": "đến",
+        "image_keyword": "run"
+      },
+      {
+        "word": "帰ります (かえります)",
+        "phonetic": "kaerimasu",
+        "meaning_vi": "về (nhà / nước)",
+        "image_keyword": "home"
+      },
+      {
+        "word": "学校 (がっこう)",
+        "phonetic": "gakkou",
+        "meaning_vi": "trường học",
+        "image_keyword": "school"
+      },
+      {
+        "word": "駅 (えき)",
+        "phonetic": "eki",
+        "meaning_vi": "nhà ga",
+        "image_keyword": "train"
+      },
+      {
+        "word": "電車 (でんしゃ)",
+        "phonetic": "densha",
+        "meaning_vi": "tàu điện",
+        "image_keyword": "train"
+      },
+      {
+        "word": "飛行機 (ひこうき)",
+        "phonetic": "hikouki",
+        "meaning_vi": "máy bay",
+        "image_keyword": "plane"
+      },
+      {
+        "word": "自転車 (じてんしゃ)",
+        "phonetic": "jitensha",
+        "meaning_vi": "xe đạp",
+        "image_keyword": "bike"
+      },
+      {
+        "word": "歩いて (あるいて)",
+        "phonetic": "aruite",
+        "meaning_vi": "đi bộ",
+        "image_keyword": "walk"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "あした どこへ 行きますか。",
+        "a": "京都 (きょうと) へ 行きます。"
+      },
+      {
+        "q": "なんで 学校へ 行きますか。",
+        "a": "自転車で 行きます。"
+      },
+      {
+        "q": "だれと 日本へ 来ましたか。",
+        "a": "家族 (かぞく) と 来ました。"
+      },
+      {
+        "q": "いつ ベトナムへ 帰りますか。",
+        "a": "来月 (らいげつ) 帰ります。"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "わたしは 来月 日本______ 行きます。(Tháng sau tôi đi Nhật Bản)",
+        "options": [
+          "で",
+          "を",
+          "へ",
+          "と"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Sau danh từ chỉ địa điểm kết hợp với động từ di chuyển ('行きます / 来ます / 帰ります') dùng trợ từ chỉ hướng 'へ' (e)."
+      },
+      {
+        "question_stem": "わたしは 毎日 電車______ 会社へ 行きます。(Hằng ngày tôi đi đến công ty bằng tàu điện)",
+        "options": [
+          "で",
+          "へ",
+          "に",
+          "と"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Đi bằng phương tiện giao thông nào dùng trợ từ 'で' (電車で - bằng tàu điện)."
+      },
+      {
+        "question_stem": "わたしは 駅から うちまで 歩いて______ 帰ります。(Tôi đi bộ từ nhà ga về nhà)",
+        "options": [
+          "(không dùng trợ từ)",
+          "で",
+          "を",
+          "に"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Riêng với '歩いて' (đi bộ) tuyệt đối không thêm trợ từ 'で' phía sau."
+      },
+      {
+        "question_stem": "日曜日、友だち______ スーパーへ 行きました。(Chủ nhật tôi đã đi siêu thị cùng với bạn)",
+        "options": [
+          "と",
+          "で",
+          "へ",
+          "を"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Làm việc gì cùng với ai dùng trợ từ 'と' (友だちと - cùng với bạn)."
+      },
+      {
+        "question_stem": "日曜日、どこへも ______。(Chủ nhật tôi đã không đi đâu cả)",
+        "options": [
+          "行きました",
+          "行きます",
+          "行きませんでした",
+          "行く"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'どこへも' (đến đâu cũng...) luôn đi với động từ ở thể phủ định ('行きませんでした')."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "毎日 _________ (xe đạp - jitensha) で 学校へ 行きます。",
+        "correct_word": "自転車",
+        "first_letter_hint": "自"
+      },
+      {
+        "sentence_with_blank": "きのう _________ (tàu điện - densha) で 東京へ 行きました。",
+        "correct_word": "電車",
+        "first_letter_hint": "電"
+      },
+      {
+        "sentence_with_blank": "6時に うちへ _________ (trở về - kaerimasu)。",
+        "correct_word": "帰ります",
+        "first_letter_hint": "帰"
+      },
+      {
+        "sentence_with_blank": "近くですから、_________ (đi bộ - aruite) 行きます。",
+        "correct_word": "歩いて",
+        "first_letter_hint": "歩"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "わたしは / 電車 / で / 会社へ / 行きます",
+        "correct_sentence": "わたしは 電車で 会社へ 行きます。"
+      },
+      {
+        "scrambled_text": "だれ / と / 日本へ / 来ましたか",
+        "correct_sentence": "だれと 日本へ 来ましたか。"
+      },
+      {
+        "scrambled_text": "家族 / と / 飛行機で / 来ました",
+        "correct_sentence": "家族と 飛行機で 来ました。"
+      },
+      {
+        "scrambled_text": "日曜日 / どこへも / 行きません / でした",
+        "correct_sentence": "日曜日 どこへも 行きませんでした。"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn văn về chuyến đi Kyoto chủ nhật tuần trước",
+        "passage_text": "わたしは 先週の 日曜日に 友だちと 京都へ 行きました。大阪から 京都まで 電車で 行きました。京都は とても きれいでした。午後 6時に バスで 大阪へ 帰りました。",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Chủ nhật tuần trước người viết đã đi Kyoto cùng với ai?",
+            "answer": "Đi cùng với bạn (友だちと 京都へ 行きました)."
+          },
+          {
+            "id": 2,
+            "question": "Người viết đã đi từ Osaka đến Kyoto bằng phương tiện gì?",
+            "answer": "Đi bằng tàu điện (電車で 行きました)."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Nhật Minna no Nihongo|5|Bài 6: Tôi ăn bánh mì và uống trà (パンを たべます)": {
+    "tracing_pool": [
+      {
+        "word": "食べます (たべます)",
+        "phonetic": "tabemasu",
+        "meaning_vi": "ăn",
+        "image_keyword": "rice"
+      },
+      {
+        "word": "飲みます (のみます)",
+        "phonetic": "nomimasu",
+        "meaning_vi": "uống",
+        "image_keyword": "water"
+      },
+      {
+        "word": "見ます (みます)",
+        "phonetic": "mimasu",
+        "meaning_vi": "xem / nhìn",
+        "image_keyword": "eyes"
+      },
+      {
+        "word": "聞きます (ききます)",
+        "phonetic": "kikimasu",
+        "meaning_vi": "nghe",
+        "image_keyword": "ears"
+      },
+      {
+        "word": "読みます (よみます)",
+        "phonetic": "yomimasu",
+        "meaning_vi": "đọc",
+        "image_keyword": "read"
+      },
+      {
+        "word": "書きます (かきます)",
+        "phonetic": "kakimasu",
+        "meaning_vi": "viết / vẽ",
+        "image_keyword": "pencil"
+      },
+      {
+        "word": "買います (かいます)",
+        "phonetic": "kaimasu",
+        "meaning_vi": "mua",
+        "image_keyword": "shopping"
+      },
+      {
+        "word": "野菜 (やさい)",
+        "phonetic": "yasai",
+        "meaning_vi": "rau củ",
+        "image_keyword": "vegetables"
+      },
+      {
+        "word": "果物 (くだもの)",
+        "phonetic": "kudamono",
+        "meaning_vi": "hoa quả / trái cây",
+        "image_keyword": "apple"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "毎朝、なにを 食べますか。",
+        "a": "パンと 野菜を 食べます。"
+      },
+      {
+        "q": "どこで 本を 買いますか。",
+        "a": "駅の 本屋で 買います。"
+      },
+      {
+        "q": "いっしょに お茶を 飲みませんか。",
+        "a": "ええ、いいですね。飲みましょう！"
+      },
+      {
+        "q": "きのう、なにを しましたか。",
+        "a": "図書館で 本を 読みました。"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "わたしは 毎朝 パン______ 食べます。(Mỗi sáng tôi ăn bánh mì)",
+        "options": [
+          "で",
+          "に",
+          "を",
+          "へ"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Trợ từ 'を' (o) dùng để chỉ tân ngữ trực tiếp của ngoại động từ ('パンを食べます')."
+      },
+      {
+        "question_stem": "わたしは スーパー______ 野菜と 果物を 買います。(Tôi mua rau củ và trái cây ở siêu thị)",
+        "options": [
+          "に",
+          "へ",
+          "で",
+          "を"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Thực hiện hành động tại địa điểm nào dùng trợ từ 'で' ('スーパーで買います')."
+      },
+      {
+        "question_stem": "いっしょに 映画を ______。(Cùng đi xem phim nhé? - Mẫu câu rủ rê lịch sự)",
+        "options": [
+          "見ますか",
+          "見ませんか",
+          "見ましたか",
+          "見ないか"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Mẫu câu 'V-ませんか' dùng để mời hoặc rủ ai đó cùng làm gì một cách lịch sự."
+      },
+      {
+        "question_stem": "けさ、わたしは なにも ______。(Sáng nay tôi đã không ăn gì cả)",
+        "options": [
+          "食べませんでした",
+          "食べました",
+          "食べます",
+          "食べましょう"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'なにも' (cái gì cũng không...) luôn đi với động từ phủ định; 'けさ' (sáng nay) là quá khứ nên dùng '食べませんでした'."
+      },
+      {
+        "question_stem": "Cách đọc Hiragana của chữ Kanji '果物' (trái cây) là gì?",
+        "options": [
+          "やさい",
+          "くだもの",
+          "のみもの",
+          "たべもの"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'果物' đọc là 'くだもの' (kudamono)."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "毎朝 パンを 食べます。そして お茶を _________ (uống - nomimasu)。",
+        "correct_word": "飲みます",
+        "first_letter_hint": "飲"
+      },
+      {
+        "sentence_with_blank": "わたしは 毎日 _________ (rau củ - yasai) と 果物を 食べます。",
+        "correct_word": "野菜",
+        "first_letter_hint": "野"
+      },
+      {
+        "sentence_with_blank": "夜、うちで 新聞を _________ (đọc - yomimasu)。",
+        "correct_word": "読みます",
+        "first_letter_hint": "読"
+      },
+      {
+        "sentence_with_blank": "デパートで かばんを _________ (mua - kaimasu)。",
+        "correct_word": "買います",
+        "first_letter_hint": "買"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "わたしは / 毎朝 / パン / を / 食べます",
+        "correct_sentence": "わたしは 毎朝 パンを 食べます。"
+      },
+      {
+        "scrambled_text": "スーパー / で / 野菜と / 果物を / 買います",
+        "correct_sentence": "スーパーで 野菜と 果物を 買います。"
+      },
+      {
+        "scrambled_text": "いっしょに / お茶 / を / 飲みませんか",
+        "correct_sentence": "いっしょに お茶を 飲みませんか。"
+      },
+      {
+        "scrambled_text": "けさ / なにも / 食べません / でした",
+        "correct_sentence": "けさ なにも 食べませんでした。"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn văn về bữa sáng và ngày nghỉ của Lan",
+        "passage_text": "わたしは ランです。毎朝 6時に 起きます。朝ごはんは パンと サラダを 食べます。そして ミルクか ジュースを 飲みます。日曜日は スーパーで 新鮮な 野菜と 果物を 買います。午後は うちで 音楽を 聞きます。それから 本を 読みます。",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Bữa sáng Lan ăn gì và uống gì?",
+            "answer": "Cô ấy ăn bánh mì và salad, uống sữa hoặc nước trái cây."
+          },
+          {
+            "id": 2,
+            "question": "Chủ nhật Lan mua gì ở siêu thị?",
+            "answer": "Cô ấy mua rau củ và trái cây tươi (新鮮な 野菜と 果物を 買います)."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Nhật Minna no Nihongo|5|Bài 7: Tặng quà và Công cụ (プレゼントを あげます)": {
+    "tracing_pool": [
+      {
+        "word": "切ります (きります)",
+        "phonetic": "kirimasu",
+        "meaning_vi": "cắt",
+        "image_keyword": "scissors"
+      },
+      {
+        "word": "送ります (おくります)",
+        "phonetic": "okurimasu",
+        "meaning_vi": "gửi (thư / đồ)",
+        "image_keyword": "letter"
+      },
+      {
+        "word": "あげます",
+        "phonetic": "agemasu",
+        "meaning_vi": "tặng / cho",
+        "image_keyword": "present"
+      },
+      {
+        "word": "もらいます",
+        "phonetic": "moraimasu",
+        "meaning_vi": "nhận",
+        "image_keyword": "present"
+      },
+      {
+        "word": "教えます (おしえます)",
+        "phonetic": "oshiemasu",
+        "meaning_vi": "dạy / chỉ bảo",
+        "image_keyword": "teacher"
+      },
+      {
+        "word": "習います (ならいます)",
+        "phonetic": "naraimasu",
+        "meaning_vi": "học (từ ai đó)",
+        "image_keyword": "student"
+      },
+      {
+        "word": "はし",
+        "phonetic": "hashi",
+        "meaning_vi": "đôi đũa",
+        "image_keyword": "rice"
+      },
+      {
+        "word": "スプーン",
+        "phonetic": "supuun",
+        "meaning_vi": "cái thìa (muỗng)",
+        "image_keyword": "cup"
+      },
+      {
+        "word": "パソコン",
+        "phonetic": "pasokon",
+        "meaning_vi": "máy tính cá nhân",
+        "image_keyword": "computer"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "なんで ごはんを 食べますか。",
+        "a": "はしで 食べます。"
+      },
+      {
+        "q": "だれに 花を あげましたか。",
+        "a": "母 (はは) に 花を あげました。"
+      },
+      {
+        "q": "その 時計は だれに もらいましたか。",
+        "a": "父 (ちち) に もらいました。"
+      },
+      {
+        "q": "もう 昼ごはんを 食べましたか。",
+        "a": "はい、もう 食べました。"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "ベトナム人は はし______ ごはんを 食べます。(Người Việt Nam ăn cơm bằng đũa)",
+        "options": [
+          "で",
+          "に",
+          "を",
+          "へ"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Dùng công cụ, phương tiện hay ngôn ngữ nào để làm gì thì dùng trợ từ 'で' ('はしで食べます')."
+      },
+      {
+        "question_stem": "わたしは 木村さん______ 本を 貸しました。(Tôi đã cho chị Kimura mượn sách)",
+        "options": [
+          "を",
+          "に",
+          "で",
+          "か"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Người nhận trong các động từ 'あげます / 貸します / 教えます' được đánh dấu bằng trợ từ 'に'."
+      },
+      {
+        "question_stem": "わたしは 先生______ 日本語を 習います。(Tôi học tiếng Nhật từ thầy giáo)",
+        "options": [
+          "を",
+          "で",
+          "へ",
+          "に"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Học ('習います') hoặc nhận ('もらいます') từ ai đó dùng trợ từ 'に' (hoặc 'から')."
+      },
+      {
+        "question_stem": "「ありがとう」は 英語______ なんですか。 - 「Thank you」です。",
+        "options": [
+          "で",
+          "に",
+          "の",
+          "は"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hỏi một từ nói bằng ngôn ngữ khác như thế nào dùng 'Ngôn ngữ + で なんですか'."
+      },
+      {
+        "question_stem": "A: もう 宿題を しましたか。 - B: いいえ、______です。(Chưa, vẫn chưa làm)",
+        "options": [
+          "もう",
+          "これから",
+          "いつも",
+          "まだ"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Trả lời phủ định cho câu hỏi 'もう～ましたか' (Đã ... chưa?) là 'いいえ、まだです。' (Chưa, vẫn chưa)."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "わたしは _________ (đôi đũa - hashi) で ごはんを 食べます。",
+        "correct_word": "はし",
+        "first_letter_hint": "は"
+      },
+      {
+        "sentence_with_blank": "わたしは _________ (máy tính - pasokon) で メールを 送ります。",
+        "correct_word": "パソコン",
+        "first_letter_hint": "パ"
+      },
+      {
+        "sentence_with_blank": "誕生日に 友だちに プレゼントを _________ (tặng - agemasu)。",
+        "correct_word": "あげます",
+        "first_letter_hint": "あ"
+      },
+      {
+        "sentence_with_blank": "わたしは 山田さんに 花を _________ (nhận - moraimasu)。",
+        "correct_word": "もらいました",
+        "first_letter_hint": "も"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "わたしは / はし / で / ごはんを / 食べます",
+        "correct_sentence": "わたしは はしで ごはんを 食べます。"
+      },
+      {
+        "scrambled_text": "母 / に / 花を / あげました",
+        "correct_sentence": "母に 花を あげました。"
+      },
+      {
+        "scrambled_text": "先生 / に / 日本語を / 習います",
+        "correct_sentence": "先生に 日本語を 習います。"
+      },
+      {
+        "scrambled_text": "もう / 昼ごはん / を / 食べましたか",
+        "correct_sentence": "もう 昼ごはんを 食べましたか。"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn văn về ngày sinh nhật của Karina",
+        "passage_text": "きのうは カリナさんの 誕生日でした。カリナさんは 友だちに いろいろな プレゼントを もらいました。山田さんに きれいな 花を もらいました。ミラーさんに 英語の 辞書を もらいました。カリナさんは パソコンで 母に メールと 写真を 送りました。",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Karina đã nhận được món quà gì từ anh Yamada?",
+            "answer": "Cô ấy nhận được những bông hoa đẹp (きれいな 花を もらいました)."
+          },
+          {
+            "id": 2,
+            "question": "Karina đã gửi email và ảnh cho mẹ bằng công cụ gì?",
+            "answer": "Bằng máy tính cá nhân (パソコンで 送りました)."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Nhật Minna no Nihongo|5|Bài 8: Tính từ miêu tả (さくらは きれいです)": {
+    "tracing_pool": [
+      {
+        "word": "きれい",
+        "phonetic": "kirei",
+        "meaning_vi": "đẹp / sạch sẽ (tính từ -na)",
+        "image_keyword": "flower"
+      },
+      {
+        "word": "静か (しずか)",
+        "phonetic": "shizuka",
+        "meaning_vi": "yên tĩnh (tính từ -na)",
+        "image_keyword": "peaceful"
+      },
+      {
+        "word": "にぎやか",
+        "phonetic": "nigiyaka",
+        "meaning_vi": "nhộn nhịp / náo nhiệt (tính từ -na)",
+        "image_keyword": "city"
+      },
+      {
+        "word": "有名 (ゆうめい)",
+        "phonetic": "yuumei",
+        "meaning_vi": "nổi tiếng (tính từ -na)",
+        "image_keyword": "star"
+      },
+      {
+        "word": "親切 (しんせつ)",
+        "phonetic": "shinsetsu",
+        "meaning_vi": "tốt bụng / thân thiện (tính từ -na)",
+        "image_keyword": "friendly"
+      },
+      {
+        "word": "大きい (おおきい)",
+        "phonetic": "ookii",
+        "meaning_vi": "to / lớn (tính từ -i)",
+        "image_keyword": "big"
+      },
+      {
+        "word": "小さい (ちいさい)",
+        "phonetic": "chiisai",
+        "meaning_vi": "nhỏ / bé (tính từ -i)",
+        "image_keyword": "little"
+      },
+      {
+        "word": "新しい (あたらしい)",
+        "phonetic": "atarashii",
+        "meaning_vi": "mới (tính từ -i)",
+        "image_keyword": "car"
+      },
+      {
+        "word": "おいしい",
+        "phonetic": "oishii",
+        "meaning_vi": "ngon (tính từ -i)",
+        "image_keyword": "delicious"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "ダラットは どんな 町 (まち) ですか。",
+        "a": "静かで きれいな 町です。"
+      },
+      {
+        "q": "ベトナムの 料理は どうですか。",
+        "a": "とても おいしいです。"
+      },
+      {
+        "q": "その 辞書は いいですか。",
+        "a": "はい、とても いい 辞書です。"
+      },
+      {
+        "q": "きょうは 暑いですか。",
+        "a": "いいえ、あまり 暑くないです。涼しいです。"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "奈良 (なら) は ______ 町です。(Nara là một thành phố yên tĩnh)",
+        "options": [
+          "静かな",
+          "静か",
+          "静かの",
+          "静かい"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'静か' là tính từ đuôi '-na', khi đứng trước bổ nghĩa cho danh từ ('町') phải giữ nguyên 'な' ('静かな町')."
+      },
+      {
+        "question_stem": "富士山 (ふじさん) は ______ 山です。(Núi Phú Sĩ là ngọn núi cao)",
+        "options": [
+          "高い",
+          "高いな",
+          "高いの",
+          "高く"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'高い' là tính từ đuôi '-i', đứng trực tiếp trước danh từ không thêm 'な' hay 'の'."
+      },
+      {
+        "question_stem": "この 映画は あまり ______。(Bộ phim này không thú vị lắm)",
+        "options": [
+          "おもしろいです",
+          "おもしろくないです",
+          "おもしろいじゃありません",
+          "おもしろかったです"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'あまり' đi với thể phủ định. Phủ định của tính từ đuôi '-i' ('おもしろい') là bỏ '-い' thêm '-くないです'."
+      },
+      {
+        "question_stem": "日本の 食べ物は おいしいです______、高いです。(Đồ ăn Nhật ngon nhưng đắt)",
+        "options": [
+          "が",
+          "そして",
+          "から",
+          "と"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Liên từ 'が' dùng để nối 2 mệnh đề có ý trái ngược nhau ('ngon nhưng đắt')."
+      },
+      {
+        "question_stem": "Phủ định lịch sự của tính từ đặc biệt 'いいです' (tốt) là gì?",
+        "options": [
+          "いくないです",
+          "よくないです",
+          "いいじゃありません",
+          "よくありませんでした"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Tính từ 'いい' khi chia sang thể phủ định phải đổi về gốc 'よい' -> 'よくないです'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "ダラットは _________ (yên tĩnh - shizuka) な 町です。",
+        "correct_word": "静か",
+        "first_letter_hint": "静"
+      },
+      {
+        "sentence_with_blank": "桜 (さくら) は とても _________ (đẹp - kirei) です。",
+        "correct_word": "きれい",
+        "first_letter_hint": "き"
+      },
+      {
+        "sentence_with_blank": "これは _________ (mới - atarashii) パソコンです。",
+        "correct_word": "新しい",
+        "first_letter_hint": "新"
+      },
+      {
+        "sentence_with_blank": "この 野菜の 料理は とても _________ (ngon - oishii) です。",
+        "correct_word": "おいしい",
+        "first_letter_hint": "お"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "ダラット / は / きれいな / 町 / です",
+        "correct_sentence": "ダラットは きれいな 町です。"
+      },
+      {
+        "scrambled_text": "この / 本 / は / おもしろい / です",
+        "correct_sentence": "この 本は おもしろいです。"
+      },
+      {
+        "scrambled_text": "きょう / は / あまり / 寒くない / です",
+        "correct_sentence": "きょうは あまり 寒くないです。"
+      },
+      {
+        "scrambled_text": "あの / 先生 / は / 親切な / 人です",
+        "correct_sentence": "あの 先生は 親切な 人です。"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn văn giới thiệu về thành phố Đà Lạt",
+        "passage_text": "わたしは ホアンです。わたしの 町は ダラットです。ダラットは ベトナムの 有名な 町です。あまり 大きくないですが、とても 静かで きれいな 町です。いつも 涼しい (すずしい) です。ダラットの 野菜と 果物は 新鮮で、とても おいしいです。コーヒーも 有名です。",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Đà Lạt là một thành phố như thế nào (ダラットはどんな町ですか)?",
+            "answer": "Đà Lạt không lớn lắm nhưng rất yên tĩnh, đẹp và luôn mát mẻ."
+          },
+          {
+            "id": 2,
+            "question": "Rau củ và trái cây ở Đà Lạt như thế nào?",
+            "answer": "Rất tươi và rất ngon (新鮮で、とても おいしいです)."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Nhật Minna no Nihongo|5|Bài 9: Sở thích và Năng lực (おんがくが すきです)": {
+    "tracing_pool": [
+      {
+        "word": "分かります (わかります)",
+        "phonetic": "wakarimasu",
+        "meaning_vi": "hiểu / nắm được",
+        "image_keyword": "clever"
+      },
+      {
+        "word": "好き (すき)",
+        "phonetic": "suki",
+        "meaning_vi": "thích (tính từ -na)",
+        "image_keyword": "love"
+      },
+      {
+        "word": "嫌い (きらい)",
+        "phonetic": "kirai",
+        "meaning_vi": "ghét (tính từ -na)",
+        "image_keyword": "sad"
+      },
+      {
+        "word": "上手 (じょうず)",
+        "phonetic": "jouzu",
+        "meaning_vi": "giỏi / khéo (tính từ -na)",
+        "image_keyword": "great"
+      },
+      {
+        "word": "下手 (へた)",
+        "phonetic": "heta",
+        "meaning_vi": "kém / vụng về (tính từ -na)",
+        "image_keyword": "badly"
+      },
+      {
+        "word": "料理 (りょうり)",
+        "phonetic": "ryouri",
+        "meaning_vi": "món ăn / việc nấu ăn",
+        "image_keyword": "cook"
+      },
+      {
+        "word": "音楽 (おんがく)",
+        "phonetic": "ongaku",
+        "meaning_vi": "âm nhạc",
+        "image_keyword": "music"
+      },
+      {
+        "word": "漢字 (かんじ)",
+        "phonetic": "kanji",
+        "meaning_vi": "chữ Hán (Kanji)",
+        "image_keyword": "book"
+      },
+      {
+        "word": "どうして",
+        "phonetic": "doushite",
+        "meaning_vi": "tại sao",
+        "image_keyword": "question"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "どんな スポーツが 好きですか。",
+        "a": "サッカーが 好きです。"
+      },
+      {
+        "q": "ミラーさんは 日本語が 分かりますか。",
+        "a": "はい、よく 分かります。"
+      },
+      {
+        "q": "どうして 早く 帰りますか。",
+        "a": "用事 (ようじ) が ありますから。"
+      },
+      {
+        "q": "奥さん (おくさん) は 料理が 上手ですか。",
+        "a": "はい、とても 上手です。"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "わたしは イタリア料理______ 好きです。(Tôi thích món ăn Ý)",
+        "options": [
+          "が",
+          "を",
+          "で",
+          "へ"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Trước các tính từ/động từ chỉ sở thích, năng lực, sở hữu ('好き / 嫌い / 上手 / 下手 / 分かります / あります') luôn dùng trợ từ 'が'."
+      },
+      {
+        "question_stem": "リンさんは 歌 (うた) ______ 上手です。(Bạn Linh hát rất giỏi)",
+        "options": [
+          "が",
+          "を",
+          "に",
+          "と"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Giỏi cái gì dùng 'Danh từ + が 上手です'."
+      },
+      {
+        "question_stem": "わたしは ひらがなが 分かりますが、漢字は あまり ______。(Tôi biết chữ Hiragana nhưng chữ Kanji thì không hiểu lắm)",
+        "options": [
+          "分かります",
+          "分かりません",
+          "分かりました",
+          "好きです"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Phó từ chỉ mức độ 'あまり' (không ... lắm) luôn đi kèm với vị ngữ phủ định ('分かりません')."
+      },
+      {
+        "question_stem": "時間が ありません______、タクシーで 行きます。(Vì không có thời gian nên tôi đi bằng taxi)",
+        "options": [
+          "まで",
+          "だけ",
+          "から",
+          "でも"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Liên từ 'から' đứng cuối mệnh đề thứ nhất nghĩa là 'Bởi vì ... nên ...'."
+      },
+      {
+        "question_stem": "A: ______ きのう 会社を 休みましたか。 - B: 頭が 痛かったですから。",
+        "options": [
+          "どうやって",
+          "どんな",
+          "どこ",
+          "どうして"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Câu trả lời có '～から' (bởi vì) nên câu hỏi dùng từ để hỏi lý do 'どうして' (Tại sao)."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "わたしは クラシック _________ (âm nhạc - ongaku) が 好きです。",
+        "correct_word": "音楽",
+        "first_letter_hint": "音"
+      },
+      {
+        "sentence_with_blank": "母は _________ (nấu ăn - ryouri) が とても 上手です。",
+        "correct_word": "料理",
+        "first_letter_hint": "料"
+      },
+      {
+        "sentence_with_blank": "わたしは _________ (chữ Hán - kanji) が 50字ぐらい 分かります。",
+        "correct_word": "漢字",
+        "first_letter_hint": "漢"
+      },
+      {
+        "sentence_with_blank": "_________ (Tại sao - doushite) 野菜が 好きですか。",
+        "correct_word": "どうして",
+        "first_letter_hint": "ど"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "わたしは / 音楽 / が / 好き / です",
+        "correct_sentence": "わたしは 音楽が 好きです。"
+      },
+      {
+        "scrambled_text": "マリアさん / は / ダンス / が / 上手です",
+        "correct_sentence": "マリアさんは ダンスが 上手です。"
+      },
+      {
+        "scrambled_text": "漢字 / が / 少し / 分かります",
+        "correct_sentence": "漢字が 少し 分かります。"
+      },
+      {
+        "scrambled_text": "時間が / ありません / から / 新聞を / 読みません",
+        "correct_sentence": "時間が ありませんから 新聞を 読みません。"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn văn về sở thích của Yamada và Santos",
+        "passage_text": "山田さんは スポーツと 音楽が 好きです。毎晩 ギターを 弾きます (ひきます)。山田さんは ギターが とても 上手です。サントスさんは サッカーが 好きです。でも、料理は あまり 上手じゃありません。奥さんは 料理が とても 上手です。",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Anh Yamada giỏi môn gì?",
+            "answer": "Anh ấy chơi đàn guitar rất giỏi (ギターが とても 上手です)."
+          },
+          {
+            "id": 2,
+            "question": "Trong gia đình anh Santos, ai là người nấu ăn giỏi?",
+            "answer": "Vợ của anh Santos nấu ăn rất giỏi (奥さんは 料理が とても 上手です)."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Nhật Minna no Nihongo|5|Bài 10: Sự tồn tại của người và vật (コンビニが あります)": {
+    "tracing_pool": [
+      {
+        "word": "あります",
+        "phonetic": "arimasu",
+        "meaning_vi": "có / ở (dùng cho đồ vật, cây cối)",
+        "image_keyword": "box"
+      },
+      {
+        "word": "います",
+        "phonetic": "imasu",
+        "meaning_vi": "có / ở (dùng cho người, động vật)",
+        "image_keyword": "cat"
+      },
+      {
+        "word": "上 (うえ)",
+        "phonetic": "ue",
+        "meaning_vi": "ở trên",
+        "image_keyword": "above"
+      },
+      {
+        "word": "下 (した)",
+        "phonetic": "shita",
+        "meaning_vi": "ở dưới",
+        "image_keyword": "under"
+      },
+      {
+        "word": "前 (まえ)",
+        "phonetic": "mae",
+        "meaning_vi": "phía trước",
+        "image_keyword": "infront"
+      },
+      {
+        "word": "後ろ (うしろ)",
+        "phonetic": "ushiro",
+        "meaning_vi": "phía sau",
+        "image_keyword": "under"
+      },
+      {
+        "word": "中 (なか)",
+        "phonetic": "naka",
+        "meaning_vi": "bên trong",
+        "image_keyword": "inside"
+      },
+      {
+        "word": "隣 (となり)",
+        "phonetic": "tonari",
+        "meaning_vi": "bên cạnh / sát vách",
+        "image_keyword": "beside"
+      },
+      {
+        "word": "公園 (こうえん)",
+        "phonetic": "kouen",
+        "meaning_vi": "công viên",
+        "image_keyword": "park"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "あそこに なにが ありますか。",
+        "a": "コンビニと 銀行が あります。"
+      },
+      {
+        "q": "庭 (にわ) に だれが いますか。",
+        "a": "だれも いません。猫が います。"
+      },
+      {
+        "q": "ミラーさんは どこに いますか。",
+        "a": "会議室 (かいぎしつ) に います。"
+      },
+      {
+        "q": "郵便局は どこに ありますか。",
+        "a": "駅の 前に あります。"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "つくえの 上に パソコンと 本が ______。(Trên bàn có máy tính và sách)",
+        "options": [
+          "います",
+          "あります",
+          "します",
+          "いきます"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'パソコンと本' (máy tính và sách) là đồ vật vô tri nên dùng động từ chỉ sự tồn tại 'あります'."
+      },
+      {
+        "question_stem": "いすの 下に 小さい 犬が ______。(Dưới gầm ghế có một chú chó nhỏ)",
+        "options": [
+          "あります",
+          "かります",
+          "ききます",
+          "います"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'犬' (con chó) là động vật có sự sống và tự di chuyển được nên dùng động từ 'います'."
+      },
+      {
+        "question_stem": "かばんの 中に 本______ 時計など が あります。(Trong cặp có sách, đồng hồ v.v...)",
+        "options": [
+          "と",
+          "や",
+          "か",
+          "を"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Liệt kê không hết (chỉ nêu vài ví dụ tiêu biểu, thường đi kèm 'など') dùng trợ từ 'や' (A や B など)."
+      },
+      {
+        "question_stem": "病院は 銀行と スーパーの ______に あります。(Bệnh viện nằm ở giữa ngân hàng và siêu thị)",
+        "options": [
+          "中 (なか)",
+          "上 (うえ)",
+          "間 (あいだ)",
+          "下 (した)"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'A と B の 間 (あいだ)' nghĩa là ở giữa A và B."
+      },
+      {
+        "question_stem": "教室に だれが いますか。 - だれも ______。(Không có ai cả)",
+        "options": [
+          "います",
+          "ありません",
+          "あります",
+          "いません"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Hỏi về người ('だれ') đi với 'だれも' (không ai cả) dùng phủ định 'いません'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "つくえの _________ (ở trên - ue) に 写真が あります。",
+        "correct_word": "上",
+        "first_letter_hint": "上"
+      },
+      {
+        "sentence_with_blank": "ベッドの _________ (ở dưới - shita) に 猫が います。",
+        "correct_word": "下",
+        "first_letter_hint": "下"
+      },
+      {
+        "sentence_with_blank": "駅の _________ (phía trước - mae) に 大きい 公園が あります。",
+        "correct_word": "前",
+        "first_letter_hint": "前"
+      },
+      {
+        "sentence_with_blank": "本屋の _________ (bên cạnh - tonari) に 喫茶店が あります。",
+        "correct_word": "隣",
+        "first_letter_hint": "隣"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "あそこに / コンビニ / が / あります",
+        "correct_sentence": "あそこに コンビニが あります。"
+      },
+      {
+        "scrambled_text": "つくえの / 上に / 本や / ペンが / あります",
+        "correct_sentence": "つくえの 上に 本や ペンが あります。"
+      },
+      {
+        "scrambled_text": "公園に / 子ども / が / います",
+        "correct_sentence": "公園に 子どもが います。"
+      },
+      {
+        "scrambled_text": "銀行の / 隣に / スーパーが / あります",
+        "correct_sentence": "銀行の 隣に スーパーが あります。"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn văn miêu tả khu phố quanh nhà anh Yamada",
+        "passage_text": "山田さんの うちは 新しい マンションです。マンションの 近くに 駅が あります。駅の 前に 大きい スーパーと 銀行が あります。スーパーの 隣に 本屋と きれいな 喫茶店が あります。マンションの うしろに 静かな 公園が あります。公園の 中に いつも 犬や 猫が います。",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Phía trước nhà ga (駅の前) có những gì?",
+            "answer": "Có một siêu thị lớn và ngân hàng (大きい スーパーと 銀行が あります)."
+          },
+          {
+            "id": 2,
+            "question": "Phía sau khu chung cư (マンションのうしろ) có gì?",
+            "answer": "Có một công viên yên tĩnh (静かな 公園が あります)."
+          }
+        ]
+      }
+    ]
+  }
+}

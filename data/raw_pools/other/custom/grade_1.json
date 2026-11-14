@@ -1,0 +1,372 @@
+{
+  "Luyện Thi TOEIC & TOEFL (Chuẩn ETS)|1|TOEFL Primary Step 1: School Life & Everyday Objects": {
+    "tracing_pool": [
+      {
+        "word": "calendar",
+        "phonetic": "/ˈkæl.ən.dər/",
+        "meaning_vi": "tờ lịch (xem ngày tháng)",
+        "image_keyword": "calendar"
+      },
+      {
+        "word": "scissors",
+        "phonetic": "/ˈsɪz.əz/",
+        "meaning_vi": "cái kéo (cắt giấy)",
+        "image_keyword": "scissors"
+      },
+      {
+        "word": "backpack",
+        "phonetic": "/ˈbæk.pæk/",
+        "meaning_vi": "ba lô đi học",
+        "image_keyword": "bag"
+      },
+      {
+        "word": "librarian",
+        "phonetic": "/laɪˈbreə.ri.ən/",
+        "meaning_vi": "cô thủ thư",
+        "image_keyword": "library"
+      },
+      {
+        "word": "umbrella",
+        "phonetic": "/ʌmˈbrel.ə/",
+        "meaning_vi": "chiếc ô (dù che mưa)",
+        "image_keyword": "raincoat"
+      },
+      {
+        "word": "flashlight",
+        "phonetic": "/ˈflæʃ.laɪt/",
+        "meaning_vi": "đèn pin",
+        "image_keyword": "lamp"
+      },
+      {
+        "word": "microscope",
+        "phonetic": "/ˈmaɪ.krə.skəʊp/",
+        "meaning_vi": "kính hiển vi",
+        "image_keyword": "science"
+      },
+      {
+        "word": "paintbrush",
+        "phonetic": "/ˈpeɪnt.brʌʃ/",
+        "meaning_vi": "cọ vẽ màu",
+        "image_keyword": "paint"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "You use this object to cut paper in art class.",
+        "a": "It is a pair of scissors."
+      },
+      {
+        "q": "This person helps students find books in the library.",
+        "a": "She is a librarian."
+      },
+      {
+        "q": "You carry your books and pencil case on your back in this.",
+        "a": "It is a backpack."
+      },
+      {
+        "q": "You hold this over your head when it is raining outside.",
+        "a": "It is an umbrella."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "[TOEFL Primary Riddle] You look at this on the wall to know the date, month, and day of the week. What is it?",
+        "options": [
+          "A flashlight",
+          "A paintbrush",
+          "A microscope",
+          "A calendar"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Đồ vật treo trên tường dùng để xem ngày, tháng, thứ trong tuần là tờ lịch ('calendar')."
+      },
+      {
+        "question_stem": "[TOEFL Primary] Students must be quiet here because many people are reading books. Where are they?",
+        "options": [
+          "At the playground",
+          "In the swimming pool",
+          "In the library",
+          "At the stadium"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Nơi cần giữ trật tự vì nhiều người đang đọc sách là thư viện ('library')."
+      },
+      {
+        "question_stem": "Sarah wants to paint a picture of a rainbow. She needs some watercolors and a ______.",
+        "options": [
+          "flashlight",
+          "calendar",
+          "microscope",
+          "paintbrush"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Để vẽ tranh màu nước, Sarah cần màu vẽ và một cây cọ vẽ ('paintbrush')."
+      },
+      {
+        "question_stem": "It is very dark inside the tent at night, so Tom turns on his ______.",
+        "options": [
+          "scissors",
+          "umbrella",
+          "flashlight",
+          "paintbrush"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Trời tối trong lều nên Tom bật đèn pin ('flashlight')."
+      },
+      {
+        "question_stem": "In science class, we use a ______ to look at very tiny things.",
+        "options": [
+          "backpack",
+          "calendar",
+          "umbrella",
+          "microscope"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Trong giờ Khoa học, chúng ta dùng kính hiển vi ('microscope') để quan sát những vật siêu nhỏ."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "We use sharp _________ (cái kéo) to cut colorful paper.",
+        "correct_word": "scissors",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "The _________ (thủ thư) helped me borrow a storybook.",
+        "correct_word": "librarian",
+        "first_letter_hint": "l"
+      },
+      {
+        "sentence_with_blank": "Don't forget to take your _________ (chiếc ô) because it is raining.",
+        "correct_word": "umbrella",
+        "first_letter_hint": "u"
+      },
+      {
+        "sentence_with_blank": "I put my notebooks and lunchbox inside my _________ (ba lô).",
+        "correct_word": "backpack",
+        "first_letter_hint": "b"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "use / We / scissors / to / cut / paper / .",
+        "correct_sentence": "We use scissors to cut paper."
+      },
+      {
+        "scrambled_text": "librarian / The / works / in / the / school / library / .",
+        "correct_sentence": "The librarian works in the school library."
+      },
+      {
+        "scrambled_text": "needs / She / a / paintbrush / for / art / class / .",
+        "correct_sentence": "She needs a paintbrush for art class."
+      },
+      {
+        "scrambled_text": "Look / at / the / calendar / on / the / wall / !",
+        "correct_sentence": "Look at the calendar on the wall!"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "[TOEFL Primary Notice] Greenwood Elementary School Art Contest",
+        "passage_text": "NOTICE TO ALL STUDENTS:\nThe annual School Art Contest will take place this Friday, November 14, in the Art Room (Room 105) from 2:00 PM to 4:00 PM. Students should bring their own paintbrushes, crayons, and scissors. The school will provide large white paper for everyone. First-prize winners will receive a new backpack and a box of 36 markers!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What should students bring to the Art Contest?",
+            "answer": "They should bring their own paintbrushes, crayons, and scissors."
+          },
+          {
+            "id": 2,
+            "question": "What will the first-prize winners receive?",
+            "answer": "They will receive a new backpack and a box of 36 markers."
+          }
+        ]
+      }
+    ]
+  },
+  "Luyện Thi TOEIC & TOEFL (Chuẩn ETS)|1|TOEFL Primary Step 2: Community, Professions & Schedules": {
+    "tracing_pool": [
+      {
+        "word": "veterinarian",
+        "phonetic": "/ˌvet.ər.ɪˈneə.ri.ən/",
+        "meaning_vi": "bác sĩ thú y",
+        "image_keyword": "doctor"
+      },
+      {
+        "word": "mechanic",
+        "phonetic": "/məˈkæn.ɪk/",
+        "meaning_vi": "thợ sửa xe / thợ máy",
+        "image_keyword": "car"
+      },
+      {
+        "word": "ingredient",
+        "phonetic": "/ɪnˈɡriː.di.ənt/",
+        "meaning_vi": "nguyên liệu nấu ăn",
+        "image_keyword": "flour"
+      },
+      {
+        "word": "passenger",
+        "phonetic": "/ˈpæs.ən.dʒər/",
+        "meaning_vi": "hành khách",
+        "image_keyword": "bus"
+      },
+      {
+        "word": "appointment",
+        "phonetic": "/əˈpɔɪnt.mənt/",
+        "meaning_vi": "cuộc hẹn (với bác sĩ/nha sĩ)",
+        "image_keyword": "calendar"
+      },
+      {
+        "word": "pharmacy",
+        "phonetic": "/ˈfɑː.mə.si/",
+        "meaning_vi": "hiệu thuốc tây",
+        "image_keyword": "medicine"
+      },
+      {
+        "word": "exhibition",
+        "phonetic": "/ˌek.sɪˈbɪʃ.ən/",
+        "meaning_vi": "buổi triển lãm",
+        "image_keyword": "museum"
+      },
+      {
+        "word": "recycle",
+        "phonetic": "/ˌriːˈsaɪ.kəl/",
+        "meaning_vi": "tái chế rác thải",
+        "image_keyword": "trashcan"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "When your pet dog or cat is sick, who do you take it to?",
+        "a": "To a veterinarian."
+      },
+      {
+        "q": "When your father's car has an engine problem, who fixes it?",
+        "a": "A mechanic at the garage."
+      },
+      {
+        "q": "Where do people go to buy medicine when they have a cold?",
+        "a": "They go to a pharmacy."
+      },
+      {
+        "q": "Why should we put plastic bottles and paper into special bins?",
+        "a": "To recycle them and protect the Earth."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "[TOEFL Primary Step 2] This person repairs cars and trucks at a garage. Who is he?",
+        "options": [
+          "A veterinarian",
+          "A mechanic",
+          "A librarian",
+          "A passenger"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Người sửa chữa ô tô tại gara là thợ máy ('mechanic')."
+      },
+      {
+        "question_stem": "Before baking a cake, you need to buy all the ______, such as flour, sugar, and butter.",
+        "options": [
+          "passengers",
+          "appointments",
+          "exhibitions",
+          "ingredients"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Bột mì, đường, bơ là các nguyên liệu làm bánh ('ingredients')."
+      },
+      {
+        "question_stem": "All ______ on the bus must wear their seatbelts during the trip.",
+        "options": [
+          "ingredients",
+          "passengers",
+          "pharmacies",
+          "mechanics"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Tất cả hành khách ('passengers') trên xe buýt phải thắt dây an toàn."
+      },
+      {
+        "question_stem": "David has a toothache, so his mother made an ______ with the dentist at 3:00 PM.",
+        "options": [
+          "appointment",
+          "exhibition",
+          "ingredient",
+          "umbrella"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cụm từ cố định: 'make an appointment with the dentist' (đặt lịch hẹn khám với nha sĩ)."
+      },
+      {
+        "question_stem": "Our class visited a dinosaur ______ at the City Science Museum yesterday.",
+        "options": [
+          "pharmacy",
+          "mechanic",
+          "passenger",
+          "exhibition"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'dinosaur exhibition' nghĩa là buổi triển lãm khủng long tại bảo tàng."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "A _________ (bác sĩ thú y) takes care of sick animals.",
+        "correct_word": "veterinarian",
+        "first_letter_hint": "v"
+      },
+      {
+        "sentence_with_blank": "The _________ (thợ máy) checked the tires and engine of our car.",
+        "correct_word": "mechanic",
+        "first_letter_hint": "m"
+      },
+      {
+        "sentence_with_blank": "We should _________ (tái chế) glass bottles, cans, and old newspapers.",
+        "correct_word": "recycle",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "She went to the _________ (hiệu thuốc) to get some cough medicine.",
+        "correct_word": "pharmacy",
+        "first_letter_hint": "p"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "mechanic / The / fixed / our / car / yesterday / .",
+        "correct_sentence": "The mechanic fixed our car yesterday."
+      },
+      {
+        "scrambled_text": "have / I / an / appointment / with / the / dentist / .",
+        "correct_sentence": "I have an appointment with the dentist."
+      },
+      {
+        "scrambled_text": "must / We / recycle / plastic / bottles / and / paper / .",
+        "correct_sentence": "We must recycle plastic bottles and paper."
+      },
+      {
+        "scrambled_text": "passengers / The / are / waiting / at / the / station / .",
+        "correct_sentence": "The passengers are waiting at the station."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "[TOEFL Primary Step 2 Email] Community Recycling Day",
+        "passage_text": "Dear Students and Parents,\nThis Saturday, November 14, Oakwood School will hold its Green Community Recycling Day from 8:30 AM to 11:30 AM in the schoolyard. Please bring old newspapers, cardboard boxes, clean plastic bottles, and aluminum cans. Money raised from recycling will be donated to the local animal shelter to help veterinarians buy food and medicine for homeless dogs and cats!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What items should students and parents bring on Saturday?",
+            "answer": "They should bring old newspapers, cardboard boxes, clean plastic bottles, and aluminum cans."
+          },
+          {
+            "id": 2,
+            "question": "How will the money raised from recycling be used?",
+            "answer": "It will be donated to the local animal shelter to help veterinarians buy food and medicine for animals."
+          }
+        ]
+      }
+    ]
+  }
+}

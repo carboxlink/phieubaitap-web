@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nghe Phát Âm &amp; Đáp Án | {{ ws.worksheet_title }}</title>
+    <link rel="stylesheet" href="/print_engine/ads.css">
+    <link rel="stylesheet" href="/print_engine/voice.css">
+    {{ ad_head }}
+    <style>
+        body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 640px; margin: 16px auto; padding: 12px; background: #f1f5f9; color: #0f172a; }
+        .qr-card { border: 2px solid #3b82f6; border-radius: 12px; padding: 18px; background: #fff; }
+        .qr-card h2 { margin-top: 0; color: #1e3a8a; }
+        .qr-meta { font-size: 13px; color: #64748b; margin-top: -8px; }
+        .qr-word { margin: 5px; padding: 10px 16px; font-size: 16px; border-radius: 10px; border: 1px solid #3b82f6; background: #eff6ff; cursor: pointer; font-weight: 600; min-height: 44px; }
+        .qr-play { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 8px 16px; border: none; border-radius: 10px; background: #2563eb; color: #fff; font-size: 15px; font-weight: 800; cursor: pointer; }
+        .qr-section { margin-top: 16px; padding: 12px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 10px; }
+        .qr-section h4 { margin: 0 0 8px; display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+        .qr-section p { font-size: 15px; line-height: 1.6; color: #334155; margin: 8px 0 0; }
+        .qr-line { display: flex; align-items: flex-start; gap: 8px; padding: 6px 0; border-top: 1px dashed #e2e8f0; font-size: 15px; line-height: 1.5; }
+        .qr-line:first-of-type { border-top: none; }
+        .qr-mini { flex: 0 0 auto; min-width: 40px; min-height: 40px; border: 1px solid #93c5fd; border-radius: 8px; background: #eff6ff; cursor: pointer; font-size: 17px; }
+        .qr-answers { background: #f0fdf4; border: 1px solid #86efac; border-radius: 8px; padding: 12px; }
+        .qr-answers summary { font-weight: bold; color: #166534; cursor: pointer; }
+        .qr-answers div { font-size: 13.5px; line-height: 1.6; margin-top: 6px; }
+        .qr-cta { display: inline-block; background: #10b981; color: #fff; padding: 10px 20px; border-radius: 6px; text-decoration: none; font-weight: bold; }
+        .qr-ad { margin: 14px 0; }
+        .qr-voice { margin-top: 10px; }
+        .qr-voice > summary { cursor: pointer; font-weight: 700; color: #2563eb; min-height: 36px; }
+    </style>
+</head>
+
+<body>
+    <div class="qr-card">
+        <h2>{{ ws.worksheet_title }}</h2>
+        <p class="qr-meta">Bộ sách: <b>{{ ws.book_series }}</b> – Lớp {{ ws.grade }}</p>
+
+        <details class="qr-voice" id="qr-voice-panel">
+            <summary>🔊 Giọng đọc &amp; tốc độ</summary>
+            <div id="qr-voice-settings" class="vc-box"></div>
+        </details>
+
+        <div class="qr-section">
+            <h4><span>🎧 1. Bấm vào từ để nghe</span>
+                <button class="qr-play" type="button" onclick="speakList('.qr-word', 1200)">▶ Nghe lần lượt</button></h4>
+            {% for w in ws.audio_vocabulary_list %}
+            <button class="qr-word" type="button" data-text="{{ w }}" onclick="speakText(this.dataset.text)">🔊 {{ w }}</button>
+            {% endfor %}
+        </div>
+
+        {% if dialogues %}
+        <div class="qr-section">
+            <h4><span>💬 2. Nghe hỏi – đáp</span>
+                <button class="qr-play" type="button" onclick="speakList('.qr-dlg', 900)">▶ Nghe cả đoạn</button></h4>
+            {% for q, a in dialogues %}
+            <div class="qr-line">
+                <button class="qr-mini qr-dlg" type="button" data-text="{{ q }}" onclick="speakText(this.dataset.text)" aria-label="Nghe câu hỏi">🔊</button>
+                <span><b>{{ q }}</b></span>
+            </div>
+            <div class="qr-line" style="padding-left:24px;">
+                <button class="qr-mini qr-dlg" type="button" data-text="{{ a }}" onclick="speakText(this.dataset.text)" aria-label="Nghe câu trả lời">🔊</button>
+                <span>{{ a }}</span>
+            </div>
+            {% endfor %}
+        </div>
+        {% endif %}
+
+        <!-- Quảng cáo 1: sau phần nghe (người dùng đã dùng xong nội dung chính) -->
+        <div class="qr-ad">{{ ad_slot('qr_top', 'banner') }}</div>
+
+        {% if ws.reading_section %}
+        <div class="qr-section">
+            <h4><span>📖 3. Bài đọc: {{ ws.reading_section.passage_title }}</span>
+                <button class="qr-play" type="button" data-text="{{ ws.reading_section.passage_text }}"
+                    onclick="speakText(this.dataset.text)">▶ Nghe cả bài</button></h4>
+            <p>{{ ws.reading_section.passage_text }}</p>
+            {% for rq in ws.reading_section.questions %}
+            <div class="qr-line">
+                <button class="qr-mini" type="button" data-text="{{ rq.question }}" onclick="speakText(this.dataset.text)" aria-label="Nghe câu hỏi">🔊</button>
+                <span><b>{{ rq.id }}.</b> {{ rq.question }}</span>
+            </div>
+            {% endfor %}
+        </div>
+        <!-- Quảng cáo 2: chỉ khi trang đủ dài (có bài đọc) để giữ tỉ lệ nội dung > quảng cáo -->
+        <div class="qr-ad">{{ ad_slot('qr_mid', 'banner') }}</div>
+        {% endif %}
+
+        <hr style="margin:18px 0; border:none; border-top:1px solid #e2e8f0;">
+        <details class="qr-answers">
+            <summary>✅ Xem đáp án chi tiết (dành cho Phụ huynh &amp; Giáo viên)</summary>
+            <div><b>Nối:</b> {{ match_ans }}</div>
+            <div><b>Trắc nghiệm:</b> {{ mcq_ans }}</div>
+            <div><b>Điền từ:</b> {{ fill_ans }}</div>
+            <div><b>Sắp xếp câu:</b>
+                {% for s in ws.scramble_section %}<br><b>{{ s.id }}.</b> {{ s.correct_sentence }}{% endfor %}
+            </div>
+            {% if ws.reading_section %}
+            <div><b>Đọc hiểu:</b>
+                {% for rq in ws.reading_section.questions %}<br><b>{{ rq.id }}.</b> {{ rq.answer }}{% endfor %}
+            </div>
+            {% endif %}
+        </details>
+
+        <div style="margin-top:16px; text-align:center;">
+            <a class="qr-cta" href="/">✨ Tạo phiếu bài tập miễn phí tại {{ brand_display }}</a>
+        </div>
+    </div>
+
+    <!-- Quảng cáo 3: cuối trang -->
+    <div class="qr-ad">{{ ad_slot('qr_bottom', 'banner') }}</div>
+
+    <script id="qr-ctx" type="application/json">{{ {"lang": speech_lang} | tojson | safe }}</script>
+    <script src="/print_engine/voice.js"></script>
+    <script>
+        const QR_LANG = JSON.parse(document.getElementById("qr-ctx").textContent).lang || "en-US";
+        if (window.PBTVoice) PBTVoice.init(QR_LANG);
+        function speakText(t) {
+            if (!t) return;
+            if (window.PBTVoice) { PBTVoice.speak(t); return; }
+            if (!("speechSynthesis" in window)) return;
+            window.speechSynthesis.cancel();
+            const u = new SpeechSynthesisUtterance(t);
+            u.lang = QR_LANG;
+            u.rate = 0.85;
+            window.speechSynthesis.speak(u);
+        }
+        /** Đọc lần lượt mọi nút trong 1 phần (luyện nghe), mỗi mục cách nhau gapMs. */
+        function speakList(selector, gapMs) {
+            const texts = [...document.querySelectorAll(selector)].map(b => b.dataset.text).filter(Boolean);
+            if (window.PBTVoice && texts.length) PBTVoice.speak(texts, gapMs);
+        }
+        document.getElementById("qr-voice-panel").addEventListener("toggle", function () {
+            if (this.open && window.PBTVoice) PBTVoice.mountSettings(document.getElementById("qr-voice-settings"));
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,353 @@
+{
+  "Tiếng Việt Tiểu Học (Kết Nối Tri Thức)|1|Tuần 10: Luyện Chính Tả (s/x, ch/tr) & Ghép Câu": {
+    "tracing_pool": [
+      {
+        "word": "chim sẻ",
+        "phonetic": "âm ch - s",
+        "meaning_vi": "loài chim nhỏ",
+        "image_keyword": "sparrow"
+      },
+      {
+        "word": "cây tre",
+        "phonetic": "âm tr",
+        "meaning_vi": "cây tre làng",
+        "image_keyword": "bamboo"
+      },
+      {
+        "word": "dòng sông",
+        "phonetic": "âm s",
+        "meaning_vi": "con sông quê",
+        "image_keyword": "river"
+      },
+      {
+        "word": "mùa xuân",
+        "phonetic": "âm x",
+        "meaning_vi": "mùa đầu năm",
+        "image_keyword": "spring"
+      },
+      {
+        "word": "chăm chỉ",
+        "phonetic": "âm ch",
+        "meaning_vi": "siêng năng học tập",
+        "image_keyword": "study"
+      },
+      {
+        "word": "bầu trời",
+        "phonetic": "âm tr",
+        "meaning_vi": "trời xanh cao",
+        "image_keyword": "sky"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Con chim chiền chiện",
+        "a": "bay lượn giữa trời xanh."
+      },
+      {
+        "q": "Đàn cá nhỏ",
+        "a": "tung tăng bơi dưới hồ nước."
+      },
+      {
+        "q": "Em bé chăm ngoan",
+        "a": "ngồi tập viết chữ đẹp."
+      },
+      {
+        "q": "Hàng tre xanh mát",
+        "a": "rì rào đón gió chiều."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Điền âm đúng vào chỗ trống: 'Chim ______ẻ hót líu lo trên cành.'",
+        "options": [
+          "s",
+          "x",
+          "ch",
+          "tr"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Viết đúng chính tả là 'chim sẻ' (âm s)."
+      },
+      {
+        "question_stem": "Từ nào dưới đây viết ĐÚNG chính tả?",
+        "options": [
+          "chong xáng",
+          "trong sáng",
+          "trong xáng",
+          "chong sáng"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'trong sáng' viết với âm 'tr' và âm 's'."
+      },
+      {
+        "question_stem": "Điền vào chỗ trống: 'Mặt ______ời mọc ở đằng đông.'",
+        "options": [
+          "tr",
+          "ch",
+          "s",
+          "x"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Viết đúng chính tả là 'Mặt trời' (âm tr)."
+      },
+      {
+        "question_stem": "Điền chữ 'c' hoặc 'k': 'Mẹ kể cho bé nghe câu chuyện ______ổ tích.'",
+        "options": [
+          "c",
+          "k",
+          "q",
+          "gh"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Trước nguyên âm 'ô' dùng chữ 'c' (cổ tích). Chỉ dùng 'k' trước e, ê, i."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Bé siêng năng tập viết chữ sạch đẹp mỗi _________. (ngày/đêm)",
+        "correct_word": "ngày",
+        "first_letter_hint": "n"
+      },
+      {
+        "sentence_with_blank": "Buổi sáng, ông mặt _________ tỏa nắng ấm áp.",
+        "correct_word": "trời",
+        "first_letter_hint": "tr"
+      },
+      {
+        "sentence_with_blank": "Cánh đồng lúa chín vàng ươm như tấm _________.",
+        "correct_word": "thảm",
+        "first_letter_hint": "th"
+      },
+      {
+        "sentence_with_blank": "Em rất yêu mái _________ Tiểu học của em.",
+        "correct_word": "trường",
+        "first_letter_hint": "tr"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "Em / bài / học / chăm chỉ / rất / .",
+        "correct_sentence": "Em học bài rất chăm chỉ."
+      },
+      {
+        "scrambled_text": "trên / Chim sẻ / hót / cành cây / .",
+        "correct_sentence": "Chim sẻ hót trên cành cây."
+      },
+      {
+        "scrambled_text": "đưa / Mẹ / tới trường / bé / .",
+        "correct_sentence": "Mẹ đưa bé tới trường."
+      },
+      {
+        "scrambled_text": "Đàn / cá / bơi / dưới / hồ / .",
+        "correct_sentence": "Đàn cá bơi dưới hồ."
+      },
+      {
+        "scrambled_text": "Bầu / trời / mùa / xuân / rất / đẹp / .",
+        "correct_sentence": "Bầu trời mùa xuân rất đẹp."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn văn ngắn và trả lời câu hỏi",
+        "passage_text": "Sáng chủ nhật, Hà cùng mẹ ra vườn tưới cây. Trong vườn, cây hoa hồng đã nở những bông hoa đỏ thắm. Trên cành cây khế, đôi chim sâu nhảy nhót bắt sâu cho lá.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Sáng chủ nhật, Hà cùng mẹ làm gì?",
+            "answer": "Hà cùng mẹ ra vườn tưới cây."
+          },
+          {
+            "id": 2,
+            "question": "Đôi chim sâu làm gì trên cành cây khế?",
+            "answer": "Đôi chim sâu nhảy nhót bắt sâu cho lá."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Việt Tiểu Học (Kết Nối Tri Thức)|1|Tuần 18: Quy Tắc Chính Tả (c/k/q, ng/ngh, g/gh) & Vần Khó": {
+    "tracing_pool": [
+      {
+        "word": "con kiến",
+        "phonetic": "k + i, e, ê",
+        "meaning_vi": "viết chữ k trước i, e, ê",
+        "image_keyword": "bug"
+      },
+      {
+        "word": "con cua",
+        "phonetic": "c + a, o, ô, ơ, u, ư",
+        "meaning_vi": "viết chữ c trước a, o, u...",
+        "image_keyword": "sea"
+      },
+      {
+        "word": "củ nghệ",
+        "phonetic": "ngh + i, e, ê",
+        "meaning_vi": "viết ngh trước i, e, ê",
+        "image_keyword": "vegetables"
+      },
+      {
+        "word": "con ngựa",
+        "phonetic": "ng + a, o, ô, ơ, u, ư",
+        "meaning_vi": "viết ng trước a, o, u...",
+        "image_keyword": "horse"
+      },
+      {
+        "word": "cái ghế",
+        "phonetic": "gh + i, e, ê",
+        "meaning_vi": "viết gh trước i, e, ê",
+        "image_keyword": "chair"
+      },
+      {
+        "word": "con gà",
+        "phonetic": "g + a, o, ô, ơ, u, ư",
+        "meaning_vi": "viết g trước a, o, u...",
+        "image_keyword": "bird"
+      },
+      {
+        "word": "quả cam",
+        "phonetic": "qu + âm đệm u",
+        "meaning_vi": "chữ q luôn đi với u",
+        "image_keyword": "juice"
+      },
+      {
+        "word": "bông hoa",
+        "phonetic": "vần oa",
+        "meaning_vi": "bông hoa tươi thắm",
+        "image_keyword": "flower"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Đứng trước các nguyên âm i, e, ê ta viết chữ gì?",
+        "a": "Viết chữ k, gh, ngh."
+      },
+      {
+        "q": "Chữ cái 'q' trong tiếng Việt luôn phải đi kèm với chữ gì?",
+        "a": "Luôn đi kèm với chữ 'u' thành 'qu'."
+      },
+      {
+        "q": "Chú mèo mướp đang làm gì?",
+        "a": "Đang nằm sưởi nắng bên hiên nhà."
+      },
+      {
+        "q": "Bé làm gì trước khi đi ngủ?",
+        "a": "Bé đánh răng sạch sẽ và chúc bố mẹ ngủ ngon."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Điền chữ cái đúng vào chỗ trống: 'dòng ______ênh xanh mát'.",
+        "options": [
+          "c",
+          "q",
+          "g",
+          "k"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Đứng trước nguyên âm 'ê' (kênh) bắt buộc phải dùng chữ 'k', không dùng 'c'."
+      },
+      {
+        "question_stem": "Điền âm đầu đúng vào chỗ trống: 'lắng ______e cô giáo giảng bài'.",
+        "options": [
+          "ngh",
+          "ng",
+          "gh",
+          "g"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Đứng trước nguyên âm 'e' (nghe) bắt buộc phải viết 'ngh'."
+      },
+      {
+        "question_stem": "Điền âm đầu đúng vào chỗ trống: '______i nhớ lời thầy cô'.",
+        "options": [
+          "g",
+          "ng",
+          "ngh",
+          "gh"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Đứng trước nguyên âm 'i' (ghi) bắt buộc phải viết 'gh'."
+      },
+      {
+        "question_stem": "Từ nào sau đây viết ĐÚNG chính tả tiếng Việt?",
+        "options": [
+          "cể chuyện",
+          "ngỉ hè",
+          "kể chuyện",
+          "gế gỗ"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'kể chuyện' viết đúng vì trước 'ê' dùng 'k' (các từ còn lại sai: nghỉ hè, ghế gỗ)."
+      },
+      {
+        "question_stem": "Điền từ thích hợp: 'Món quà ______ giá'.",
+        "options": [
+          "cúi",
+          "quý",
+          "kí",
+          "quí"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'quý giá' nghĩa là rất có giá trị, đáng trân trọng."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Bà kể chuyện cổ tích cho bé _________ (ng/ngh + e).",
+        "correct_word": "nghe",
+        "first_letter_hint": "n"
+      },
+      {
+        "sentence_with_blank": "Bé ngồi ngay ngắn trên chiếc _________ (g/gh + ế) gỗ.",
+        "correct_word": "ghế",
+        "first_letter_hint": "g"
+      },
+      {
+        "sentence_with_blank": "Đàn _________ (c/k + iến) chăm chỉ tha mồi về tổ.",
+        "correct_word": "kiến",
+        "first_letter_hint": "k"
+      },
+      {
+        "sentence_with_blank": "Em rất yêu _________ (qu + ê) hương tươi đẹp của em.",
+        "correct_word": "quê",
+        "first_letter_hint": "q"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "Em / lắng / nghe / cô / giáo / giảng / bài / .",
+        "correct_sentence": "Em lắng nghe cô giáo giảng bài."
+      },
+      {
+        "scrambled_text": "Bà / ngoại / kể / chuyện / cổ / tích / .",
+        "correct_sentence": "Bà ngoại kể chuyện cổ tích."
+      },
+      {
+        "scrambled_text": "Đàn / ngựa / đang / gặm / cỏ / trên / đồi / .",
+        "correct_sentence": "Đàn ngựa đang gặm cỏ trên đồi."
+      },
+      {
+        "scrambled_text": "Bé / tặng / mẹ / bông / hoa / điểm / mười / .",
+        "correct_sentence": "Bé tặng mẹ bông hoa điểm mười."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn văn: Kỳ nghỉ hè ở quê ngoại",
+        "passage_text": "Nghỉ hè, bố mẹ cho Hà về thăm quê ngoại. Nhà bà ngoại có hàng cau cao vút và giàn hoa thiên lý tỏa hương thơm ngát. Buổi tối, Hà ngồi trên chiếc ghế tre ngoài sân, vừa ngắm trăng sáng vừa lắng nghe bà kể chuyện cổ tích. Hà rất yêu quê ngoại của mình.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Nghỉ hè, bố mẹ cho bạn Hà đi đâu?",
+            "answer": "Bố mẹ cho Hà về thăm quê ngoại."
+          },
+          {
+            "id": 2,
+            "question": "Buổi tối, Hà ngồi trên ghế tre ngoài sân để làm gì?",
+            "answer": "Hà vừa ngắm trăng sáng vừa lắng nghe bà kể chuyện cổ tích."
+          }
+        ]
+      }
+    ]
+  }
+}

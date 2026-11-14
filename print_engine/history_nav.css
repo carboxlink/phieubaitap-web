@@ -1,0 +1,22 @@
+/* Nút "Quay lại đề trước" (history_nav.js) — nút phụ, viền, nằm dưới nút xanh "Tạo đề mới" */
+.btn-tool.btn-prev-worksheet {
+    width: 100%;
+    background: transparent;
+    color: #e2e8f0;
+    border: 1.5px solid #64748b;
+    font-size: 14px;
+    font-weight: 700;
+    min-height: 42px;
+}
+.btn-tool.btn-prev-worksheet:hover:not(:disabled) {
+    background: rgba(148, 163, 184, 0.15);
+    filter: none;
+}
+.btn-tool.btn-prev-worksheet:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+@media print {
+    .btn-prev-worksheet { display: none !important; }
+}
+

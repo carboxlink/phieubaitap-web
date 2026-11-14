@@ -1,0 +1,4526 @@
+{
+  "Global Success|5|Unit 11: Family Time": {
+    "tracing_pool": [
+      {
+        "word": "collect seashells",
+        "phonetic": "/kəˈlekt ˈsiː.ʃelz/",
+        "meaning_vi": "nhặt vỏ sò",
+        "image_keyword": "seashells"
+      },
+      {
+        "word": "walk on the beach",
+        "phonetic": "/wɔːk ɒn ðə biːtʃ/",
+        "meaning_vi": "đi dạo trên bãi biển",
+        "image_keyword": "beach"
+      },
+      {
+        "word": "take a boat trip",
+        "phonetic": "/teɪk ə bəʊt trɪp/",
+        "meaning_vi": "đi du thuyền",
+        "image_keyword": "boat"
+      },
+      {
+        "word": "buy souvenirs",
+        "phonetic": "/baɪ ˌsuː.vənˈɪəz/",
+        "meaning_vi": "mua quà lưu niệm",
+        "image_keyword": "souvenir"
+      },
+      {
+        "word": "see interesting places",
+        "phonetic": "/siː ˈɪn.trəs.tɪŋ ˈpleɪ.sɪz/",
+        "meaning_vi": "thăm các địa điểm thú vị",
+        "image_keyword": "places"
+      },
+      {
+        "word": "take photos",
+        "phonetic": "/teɪk ˈfəʊ.təʊz/",
+        "meaning_vi": "chụp ảnh",
+        "image_keyword": "photos"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Did you swim in the sea?",
+        "a": "Yes, I did. I swam with my mother."
+      },
+      {
+        "q": "What did your family do in Ha Long Bay?",
+        "a": "We took a boat trip around the bay."
+      },
+      {
+        "q": "What did you do on the beach?",
+        "a": "We collected seashells and walked on the beach."
+      },
+      {
+        "q": "Did your parents buy souvenirs?",
+        "a": "Yes, they bought some nice postcards."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "______ you collect seashells on the beach yesterday? - Yes, I did.",
+        "options": [
+          "Do",
+          "Were",
+          "Are",
+          "Did"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Câu hỏi quá khứ đơn với động từ thường 'collect' dùng trợ động từ 'Did'."
+      },
+      {
+        "question_stem": "What did your family do in Ha Long Bay? - We ______ a boat trip around the bay.",
+        "options": [
+          "take",
+          "taking",
+          "took",
+          "takes"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Quá khứ đơn của động từ bất quy tắc 'take' là 'took' (took a boat trip)."
+      },
+      {
+        "question_stem": "Last summer, my family ______ some souvenirs for our friends.",
+        "options": [
+          "bought",
+          "buy",
+          "buying",
+          "walked"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Quá khứ đơn của 'buy' (mua) là 'bought'."
+      },
+      {
+        "question_stem": "We ______ on the beach and took many photos yesterday morning.",
+        "options": [
+          "walked",
+          "walk",
+          "walking",
+          "walks"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Thì quá khứ đơn động từ 'walk' thêm '-ed' thành 'walked'."
+      },
+      {
+        "question_stem": "Did you swim in the sea? - Yes, I did. I ______ with my brother.",
+        "options": [
+          "swim",
+          "swimming",
+          "swam",
+          "swims"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Quá khứ đơn của 'swim' là 'swam'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "We _________ (đã nhặt) seashells on the beach.",
+        "correct_word": "collected",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "My family took a _________ (chuyến tàu/thuyền) trip around the bay.",
+        "correct_word": "boat",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "We bought some nice _________ (quà lưu niệm) in Nha Trang.",
+        "correct_word": "souvenirs",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "What did your family _________ (đã làm) in Da Nang?",
+        "correct_word": "do",
+        "first_letter_hint": "d"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "you / Did / swim / with / your / mother / ?",
+        "correct_sentence": "Did you swim with your mother?"
+      },
+      {
+        "scrambled_text": "did / What / your / family / do / in / Ha / Long / ?",
+        "correct_sentence": "What did your family do in Ha Long?"
+      },
+      {
+        "scrambled_text": "took / We / a / boat / trip / around / the / bay / .",
+        "correct_sentence": "We took a boat trip around the bay."
+      },
+      {
+        "scrambled_text": "collected / We / seashells / on / the / beach / .",
+        "correct_sentence": "We collected seashells on the beach."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Mai's family trip",
+        "passage_text": "Last summer, Mai and her family went to Ha Long Bay. On the first day, they walked on the beach and collected colourful seashells. On the second day, they took a boat trip around the bay and saw many interesting caves. Before going home, they bought some souvenirs for their grandparents.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What did Mai's family do on the first day?",
+            "answer": "They walked on the beach and collected colourful seashells."
+          },
+          {
+            "id": 2,
+            "question": "What did they do on the second day?",
+            "answer": "They took a boat trip around the bay and saw many interesting caves."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|5|Unit 12: Our Tet Holiday": {
+    "tracing_pool": [
+      {
+        "word": "decorate the house",
+        "phonetic": "/ˈdek.ə.reɪt ðə haʊs/",
+        "meaning_vi": "trang trí nhà cửa",
+        "image_keyword": "decorate"
+      },
+      {
+        "word": "make banh chung",
+        "phonetic": "/meɪk bæn tʃʊŋ/",
+        "meaning_vi": "gói bánh chưng",
+        "image_keyword": "banhchung"
+      },
+      {
+        "word": "do the shopping",
+        "phonetic": "/duː ðə ˈʃɒp.ɪŋ/",
+        "meaning_vi": "đi mua sắm Tết",
+        "image_keyword": "shopping"
+      },
+      {
+        "word": "peach blossoms",
+        "phonetic": "/piːtʃ ˈblɒs.əmz/",
+        "meaning_vi": "hoa đào",
+        "image_keyword": "peach"
+      },
+      {
+        "word": "fireworks show",
+        "phonetic": "/ˈfaɪə.wɜːks ʃəʊ/",
+        "meaning_vi": "màn bắn pháo hoa",
+        "image_keyword": "fireworks"
+      },
+      {
+        "word": "flower festival",
+        "phonetic": "/ˈflaʊ.ər ˈfes.tɪ.vəl/",
+        "meaning_vi": "lễ hội hoa",
+        "image_keyword": "flowers"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Will you decorate the house for Tet?",
+        "a": "Yes, I will."
+      },
+      {
+        "q": "Will you buy a branch of peach blossoms?",
+        "a": "No, I won't. I'll buy some yellow apricot blossoms."
+      },
+      {
+        "q": "Where will you go at Tet?",
+        "a": "I'll go to my grandparents' house in the countryside."
+      },
+      {
+        "q": "What will you do on New Year's Eve?",
+        "a": "We'll watch a fireworks show."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "______ you make banh chung for Tet? - Yes, I will.",
+        "options": [
+          "Do",
+          "Did",
+          "Will",
+          "Are"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Hỏi dự định trong tương lai cho dịp Tết dùng 'Will you...?'."
+      },
+      {
+        "question_stem": "Will you do the shopping tomorrow? - No, I ______.",
+        "options": [
+          "will",
+          "won't",
+          "don't",
+          "didn't"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Trả lời phủ định cho 'Will you...?' là 'No, I won't.' (viết tắt của will not)."
+      },
+      {
+        "question_stem": "Where will you go ______ Tet? - I'll go to a flower festival.",
+        "options": [
+          "in",
+          "at",
+          "on",
+          "to"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Cụm từ cố định: 'at Tet' (vào dịp Tết)."
+      },
+      {
+        "question_stem": "Before Tet, my family will ______ the house with flowers and pictures.",
+        "options": [
+          "make",
+          "watch",
+          "decorate",
+          "go"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'decorate the house' nghĩa là trang trí nhà cửa."
+      },
+      {
+        "question_stem": "My mother will buy a branch of peach ______ for Tet.",
+        "options": [
+          "shows",
+          "festivals",
+          "parties",
+          "blossoms"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'a branch of peach blossoms' nghĩa là một cành hoa đào."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Will you _________ (trang trí) the house for Tet? - Yes, I will.",
+        "correct_word": "decorate",
+        "first_letter_hint": "d"
+      },
+      {
+        "sentence_with_blank": "My father will make _________ (bánh chưng) before Tet.",
+        "correct_word": "banh chung",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "Where will you go at Tet? - I'll go to a _________ (lễ hội hoa).",
+        "correct_word": "flower festival",
+        "first_letter_hint": "f"
+      },
+      {
+        "sentence_with_blank": "We will watch a _________ (pháo hoa) show on New Year's Eve.",
+        "correct_word": "fireworks",
+        "first_letter_hint": "f"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "you / Will / decorate / the / house / for / Tet / ?",
+        "correct_sentence": "Will you decorate the house for Tet?"
+      },
+      {
+        "scrambled_text": "will / Where / you / go / at / Tet / ?",
+        "correct_sentence": "Where will you go at Tet?"
+      },
+      {
+        "scrambled_text": "go / I'll / to / my / grandparents' / house / .",
+        "correct_sentence": "I'll go to my grandparents' house."
+      },
+      {
+        "scrambled_text": "make / We / will / banh / chung / .",
+        "correct_sentence": "We will make banh chung."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Phong's Tet holiday plans",
+        "passage_text": "Tet is coming soon! Before Tet, Phong and his mother will do the shopping and buy some roses. His father will buy a branch of peach blossoms. They will decorate the house together and make banh chung. At Tet, they will visit their grandparents and watch a fireworks show.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What will Phong and his mother do before Tet?",
+            "answer": "They will do the shopping and buy some roses."
+          },
+          {
+            "id": 2,
+            "question": "What will Phong's family do at Tet?",
+            "answer": "They will visit their grandparents and watch a fireworks show."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|5|Unit 13: Our Special Days": {
+    "tracing_pool": [
+      {
+        "word": "Children's Day",
+        "phonetic": "/ˈtʃɪl.drənz deɪ/",
+        "meaning_vi": "Ngày Quốc tế Thiếu nhi",
+        "image_keyword": "children"
+      },
+      {
+        "word": "Teachers' Day",
+        "phonetic": "/ˈtiː.tʃəz deɪ/",
+        "meaning_vi": "Ngày Nhà giáo",
+        "image_keyword": "teachersday"
+      },
+      {
+        "word": "Mid-Autumn Festival",
+        "phonetic": "/ˌmɪdˈɔː.təm ˈfes.tɪ.vəl/",
+        "meaning_vi": "Tết Trung thu",
+        "image_keyword": "midautumn"
+      },
+      {
+        "word": "Sports Day",
+        "phonetic": "/ˈspɔːts deɪ/",
+        "meaning_vi": "Ngày hội Thể thao",
+        "image_keyword": "sports"
+      },
+      {
+        "word": "apple juice",
+        "phonetic": "/ˈæp.əl dʒuːs/",
+        "meaning_vi": "nước ép táo",
+        "image_keyword": "juice"
+      },
+      {
+        "word": "milk tea",
+        "phonetic": "/ˈmɪlk ˌtiː/",
+        "meaning_vi": "trà sữa",
+        "image_keyword": "milktea"
+      },
+      {
+        "word": "pizza",
+        "phonetic": "/ˈpiːt.sə/",
+        "meaning_vi": "bánh pi-da",
+        "image_keyword": "pizza"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What will you do on Children's Day?",
+        "a": "We'll sing, dance and have a party."
+      },
+      {
+        "q": "What will you do on Sports Day?",
+        "a": "We'll play badminton and basketball."
+      },
+      {
+        "q": "What food will you have at the party?",
+        "a": "We'll have pizza and fruit."
+      },
+      {
+        "q": "What drinks will you have at the party?",
+        "a": "We'll have apple juice and milk tea."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "What will you do ______ Mid-Autumn Festival? - We'll have a party.",
+        "options": [
+          "in",
+          "at",
+          "to",
+          "from"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Trước 'Mid-Autumn Festival' dùng giới từ 'at' hoặc 'on'."
+      },
+      {
+        "question_stem": "What will you do ______ Teachers' Day? - We'll sing songs for our teachers.",
+        "options": [
+          "in",
+          "on",
+          "at",
+          "of"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Trước các ngày lễ có từ 'Day' (Teachers' Day, Children's Day) luôn dùng giới từ 'on'."
+      },
+      {
+        "question_stem": "What ______ will you have at the party? - We'll have pizza and chips.",
+        "options": [
+          "drinks",
+          "food",
+          "sports",
+          "games"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'pizza and chips' là đồ ăn nên dùng từ 'food'."
+      },
+      {
+        "question_stem": "What ______ will you have at the party? - We'll have apple juice and water.",
+        "options": [
+          "food",
+          "drinks",
+          "books",
+          "songs"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'apple juice and water' là đồ uống nên dùng 'drinks'."
+      },
+      {
+        "question_stem": "On Sports Day, our class ______ play tug of war in the playground.",
+        "options": [
+          "did",
+          "was",
+          "doing",
+          "will"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Diễn tả hoạt động sẽ làm vào ngày hội sắp tới dùng 'will + V'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "What will you do on _________ (Ngày Nhà giáo)?",
+        "correct_word": "Teachers' Day",
+        "first_letter_hint": "T"
+      },
+      {
+        "sentence_with_blank": "We'll dance and sing on _________ (Ngày Quốc tế Thiếu nhi).",
+        "correct_word": "Children's Day",
+        "first_letter_hint": "C"
+      },
+      {
+        "sentence_with_blank": "What food will you have at the party? - We'll have _________ (bánh pi-da).",
+        "correct_word": "pizza",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "What drinks will you have? - We'll have _________ (nước ép táo) and milk tea.",
+        "correct_word": "apple juice",
+        "first_letter_hint": "a"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "will / What / you / do / on / Children's / Day / ?",
+        "correct_sentence": "What will you do on Children's Day?"
+      },
+      {
+        "scrambled_text": "have / We'll / a / party / and / sing / songs / .",
+        "correct_sentence": "We'll have a party and sing songs."
+      },
+      {
+        "scrambled_text": "food / What / will / you / have / at / the / party / ?",
+        "correct_sentence": "What food will you have at the party?"
+      },
+      {
+        "scrambled_text": "have / We / will / apple / juice / and / milk / tea / .",
+        "correct_sentence": "We will have apple juice and milk tea."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about our Mid-Autumn Festival party",
+        "passage_text": "Next week is Mid-Autumn Festival. Class 5A will have a big party in the classroom. At the party, Mai and Linh will sing English songs and dance. Nam and Bill will play games. We will have fruit, cakes and pizza. For drinks, we will have apple juice and milk tea!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What will Mai and Linh do at the party?",
+            "answer": "They will sing English songs and dance."
+          },
+          {
+            "id": 2,
+            "question": "What drinks will they have at the party?",
+            "answer": "They will have apple juice and milk tea."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|5|Unit 14: Staying Healthy": {
+    "tracing_pool": [
+      {
+        "word": "do morning exercise",
+        "phonetic": "/duː ˈmɔː.nɪŋ ˈek.sə.saɪz/",
+        "meaning_vi": "tập thể dục buổi sáng",
+        "image_keyword": "exercise"
+      },
+      {
+        "word": "eat healthy food",
+        "phonetic": "/iːt ˈhel.θi fuːd/",
+        "meaning_vi": "ăn thực phẩm lành mạnh",
+        "image_keyword": "healthyfood"
+      },
+      {
+        "word": "eat vegetables",
+        "phonetic": "/iːt ˈvedʒ.tə.bəlz/",
+        "meaning_vi": "ăn rau củ",
+        "image_keyword": "vegetables"
+      },
+      {
+        "word": "drink fresh juice",
+        "phonetic": "/drɪŋk freʃ dʒuːs/",
+        "meaning_vi": "uống nước ép tươi",
+        "image_keyword": "juice"
+      },
+      {
+        "word": "once a week",
+        "phonetic": "/wʌns ə wiːk/",
+        "meaning_vi": "1 lần 1 tuần",
+        "image_keyword": "once"
+      },
+      {
+        "word": "twice a week",
+        "phonetic": "/twaɪs ə wiːk/",
+        "meaning_vi": "2 lần 1 tuần",
+        "image_keyword": "twice"
+      },
+      {
+        "word": "three times a week",
+        "phonetic": "/θriː taɪmz ə wiːk/",
+        "meaning_vi": "3 lần 1 tuần",
+        "image_keyword": "threetimes"
+      },
+      {
+        "word": "every day",
+        "phonetic": "/ˈev.ri deɪ/",
+        "meaning_vi": "mỗi ngày / hằng ngày",
+        "image_keyword": "everyday"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "How does she stay healthy?",
+        "a": "She eats vegetables and fruit every day."
+      },
+      {
+        "q": "How does your brother stay healthy?",
+        "a": "He does morning exercise and plays sports."
+      },
+      {
+        "q": "How often does he do yoga?",
+        "a": "He does yoga twice a week."
+      },
+      {
+        "q": "How often does she drink fresh juice?",
+        "a": "She drinks it three times a week."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "How ______ your sister stay healthy? - She eats healthy food.",
+        "options": [
+          "do",
+          "is",
+          "will",
+          "does"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Chủ ngữ ngôi thứ ba số ít 'your sister' dùng trợ động từ 'does'."
+      },
+      {
+        "question_stem": "How ______ does he play badminton? - Three times a week.",
+        "options": [
+          "many",
+          "often",
+          "much",
+          "far"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Cấu trúc 'How often...?' dùng để hỏi mức độ thường xuyên (tần suất)."
+      },
+      {
+        "question_stem": "To stay healthy, my father ______ morning exercise every day.",
+        "options": [
+          "plays",
+          "does",
+          "drinks",
+          "eats"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Cụm từ cố định: 'do morning exercise' -> chia theo 'my father' là 'does'."
+      },
+      {
+        "question_stem": "She goes swimming ______ a week, on Wednesdays and Sundays.",
+        "options": [
+          "twice",
+          "two",
+          "second",
+          "every"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'twice a week' nghĩa là 2 lần một tuần (thứ Tư và Chủ nhật)."
+      },
+      {
+        "question_stem": "We should eat a lot of green ______ and fresh fruit.",
+        "options": [
+          "sports",
+          "exercises",
+          "vegetables",
+          "times"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'green vegetables' là rau xanh."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "How does he stay _________ (khỏe mạnh)? - He plays sports every day.",
+        "correct_word": "healthy",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "She eats _________ (rau củ) and drinks fresh juice.",
+        "correct_word": "vegetables",
+        "first_letter_hint": "v"
+      },
+      {
+        "sentence_with_blank": "How _________ (thường xuyên) does she do aerobics? - Twice a week.",
+        "correct_word": "often",
+        "first_letter_hint": "o"
+      },
+      {
+        "sentence_with_blank": "My grandfather does morning _________ (thể dục) every day.",
+        "correct_word": "exercise",
+        "first_letter_hint": "e"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "does / How / she / stay / healthy / ?",
+        "correct_sentence": "How does she stay healthy?"
+      },
+      {
+        "scrambled_text": "eats / She / healthy / food / every / day / .",
+        "correct_sentence": "She eats healthy food every day."
+      },
+      {
+        "scrambled_text": "often / How / does / he / play / sports / ?",
+        "correct_sentence": "How often does he play sports?"
+      },
+      {
+        "scrambled_text": "plays / He / football / three / times / a / week / .",
+        "correct_sentence": "He plays football three times a week."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about how Linh's family stays healthy",
+        "passage_text": "Linh's family has a very healthy lifestyle. Every morning, her parents get up early and do morning exercise in the park. Linh eats a lot of green vegetables and fruit every day. She also drinks fresh orange juice three times a week. Her brother Nam plays basketball twice a week.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What do Linh's parents do every morning?",
+            "answer": "They get up early and do morning exercise in the park."
+          },
+          {
+            "id": 2,
+            "question": "How often does Linh drink fresh orange juice?",
+            "answer": "She drinks it three times a week."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|5|Unit 15: Our Health": {
+    "tracing_pool": [
+      {
+        "word": "toothache",
+        "phonetic": "/ˈtuːθ.eɪk/",
+        "meaning_vi": "đau răng",
+        "image_keyword": "toothache"
+      },
+      {
+        "word": "headache",
+        "phonetic": "/ˈhed.eɪk/",
+        "meaning_vi": "đau đầu",
+        "image_keyword": "headache"
+      },
+      {
+        "word": "sore throat",
+        "phonetic": "/ˌsɔː ˈθrəʊt/",
+        "meaning_vi": "đau họng",
+        "image_keyword": "sorethroat"
+      },
+      {
+        "word": "stomach ache",
+        "phonetic": "/ˈstʌm.ək eɪk/",
+        "meaning_vi": "đau bụng / dạ dày",
+        "image_keyword": "stomach"
+      },
+      {
+        "word": "go to the dentist",
+        "phonetic": "/ɡəʊ tuː ðə ˈden.tɪst/",
+        "meaning_vi": "đi khám nha sĩ",
+        "image_keyword": "dentist"
+      },
+      {
+        "word": "have a rest",
+        "phonetic": "/hæv ə rest/",
+        "meaning_vi": "nghỉ ngơi",
+        "image_keyword": "rest"
+      },
+      {
+        "word": "drink warm water",
+        "phonetic": "/drɪŋk wɔːm ˈwɔː.tər/",
+        "meaning_vi": "uống nước ấm",
+        "image_keyword": "warmwater"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What's the matter?",
+        "a": "I have a toothache."
+      },
+      {
+        "q": "I have a bad toothache.",
+        "a": "You should go to the dentist."
+      },
+      {
+        "q": "I have a sore throat.",
+        "a": "You should drink warm water."
+      },
+      {
+        "q": "I have a headache.",
+        "a": "You should have a rest."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "What's the ______ with you? - I have a headache.",
+        "options": [
+          "health",
+          "matter",
+          "time",
+          "weather"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Cấu trúc hỏi thăm sức khỏe: 'What's the matter?' (Bạn bị sao thế?)."
+      },
+      {
+        "question_stem": "I have a toothache. - You ______ go to the dentist.",
+        "options": [
+          "shouldn't",
+          "are",
+          "should",
+          "did"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Dùng 'You should + V' để đưa ra lời khuyên nên làm gì."
+      },
+      {
+        "question_stem": "Mai has a sore throat. She should ______ warm water.",
+        "options": [
+          "drink",
+          "eat",
+          "brush",
+          "play"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Đau họng ('sore throat') nên uống nước ấm ('drink warm water')."
+      },
+      {
+        "question_stem": "He has a stomach ache. He should go to the ______ and take some medicine.",
+        "options": [
+          "doctor",
+          "dentist",
+          "teacher",
+          "farmer"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Đau bụng ('stomach ache') nên đi khám bác sĩ ('doctor')."
+      },
+      {
+        "question_stem": "You have a headache. You should ______ a rest.",
+        "options": [
+          "do",
+          "have",
+          "go",
+          "rinse"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Cụm từ cố định: 'have a rest' (nghỉ ngơi)."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "What's the matter? - I have a _________ (đau răng).",
+        "correct_word": "toothache",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "You have a toothache. You should go to the _________ (nha sĩ).",
+        "correct_word": "dentist",
+        "first_letter_hint": "d"
+      },
+      {
+        "sentence_with_blank": "She has a _________ (đau họng). She should rinse her mouth with salt water.",
+        "correct_word": "sore throat",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "You have a headache. You _________ (nên) have a rest.",
+        "correct_word": "should",
+        "first_letter_hint": "s"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "the / What / is / matter / ?",
+        "correct_sentence": "What is the matter?"
+      },
+      {
+        "scrambled_text": "have / I / a / stomach / ache / .",
+        "correct_sentence": "I have a stomach ache."
+      },
+      {
+        "scrambled_text": "should / You / go / to / the / dentist / .",
+        "correct_sentence": "You should go to the dentist."
+      },
+      {
+        "scrambled_text": "should / You / drink / warm / water / .",
+        "correct_sentence": "You should drink warm water."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Ben's health problem",
+        "passage_text": "This morning, Ben does not feel well. He cannot eat breakfast because he has a bad toothache. His mother takes him to the dentist. The dentist looks at his teeth and says: 'You should brush your teeth twice a day and you shouldn't eat too many sweets at night.'",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What's the matter with Ben?",
+            "answer": "He has a bad toothache."
+          },
+          {
+            "id": 2,
+            "question": "Where does his mother take him?",
+            "answer": "She takes him to the dentist."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|5|Unit 16: Seasons and the Weather": {
+    "tracing_pool": [
+      {
+        "word": "spring",
+        "phonetic": "/sprɪŋ/",
+        "meaning_vi": "mùa xuân",
+        "image_keyword": "spring"
+      },
+      {
+        "word": "summer",
+        "phonetic": "/ˈsʌm.ər/",
+        "meaning_vi": "mùa hè",
+        "image_keyword": "summer"
+      },
+      {
+        "word": "autumn",
+        "phonetic": "/ˈɔː.təm/",
+        "meaning_vi": "mùa thu",
+        "image_keyword": "autumn"
+      },
+      {
+        "word": "winter",
+        "phonetic": "/ˈwɪn.tər/",
+        "meaning_vi": "mùa đông",
+        "image_keyword": "winter"
+      },
+      {
+        "word": "warm",
+        "phonetic": "/wɔːm/",
+        "meaning_vi": "ấm áp",
+        "image_keyword": "warm"
+      },
+      {
+        "word": "cool",
+        "phonetic": "/kuːl/",
+        "meaning_vi": "mát mẻ",
+        "image_keyword": "cool"
+      },
+      {
+        "word": "jumper",
+        "phonetic": "/ˈdʒʌm.pər/",
+        "meaning_vi": "áo len chui đầu",
+        "image_keyword": "jumper"
+      },
+      {
+        "word": "trousers",
+        "phonetic": "/ˈtraʊ.zəz/",
+        "meaning_vi": "quần dài",
+        "image_keyword": "trousers"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "How's the weather in Ha Noi in spring?",
+        "a": "It's warm and rainy."
+      },
+      {
+        "q": "How's the weather in winter?",
+        "a": "It's cold and dry."
+      },
+      {
+        "q": "What do you usually wear in summer?",
+        "a": "I wear a T-shirt and shorts."
+      },
+      {
+        "q": "What do you usually wear in winter?",
+        "a": "I wear a warm jumper and trousers."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "How's the weather in Ha Noi ______ autumn? - It's cool and windy.",
+        "options": [
+          "in",
+          "on",
+          "at",
+          "to"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Trước tên các mùa (spring, summer, autumn, winter) luôn dùng giới từ 'in'."
+      },
+      {
+        "question_stem": "What do you usually ______ in winter? - I wear a jumper and jeans.",
+        "options": [
+          "eat",
+          "weather",
+          "season",
+          "wear"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'wear' nghĩa là mặc (trang phục)."
+      },
+      {
+        "question_stem": "In summer, the weather is very ______ and sunny.",
+        "options": [
+          "cold",
+          "jumper",
+          "hot",
+          "trousers"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Mùa hè ('summer') thời tiết nóng ('hot') và nắng."
+      },
+      {
+        "question_stem": "It is very cold in winter, so I wear a thick ______.",
+        "options": [
+          "shorts",
+          "sandals",
+          "jumper",
+          "T-shirt"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Trời lạnh mặc áo len ấm ('jumper')."
+      },
+      {
+        "question_stem": "______ is the weather in Da Lat in autumn? - It's cool.",
+        "options": [
+          "What",
+          "Where",
+          "How",
+          "When"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Mẫu câu hỏi thời tiết: 'How's the weather...?'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "How's the weather in _________ (mùa xuân)? - It's warm.",
+        "correct_word": "spring",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "In _________ (mùa thu), the weather is cool and nice.",
+        "correct_word": "autumn",
+        "first_letter_hint": "a"
+      },
+      {
+        "sentence_with_blank": "What do you usually _________ (mặc) in summer?",
+        "correct_word": "wear",
+        "first_letter_hint": "w"
+      },
+      {
+        "sentence_with_blank": "I usually wear a _________ (áo len) and jeans in winter.",
+        "correct_word": "jumper",
+        "first_letter_hint": "j"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "the / How / is / weather / in / summer / ?",
+        "correct_sentence": "How is the weather in summer?"
+      },
+      {
+        "scrambled_text": "is / It / hot / and / sunny / .",
+        "correct_sentence": "It is hot and sunny."
+      },
+      {
+        "scrambled_text": "do / What / you / usually / wear / in / winter / ?",
+        "correct_sentence": "What do you usually wear in winter?"
+      },
+      {
+        "scrambled_text": "wear / I / a / jumper / and / trousers / .",
+        "correct_sentence": "I wear a jumper and trousers."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about the four seasons in Ha Noi",
+        "passage_text": "There are four seasons in Ha Noi: spring, summer, autumn and winter. In spring, it is warm and there are many beautiful flowers. In summer, it is hot and sunny, so I usually wear a blouse and a skirt. My favourite season is autumn because the weather is cool. In winter, it is cold, so I wear a jumper and long trousers.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "How is the weather in Ha Noi in spring?",
+            "answer": "It is warm."
+          },
+          {
+            "id": 2,
+            "question": "What does the writer wear in winter?",
+            "answer": "She wears a jumper and long trousers."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|5|Unit 17: Stories for Children": {
+    "tracing_pool": [
+      {
+        "word": "tortoise",
+        "phonetic": "/ˈtɔː.təs/",
+        "meaning_vi": "con rùa",
+        "image_keyword": "tortoise"
+      },
+      {
+        "word": "hare",
+        "phonetic": "/heər/",
+        "meaning_vi": "con thỏ rừng",
+        "image_keyword": "hare"
+      },
+      {
+        "word": "grasshopper",
+        "phonetic": "/ˈɡrɑːsˌhɒp.ər/",
+        "meaning_vi": "con châu chấu",
+        "image_keyword": "grasshopper"
+      },
+      {
+        "word": "crow",
+        "phonetic": "/krəʊ/",
+        "meaning_vi": "con quạ",
+        "image_keyword": "crow"
+      },
+      {
+        "word": "work hard",
+        "phonetic": "/wɜːk hɑːd/",
+        "meaning_vi": "làm việc chăm chỉ",
+        "image_keyword": "work"
+      },
+      {
+        "word": "run fast",
+        "phonetic": "/rʌn fɑːst/",
+        "meaning_vi": "chạy nhanh",
+        "image_keyword": "run"
+      },
+      {
+        "word": "cook well",
+        "phonetic": "/kʊk wel/",
+        "meaning_vi": "nấu ăn ngon",
+        "image_keyword": "cook"
+      },
+      {
+        "word": "sing beautifully",
+        "phonetic": "/sɪŋ ˈbjuː.tɪ.fəl.i/",
+        "meaning_vi": "hát hay",
+        "image_keyword": "sing"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Who are the main characters in the story?",
+        "a": "They're the tortoise and the hare."
+      },
+      {
+        "q": "How did the ant work?",
+        "a": "It worked very hard."
+      },
+      {
+        "q": "How did the hare run?",
+        "a": "It ran very fast."
+      },
+      {
+        "q": "How did Snow White cook?",
+        "a": "She cooked very well."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Who are the main ______ in the story? - They're the fox and the crow.",
+        "options": [
+          "books",
+          "stories",
+          "characters",
+          "writers"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'main characters' nghĩa là các nhân vật chính trong truyện."
+      },
+      {
+        "question_stem": "How did the ant work? - It worked ______ to collect food for winter.",
+        "options": [
+          "hard",
+          "fast",
+          "beautifully",
+          "loudly"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chú kiến làm việc rất chăm chỉ ('worked hard')."
+      },
+      {
+        "question_stem": "How did Snow White cook? - She cooked very ______.",
+        "options": [
+          "good",
+          "hard",
+          "fast",
+          "well"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Bổ nghĩa cho động từ thường 'cooked' cần dùng trạng từ 'well' (tốt/ngon)."
+      },
+      {
+        "question_stem": "How did the crow sing? - It sang ______.",
+        "options": [
+          "beautiful",
+          "good",
+          "beautifully",
+          "hard"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Sau động từ 'sang' dùng trạng từ 'beautifully' (hát hay)."
+      },
+      {
+        "question_stem": "In the story, the tortoise won the race because it didn't stop, although the hare ran ______.",
+        "options": [
+          "fast",
+          "hard",
+          "well",
+          "slow"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'ran fast' nghĩa là chạy nhanh."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Who are the main _________ (các nhân vật) in the story?",
+        "correct_word": "characters",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "The ant worked _________ (chăm chỉ) all summer.",
+        "correct_word": "hard",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "Snow White cooked very _________ (ngon/giỏi).",
+        "correct_word": "well",
+        "first_letter_hint": "w"
+      },
+      {
+        "sentence_with_blank": "The hare ran very _________ (nhanh), but it went to sleep.",
+        "correct_word": "fast",
+        "first_letter_hint": "f"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "are / Who / the / main / characters / in / the / story / ?",
+        "correct_sentence": "Who are the main characters in the story?"
+      },
+      {
+        "scrambled_text": "are / They / the / ant / and / the / grasshopper / .",
+        "correct_sentence": "They are the ant and the grasshopper."
+      },
+      {
+        "scrambled_text": "did / How / the / ant / work / ?",
+        "correct_sentence": "How did the ant work?"
+      },
+      {
+        "scrambled_text": "worked / It / very / hard / .",
+        "correct_sentence": "It worked very hard."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Mai's favourite story",
+        "passage_text": "Mai likes reading English stories in her free time. Her favourite story is 'The Ant and the Grasshopper'. The main characters in the story are the hardworking ant and the lazy grasshopper. In summer, the ant worked very hard to find food for winter, while the grasshopper only sang and danced.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What is Mai's favourite story?",
+            "answer": "It is 'The Ant and the Grasshopper'."
+          },
+          {
+            "id": 2,
+            "question": "How did the ant work in summer?",
+            "answer": "It worked very hard to find food for winter."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|5|Unit 18: Means of Transport": {
+    "tracing_pool": [
+      {
+        "word": "Dragon Bridge",
+        "phonetic": "/ˈdræɡ.ən brɪdʒ/",
+        "meaning_vi": "Cầu Rồng (Đà Nẵng)",
+        "image_keyword": "bridge"
+      },
+      {
+        "word": "Ha Noi Opera House",
+        "phonetic": "/hɑː nɔɪ ˈɒp.ər.ə haʊs/",
+        "meaning_vi": "Nhà hát Lớn Hà Nội",
+        "image_keyword": "operahouse"
+      },
+      {
+        "word": "Ngo Mon Square",
+        "phonetic": "/ŋəʊ mɒn skweər/",
+        "meaning_vi": "Quảng trường Ngọ Môn (Huế)",
+        "image_keyword": "square"
+      },
+      {
+        "word": "on foot",
+        "phonetic": "/ɒn fʊt/",
+        "meaning_vi": "đi bộ",
+        "image_keyword": "walk"
+      },
+      {
+        "word": "by bus",
+        "phonetic": "/baɪ bʌs/",
+        "meaning_vi": "bằng xe buýt",
+        "image_keyword": "bus"
+      },
+      {
+        "word": "by taxi",
+        "phonetic": "/baɪ ˈtæk.si/",
+        "meaning_vi": "bằng xe tắc-xi",
+        "image_keyword": "taxi"
+      },
+      {
+        "word": "by ferry",
+        "phonetic": "/baɪ ˈfer.i/",
+        "meaning_vi": "bằng phà",
+        "image_keyword": "ferry"
+      },
+      {
+        "word": "by bicycle",
+        "phonetic": "/baɪ ˈbaɪ.sɪ.kəl/",
+        "meaning_vi": "bằng xe đạp",
+        "image_keyword": "bicycle"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Where do you want to visit?",
+        "a": "I want to visit Dragon Bridge."
+      },
+      {
+        "q": "How can I get to Ha Noi Opera House?",
+        "a": "You can get there by bus."
+      },
+      {
+        "q": "How can I get to Phu Quoc Island?",
+        "a": "You can get there by ferry or by plane."
+      },
+      {
+        "q": "Is the museum near here?",
+        "a": "Yes, you can get there on foot."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Where do you want to ______? - I want to visit Ngo Mon Square.",
+        "options": [
+          "visiting",
+          "visited",
+          "visit",
+          "visits"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Sau 'want to' dùng động từ nguyên thể ('visit')."
+      },
+      {
+        "question_stem": "How can I get to Ho Chi Minh City Museum? - You can get there ______ bus.",
+        "options": [
+          "on",
+          "in",
+          "with",
+          "by"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Đi bằng phương tiện giao thông nào dùng 'by + tên phương tiện' (by bus, by taxi)."
+      },
+      {
+        "question_stem": "The bakery is very near our school. We can get there ______ foot.",
+        "options": [
+          "on",
+          "by",
+          "in",
+          "at"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Riêng cụm 'đi bộ' dùng giới từ 'on' ('on foot')."
+      },
+      {
+        "question_stem": "______ can I get to Dragon Bridge? - You can get there by taxi.",
+        "options": [
+          "How",
+          "Where",
+          "When",
+          "Why"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hỏi đi đến đó bằng phương tiện gì dùng 'How can I get to...?'."
+      },
+      {
+        "question_stem": "To cross the wide river to the island, you can go by ______.",
+        "options": [
+          "foot",
+          "bicycle",
+          "bus",
+          "ferry"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Qua sông lớn ra đảo bằng phà ('ferry')."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Where do you want to _________ (thăm)? - I want to visit Dragon Bridge.",
+        "correct_word": "visit",
+        "first_letter_hint": "v"
+      },
+      {
+        "sentence_with_blank": "You can get to Ha Noi Opera House by _________ (xe buýt).",
+        "correct_word": "bus",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "The park is near here. You can get there on _________ (đi bộ).",
+        "correct_word": "foot",
+        "first_letter_hint": "f"
+      },
+      {
+        "sentence_with_blank": "We can get to the island by _________ (phà).",
+        "correct_word": "ferry",
+        "first_letter_hint": "f"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "do / Where / you / want / to / visit / ?",
+        "correct_sentence": "Where do you want to visit?"
+      },
+      {
+        "scrambled_text": "want / I / to / visit / Dragon / Bridge / .",
+        "correct_sentence": "I want to visit Dragon Bridge."
+      },
+      {
+        "scrambled_text": "can / How / I / get / to / Ngo / Mon / Square / ?",
+        "correct_sentence": "How can I get to Ngo Mon Square?"
+      },
+      {
+        "scrambled_text": "can / You / get / there / by / taxi / .",
+        "correct_sentence": "You can get there by taxi."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about sightseeing in Vietnam",
+        "passage_text": "Tom is visiting Vietnam with his family. Today they are in Ha Noi. They want to visit Ha Noi Opera House. It is not far from their hotel, so they can get there on foot. Tomorrow, they will go to Da Nang. Tom wants to visit Dragon Bridge. They can get there by taxi or by bus.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "How can Tom's family get to Ha Noi Opera House?",
+            "answer": "They can get there on foot."
+          },
+          {
+            "id": 2,
+            "question": "Where does Tom want to visit in Da Nang?",
+            "answer": "He wants to visit Dragon Bridge."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|5|Unit 19: Places of Interest": {
+    "tracing_pool": [
+      {
+        "word": "Ban Gioc Waterfall",
+        "phonetic": "/bɑːn dʒɒk ˈwɔː.tə.fɔːl/",
+        "meaning_vi": "Thác Bản Giốc",
+        "image_keyword": "waterfall"
+      },
+      {
+        "word": "Hoi An Old Town",
+        "phonetic": "/hɔɪ æn əʊld taʊn/",
+        "meaning_vi": "Phố cổ Hội An",
+        "image_keyword": "hoian"
+      },
+      {
+        "word": "peaceful",
+        "phonetic": "/ˈpiːs.fəl/",
+        "meaning_vi": "yên bình",
+        "image_keyword": "peaceful"
+      },
+      {
+        "word": "exciting",
+        "phonetic": "/ɪkˈsaɪ.tɪŋ/",
+        "meaning_vi": "sôi động / thú vị",
+        "image_keyword": "exciting"
+      },
+      {
+        "word": "fantastic",
+        "phonetic": "/fænˈtæs.tɪk/",
+        "meaning_vi": "tuyệt vời",
+        "image_keyword": "fantastic"
+      },
+      {
+        "word": "beautiful",
+        "phonetic": "/ˈbjuː.tɪ.fəl/",
+        "meaning_vi": "đẹp",
+        "image_keyword": "beautiful"
+      },
+      {
+        "word": "kilometre",
+        "phonetic": "/ˈkɪl.əˌmiː.tər/",
+        "meaning_vi": "ki-lô-mét (km)",
+        "image_keyword": "distance"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What do you think of Hoi An Old Town?",
+        "a": "I think it's peaceful and beautiful."
+      },
+      {
+        "q": "What do you think of Ban Gioc Waterfall?",
+        "a": "I think it's fantastic."
+      },
+      {
+        "q": "How far is it from Da Nang to Hoi An?",
+        "a": "It's about twenty-nine kilometres."
+      },
+      {
+        "q": "How far is it from Ha Noi to Hai Phong?",
+        "a": "It's about one hundred and twenty kilometres."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "What do you ______ of Ban Gioc Waterfall? - I think it's fantastic.",
+        "options": [
+          "visit",
+          "get",
+          "think",
+          "far"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Cấu trúc hỏi cảm nghĩ về một địa danh: 'What do you think of...?'."
+      },
+      {
+        "question_stem": "How ______ is it from Hue to Da Nang? - It's about one hundred kilometres.",
+        "options": [
+          "many",
+          "far",
+          "often",
+          "long"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Cấu trúc 'How far is it from A to B?' dùng để hỏi khoảng cách bao xa."
+      },
+      {
+        "question_stem": "How far is it from your house to school? - It's about two ______.",
+        "options": [
+          "hours",
+          "times",
+          "seasons",
+          "kilometres"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Đơn vị đo khoảng cách đường đi là 'kilometres' (km)."
+      },
+      {
+        "question_stem": "I love Hoi An Old Town because it is very quiet and ______.",
+        "options": [
+          "noisy",
+          "far",
+          "peaceful",
+          "hundred"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'quiet and peaceful' nghĩa là yên tĩnh và thanh bình."
+      },
+      {
+        "question_stem": "How far is it ______ Can Tho to Ca Mau?",
+        "options": [
+          "from",
+          "in",
+          "at",
+          "by"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cấu trúc 'from ... to ...' (từ đâu đến đâu)."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "What do you _________ (nghĩ) of Sydney Opera House? - I think it's fantastic.",
+        "correct_word": "think",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "I think Hoi An Old Town is very _________ (yên bình).",
+        "correct_word": "peaceful",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "How _________ (bao xa) is it from Da Nang to Hoi An?",
+        "correct_word": "far",
+        "first_letter_hint": "f"
+      },
+      {
+        "sentence_with_blank": "It is about forty _________ (ki-lô-mét).",
+        "correct_word": "kilometres",
+        "first_letter_hint": "k"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "do / What / you / think / of / Hoi / An / Old / Town / ?",
+        "correct_sentence": "What do you think of Hoi An Old Town?"
+      },
+      {
+        "scrambled_text": "think / I / it / is / peaceful / and / beautiful / .",
+        "correct_sentence": "I think it is peaceful and beautiful."
+      },
+      {
+        "scrambled_text": "far / How / is / it / from / Da / Nang / to / Hoi / An / ?",
+        "correct_sentence": "How far is it from Da Nang to Hoi An?"
+      },
+      {
+        "scrambled_text": "about / It / is / twenty-nine / kilometres / .",
+        "correct_sentence": "It is about twenty-nine kilometres."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about a trip to Hoi An Old Town",
+        "passage_text": "Last month, Linh visited Hoi An Old Town with her family. Hoi An is not far from Da Nang City. It is only about twenty-nine kilometres, so they went there by taxi. Linh thinks Hoi An Old Town is very peaceful and beautiful, especially in the evening with colourful lanterns.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "How far is it from Da Nang City to Hoi An Old Town?",
+            "answer": "It is about twenty-nine kilometres."
+          },
+          {
+            "id": 2,
+            "question": "What does Linh think of Hoi An Old Town?",
+            "answer": "She thinks it is very peaceful and beautiful."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|5|Unit 20: Our Summer Holidays": {
+    "tracing_pool": [
+      {
+        "word": "Phu Quoc Island",
+        "phonetic": "/fuː kwɒk ˈaɪ.lənd/",
+        "meaning_vi": "Đảo Phú Quốc",
+        "image_keyword": "island"
+      },
+      {
+        "word": "Phong Nha Cave",
+        "phonetic": "/fɒŋ nɑː keɪv/",
+        "meaning_vi": "Động Phong Nha",
+        "image_keyword": "cave"
+      },
+      {
+        "word": "Huong River",
+        "phonetic": "/hʊəŋ ˈrɪv.ər/",
+        "meaning_vi": "Sông Hương (Huế)",
+        "image_keyword": "river"
+      },
+      {
+        "word": "join a music club",
+        "phonetic": "/dʒɔɪn ə ˈmjuː.zɪk klʌb/",
+        "meaning_vi": "tham gia câu lạc bộ âm nhạc",
+        "image_keyword": "musicclub"
+      },
+      {
+        "word": "visit an eco-farm",
+        "phonetic": "/ˈvɪz.ɪt ən ˈiː.kəʊ fɑːm/",
+        "meaning_vi": "thăm nông trại sinh thái",
+        "image_keyword": "ecofarm"
+      },
+      {
+        "word": "practise swimming",
+        "phonetic": "/ˈpræk.tɪs ˈswɪm.ɪŋ/",
+        "meaning_vi": "tập luyện bơi lội",
+        "image_keyword": "swimming"
+      },
+      {
+        "word": "go camping",
+        "phonetic": "/ɡəʊ ˈkæm.pɪŋ/",
+        "meaning_vi": "đi cắm trại",
+        "image_keyword": "camping"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Where are you going to visit this summer?",
+        "a": "I'm going to visit Phong Nha Cave."
+      },
+      {
+        "q": "What are you going to do this summer?",
+        "a": "I'm going to join a music club."
+      },
+      {
+        "q": "Are you going to visit Phu Quoc Island?",
+        "a": "Yes, I am."
+      },
+      {
+        "q": "What is Nam going to do in the summer holidays?",
+        "a": "He's going to practise swimming."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Where are you ______ to visit this summer? - I'm going to visit Huong River.",
+        "options": [
+          "go",
+          "goes",
+          "went",
+          "going"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Cấu trúc thì tương lai gần diễn tả kế hoạch: 'be going to + V'."
+      },
+      {
+        "question_stem": "What are you going to do this summer? - I'm going to ______ a music club.",
+        "options": [
+          "practise",
+          "go",
+          "walk",
+          "join"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'join a music club' nghĩa là tham gia câu lạc bộ âm nhạc."
+      },
+      {
+        "question_stem": "This summer, my brother is going to ______ swimming every afternoon.",
+        "options": [
+          "join",
+          "practise",
+          "visit",
+          "take"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'practise swimming' nghĩa là luyện tập bơi lội."
+      },
+      {
+        "question_stem": "We are going to visit an ______ in the countryside and plant vegetables.",
+        "options": [
+          "aquarium",
+          "eco-farm",
+          "ocean",
+          "opera"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'visit an eco-farm' là thăm nông trại sinh thái."
+      },
+      {
+        "question_stem": "______ are you going to visit this summer? - I'm going to visit Phu Quoc Island.",
+        "options": [
+          "How",
+          "Why",
+          "Where",
+          "When"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Câu trả lời là địa danh ('Phu Quoc Island') nên dùng từ để hỏi 'Where'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Where are you _________ (dự định) to visit this summer?",
+        "correct_word": "going",
+        "first_letter_hint": "g"
+      },
+      {
+        "sentence_with_blank": "I'm going to visit Phong Nha _________ (Động/Hang).",
+        "correct_word": "Cave",
+        "first_letter_hint": "C"
+      },
+      {
+        "sentence_with_blank": "She is going to _________ (tham gia) a music club this summer.",
+        "correct_word": "join",
+        "first_letter_hint": "j"
+      },
+      {
+        "sentence_with_blank": "He is going to _________ (luyện tập) swimming in the summer holidays.",
+        "correct_word": "practise",
+        "first_letter_hint": "p"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "are / Where / you / going / to / visit / this / summer / ?",
+        "correct_sentence": "Where are you going to visit this summer?"
+      },
+      {
+        "scrambled_text": "going / I'm / to / visit / Phu / Quoc / Island / .",
+        "correct_sentence": "I'm going to visit Phu Quoc Island."
+      },
+      {
+        "scrambled_text": "are / What / you / going / to / do / this / summer / ?",
+        "correct_sentence": "What are you going to do this summer?"
+      },
+      {
+        "scrambled_text": "going / I / am / to / join / a / music / club / .",
+        "correct_sentence": "I am going to join a music club."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about our summer holiday plans",
+        "passage_text": "Summer is coming soon and everyone has exciting plans. Nam is going to visit Phong Nha Cave and Huong River with his parents. Mai is going to stay in the city. She is going to join a music club to learn the violin and practise swimming at the sports centre. And Ben is going to visit an eco-farm with his classmates.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Where is Nam going to visit this summer?",
+            "answer": "He is going to visit Phong Nha Cave and Huong River."
+          },
+          {
+            "id": 2,
+            "question": "What is Mai going to do this summer?",
+            "answer": "She is going to join a music club and practise swimming."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|5|Unit 1: All About Me!": {
+    "tracing_pool": [
+      {
+        "word": "city",
+        "phonetic": "/ˈsɪt.i/",
+        "meaning_vi": "thành phố",
+        "image_keyword": "city"
+      },
+      {
+        "word": "countryside",
+        "phonetic": "/ˈkʌn.tri.saɪd/",
+        "meaning_vi": "nông thôn / vùng quê",
+        "image_keyword": "countryside"
+      },
+      {
+        "word": "dolphin",
+        "phonetic": "/ˈdɒl.fɪn/",
+        "meaning_vi": "cá heo",
+        "image_keyword": "dolphin"
+      },
+      {
+        "word": "sandwich",
+        "phonetic": "/ˈsæn.wɪdʒ/",
+        "meaning_vi": "bánh mì kẹp",
+        "image_keyword": "sandwich"
+      },
+      {
+        "word": "table tennis",
+        "phonetic": "/ˈteɪ.bəl ˌten.ɪs/",
+        "meaning_vi": "môn bóng bàn",
+        "image_keyword": "pingpong"
+      },
+      {
+        "word": "pink",
+        "phonetic": "/pɪŋk/",
+        "meaning_vi": "màu hồng",
+        "image_keyword": "pink"
+      },
+      {
+        "word": "class",
+        "phonetic": "/klɑːs/",
+        "meaning_vi": "lớp học",
+        "image_keyword": "class"
+      },
+      {
+        "word": "favourite",
+        "phonetic": "/ˈfeɪ.vər.ɪt/",
+        "meaning_vi": "yêu thích nhất",
+        "image_keyword": "favourite"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Can you tell me about yourself?",
+        "a": "I'm in Class 5A. I live in the countryside."
+      },
+      {
+        "q": "What's your favourite sport?",
+        "a": "It's table tennis."
+      },
+      {
+        "q": "What's your favourite animal?",
+        "a": "It's a dolphin."
+      },
+      {
+        "q": "What's your favourite food?",
+        "a": "It's a sandwich."
+      },
+      {
+        "q": "What's your favourite colour?",
+        "a": "It's pink."
+      },
+      {
+        "q": "Where do you live?",
+        "a": "I live in the countryside."
+      },
+      {
+        "q": "What class are you in?",
+        "a": "I'm in Class 5B."
+      },
+      {
+        "q": "Do you live in the city?",
+        "a": "Yes, I live in Ho Chi Minh City."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Can you tell me about ______? - Well, I'm in Class 5B.",
+        "options": [
+          "you",
+          "your",
+          "yours",
+          "yourself"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Cấu trúc 'Can you tell me about yourself?' nghĩa là 'Bạn có thể kể cho mình nghe về bản thân bạn không?'."
+      },
+      {
+        "question_stem": "What's your favourite ______? - It's table tennis.",
+        "options": [
+          "food",
+          "sport",
+          "colour",
+          "animal"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'table tennis' (bóng bàn) là môn thể thao ('sport')."
+      },
+      {
+        "question_stem": "What's your favourite animal? - It's a ______.",
+        "options": [
+          "sandwich",
+          "dolphin",
+          "pink",
+          "city"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'dolphin' (cá heo) là danh từ chỉ con vật."
+      },
+      {
+        "question_stem": "I live in the ______. It is very quiet and green.",
+        "options": [
+          "countryside",
+          "class",
+          "dolphin",
+          "sport"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'live in the countryside' là sống ở vùng nông thôn."
+      },
+      {
+        "question_stem": "What ______ are you in? - I'm in Class 5A.",
+        "options": [
+          "city",
+          "class",
+          "colour",
+          "food"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Hỏi học lớp nào dùng 'What class are you in?'."
+      },
+      {
+        "question_stem": "Can you tell me about ______?",
+        "options": [
+          "you",
+          "yourself",
+          "your",
+          "yours"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Cấu trúc: 'Can you tell me about yourself?' (Bạn có thể kể về bản thân mình không?)."
+      },
+      {
+        "question_stem": "What's your ______ sport? - It's table tennis.",
+        "options": [
+          "favourite",
+          "like",
+          "countryside",
+          "class"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'favourite sport' nghĩa là môn thể thao yêu thích nhất."
+      },
+      {
+        "question_stem": "What's your favourite ______? - It's a dolphin.",
+        "options": [
+          "food",
+          "colour",
+          "animal",
+          "sport"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'dolphin' (cá heo) là một loài động vật ('animal')."
+      },
+      {
+        "question_stem": "What's your favourite food? - It's a ______.",
+        "options": [
+          "pink",
+          "dolphin",
+          "table tennis",
+          "sandwich"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'sandwich' (bánh mì kẹp) là đồ ăn ('food')."
+      },
+      {
+        "question_stem": "What's your favourite ______? - It's pink.",
+        "options": [
+          "animal",
+          "sport",
+          "colour",
+          "class"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'pink' (màu hồng) là màu sắc ('colour')."
+      },
+      {
+        "question_stem": "My grandparents live in the peaceful ______.",
+        "options": [
+          "class",
+          "dolphin",
+          "sandwich",
+          "countryside"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'live in the countryside' nghĩa là sống ở vùng nông thôn yên bình."
+      },
+      {
+        "question_stem": "I am a student ______ Class 5A.",
+        "options": [
+          "on",
+          "at",
+          "in",
+          "to"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Dùng giới từ 'in' trước tên lớp ('in Class 5A')."
+      },
+      {
+        "question_stem": "______ is your favourite sport? - It's football.",
+        "options": [
+          "Where",
+          "When",
+          "Who",
+          "What"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Dùng 'What' để hỏi môn thể thao yêu thích là gì."
+      },
+      {
+        "question_stem": "Dolphins are very clever ______.",
+        "options": [
+          "animals",
+          "foods",
+          "colours",
+          "sports"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cá heo ('Dolphins') là những loài động vật thông minh ('animals')."
+      },
+      {
+        "question_stem": "I live in a big ______ with tall buildings.",
+        "options": [
+          "city",
+          "class",
+          "sandwich",
+          "pink"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Nơi có nhiều tòa nhà cao tầng là thành phố lớn ('big city')."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Can you tell me about _________ (bản thân bạn)?",
+        "correct_word": "yourself",
+        "first_letter_hint": "y"
+      },
+      {
+        "sentence_with_blank": "My favourite animal is a _________ (cá heo).",
+        "correct_word": "dolphin",
+        "first_letter_hint": "d"
+      },
+      {
+        "sentence_with_blank": "My favourite food is a _________ (bánh mì kẹp).",
+        "correct_word": "sandwich",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "My favourite sport is _________ (bóng bàn).",
+        "correct_word": "table tennis",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "I live in a big _________ (thành phố).",
+        "correct_word": "city",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "My uncle lives in the _________ (nông thôn).",
+        "correct_word": "countryside",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "I'm in _________ 5A (lớp học).",
+        "correct_word": "Class",
+        "first_letter_hint": "C"
+      },
+      {
+        "sentence_with_blank": "Her favourite colour is _________ (màu hồng).",
+        "correct_word": "pink",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "I want a _________ for breakfast (bánh mì kẹp).",
+        "correct_word": "sandwich",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "His favourite sport is table _________ (bóng bàn).",
+        "correct_word": "tennis",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "What's your _________ food (yêu thích nhất)?",
+        "correct_word": "favourite",
+        "first_letter_hint": "f"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "tell / Can / you / me / about / yourself / ?",
+        "correct_sentence": "Can you tell me about yourself?"
+      },
+      {
+        "scrambled_text": "favourite / What / is / your / animal / ?",
+        "correct_sentence": "What is your favourite animal?"
+      },
+      {
+        "scrambled_text": "in / I / live / the / countryside / .",
+        "correct_sentence": "I live in the countryside."
+      },
+      {
+        "scrambled_text": "is / My / favourite / colour / pink / .",
+        "correct_sentence": "My favourite colour is pink."
+      },
+      {
+        "scrambled_text": "favourite / What's / your / animal / ?",
+        "correct_sentence": "What's your favourite animal?"
+      },
+      {
+        "scrambled_text": "in / I'm / Class / 5A / .",
+        "correct_sentence": "I'm in Class 5A."
+      },
+      {
+        "scrambled_text": "is / It / table / tennis / .",
+        "correct_sentence": "It is table tennis."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Hoang's profile",
+        "passage_text": "Hello everyone! Let me tell you about myself. My name is Hoang. I am in Class 5A at Nguyen Du Primary School. I live in a big city with my family. My favourite sport is table tennis. My favourite animal is a dolphin because it is very clever. My favourite food is a sandwich.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What class is Hoang in?",
+            "answer": "He is in Class 5A."
+          },
+          {
+            "id": 2,
+            "question": "What is his favourite sport?",
+            "answer": "His favourite sport is table tennis."
+          }
+        ]
+      },
+      {
+        "passage_title": "Read about Mai's profile",
+        "passage_text": "Hello! Let me tell you about myself. My name is Mai and I am ten years old. I am in Class 5A. I live in the city with my parents. My favourite colour is pink, and my favourite animal is a dolphin because it is very cute.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What class is Mai in?",
+            "answer": "She is in Class 5A."
+          },
+          {
+            "id": 2,
+            "question": "What is her favourite animal?",
+            "answer": "Her favourite animal is a dolphin."
+          }
+        ]
+      },
+      {
+        "passage_title": "Read about Ben's favourites",
+        "passage_text": "Hi, I'm Ben. I live in the countryside. It is very quiet and green here. At school, my favourite sport is table tennis. I play it with my friends every afternoon. My favourite food is a cheese sandwich.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Where does Ben live?",
+            "answer": "He lives in the countryside."
+          },
+          {
+            "id": 2,
+            "question": "What is Ben's favourite sport?",
+            "answer": "His favourite sport is table tennis."
+          }
+        ]
+      },
+      {
+        "passage_title": "Read the interview with Minh",
+        "passage_text": "Reporter: Can you tell me about yourself, Minh? Minh: Sure! I'm a student in Class 5B. I live in Hanoi, a big city. My favourite food is a chicken sandwich, and my favourite colour is blue.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Where does Minh live?",
+            "answer": "He lives in Hanoi, a big city."
+          },
+          {
+            "id": 2,
+            "question": "What is Minh's favourite food?",
+            "answer": "His favourite food is a chicken sandwich."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|5|Unit 2: Our Homes": {
+    "tracing_pool": [
+      {
+        "word": "house",
+        "phonetic": "/haʊs/",
+        "meaning_vi": "ngôi nhà",
+        "image_keyword": "house"
+      },
+      {
+        "word": "flat",
+        "phonetic": "/flæt/",
+        "meaning_vi": "căn hộ chung cư",
+        "image_keyword": "flat"
+      },
+      {
+        "word": "building",
+        "phonetic": "/ˈbɪl.dɪŋ/",
+        "meaning_vi": "tòa nhà",
+        "image_keyword": "building"
+      },
+      {
+        "word": "tower",
+        "phonetic": "/ˈtaʊ.ər/",
+        "meaning_vi": "tòa tháp",
+        "image_keyword": "tower"
+      },
+      {
+        "word": "address",
+        "phonetic": "/əˈdres/",
+        "meaning_vi": "địa chỉ",
+        "image_keyword": "address"
+      },
+      {
+        "word": "street",
+        "phonetic": "/striːt/",
+        "meaning_vi": "đường phố",
+        "image_keyword": "street"
+      },
+      {
+        "word": "far",
+        "phonetic": "/fɑːr/",
+        "meaning_vi": "xa",
+        "image_keyword": "far"
+      },
+      {
+        "word": "quiet",
+        "phonetic": "/ˈkwaɪ.ət/",
+        "meaning_vi": "yên tĩnh",
+        "image_keyword": "quiet"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Do you live in this house?",
+        "a": "Yes, I do."
+      },
+      {
+        "q": "Do you live in that tower?",
+        "a": "No, I don't. I live in a flat over there."
+      },
+      {
+        "q": "What's your address?",
+        "a": "It's 116 Hoa Binh Street."
+      },
+      {
+        "q": "Is your home far from school?",
+        "a": "No, it's near my school."
+      },
+      {
+        "q": "What's your flat like?",
+        "a": "It's big and quiet."
+      },
+      {
+        "q": "Is your house far from school?",
+        "a": "No, it's near my school."
+      },
+      {
+        "q": "Where does Mary live?",
+        "a": "She lives in a flat in Lotus Tower."
+      },
+      {
+        "q": "What's Ben's address?",
+        "a": "It's 108 Hoa Binh Road."
+      },
+      {
+        "q": "Do you live in a flat or a house?",
+        "a": "I live in a small house."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Do you live ______ this building? - Yes, I do.",
+        "options": [
+          "in",
+          "on",
+          "at",
+          "to"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Sống trong một tòa nhà/căn hộ/ngôi nhà dùng giới từ 'in' (live in this building)."
+      },
+      {
+        "question_stem": "What is your ______? - It's 65 Le Loi Street.",
+        "options": [
+          "address",
+          "tower",
+          "house",
+          "name"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'What is your address?' dùng để hỏi địa chỉ nhà."
+      },
+      {
+        "question_stem": "Do you live in that tower? - No, I ______.",
+        "options": [
+          "do",
+          "isn't",
+          "aren't",
+          "don't"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Trả lời phủ định cho 'Do you...?' là 'No, I don't.'."
+      },
+      {
+        "question_stem": "My family lives in a nice ______ on the fifth floor of Lotus Tower.",
+        "options": [
+          "street",
+          "flat",
+          "road",
+          "address"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Trên tầng 5 của một tòa tháp là một căn hộ chung cư ('flat')."
+      },
+      {
+        "question_stem": "What's your address? - ______ 93 Quang Trung Road.",
+        "options": [
+          "They're",
+          "It's",
+          "I'm",
+          "He's"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Trả lời địa chỉ bắt đầu bằng 'It's + số nhà + tên đường'."
+      },
+      {
+        "question_stem": "What's your ______? - It's 45 Tran Hung Dao Street.",
+        "options": [
+          "name",
+          "address",
+          "hobby",
+          "class"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Số nhà và tên đường (45 Tran Hung Dao Street) là địa chỉ ('address')."
+      },
+      {
+        "question_stem": "My family lives in a nice ______ on the fifth floor of the tower.",
+        "options": [
+          "flat",
+          "road",
+          "street",
+          "far"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Trên tầng 5 của tòa tháp là một căn hộ ('flat')."
+      },
+      {
+        "question_stem": "My address is 28 Quang Trung ______.",
+        "options": [
+          "House",
+          "Flat",
+          "Street",
+          "Quiet"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Tên đường phố đi kèm số nhà là 'Street' hoặc 'Road'."
+      },
+      {
+        "question_stem": "My village is not noisy. It is very ______.",
+        "options": [
+          "quiet",
+          "far",
+          "tall",
+          "tower"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Trái nghĩa với ồn ào ('noisy') là yên tĩnh ('quiet')."
+      },
+      {
+        "question_stem": "My house is ______ from the city centre.",
+        "options": [
+          "street",
+          "flat",
+          "far",
+          "address"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Cụm từ 'far from...' nghĩa là ở xa đâu đó."
+      },
+      {
+        "question_stem": "______ you live in this house? - Yes, I do.",
+        "options": [
+          "Are",
+          "Do",
+          "Is",
+          "Can"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Câu hỏi với động từ thường 'live' dùng trợ động từ 'Do'."
+      },
+      {
+        "question_stem": "That tall ______ has twenty floors.",
+        "options": [
+          "street",
+          "tower",
+          "road",
+          "address"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Có 20 tầng cao ('twenty floors') là tòa tháp ('tower')."
+      },
+      {
+        "question_stem": "What's your address? - ______ 92 Hai Ba Trung Street.",
+        "options": [
+          "It's",
+          "I'm",
+          "They're",
+          "He's"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Trả lời cho 'What's your address?' dùng 'It's + địa chỉ'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Do you live in this _________ (tòa tháp)? - Yes, I do.",
+        "correct_word": "tower",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "What's your _________ (địa chỉ)? - It's 45 Tran Phu Street.",
+        "correct_word": "address",
+        "first_letter_hint": "a"
+      },
+      {
+        "sentence_with_blank": "I live in a small _________ (căn hộ) in the city.",
+        "correct_word": "flat",
+        "first_letter_hint": "f"
+      },
+      {
+        "sentence_with_blank": "Do you live in that _________ (tòa nhà)? - No, I don't.",
+        "correct_word": "building",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "Do you live in this _________ (ngôi nhà)?",
+        "correct_word": "house",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "I live in a _________ in a tall building (căn hộ).",
+        "correct_word": "flat",
+        "first_letter_hint": "f"
+      },
+      {
+        "sentence_with_blank": "Do you live in that _________ (tòa nhà)?",
+        "correct_word": "building",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "She lives in Star _________ (tòa tháp).",
+        "correct_word": "Tower",
+        "first_letter_hint": "T"
+      },
+      {
+        "sentence_with_blank": "What is your _________ (địa chỉ)?",
+        "correct_word": "address",
+        "first_letter_hint": "a"
+      },
+      {
+        "sentence_with_blank": "It's 75 Nguyen Du _________ (đường phố).",
+        "correct_word": "Street",
+        "first_letter_hint": "S"
+      },
+      {
+        "sentence_with_blank": "My school is not _________ from my home (xa).",
+        "correct_word": "far",
+        "first_letter_hint": "f"
+      },
+      {
+        "sentence_with_blank": "My street is very _________ and green (yên tĩnh).",
+        "correct_word": "quiet",
+        "first_letter_hint": "q"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "live / Do / you / in / this / house / ?",
+        "correct_sentence": "Do you live in this house?"
+      },
+      {
+        "scrambled_text": "is / What / your / address / ?",
+        "correct_sentence": "What is your address?"
+      },
+      {
+        "scrambled_text": "is / It / 75 / Hai / Ba / Trung / Street / .",
+        "correct_sentence": "It is 75 Hai Ba Trung Street."
+      },
+      {
+        "scrambled_text": "don't / No, / I / .",
+        "correct_sentence": "No, I don't."
+      },
+      {
+        "scrambled_text": "in / Do / you / live / that / tower / ?",
+        "correct_sentence": "Do you live in that tower?"
+      },
+      {
+        "scrambled_text": "your / What's / address / ?",
+        "correct_sentence": "What's your address?"
+      },
+      {
+        "scrambled_text": "65 / It's / Le Loi / Street / .",
+        "correct_sentence": "It's 65 Le Loi Street."
+      },
+      {
+        "scrambled_text": "in / I / live / a / flat / .",
+        "correct_sentence": "I live in a flat."
+      },
+      {
+        "scrambled_text": "is / My / house / quiet / .",
+        "correct_sentence": "My house is quiet."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Minh and Ben's homes",
+        "passage_text": "Hi! My name is Minh. I live in a quiet house in the countryside. My address is 28 Village Road. My friend Ben lives in the city. He lives in a modern flat in Star Tower. His address is 105 Nguyen Hue Street.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What is Minh's address?",
+            "answer": "It is 28 Village Road."
+          },
+          {
+            "id": 2,
+            "question": "Where does Ben live?",
+            "answer": "He lives in a modern flat in Star Tower."
+          }
+        ]
+      },
+      {
+        "passage_title": "Read about Minh's flat",
+        "passage_text": "Hi! My name is Minh. I live with my family in a modern flat on the tenth floor of Sunflower Tower. Our address is 82 Tran Phu Street. Our flat is not very big, but it is clean and quiet. It is not far from my school.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Where does Minh live?",
+            "answer": "He lives in a flat in Sunflower Tower."
+          },
+          {
+            "id": 2,
+            "question": "What is his address?",
+            "answer": "His address is 82 Tran Phu Street."
+          }
+        ]
+      },
+      {
+        "passage_title": "Read about Lucy's house",
+        "passage_text": "Hello, I am Lucy. I live in a pretty house in the town. My address is 15 Green Road. Around my house, there is a small garden with many trees. The road is very quiet. My friend Ben lives in a tall building near my house.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What is Lucy's address?",
+            "answer": "Her address is 15 Green Road."
+          },
+          {
+            "id": 2,
+            "question": "Where does her friend Ben live?",
+            "answer": "He lives in a tall building near her house."
+          }
+        ]
+      },
+      {
+        "passage_title": "Read the dialogue between Nam and Mai",
+        "passage_text": "Nam meets Mai on the way home. Nam asks: 'Do you live in that building, Mai?'. Mai says: 'No, I don't. I live in a house with my grandparents.' Nam asks: 'What's your address?'. Mai says: 'It's 36 Hoa Hong Street.'",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Does Mai live in a building?",
+            "answer": "No, she doesn't. She lives in a house."
+          },
+          {
+            "id": 2,
+            "question": "What is Mai's address?",
+            "answer": "It is 36 Hoa Hong Street."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|5|Unit 3: My Foreign Friends": {
+    "tracing_pool": [
+      {
+        "word": "Vietnamese",
+        "phonetic": "/ˌvjet.nəˈmiːz/",
+        "meaning_vi": "người Việt Nam",
+        "image_keyword": "vietnam"
+      },
+      {
+        "word": "American",
+        "phonetic": "/əˈmer.ɪ.kən/",
+        "meaning_vi": "người Mỹ",
+        "image_keyword": "american"
+      },
+      {
+        "word": "Australian",
+        "phonetic": "/ɒsˈtreɪ.li.ən/",
+        "meaning_vi": "người Úc",
+        "image_keyword": "australian"
+      },
+      {
+        "word": "Japanese",
+        "phonetic": "/ˌdʒæp.ənˈiːz/",
+        "meaning_vi": "người Nhật Bản",
+        "image_keyword": "japanese"
+      },
+      {
+        "word": "Malaysian",
+        "phonetic": "/məˈleɪ.zi.ən/",
+        "meaning_vi": "người Ma-lai-xi-a",
+        "image_keyword": "malaysian"
+      },
+      {
+        "word": "friendly",
+        "phonetic": "/ˈfrend.li/",
+        "meaning_vi": "thân thiện",
+        "image_keyword": "friendly"
+      },
+      {
+        "word": "helpful",
+        "phonetic": "/ˈhelp.fəl/",
+        "meaning_vi": "hay giúp đỡ",
+        "image_keyword": "helpful"
+      },
+      {
+        "word": "clever",
+        "phonetic": "/ˈklev.ər/",
+        "meaning_vi": "thông minh / lanh lợi",
+        "image_keyword": "clever"
+      },
+      {
+        "word": "active",
+        "phonetic": "/ˈæk.tɪv/",
+        "meaning_vi": "năng động",
+        "image_keyword": "active"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What nationality is he?",
+        "a": "He's Australian."
+      },
+      {
+        "q": "What nationality is Akiko?",
+        "a": "She's Japanese."
+      },
+      {
+        "q": "What's she like?",
+        "a": "She's friendly and helpful."
+      },
+      {
+        "q": "What's Ben like?",
+        "a": "He's clever and active."
+      },
+      {
+        "q": "What nationality is Ben?",
+        "a": "He's Australian."
+      },
+      {
+        "q": "What's Mary like?",
+        "a": "She's friendly and helpful."
+      },
+      {
+        "q": "What's your new friend like?",
+        "a": "He's very clever and active."
+      },
+      {
+        "q": "Is Tom American?",
+        "a": "Yes, he is from America. He's American."
+      },
+      {
+        "q": "What nationality is Hakim?",
+        "a": "He's Malaysian."
+      },
+      {
+        "q": "Why do you like Lucy?",
+        "a": "Because she is very helpful."
+      },
+      {
+        "q": "Are they friendly?",
+        "a": "Yes, they are very friendly."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "What ______ is he? - He's American.",
+        "options": [
+          "nationality",
+          "country",
+          "address",
+          "name"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'What nationality is he/she?' dùng để hỏi quốc tịch."
+      },
+      {
+        "question_stem": "She is from Japan. She is ______.",
+        "options": [
+          "Japan",
+          "Japanese",
+          "American",
+          "Australian"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Đến từ nước Nhật ('Japan') thì mang quốc tịch Nhật ('Japanese')."
+      },
+      {
+        "question_stem": "What's your new friend ______? - He's very friendly and active.",
+        "options": [
+          "look",
+          "nationality",
+          "from",
+          "like"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Cấu trúc 'What's he/she like?' dùng để hỏi về tính cách."
+      },
+      {
+        "question_stem": "Mai always helps her classmates with their homework. She is very ______.",
+        "options": [
+          "helpful",
+          "American",
+          "tower",
+          "countryside"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hay giúp đỡ bạn bè là người tốt bụng, hay giúp đỡ ('helpful')."
+      },
+      {
+        "question_stem": "He is from Australia. His nationality is ______.",
+        "options": [
+          "Australia",
+          "Malaysian",
+          "Australian",
+          "British"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Quốc tịch của người đến từ nước Úc ('Australia') là 'Australian'."
+      },
+      {
+        "question_stem": "What ______ is he? - He's Australian.",
+        "options": [
+          "country",
+          "address",
+          "name",
+          "nationality"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'Australian' là quốc tịch nên câu hỏi dùng 'nationality'."
+      },
+      {
+        "question_stem": "What's she ______? - She's friendly and helpful.",
+        "options": [
+          "look",
+          "do",
+          "from",
+          "like"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Cấu trúc hỏi tính cách: 'What's he/she like?'."
+      },
+      {
+        "question_stem": "Akiko is from Japan. She is ______.",
+        "options": [
+          "American",
+          "Australian",
+          "Malaysian",
+          "Japanese"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Đến từ Nhật Bản ('Japan') thì có quốc tịch Nhật ('Japanese')."
+      },
+      {
+        "question_stem": "Ben is from Australia. He is ______.",
+        "options": [
+          "American",
+          "Japanese",
+          "Australian",
+          "Malaysian"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Đến từ nước Úc ('Australia') thì có quốc tịch Úc ('Australian')."
+      },
+      {
+        "question_stem": "Mary is from America. She is ______.",
+        "options": [
+          "Australian",
+          "Japanese",
+          "American",
+          "Malaysian"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Đến từ nước Mỹ ('America') thì có quốc tịch Mỹ ('American')."
+      },
+      {
+        "question_stem": "Mai often helps her classmates. She is very ______.",
+        "options": [
+          "Japanese",
+          "American",
+          "far",
+          "helpful"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Hay giúp đỡ bạn cùng lớp ('helps her classmates') là người 'helpful'."
+      },
+      {
+        "question_stem": "Minh can solve difficult Maths problems. He is ______.",
+        "options": [
+          "Malaysian",
+          "Australian",
+          "quiet",
+          "clever"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Giải được các bài toán khó là người thông minh ('clever')."
+      },
+      {
+        "question_stem": "Nam likes playing many sports and games. He is very ______.",
+        "options": [
+          "active",
+          "helpful",
+          "clever",
+          "quiet"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Thích chơi nhiều môn thể thao là người năng động ('active')."
+      },
+      {
+        "question_stem": "She always smiles and talks nicely to everyone. She is ______.",
+        "options": [
+          "active",
+          "American",
+          "Japanese",
+          "friendly"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Luôn mỉm cười và nói chuyện vui vẻ với mọi người là thân thiện ('friendly')."
+      },
+      {
+        "question_stem": "Hakim is from Malaysia. His nationality is ______.",
+        "options": [
+          "Japanese",
+          "Malaysian",
+          "Australian",
+          "American"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Đến từ Malaysia thì có quốc tịch là 'Malaysian'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "What _________ (quốc tịch) is she? - She's Malaysian.",
+        "correct_word": "nationality",
+        "first_letter_hint": "n"
+      },
+      {
+        "sentence_with_blank": "Ben is from Australia. He is _________ (người Úc).",
+        "correct_word": "Australian",
+        "first_letter_hint": "A"
+      },
+      {
+        "sentence_with_blank": "What's she like? - She's very _________ (thân thiện).",
+        "correct_word": "friendly",
+        "first_letter_hint": "f"
+      },
+      {
+        "sentence_with_blank": "Nam is _________ (hay giúp đỡ) and clever.",
+        "correct_word": "helpful",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "Ben is from Australia. He's _________ (người Úc).",
+        "correct_word": "Australian",
+        "first_letter_hint": "A"
+      },
+      {
+        "sentence_with_blank": "Mary is from America. She's _________ (người Mỹ).",
+        "correct_word": "American",
+        "first_letter_hint": "A"
+      },
+      {
+        "sentence_with_blank": "Akiko is from Japan. She's _________ (người Nhật).",
+        "correct_word": "Japanese",
+        "first_letter_hint": "J"
+      },
+      {
+        "sentence_with_blank": "He is from Malaysia. He's _________ (người Ma-lai-xi-a).",
+        "correct_word": "Malaysian",
+        "first_letter_hint": "M"
+      },
+      {
+        "sentence_with_blank": "My new friend is very _________ (thân thiện).",
+        "correct_word": "friendly",
+        "first_letter_hint": "f"
+      },
+      {
+        "sentence_with_blank": "She helps me with my homework. She's _________ (hay giúp đỡ).",
+        "correct_word": "helpful",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "He learns English very fast. He's _________ (thông minh).",
+        "correct_word": "clever",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "Ben plays sports every day. He's _________ (năng động).",
+        "correct_word": "active",
+        "first_letter_hint": "a"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "nationality / What / is / he / ?",
+        "correct_sentence": "What nationality is he?"
+      },
+      {
+        "scrambled_text": "is / She / Japanese / .",
+        "correct_sentence": "She is Japanese."
+      },
+      {
+        "scrambled_text": "is / What / she / like / ?",
+        "correct_sentence": "What is she like?"
+      },
+      {
+        "scrambled_text": "friendly / He / is / and / helpful / .",
+        "correct_sentence": "He is friendly and helpful."
+      },
+      {
+        "scrambled_text": "is / He / Australian / .",
+        "correct_sentence": "He is Australian."
+      },
+      {
+        "scrambled_text": "like / What's / she / ?",
+        "correct_sentence": "What's she like?"
+      },
+      {
+        "scrambled_text": "friendly / She's / and / helpful / .",
+        "correct_sentence": "She's friendly and helpful."
+      },
+      {
+        "scrambled_text": "clever / He's / and / active / .",
+        "correct_sentence": "He's clever and active."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Lan's foreign friends",
+        "passage_text": "Hi! I am Lan. I have two new foreign friends at my international camp. This is Tom. He is from America, so he is American. He is very active and likes playing sports. That is Yumi. She is Japanese. She is very friendly and helpful. She often helps me learn Japanese words.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What nationality is Tom?",
+            "answer": "He is American."
+          },
+          {
+            "id": 2,
+            "question": "What is Yumi like?",
+            "answer": "She is very friendly and helpful."
+          }
+        ]
+      },
+      {
+        "passage_title": "Read about Mai's foreign friends",
+        "passage_text": "Hello! I am Mai. I have two foreign friends at my international school. This is Akiko. She is from Japan, so she is Japanese. She is very friendly and helpful. She often helps me draw pictures. That is Ben. He is Australian. He is very active and loves playing football.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What nationality is Akiko?",
+            "answer": "She is Japanese."
+          },
+          {
+            "id": 2,
+            "question": "What is Ben like?",
+            "answer": "He is very active."
+          }
+        ]
+      },
+      {
+        "passage_title": "Read about Minh's pen friends",
+        "passage_text": "Minh has two pen friends, Tom and Hakim. Tom is American. He is very clever and good at Maths. Hakim is from Kuala Lumpur. He is Malaysian. Hakim is friendly and helpful. They often write emails in English to Minh.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What nationality is Tom?",
+            "answer": "He is American."
+          },
+          {
+            "id": 2,
+            "question": "What is Hakim like?",
+            "answer": "He is friendly and helpful."
+          }
+        ]
+      },
+      {
+        "passage_title": "Read about the new student in Class 5A",
+        "passage_text": "Today Class 5A has a new student. Her name is Wendy and she is American. Everyone in the class likes Wendy because she is very friendly, clever, and active. At break time, she plays badminton with Lucy and Linh.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What nationality is Wendy?",
+            "answer": "She is American."
+          },
+          {
+            "id": 2,
+            "question": "Why does everyone in the class like Wendy?",
+            "answer": "Because she is very friendly, clever, and active."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|5|Unit 4: Our Free-time Activities": {
+    "tracing_pool": [
+      {
+        "word": "water the flowers",
+        "phonetic": "/ˈwɔː.tər ðə ˈflaʊ.əz/",
+        "meaning_vi": "tưới hoa",
+        "image_keyword": "flowers"
+      },
+      {
+        "word": "play the violin",
+        "phonetic": "/pleɪ ðə ˌvaɪəˈlɪn/",
+        "meaning_vi": "chơi đàn vi-ô-lông",
+        "image_keyword": "violin"
+      },
+      {
+        "word": "surf the Internet",
+        "phonetic": "/sɜːf ði ˈɪn.tə.net/",
+        "meaning_vi": "lướt mạng Internet",
+        "image_keyword": "internet"
+      },
+      {
+        "word": "go for a walk",
+        "phonetic": "/ɡəʊ fɔːr ə wɔːk/",
+        "meaning_vi": "đi dạo",
+        "image_keyword": "walk"
+      },
+      {
+        "word": "always",
+        "phonetic": "/ˈɔːl.weɪz/",
+        "meaning_vi": "luôn luôn",
+        "image_keyword": "always"
+      },
+      {
+        "word": "usually",
+        "phonetic": "/ˈjuː.ʒu.ə.li/",
+        "meaning_vi": "thường xuyên",
+        "image_keyword": "usually"
+      },
+      {
+        "word": "often",
+        "phonetic": "/ˈɒf.ən/",
+        "meaning_vi": "thường",
+        "image_keyword": "often"
+      },
+      {
+        "word": "sometimes",
+        "phonetic": "/ˈsʌm.taɪmz/",
+        "meaning_vi": "thỉnh thoảng",
+        "image_keyword": "sometimes"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What do you like doing in your free time?",
+        "a": "I like watering the flowers."
+      },
+      {
+        "q": "What do you do at the weekend?",
+        "a": "I usually go for a walk in the park."
+      },
+      {
+        "q": "What does your brother like doing in his free time?",
+        "a": "He likes surfing the Internet."
+      },
+      {
+        "q": "What does she do on Sundays?",
+        "a": "She always plays the violin."
+      },
+      {
+        "q": "What does Ben like doing in his free time?",
+        "a": "He likes surfing the Internet."
+      },
+      {
+        "q": "What does Mai do on Sundays?",
+        "a": "She usually goes for a walk in the park."
+      },
+      {
+        "q": "Do you often surf the Internet?",
+        "a": "Yes, I often surf the Internet to study English."
+      },
+      {
+        "q": "What do your parents do in the evening?",
+        "a": "They sometimes go for a walk together."
+      },
+      {
+        "q": "Does Lucy like watering the flowers?",
+        "a": "Yes, she loves flowers very much."
+      },
+      {
+        "q": "How often do you play the violin?",
+        "a": "I usually play it on Saturday mornings."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "What do you like ______ in your free time?",
+        "options": [
+          "do",
+          "doing",
+          "does",
+          "did"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Sau động từ 'like' dùng động từ thêm '-ing' ('like doing')."
+      },
+      {
+        "question_stem": "I like ______ the Internet in my free time.",
+        "options": [
+          "playing",
+          "surfing",
+          "watering",
+          "walking"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Cụm từ cố định: 'surf the Internet' (lướt mạng)."
+      },
+      {
+        "question_stem": "What do you do at the weekend? - I ______ read stories.",
+        "options": [
+          "am",
+          "doing",
+          "usually",
+          "favourite"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Dùng trạng từ chỉ tần suất 'usually' (thường xuyên) trước động từ thường."
+      },
+      {
+        "question_stem": "My sister likes ______ the flowers in the garden.",
+        "options": [
+          "surfing",
+          "going",
+          "riding",
+          "watering"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'watering the flowers' là tưới hoa."
+      },
+      {
+        "question_stem": "He ______ goes for a walk with his dog on Sunday mornings.",
+        "options": [
+          "like",
+          "is",
+          "can",
+          "always"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'always' (luôn luôn) đứng trước động từ 'goes'."
+      },
+      {
+        "question_stem": "My sister likes playing the ______.",
+        "options": [
+          "flowers",
+          "Internet",
+          "walk",
+          "violin"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'play the violin' nghĩa là chơi đàn vi-ô-lông."
+      },
+      {
+        "question_stem": "In the afternoon, I ______ the flowers in the garden.",
+        "options": [
+          "water",
+          "surf",
+          "play",
+          "go"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'water the flowers' nghĩa là tưới hoa."
+      },
+      {
+        "question_stem": "We often go ______ a walk in the park on Sundays.",
+        "options": [
+          "to",
+          "for",
+          "in",
+          "at"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Cụm từ cố định: 'go for a walk' (đi dạo)."
+      },
+      {
+        "question_stem": "What do you do ______ the weekend?",
+        "options": [
+          "in",
+          "on",
+          "to",
+          "at"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Cụm từ 'at the weekend' nghĩa là vào dịp cuối tuần."
+      },
+      {
+        "question_stem": "I ______ get up early every day (100% các ngày).",
+        "options": [
+          "sometimes",
+          "never",
+          "walk",
+          "always"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Mức độ 100% (luôn luôn) dùng trạng từ tần suất 'always'."
+      },
+      {
+        "question_stem": "What does she like doing in ______ free time?",
+        "options": [
+          "his",
+          "my",
+          "your",
+          "her"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Chủ ngữ 'she' đi với tính từ sở hữu 'her' ('in her free time')."
+      },
+      {
+        "question_stem": "He ______ plays football on Saturdays, about once a month.",
+        "options": [
+          "sometimes",
+          "always",
+          "usually",
+          "water"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Khoảng 1 lần/tháng là thỉnh thoảng ('sometimes')."
+      },
+      {
+        "question_stem": "I ______ read books before going to bed (thường xuyên).",
+        "options": [
+          "violin",
+          "flowers",
+          "usually",
+          "Internet"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Trạng từ tần suất chỉ mức độ thường xuyên là 'usually'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "I like playing the _________ (đàn vi-ô-lông) in my free time.",
+        "correct_word": "violin",
+        "first_letter_hint": "v"
+      },
+      {
+        "sentence_with_blank": "My father likes _________ (lướt) the Internet in the evening.",
+        "correct_word": "surfing",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "I _________ (luôn luôn) help my parents at the weekend.",
+        "correct_word": "always",
+        "first_letter_hint": "a"
+      },
+      {
+        "sentence_with_blank": "We often go for a _________ (đi dạo) in the park.",
+        "correct_word": "walk",
+        "first_letter_hint": "w"
+      },
+      {
+        "sentence_with_blank": "I like _________ the flowers (tưới hoa).",
+        "correct_word": "watering",
+        "first_letter_hint": "w"
+      },
+      {
+        "sentence_with_blank": "She likes playing the _________ (đàn vi-ô-lông).",
+        "correct_word": "violin",
+        "first_letter_hint": "v"
+      },
+      {
+        "sentence_with_blank": "He likes _________ the Internet (lướt mạng).",
+        "correct_word": "surfing",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "I _________ brush my teeth every morning (luôn luôn).",
+        "correct_word": "always",
+        "first_letter_hint": "a"
+      },
+      {
+        "sentence_with_blank": "She _________ rides her bike to school (thường xuyên).",
+        "correct_word": "usually",
+        "first_letter_hint": "u"
+      },
+      {
+        "sentence_with_blank": "We _________ play badminton in the afternoon (thường).",
+        "correct_word": "often",
+        "first_letter_hint": "o"
+      },
+      {
+        "sentence_with_blank": "I _________ watch cartoons at the weekend (thỉnh thoảng).",
+        "correct_word": "sometimes",
+        "first_letter_hint": "s"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "do / What / you / like / doing / in / your / free / time / ?",
+        "correct_sentence": "What do you like doing in your free time?"
+      },
+      {
+        "scrambled_text": "like / I / watering / the / flowers / .",
+        "correct_sentence": "I like watering the flowers."
+      },
+      {
+        "scrambled_text": "do / What / you / do / at / the / weekend / ?",
+        "correct_sentence": "What do you do at the weekend?"
+      },
+      {
+        "scrambled_text": "usually / I / play / the / violin / .",
+        "correct_sentence": "I usually play the violin."
+      },
+      {
+        "scrambled_text": "like / I / playing / the / violin / .",
+        "correct_sentence": "I like playing the violin."
+      },
+      {
+        "scrambled_text": "always / I / water / the / flowers / .",
+        "correct_sentence": "I always water the flowers."
+      },
+      {
+        "scrambled_text": "often / I / surf / the / Internet / .",
+        "correct_sentence": "I often surf the Internet."
+      },
+      {
+        "scrambled_text": "usually / We / go / for / a / walk / .",
+        "correct_sentence": "We usually go for a walk."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Minh's family free-time activities",
+        "passage_text": "In our free time, my family likes doing different things. My father likes surfing the Internet to read news. My mother likes watering the flowers in our small garden. My sister Lucy always plays the violin at the weekend. And I usually ride my bike and go for a walk in the park.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What does Minh's mother like doing in her free time?",
+            "answer": "She likes watering the flowers in the garden."
+          },
+          {
+            "id": 2,
+            "question": "What does Lucy do at the weekend?",
+            "answer": "She always plays the violin."
+          }
+        ]
+      },
+      {
+        "passage_title": "Read about Lucy's free-time activities",
+        "passage_text": "Hello! My name is Lucy. In my free time, I like playing the violin and watering the flowers in our garden. At the weekend, I always get up at seven o'clock. In the morning, I usually practice the violin. In the afternoon, I often go for a walk with my dog.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What does Lucy like doing in her free time?",
+            "answer": "She likes playing the violin and watering the flowers."
+          },
+          {
+            "id": 2,
+            "question": "What does she often do in the afternoon at the weekend?",
+            "answer": "She often goes for a walk with her dog."
+          }
+        ]
+      },
+      {
+        "passage_title": "Read about Minh and Ben's weekend",
+        "passage_text": "Minh and Ben have many fun activities in their free time. Minh likes surfing the Internet to read stories about science. At the weekend, he usually helps his father water the flowers. Ben likes sports. He always rides his bike and sometimes goes swimming on Sundays.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Why does Minh like surfing the Internet?",
+            "answer": "Because he likes reading stories about science."
+          },
+          {
+            "id": 2,
+            "question": "What does Ben always do at the weekend?",
+            "answer": "He always rides his bike."
+          }
+        ]
+      },
+      {
+        "passage_title": "Read about Mai's family at the weekend",
+        "passage_text": "At the weekend, Mai's family spends time together. On Saturday mornings, Mai and her mother always water the flowers in the garden. Her brother Nam often surfs the Internet. On Sunday evenings, the whole family usually goes for a walk around the lake.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What do Mai and her mother always do on Saturday mornings?",
+            "answer": "They always water the flowers in the garden."
+          },
+          {
+            "id": 2,
+            "question": "Where does the whole family usually go for a walk on Sunday evenings?",
+            "answer": "They usually go for a walk around the lake."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|5|Unit 5: My Future Job": {
+    "tracing_pool": [
+      {
+        "word": "firefighter",
+        "phonetic": "/ˈfaɪəˌfaɪ.tər/",
+        "meaning_vi": "lính cứu hỏa",
+        "image_keyword": "firefighter"
+      },
+      {
+        "word": "reporter",
+        "phonetic": "/rɪˈpɔː.tər/",
+        "meaning_vi": "phóng viên",
+        "image_keyword": "reporter"
+      },
+      {
+        "word": "gardener",
+        "phonetic": "/ˈɡɑː.dən.ər/",
+        "meaning_vi": "người làm vườn",
+        "image_keyword": "gardener"
+      },
+      {
+        "word": "writer",
+        "phonetic": "/ˈraɪ.tər/",
+        "meaning_vi": "nhà văn",
+        "image_keyword": "writer"
+      },
+      {
+        "word": "teach children",
+        "phonetic": "/tiːtʃ ˈtʃɪl.drən/",
+        "meaning_vi": "dạy học cho trẻ em",
+        "image_keyword": "teach"
+      },
+      {
+        "word": "report the news",
+        "phonetic": "/rɪˈpɔːt ðə njuːz/",
+        "meaning_vi": "đưa tin tức",
+        "image_keyword": "news"
+      },
+      {
+        "word": "grow flowers",
+        "phonetic": "/ɡrəʊ ˈflaʊ.əz/",
+        "meaning_vi": "trồng hoa",
+        "image_keyword": "flowers"
+      },
+      {
+        "word": "write stories",
+        "phonetic": "/raɪt ˈstɔː.riz/",
+        "meaning_vi": "viết truyện",
+        "image_keyword": "stories"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What would you like to be in the future?",
+        "a": "I'd like to be a firefighter."
+      },
+      {
+        "q": "Why would you like to be a teacher?",
+        "a": "Because I'd like to teach children."
+      },
+      {
+        "q": "Why would you like to be a writer?",
+        "a": "Because I'd like to write stories."
+      },
+      {
+        "q": "Why would she like to be a gardener?",
+        "a": "Because she'd like to grow flowers."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "What would you like to ______ in the future? - I'd like to be a doctor.",
+        "options": [
+          "do",
+          "be",
+          "go",
+          "work"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Cấu trúc hỏi ước mơ nghề nghiệp: 'What would you like to be in the future?'."
+      },
+      {
+        "question_stem": "______ would you like to be a reporter? - Because I'd like to report the news.",
+        "options": [
+          "What",
+          "Where",
+          "When",
+          "Why"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Câu trả lời có 'Because' nên dùng từ để hỏi 'Why'."
+      },
+      {
+        "question_stem": "I'd like to be a ______ because I love writing stories for children.",
+        "options": [
+          "gardener",
+          "firefighter",
+          "dentist",
+          "writer"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Thích viết truyện ('writing stories') thì muốn làm nhà văn ('writer')."
+      },
+      {
+        "question_stem": "Why would he like to be a gardener? - Because he'd like to ______ trees and flowers.",
+        "options": [
+          "write",
+          "grow",
+          "report",
+          "teach"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Người làm vườn ('gardener') thích trồng cây và hoa ('grow trees and flowers')."
+      },
+      {
+        "question_stem": "She'd like to be a teacher because she wants to ______ children.",
+        "options": [
+          "teach",
+          "grow",
+          "report",
+          "drive"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'teach children' nghĩa là dạy học cho trẻ em."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "I'd like to be a _________ (lính cứu hỏa) in the future.",
+        "correct_word": "firefighter",
+        "first_letter_hint": "f"
+      },
+      {
+        "sentence_with_blank": "She'd like to be a _________ (nhà văn) because she likes writing stories.",
+        "correct_word": "writer",
+        "first_letter_hint": "w"
+      },
+      {
+        "sentence_with_blank": "He'd like to be a _________ (phóng viên) to report the news.",
+        "correct_word": "reporter",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "Why would you like to be a _________ (người làm vườn)? - Because I'd like to grow flowers.",
+        "correct_word": "gardener",
+        "first_letter_hint": "g"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "would / What / you / like / to / be / in / the / future / ?",
+        "correct_sentence": "What would you like to be in the future?"
+      },
+      {
+        "scrambled_text": "like / I'd / to / be / a / firefighter / .",
+        "correct_sentence": "I'd like to be a firefighter."
+      },
+      {
+        "scrambled_text": "would / Why / you / like / to / be / a / writer / ?",
+        "correct_sentence": "Why would you like to be a writer?"
+      },
+      {
+        "scrambled_text": "I'd / Because / like / to / write / stories / .",
+        "correct_sentence": "Because I'd like to write stories."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about our future jobs",
+        "passage_text": "Today our class talks about future jobs. Nam is very brave and strong. He would like to be a firefighter to help people. Mai loves reading and writing. She would like to be a writer because she'd like to write comic stories for children. And Phong would like to be a reporter to travel and report the news.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What would Nam like to be in the future?",
+            "answer": "He would like to be a firefighter."
+          },
+          {
+            "id": 2,
+            "question": "Why would Mai like to be a writer?",
+            "answer": "Because she'd like to write comic stories for children."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|5|Unit 6: Our School Rooms": {
+    "tracing_pool": [
+      {
+        "word": "ground floor",
+        "phonetic": "/ˌɡraʊnd ˈflɔːr/",
+        "meaning_vi": "tầng trệt (tầng 1)",
+        "image_keyword": "groundfloor"
+      },
+      {
+        "word": "first floor",
+        "phonetic": "/ˈfɜːst flɔːr/",
+        "meaning_vi": "lầu 1 (tầng 2)",
+        "image_keyword": "firstfloor"
+      },
+      {
+        "word": "second floor",
+        "phonetic": "/ˈsek.ənd flɔːr/",
+        "meaning_vi": "lầu 2 (tầng 3)",
+        "image_keyword": "secondfloor"
+      },
+      {
+        "word": "third floor",
+        "phonetic": "/ˈθɜːd flɔːr/",
+        "meaning_vi": "lầu 3 (tầng 4)",
+        "image_keyword": "thirdfloor"
+      },
+      {
+        "word": "go upstairs",
+        "phonetic": "/ɡəʊ ˌʌpˈsteəz/",
+        "meaning_vi": "đi lên cầu thang",
+        "image_keyword": "upstairs"
+      },
+      {
+        "word": "go downstairs",
+        "phonetic": "/ɡəʊ ˌdaʊnˈsteəz/",
+        "meaning_vi": "đi xuống cầu thang",
+        "image_keyword": "downstairs"
+      },
+      {
+        "word": "go along",
+        "phonetic": "/ɡəʊ əˈlɒŋ/",
+        "meaning_vi": "đi dọc theo",
+        "image_keyword": "along"
+      },
+      {
+        "word": "go past",
+        "phonetic": "/ɡəʊ pɑːst/",
+        "meaning_vi": "đi ngang qua",
+        "image_keyword": "past"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Where's the music room?",
+        "a": "It's on the second floor."
+      },
+      {
+        "q": "Where's the library?",
+        "a": "It's on the ground floor."
+      },
+      {
+        "q": "Could you tell me the way to the art room?",
+        "a": "Go upstairs and turn right."
+      },
+      {
+        "q": "Could you tell me the way to the computer room?",
+        "a": "Go along the corridor and turn left."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Where's the art room? - It's ______ the third floor.",
+        "options": [
+          "in",
+          "on",
+          "at",
+          "to"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Nói ở tầng mấy trong tòa nhà luôn dùng giới từ 'on' (on the third floor)."
+      },
+      {
+        "question_stem": "Could you tell me the ______ to the computer room?",
+        "options": [
+          "floor",
+          "room",
+          "way",
+          "street"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Cấu trúc hỏi đường lịch sự: 'Could you tell me the way to the...?'."
+      },
+      {
+        "question_stem": "Go ______ the corridor and turn left.",
+        "options": [
+          "along",
+          "up",
+          "on",
+          "at"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'Go along the corridor' nghĩa là đi dọc theo hành lang."
+      },
+      {
+        "question_stem": "The music room is on the second floor. Please go ______.",
+        "options": [
+          "along",
+          "street",
+          "floor",
+          "upstairs"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'go upstairs' nghĩa là đi lên cầu thang (lên tầng trên)."
+      },
+      {
+        "question_stem": "Go ______ the library and turn right. The gym is there.",
+        "options": [
+          "on",
+          "between",
+          "past",
+          "upstairs"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'Go past the library' nghĩa là đi ngang qua thư viện."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Where's the library? - It's on the _________ (tầng trệt) floor.",
+        "correct_word": "ground",
+        "first_letter_hint": "g"
+      },
+      {
+        "sentence_with_blank": "The computer room is on the _________ (thứ hai) floor.",
+        "correct_word": "second",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "Could you tell me the _________ (đường đi) to the music room?",
+        "correct_word": "way",
+        "first_letter_hint": "w"
+      },
+      {
+        "sentence_with_blank": "Go _________ (lên cầu thang) and turn left.",
+        "correct_word": "upstairs",
+        "first_letter_hint": "u"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "is / Where / the / computer / room / ?",
+        "correct_sentence": "Where is the computer room?"
+      },
+      {
+        "scrambled_text": "on / It / is / the / first / floor / .",
+        "correct_sentence": "It is on the first floor."
+      },
+      {
+        "scrambled_text": "tell / Could / you / me / the / way / to / the / library / ?",
+        "correct_sentence": "Could you tell me the way to the library?"
+      },
+      {
+        "scrambled_text": "along / Go / the / corridor / and / turn / right / .",
+        "correct_sentence": "Go along the corridor and turn right."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about our new school building",
+        "passage_text": "Welcome to our new school building! It has four floors. The library and the gym are on the ground floor. Class 5A and Class 5B are on the first floor. If you want to go to the computer room, please go upstairs to the second floor, go past the music room and turn right.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Where are the library and the gym?",
+            "answer": "They are on the ground floor."
+          },
+          {
+            "id": 2,
+            "question": "Which floor is the computer room on?",
+            "answer": "It is on the second floor."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|5|Unit 7: Our Favourite School Activities": {
+    "tracing_pool": [
+      {
+        "word": "solve maths problems",
+        "phonetic": "/sɒlv mæθs ˈprɒb.ləmz/",
+        "meaning_vi": "giải toán",
+        "image_keyword": "maths"
+      },
+      {
+        "word": "do projects",
+        "phonetic": "/duː ˈprɒdʒ.ekts/",
+        "meaning_vi": "làm dự án học tập",
+        "image_keyword": "project"
+      },
+      {
+        "word": "read books",
+        "phonetic": "/riːd bʊks/",
+        "meaning_vi": "đọc sách",
+        "image_keyword": "read"
+      },
+      {
+        "word": "play games",
+        "phonetic": "/pleɪ ɡeɪmz/",
+        "meaning_vi": "chơi trò chơi",
+        "image_keyword": "games"
+      },
+      {
+        "word": "interesting",
+        "phonetic": "/ˈɪn.trəs.tɪŋ/",
+        "meaning_vi": "thú vị",
+        "image_keyword": "interesting"
+      },
+      {
+        "word": "useful",
+        "phonetic": "/ˈjuːs.fəl/",
+        "meaning_vi": "hữu ích / bổ ích",
+        "image_keyword": "useful"
+      },
+      {
+        "word": "good for group work",
+        "phonetic": "/ɡʊd fɔːr ɡruːp wɜːk/",
+        "meaning_vi": "tốt cho làm việc nhóm",
+        "image_keyword": "group"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What school activity does he like?",
+        "a": "He likes solving maths problems."
+      },
+      {
+        "q": "Why does he like solving maths problems?",
+        "a": "Because he thinks it's useful."
+      },
+      {
+        "q": "What school activity does she like?",
+        "a": "She likes doing projects."
+      },
+      {
+        "q": "Why does she like doing projects?",
+        "a": "Because she thinks it's good for group work."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "What school activity ______ she like? - She likes reading books.",
+        "options": [
+          "do",
+          "does",
+          "is",
+          "are"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Chủ ngữ ngôi thứ ba số ít 'she' đi với trợ động từ 'does'."
+      },
+      {
+        "question_stem": "He likes ______ maths problems in Maths lessons.",
+        "options": [
+          "doing",
+          "solving",
+          "playing",
+          "going"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Cụm từ cố định: 'solve maths problems' -> sau 'likes' là 'solving'."
+      },
+      {
+        "question_stem": "Why does she like doing projects? - Because she ______ it's good for group work.",
+        "options": [
+          "think",
+          "thinking",
+          "thinks",
+          "to think"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Chủ ngữ 'she' chia động từ thêm '-s' ('she thinks')."
+      },
+      {
+        "question_stem": "Why do you like reading English books? - Because I think it's ______.",
+        "options": [
+          "group",
+          "project",
+          "problem",
+          "interesting"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Sau 'it's' cần một tính từ ('interesting' - thú vị)."
+      },
+      {
+        "question_stem": "Mai likes ______ projects with her classmates.",
+        "options": [
+          "solving",
+          "doing",
+          "playing",
+          "walking"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Cụm cố định: 'do projects' (làm các dự án học tập)."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "He likes _________ (giải) maths problems.",
+        "correct_word": "solving",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "She likes doing _________ (các dự án) with her friends.",
+        "correct_word": "projects",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "Why does he like reading books? - Because he thinks it's _________ (thú vị).",
+        "correct_word": "interesting",
+        "first_letter_hint": "i"
+      },
+      {
+        "sentence_with_blank": "Learning English is very _________ (hữu ích).",
+        "correct_word": "useful",
+        "first_letter_hint": "u"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "school / What / activity / does / he / like / ?",
+        "correct_sentence": "What school activity does he like?"
+      },
+      {
+        "scrambled_text": "likes / He / solving / maths / problems / .",
+        "correct_sentence": "He likes solving maths problems."
+      },
+      {
+        "scrambled_text": "does / Why / she / like / doing / projects / ?",
+        "correct_sentence": "Why does she like doing projects?"
+      },
+      {
+        "scrambled_text": "thinks / Because / she / it / is / useful / .",
+        "correct_sentence": "Because she thinks it is useful."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about our favourite school activities",
+        "passage_text": "At school, we have many fun activities. Minh loves Maths. He likes solving maths problems because he thinks it is useful and interesting. Lan loves Science and English. She likes doing projects with her friends because she thinks it is very good for group work.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Why does Minh like solving maths problems?",
+            "answer": "Because he thinks it is useful and interesting."
+          },
+          {
+            "id": 2,
+            "question": "What school activity does Lan like?",
+            "answer": "She likes doing projects with her friends."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|5|Unit 8: In Our Classroom": {
+    "tracing_pool": [
+      {
+        "word": "above",
+        "phonetic": "/əˈbʌv/",
+        "meaning_vi": "ở phía trên",
+        "image_keyword": "above"
+      },
+      {
+        "word": "beside",
+        "phonetic": "/bɪˈsaɪd/",
+        "meaning_vi": "ở bên cạnh",
+        "image_keyword": "beside"
+      },
+      {
+        "word": "in front of",
+        "phonetic": "/ɪn ˈfrʌnt əv/",
+        "meaning_vi": "ở phía trước",
+        "image_keyword": "infront"
+      },
+      {
+        "word": "under",
+        "phonetic": "/ˈʌn.dər/",
+        "meaning_vi": "ở phía dưới",
+        "image_keyword": "under"
+      },
+      {
+        "word": "crayon",
+        "phonetic": "/ˈkreɪ.ɒn/",
+        "meaning_vi": "bút sáp màu",
+        "image_keyword": "crayon"
+      },
+      {
+        "word": "glue stick",
+        "phonetic": "/ˈɡluː ˌstɪk/",
+        "meaning_vi": "hồ dán thỏi",
+        "image_keyword": "glue"
+      },
+      {
+        "word": "paintbrush",
+        "phonetic": "/ˈpeɪnt.brʌʃ/",
+        "meaning_vi": "cọ vẽ",
+        "image_keyword": "paintbrush"
+      },
+      {
+        "word": "set square",
+        "phonetic": "/ˈset ˌskweər/",
+        "meaning_vi": "thước ê-ke",
+        "image_keyword": "setsquare"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Where are the crayons?",
+        "a": "They're beside the notebooks."
+      },
+      {
+        "q": "Where is the picture?",
+        "a": "It's above the board."
+      },
+      {
+        "q": "Whose glue stick is this?",
+        "a": "It's Mai's."
+      },
+      {
+        "q": "Whose set square is this?",
+        "a": "It's Nam's."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "______ glue stick is this? - It's Phuong's.",
+        "options": [
+          "Who",
+          "Whose",
+          "Where",
+          "What"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Dùng 'Whose' (Của ai) trước danh từ để hỏi quyền sở hữu."
+      },
+      {
+        "question_stem": "Whose crayon is this? - It's ______.",
+        "options": [
+          "Minh",
+          "he",
+          "Minh's",
+          "she"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Trả lời của ai đó dùng sở hữu cách có `'s` ('Minh's')."
+      },
+      {
+        "question_stem": "The clock is on the wall, ______ the board.",
+        "options": [
+          "under",
+          "in",
+          "above",
+          "between"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Đồng hồ treo trên tường ở phía trên tấm bảng ('above the board')."
+      },
+      {
+        "question_stem": "Where are the paintbrushes? - They're ______ front of the pencil case.",
+        "options": [
+          "on",
+          "at",
+          "to",
+          "in"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Cụm giới từ chỉ vị trí: 'in front of' (ở phía trước)."
+      },
+      {
+        "question_stem": "I need a ______ to draw triangles in Maths class.",
+        "options": [
+          "glue stick",
+          "paintbrush",
+          "set square",
+          "crayon"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Dùng thước ê-ke ('set square') để vẽ hình tam giác trong giờ Toán."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "_________ (Của ai) paintbrush is this? - It's Lucy's.",
+        "correct_word": "Whose",
+        "first_letter_hint": "W"
+      },
+      {
+        "sentence_with_blank": "The map is _________ (ở phía trên) the bookcase.",
+        "correct_word": "above",
+        "first_letter_hint": "a"
+      },
+      {
+        "sentence_with_blank": "The glue stick is _________ (bên cạnh) the pencil case.",
+        "correct_word": "beside",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "The school bag is _________ (ở dưới) the desk.",
+        "correct_word": "under",
+        "first_letter_hint": "u"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "are / Where / the / crayons / ?",
+        "correct_sentence": "Where are the crayons?"
+      },
+      {
+        "scrambled_text": "beside / They / are / the / pencil / case / .",
+        "correct_sentence": "They are beside the pencil case."
+      },
+      {
+        "scrambled_text": "glue / Whose / stick / is / this / ?",
+        "correct_sentence": "Whose glue stick is this?"
+      },
+      {
+        "scrambled_text": "is / It / Mai's / .",
+        "correct_sentence": "It is Mai's."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about things in Class 5A",
+        "passage_text": "Look at our tidy classroom! There is a big picture of Uncle Ho above the board. On Nam's desk, there are some crayons beside his notebook. There is a set square in front of the pencil case. And look at this new glue stick! It is Mai's glue stick.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Where are the crayons?",
+            "answer": "They are beside Nam's notebook."
+          },
+          {
+            "id": 2,
+            "question": "Whose glue stick is it?",
+            "answer": "It is Mai's glue stick."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|5|Unit 9: Our Outdoor Activities": {
+    "tracing_pool": [
+      {
+        "word": "aquarium",
+        "phonetic": "/əˈkweə.ri.əm/",
+        "meaning_vi": "thủy cung",
+        "image_keyword": "aquarium"
+      },
+      {
+        "word": "campsite",
+        "phonetic": "/ˈkæmp.saɪt/",
+        "meaning_vi": "khu cắm trại",
+        "image_keyword": "campsite"
+      },
+      {
+        "word": "funfair",
+        "phonetic": "/ˈfʌn.feər/",
+        "meaning_vi": "khu vui chơi / hội chợ",
+        "image_keyword": "funfair"
+      },
+      {
+        "word": "theatre",
+        "phonetic": "/ˈθɪə.tər/",
+        "meaning_vi": "nhà hát",
+        "image_keyword": "theatre"
+      },
+      {
+        "word": "watch the fish",
+        "phonetic": "/wɒtʃ ðə fɪʃ/",
+        "meaning_vi": "ngắm cá",
+        "image_keyword": "fish"
+      },
+      {
+        "word": "dance around the campfire",
+        "phonetic": "/dɑːns əˈraʊnd ðə ˈkæmp.faɪər/",
+        "meaning_vi": "nhảy múa quanh lửa trại",
+        "image_keyword": "campfire"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Were you at the theatre yesterday?",
+        "a": "Yes, we were."
+      },
+      {
+        "q": "Were you at the funfair last Sunday?",
+        "a": "No, we weren't. We were at the aquarium."
+      },
+      {
+        "q": "What did you do at the aquarium?",
+        "a": "We watched the fish."
+      },
+      {
+        "q": "What did you do at the campsite?",
+        "a": "We danced around the campfire."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Were you at the aquarium yesterday? - Yes, we ______.",
+        "options": [
+          "was",
+          "are",
+          "were",
+          "did"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Chủ ngữ 'we' ở thì quá khứ đơn đi với 'were'."
+      },
+      {
+        "question_stem": "What ______ you do yesterday? - We listened to music at the theatre.",
+        "options": [
+          "do",
+          "were",
+          "did",
+          "was"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Câu hỏi có 'yesterday' với động từ thường 'do' dùng trợ động từ quá khứ 'did'."
+      },
+      {
+        "question_stem": "Yesterday, we ______ around the campfire at the campsite.",
+        "options": [
+          "danced",
+          "dance",
+          "dancing",
+          "dances"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Thì quá khứ đơn ('Yesterday') động từ 'dance' thêm '-d' thành 'danced'."
+      },
+      {
+        "question_stem": "We were at the ______ and watched the clever dolphins and fish.",
+        "options": [
+          "theatre",
+          "aquarium",
+          "campsite",
+          "library"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Ngắm cá và cá heo ở thủy cung ('aquarium')."
+      },
+      {
+        "question_stem": "Were you at the funfair? - No, we ______.",
+        "options": [
+          "wasn't",
+          "weren't",
+          "didn't",
+          "don't"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Trả lời phủ định cho 'Were you...?' với 'we' là 'No, we weren't.'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Were you at the _________ (nhà hát) yesterday? - Yes, we were.",
+        "correct_word": "theatre",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "We were at the _________ (thủy cung) last weekend.",
+        "correct_word": "aquarium",
+        "first_letter_hint": "a"
+      },
+      {
+        "sentence_with_blank": "What did you do there? - We _________ (đã ngắm) the fish.",
+        "correct_word": "watched",
+        "first_letter_hint": "w"
+      },
+      {
+        "sentence_with_blank": "We _________ (đã nhảy múa) around the campfire last night.",
+        "correct_word": "danced",
+        "first_letter_hint": "d"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "you / Were / at / the / campsite / yesterday / ?",
+        "correct_sentence": "Were you at the campsite yesterday?"
+      },
+      {
+        "scrambled_text": "did / What / you / do / yesterday / ?",
+        "correct_sentence": "What did you do yesterday?"
+      },
+      {
+        "scrambled_text": "watched / We / the / fish / at / the / aquarium / .",
+        "correct_sentence": "We watched the fish at the aquarium."
+      },
+      {
+        "scrambled_text": "listened / We / to / music / .",
+        "correct_sentence": "We listened to music."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about last weekend's outdoor activities",
+        "passage_text": "Last weekend, Minh and his friends were at the campsite near the forest. In the afternoon, they played chess and played badminton together. In the evening, they built a big campfire. They danced around the campfire and listened to music. They had a wonderful time!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Where were Minh and his friends last weekend?",
+            "answer": "They were at the campsite near the forest."
+          },
+          {
+            "id": 2,
+            "question": "What did they do in the evening?",
+            "answer": "They danced around the campfire and listened to music."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|5|Unit 10: Our School Trip": {
+    "tracing_pool": [
+      {
+        "word": "Ba Na Hills",
+        "phonetic": "/bɑː nɑː hɪlz/",
+        "meaning_vi": "Đồi Bà Nà (Đà Nẵng)",
+        "image_keyword": "banahills"
+      },
+      {
+        "word": "Hoan Kiem Lake",
+        "phonetic": "/hɔːn kiːm leɪk/",
+        "meaning_vi": "Hồ Hoàn Kiếm",
+        "image_keyword": "lake"
+      },
+      {
+        "word": "Suoi Tien Theme Park",
+        "phonetic": "/suːɪ tiːn θiːm pɑːk/",
+        "meaning_vi": "Công viên giải trí Suối Tiên",
+        "image_keyword": "themepark"
+      },
+      {
+        "word": "Bai Dinh Pagoda",
+        "phonetic": "/baɪ dɪn pəˈɡəʊ.də/",
+        "meaning_vi": "Chùa Bái Đính",
+        "image_keyword": "pagoda"
+      },
+      {
+        "word": "plant trees",
+        "phonetic": "/plɑːnt triːz/",
+        "meaning_vi": "trồng cây",
+        "image_keyword": "plant"
+      },
+      {
+        "word": "visit the old buildings",
+        "phonetic": "/ˈvɪz.ɪt ði əʊld ˈbɪl.dɪŋz/",
+        "meaning_vi": "thăm các tòa nhà cổ",
+        "image_keyword": "buildings"
+      },
+      {
+        "word": "walk around the lake",
+        "phonetic": "/wɔːk əˈraʊnd ðə leɪk/",
+        "meaning_vi": "đi dạo quanh hồ",
+        "image_keyword": "walk"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Did they go to Ba Na Hills last weekend?",
+        "a": "Yes, they did."
+      },
+      {
+        "q": "Did they go to Suoi Tien Theme Park?",
+        "a": "No, they didn't. They went to Eco-Farm."
+      },
+      {
+        "q": "What did they do at Hoan Kiem Lake?",
+        "a": "They walked around the lake."
+      },
+      {
+        "q": "What did they do on the farm?",
+        "a": "They planted trees and played games."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "______ they go to Bai Dinh Pagoda last Sunday? - Yes, they did.",
+        "options": [
+          "Do",
+          "Were",
+          "Are",
+          "Did"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Câu hỏi quá khứ đơn với động từ thường 'go' dùng trợ động từ 'Did'."
+      },
+      {
+        "question_stem": "Did they go to Ba Na Hills? - No, they ______.",
+        "options": [
+          "don't",
+          "didn't",
+          "weren't",
+          "wasn't"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Trả lời phủ định cho 'Did they...?' là 'No, they didn't.'."
+      },
+      {
+        "question_stem": "What did they do at Ba Na Hills? - They ______ the old buildings.",
+        "options": [
+          "visit",
+          "visiting",
+          "visited",
+          "visits"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Trả lời câu hỏi quá khứ 'What did they do...?' dùng động từ thêm '-ed' ('visited')."
+      },
+      {
+        "question_stem": "Yesterday morning, the students ______ around Hoan Kiem Lake.",
+        "options": [
+          "walk",
+          "walked",
+          "walking",
+          "plant"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'walked around Hoan Kiem Lake' là đã đi bộ quanh Hồ Hoàn Kiếm."
+      },
+      {
+        "question_stem": "On the school trip to the farm, we ______ many green trees.",
+        "options": [
+          "walked",
+          "listened",
+          "danced",
+          "planted"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'planted trees' nghĩa là đã trồng cây."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Did they go to Hoan Kiem _________ (Hồ)? - Yes, they did.",
+        "correct_word": "Lake",
+        "first_letter_hint": "L"
+      },
+      {
+        "sentence_with_blank": "They _________ (đã thăm) the old buildings at Ba Na Hills.",
+        "correct_word": "visited",
+        "first_letter_hint": "v"
+      },
+      {
+        "sentence_with_blank": "We _________ (đã trồng) trees on the farm yesterday.",
+        "correct_word": "planted",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "They _________ (đã đi dạo) around the lake in the morning.",
+        "correct_word": "walked",
+        "first_letter_hint": "w"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "they / Did / go / to / Ba / Na / Hills / ?",
+        "correct_sentence": "Did they go to Ba Na Hills?"
+      },
+      {
+        "scrambled_text": "did / Yes, / they / .",
+        "correct_sentence": "Yes, they did."
+      },
+      {
+        "scrambled_text": "did / What / they / do / there / ?",
+        "correct_sentence": "What did they do there?"
+      },
+      {
+        "scrambled_text": "visited / They / the / old / buildings / .",
+        "correct_sentence": "They visited the old buildings."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Class 5A's school trip",
+        "passage_text": "Last Saturday, Class 5A had a great school trip to Ba Na Hills in Da Nang. In the morning, the students visited the old buildings and took many nice photos on the Golden Bridge. In the afternoon, they played games together. Everyone was very happy!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Did Class 5A go to Ba Na Hills last Saturday?",
+            "answer": "Yes, they did."
+          },
+          {
+            "id": 2,
+            "question": "What did they do in the morning?",
+            "answer": "They visited the old buildings and took photos on the Golden Bridge."
+          }
+        ]
+      }
+    ]
+  }
+}

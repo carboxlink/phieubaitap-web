@@ -1,0 +1,1852 @@
+{
+  "Luyện Thi TOEIC & TOEFL (Chuẩn ETS)|1|TOEFL Primary Step 1: School Life & Everyday Objects": {
+    "tracing_pool": [
+      {
+        "word": "calendar",
+        "phonetic": "/ˈkæl.ən.dər/",
+        "meaning_vi": "tờ lịch (xem ngày tháng)",
+        "image_keyword": "calendar"
+      },
+      {
+        "word": "scissors",
+        "phonetic": "/ˈsɪz.əz/",
+        "meaning_vi": "cái kéo (cắt giấy)",
+        "image_keyword": "scissors"
+      },
+      {
+        "word": "backpack",
+        "phonetic": "/ˈbæk.pæk/",
+        "meaning_vi": "ba lô đi học",
+        "image_keyword": "bag"
+      },
+      {
+        "word": "librarian",
+        "phonetic": "/laɪˈbreə.ri.ən/",
+        "meaning_vi": "cô thủ thư",
+        "image_keyword": "library"
+      },
+      {
+        "word": "umbrella",
+        "phonetic": "/ʌmˈbrel.ə/",
+        "meaning_vi": "chiếc ô (dù che mưa)",
+        "image_keyword": "raincoat"
+      },
+      {
+        "word": "flashlight",
+        "phonetic": "/ˈflæʃ.laɪt/",
+        "meaning_vi": "đèn pin",
+        "image_keyword": "lamp"
+      },
+      {
+        "word": "microscope",
+        "phonetic": "/ˈmaɪ.krə.skəʊp/",
+        "meaning_vi": "kính hiển vi",
+        "image_keyword": "science"
+      },
+      {
+        "word": "paintbrush",
+        "phonetic": "/ˈpeɪnt.brʌʃ/",
+        "meaning_vi": "cọ vẽ màu",
+        "image_keyword": "paint"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "You use this object to cut paper in art class.",
+        "a": "It is a pair of scissors."
+      },
+      {
+        "q": "This person helps students find books in the library.",
+        "a": "She is a librarian."
+      },
+      {
+        "q": "You carry your books and pencil case on your back in this.",
+        "a": "It is a backpack."
+      },
+      {
+        "q": "You hold this over your head when it is raining outside.",
+        "a": "It is an umbrella."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "[TOEFL Primary Riddle] You look at this on the wall to know the date, month, and day of the week. What is it?",
+        "options": [
+          "A flashlight",
+          "A paintbrush",
+          "A microscope",
+          "A calendar"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Đồ vật treo trên tường dùng để xem ngày, tháng, thứ trong tuần là tờ lịch ('calendar')."
+      },
+      {
+        "question_stem": "[TOEFL Primary] Students must be quiet here because many people are reading books. Where are they?",
+        "options": [
+          "At the playground",
+          "In the swimming pool",
+          "In the library",
+          "At the stadium"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Nơi cần giữ trật tự vì nhiều người đang đọc sách là thư viện ('library')."
+      },
+      {
+        "question_stem": "Sarah wants to paint a picture of a rainbow. She needs some watercolors and a ______.",
+        "options": [
+          "flashlight",
+          "calendar",
+          "microscope",
+          "paintbrush"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Để vẽ tranh màu nước, Sarah cần màu vẽ và một cây cọ vẽ ('paintbrush')."
+      },
+      {
+        "question_stem": "It is very dark inside the tent at night, so Tom turns on his ______.",
+        "options": [
+          "scissors",
+          "umbrella",
+          "flashlight",
+          "paintbrush"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Trời tối trong lều nên Tom bật đèn pin ('flashlight')."
+      },
+      {
+        "question_stem": "In science class, we use a ______ to look at very tiny things.",
+        "options": [
+          "backpack",
+          "calendar",
+          "umbrella",
+          "microscope"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Trong giờ Khoa học, chúng ta dùng kính hiển vi ('microscope') để quan sát những vật siêu nhỏ."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "We use sharp _________ (cái kéo) to cut colorful paper.",
+        "correct_word": "scissors",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "The _________ (thủ thư) helped me borrow a storybook.",
+        "correct_word": "librarian",
+        "first_letter_hint": "l"
+      },
+      {
+        "sentence_with_blank": "Don't forget to take your _________ (chiếc ô) because it is raining.",
+        "correct_word": "umbrella",
+        "first_letter_hint": "u"
+      },
+      {
+        "sentence_with_blank": "I put my notebooks and lunchbox inside my _________ (ba lô).",
+        "correct_word": "backpack",
+        "first_letter_hint": "b"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "use / We / scissors / to / cut / paper / .",
+        "correct_sentence": "We use scissors to cut paper."
+      },
+      {
+        "scrambled_text": "librarian / The / works / in / the / school / library / .",
+        "correct_sentence": "The librarian works in the school library."
+      },
+      {
+        "scrambled_text": "needs / She / a / paintbrush / for / art / class / .",
+        "correct_sentence": "She needs a paintbrush for art class."
+      },
+      {
+        "scrambled_text": "Look / at / the / calendar / on / the / wall / !",
+        "correct_sentence": "Look at the calendar on the wall!"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "[TOEFL Primary Notice] Greenwood Elementary School Art Contest",
+        "passage_text": "NOTICE TO ALL STUDENTS:\nThe annual School Art Contest will take place this Friday, November 14, in the Art Room (Room 105) from 2:00 PM to 4:00 PM. Students should bring their own paintbrushes, crayons, and scissors. The school will provide large white paper for everyone. First-prize winners will receive a new backpack and a box of 36 markers!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What should students bring to the Art Contest?",
+            "answer": "They should bring their own paintbrushes, crayons, and scissors."
+          },
+          {
+            "id": 2,
+            "question": "What will the first-prize winners receive?",
+            "answer": "They will receive a new backpack and a box of 36 markers."
+          }
+        ]
+      }
+    ]
+  },
+  "Luyện Thi TOEIC & TOEFL (Chuẩn ETS)|1|TOEFL Primary Step 2: Community, Professions & Schedules": {
+    "tracing_pool": [
+      {
+        "word": "veterinarian",
+        "phonetic": "/ˌvet.ər.ɪˈneə.ri.ən/",
+        "meaning_vi": "bác sĩ thú y",
+        "image_keyword": "doctor"
+      },
+      {
+        "word": "mechanic",
+        "phonetic": "/məˈkæn.ɪk/",
+        "meaning_vi": "thợ sửa xe / thợ máy",
+        "image_keyword": "car"
+      },
+      {
+        "word": "ingredient",
+        "phonetic": "/ɪnˈɡriː.di.ənt/",
+        "meaning_vi": "nguyên liệu nấu ăn",
+        "image_keyword": "flour"
+      },
+      {
+        "word": "passenger",
+        "phonetic": "/ˈpæs.ən.dʒər/",
+        "meaning_vi": "hành khách",
+        "image_keyword": "bus"
+      },
+      {
+        "word": "appointment",
+        "phonetic": "/əˈpɔɪnt.mənt/",
+        "meaning_vi": "cuộc hẹn (với bác sĩ/nha sĩ)",
+        "image_keyword": "calendar"
+      },
+      {
+        "word": "pharmacy",
+        "phonetic": "/ˈfɑː.mə.si/",
+        "meaning_vi": "hiệu thuốc tây",
+        "image_keyword": "medicine"
+      },
+      {
+        "word": "exhibition",
+        "phonetic": "/ˌek.sɪˈbɪʃ.ən/",
+        "meaning_vi": "buổi triển lãm",
+        "image_keyword": "museum"
+      },
+      {
+        "word": "recycle",
+        "phonetic": "/ˌriːˈsaɪ.kəl/",
+        "meaning_vi": "tái chế rác thải",
+        "image_keyword": "trashcan"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "When your pet dog or cat is sick, who do you take it to?",
+        "a": "To a veterinarian."
+      },
+      {
+        "q": "When your father's car has an engine problem, who fixes it?",
+        "a": "A mechanic at the garage."
+      },
+      {
+        "q": "Where do people go to buy medicine when they have a cold?",
+        "a": "They go to a pharmacy."
+      },
+      {
+        "q": "Why should we put plastic bottles and paper into special bins?",
+        "a": "To recycle them and protect the Earth."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "[TOEFL Primary Step 2] This person repairs cars and trucks at a garage. Who is he?",
+        "options": [
+          "A veterinarian",
+          "A mechanic",
+          "A librarian",
+          "A passenger"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Người sửa chữa ô tô tại gara là thợ máy ('mechanic')."
+      },
+      {
+        "question_stem": "Before baking a cake, you need to buy all the ______, such as flour, sugar, and butter.",
+        "options": [
+          "passengers",
+          "appointments",
+          "exhibitions",
+          "ingredients"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Bột mì, đường, bơ là các nguyên liệu làm bánh ('ingredients')."
+      },
+      {
+        "question_stem": "All ______ on the bus must wear their seatbelts during the trip.",
+        "options": [
+          "ingredients",
+          "passengers",
+          "pharmacies",
+          "mechanics"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Tất cả hành khách ('passengers') trên xe buýt phải thắt dây an toàn."
+      },
+      {
+        "question_stem": "David has a toothache, so his mother made an ______ with the dentist at 3:00 PM.",
+        "options": [
+          "appointment",
+          "exhibition",
+          "ingredient",
+          "umbrella"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cụm từ cố định: 'make an appointment with the dentist' (đặt lịch hẹn khám với nha sĩ)."
+      },
+      {
+        "question_stem": "Our class visited a dinosaur ______ at the City Science Museum yesterday.",
+        "options": [
+          "pharmacy",
+          "mechanic",
+          "passenger",
+          "exhibition"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'dinosaur exhibition' nghĩa là buổi triển lãm khủng long tại bảo tàng."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "A _________ (bác sĩ thú y) takes care of sick animals.",
+        "correct_word": "veterinarian",
+        "first_letter_hint": "v"
+      },
+      {
+        "sentence_with_blank": "The _________ (thợ máy) checked the tires and engine of our car.",
+        "correct_word": "mechanic",
+        "first_letter_hint": "m"
+      },
+      {
+        "sentence_with_blank": "We should _________ (tái chế) glass bottles, cans, and old newspapers.",
+        "correct_word": "recycle",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "She went to the _________ (hiệu thuốc) to get some cough medicine.",
+        "correct_word": "pharmacy",
+        "first_letter_hint": "p"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "mechanic / The / fixed / our / car / yesterday / .",
+        "correct_sentence": "The mechanic fixed our car yesterday."
+      },
+      {
+        "scrambled_text": "have / I / an / appointment / with / the / dentist / .",
+        "correct_sentence": "I have an appointment with the dentist."
+      },
+      {
+        "scrambled_text": "must / We / recycle / plastic / bottles / and / paper / .",
+        "correct_sentence": "We must recycle plastic bottles and paper."
+      },
+      {
+        "scrambled_text": "passengers / The / are / waiting / at / the / station / .",
+        "correct_sentence": "The passengers are waiting at the station."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "[TOEFL Primary Step 2 Email] Community Recycling Day",
+        "passage_text": "Dear Students and Parents,\nThis Saturday, November 14, Oakwood School will hold its Green Community Recycling Day from 8:30 AM to 11:30 AM in the schoolyard. Please bring old newspapers, cardboard boxes, clean plastic bottles, and aluminum cans. Money raised from recycling will be donated to the local animal shelter to help veterinarians buy food and medicine for homeless dogs and cats!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What items should students and parents bring on Saturday?",
+            "answer": "They should bring old newspapers, cardboard boxes, clean plastic bottles, and aluminum cans."
+          },
+          {
+            "id": 2,
+            "question": "How will the money raised from recycling be used?",
+            "answer": "It will be donated to the local animal shelter to help veterinarians buy food and medicine for animals."
+          }
+        ]
+      }
+    ]
+  },
+  "Luyện Thi TOEIC & TOEFL (Chuẩn ETS)|2|TOEFL Junior Unit 1: Campus Announcements & Student Emails": {
+    "tracing_pool": [
+      {
+        "word": "auditorium",
+        "phonetic": "/ˌɔː.dɪˈtɔː.ri.əm/",
+        "meaning_vi": "hội trường lớn",
+        "image_keyword": "school"
+      },
+      {
+        "word": "postpone",
+        "phonetic": "/pəʊstˈpəʊn/",
+        "meaning_vi": "hoãn lại / dời lịch",
+        "image_keyword": "calendar"
+      },
+      {
+        "word": "mandatory",
+        "phonetic": "/ˈmæn.də.tər.i/",
+        "meaning_vi": "bắt buộc",
+        "image_keyword": "rule"
+      },
+      {
+        "word": "permission slip",
+        "phonetic": "/pəˈmɪʃ.ən slɪp/",
+        "meaning_vi": "giấy xin phép có chữ ký phụ huynh",
+        "image_keyword": "card"
+      },
+      {
+        "word": "cafeteria",
+        "phonetic": "/ˌkæf.əˈtɪə.ri.ə/",
+        "meaning_vi": "nhà ăn tự phục vụ của trường",
+        "image_keyword": "diningroom"
+      },
+      {
+        "word": "deadline",
+        "phonetic": "/ˈded.laɪn/",
+        "meaning_vi": "hạn chót nộp bài",
+        "image_keyword": "clocks"
+      },
+      {
+        "word": "rehearsal",
+        "phonetic": "/rɪˈhɜː.səl/",
+        "meaning_vi": "buổi diễn tập / tổng duyệt",
+        "image_keyword": "music"
+      },
+      {
+        "word": "scholarship",
+        "phonetic": "/ˈskɒl.ə.ʃɪp/",
+        "meaning_vi": "học bổng",
+        "image_keyword": "present"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What does 'postpone the soccer match' mean?",
+        "a": "To delay it to a later date because of bad weather."
+      },
+      {
+        "q": "What must students hand in before going on the school field trip?",
+        "a": "A signed permission slip from their parents."
+      },
+      {
+        "q": "Where will the school orchestra hold its final rehearsal?",
+        "a": "In the main school auditorium."
+      },
+      {
+        "q": "When is the deadline for the history essay?",
+        "a": "This Friday at 4:00 PM."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "[TOEFL Junior] Due to the heavy rainstorm, tomorrow's outdoor track meet has been ______ until next Wednesday.",
+        "options": [
+          "recycled",
+          "graduated",
+          "performed",
+          "postponed"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Do mưa bão lớn nên giải điền kinh ngoài trời bị hoãn lại ('postponed') sang thứ Tư tuần sau."
+      },
+      {
+        "question_stem": "Attendance at Monday's safety assembly in the auditorium is ______ for all eighth-grade students.",
+        "options": [
+          "mandatory",
+          "optional",
+          "delicious",
+          "portable"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'mandatory' nghĩa là bắt buộc đối với toàn bộ học sinh khối 8."
+      },
+      {
+        "question_stem": "Students who wish to join the museum trip must submit a ______ signed by a parent or guardian.",
+        "options": [
+          "cafeteria",
+          "rehearsal",
+          "microscope",
+          "permission slip"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Học sinh muốn tham gia chuyến dã ngoại bảo tàng phải nộp giấy phép có chữ ký phụ huynh ('permission slip')."
+      },
+      {
+        "question_stem": "Please remember that the ______ for submitting your science project is November 20.",
+        "options": [
+          "auditorium",
+          "scholarship",
+          "deadline",
+          "mechanic"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'deadline' nghĩa là hạn chót nộp bài dự án khoa học."
+      },
+      {
+        "question_stem": "The drama club will have a dress ______ on stage this afternoon before tonight's show.",
+        "options": [
+          "cafeteria",
+          "deadline",
+          "pharmacy",
+          "rehearsal"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'dress rehearsal' nghĩa là buổi tổng duyệt trang phục trên sân khấu trước buổi diễn."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "All students must gather in the main _________ (hội trường) at 9:00 AM.",
+        "correct_word": "auditorium",
+        "first_letter_hint": "a"
+      },
+      {
+        "sentence_with_blank": "The outdoor concert was _________ (bị hoãn lại) because of the rain.",
+        "correct_word": "postponed",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "Don't forget to bring your signed _________ (giấy xin phép) by tomorrow.",
+        "correct_word": "permission slip",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "We have a music _________ (buổi tập dượt) after school today.",
+        "correct_word": "rehearsal",
+        "first_letter_hint": "r"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "was / The / soccer / game / postponed / due / to / rain / .",
+        "correct_sentence": "The soccer game was postponed due to rain."
+      },
+      {
+        "scrambled_text": "meet / Please / in / the / school / auditorium / .",
+        "correct_sentence": "Please meet in the school auditorium."
+      },
+      {
+        "scrambled_text": "is / What / the / deadline / for / the / essay / ?",
+        "correct_sentence": "What is the deadline for the essay?"
+      },
+      {
+        "scrambled_text": "must / You / bring / a / signed / permission / slip / .",
+        "correct_sentence": "You must bring a signed permission slip."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "[TOEFL Junior Announcement] Notice from the Music Department",
+        "passage_text": "Attention all members of the Winter Choir: Today's afternoon rehearsal has been moved from Music Room B to the Main Auditorium because the stage lighting technicians need to test the microphones. Rehearsal will begin promptly at 3:30 PM and end at 5:00 PM. Attendance is mandatory for all performers. Also, please hand in your signed permission slips for next week's city concert to Mr. Davis before Friday's deadline.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Why was the choir rehearsal moved to the Main Auditorium?",
+            "answer": "Because the stage lighting technicians need to test the microphones."
+          },
+          {
+            "id": 2,
+            "question": "What must choir members hand in to Mr. Davis before Friday?",
+            "answer": "They must hand in their signed permission slips for next week's city concert."
+          }
+        ]
+      }
+    ]
+  },
+  "Luyện Thi TOEIC & TOEFL (Chuẩn ETS)|2|TOEFL Junior Unit 2: Academic Science & Environment Passages": {
+    "tracing_pool": [
+      {
+        "word": "photosynthesis",
+        "phonetic": "/ˌfəʊ.təʊˈsɪn.θə.sɪs/",
+        "meaning_vi": "quá trình quang hợp",
+        "image_keyword": "leaf"
+      },
+      {
+        "word": "ecosystem",
+        "phonetic": "/ˈiː.kəʊˌsɪs.təm/",
+        "meaning_vi": "hệ sinh thái",
+        "image_keyword": "forest"
+      },
+      {
+        "word": "hibernate",
+        "phonetic": "/ˈhaɪ.bə.neɪt/",
+        "meaning_vi": "ngủ đông",
+        "image_keyword": "bear"
+      },
+      {
+        "word": "predator",
+        "phonetic": "/ˈpred.ə.tər/",
+        "meaning_vi": "động vật săn mồi",
+        "image_keyword": "tiger"
+      },
+      {
+        "word": "camouflage",
+        "phonetic": "/ˈkæm.ə.flɑːʒ/",
+        "meaning_vi": "sự ngụy trang",
+        "image_keyword": "lizard"
+      },
+      {
+        "word": "evaporate",
+        "phonetic": "/ɪˈvæp.ər.eɪt/",
+        "meaning_vi": "bốc hơi (nước)",
+        "image_keyword": "water"
+      },
+      {
+        "word": "atmosphere",
+        "phonetic": "/ˈæt.mə.sfɪər/",
+        "meaning_vi": "bầu khí quyển",
+        "image_keyword": "sky"
+      },
+      {
+        "word": "renewable",
+        "phonetic": "/rɪˈnjuː.ə.bəl/",
+        "meaning_vi": "có thể tái tạo (năng lượng)",
+        "image_keyword": "sun"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "How do green plants make their own food using sunlight?",
+        "a": "Through the process of photosynthesis."
+      },
+      {
+        "q": "Why do bears and frogs sleep through the cold winter months?",
+        "a": "They hibernate to save energy when food is scarce."
+      },
+      {
+        "q": "How do chameleons and arctic foxes hide from predators?",
+        "a": "They use camouflage to blend in with their surroundings."
+      },
+      {
+        "q": "What happens to water in a lake when the sun heats it up?",
+        "a": "It evaporates into the atmosphere."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "[TOEFL Junior Academic] Green plants absorb sunlight, water, and carbon dioxide to produce oxygen through ______.",
+        "options": [
+          "camouflage",
+          "rehearsal",
+          "photosynthesis",
+          "hibernation"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Quá trình cây xanh hấp thụ ánh sáng, nước và CO2 để tạo ra oxy gọi là quang hợp ('photosynthesis')."
+      },
+      {
+        "question_stem": "Many animals use ______ so that their fur or skin matches the color of the trees and rocks around them.",
+        "options": [
+          "camouflage",
+          "atmosphere",
+          "ecosystem",
+          "deadline"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Động vật dùng sự ngụy trang ('camouflage') để màu lông/da tiệp với môi trường xung quanh."
+      },
+      {
+        "question_stem": "Solar power and wind power are examples of clean, ______ energy sources.",
+        "options": [
+          "mandatory",
+          "renewable",
+          "postponed",
+          "hungry"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Năng lượng mặt trời và gió là nguồn năng lượng tái tạo ('renewable energy')."
+      },
+      {
+        "question_stem": "When the sun heats the ocean surface, liquid water ______ and rises into the sky to form clouds.",
+        "options": [
+          "hibernates",
+          "recycles",
+          "postpones",
+          "evaporates"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Khi mặt trời làm nóng mặt biển, nước bốc hơi ('evaporates') bay lên tạo thành mây."
+      },
+      {
+        "question_stem": "Coral reefs support a rich marine ______ where thousands of fish species live together.",
+        "options": [
+          "auditorium",
+          "ecosystem",
+          "cafeteria",
+          "pharmacy"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'marine ecosystem' nghĩa là hệ sinh thái biển."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Bears _________ (ngủ đông) in caves during the freezing winter.",
+        "correct_word": "hibernate",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "Plants release oxygen into the Earth's _________ (bầu khí quyển).",
+        "correct_word": "atmosphere",
+        "first_letter_hint": "a"
+      },
+      {
+        "sentence_with_blank": "Lions and sharks are powerful _________ (động vật săn mồi).",
+        "correct_word": "predators",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "Sunlight is essential for _________ (quá trình quang hợp) in green leaves.",
+        "correct_word": "photosynthesis",
+        "first_letter_hint": "p"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "use / Animals / camouflage / to / hide / from / predators / .",
+        "correct_sentence": "Animals use camouflage to hide from predators."
+      },
+      {
+        "scrambled_text": "is / Solar / power / a / renewable / energy / source / .",
+        "correct_sentence": "Solar power is a renewable energy source."
+      },
+      {
+        "scrambled_text": "Bears / hibernate / during / the / cold / winter / .",
+        "correct_sentence": "Bears hibernate during the cold winter."
+      },
+      {
+        "scrambled_text": "Water / evaporates / when / it / is / heated / .",
+        "correct_sentence": "Water evaporates when it is heated."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "[TOEFL Junior Science Passage] How Animals Survive the Winter",
+        "passage_text": "When winter arrives in northern ecosystems, temperatures drop sharply and food becomes scarce. Different animal species have evolved remarkable strategies to survive. Some birds migrate thousands of miles south to warmer climates. Other mammals, such as brown bears and groundhogs, hibernate in underground dens; their heart rate and breathing slow down dramatically so they can live off stored body fat. Meanwhile, animals that remain active, like the arctic hare, use camouflage by growing thick white fur that blends seamlessly into the snow to hide from predators.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What happens to a hibernating animal's body in winter?",
+            "answer": "Its heart rate and breathing slow down dramatically so it can live off stored body fat."
+          },
+          {
+            "id": 2,
+            "question": "How does the arctic hare use camouflage in winter?",
+            "answer": "It grows thick white fur that blends into the snow to hide from predators."
+          }
+        ]
+      }
+    ]
+  },
+  "Luyện Thi TOEIC & TOEFL (Chuẩn ETS)|3|TOEIC 450+ Unit 1: Photographs & Office Routines (Part 1 & 2)": {
+    "tracing_pool": [
+      {
+        "word": "conference room",
+        "phonetic": "/ˈkɒn.fər.əns ruːm/",
+        "meaning_vi": "phòng họp",
+        "image_keyword": "office"
+      },
+      {
+        "word": "photocopier",
+        "phonetic": "/ˈfəʊ.təʊˌkɒp.i.ər/",
+        "meaning_vi": "máy phô-tô / sao chụp",
+        "image_keyword": "computer"
+      },
+      {
+        "word": "document",
+        "phonetic": "/ˈdɒk.jə.mənt/",
+        "meaning_vi": "tài liệu / văn bản",
+        "image_keyword": "book"
+      },
+      {
+        "word": "colleague",
+        "phonetic": "/ˈkɒl.iːɡ/",
+        "meaning_vi": "đồng nghiệp",
+        "image_keyword": "friendly"
+      },
+      {
+        "word": "receptionist",
+        "phonetic": "/rɪˈsep.ʃən.ɪst/",
+        "meaning_vi": "nhân viên lễ tân",
+        "image_keyword": "girl"
+      },
+      {
+        "word": "projector",
+        "phonetic": "/prəˈdʒek.tər/",
+        "meaning_vi": "máy chiếu",
+        "image_keyword": "tvshow"
+      },
+      {
+        "word": "signature",
+        "phonetic": "/ˈsɪɡ.nə.tʃər/",
+        "meaning_vi": "chữ ký",
+        "image_keyword": "pen"
+      },
+      {
+        "word": "schedule",
+        "phonetic": "/ˈʃed.juːl/",
+        "meaning_vi": "lịch trình / kế hoạch",
+        "image_keyword": "calendar"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "When will the staff meeting begin?",
+        "a": "At 10:00 AM in Conference Room B."
+      },
+      {
+        "q": "Who is setting up the projector for the presentation?",
+        "a": "Mr. Tanaka from the IT department."
+      },
+      {
+        "q": "Where should I leave these signed documents?",
+        "a": "Please hand them to the receptionist at the front desk."
+      },
+      {
+        "q": "Why isn't the photocopier working?",
+        "a": "It ran out of paper this morning."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "[TOEIC Part 5] Please review the attached ______ carefully before signing the bottom page.",
+        "options": [
+          "colleague",
+          "receptionist",
+          "document",
+          "projector"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Vui lòng xem kỹ tài liệu đính kèm ('attached document') trước khi ký vào trang cuối."
+      },
+      {
+        "question_stem": "Ms. Lin asked her ______ in the sales department to help prepare the monthly report.",
+        "options": [
+          "photocopiers",
+          "colleagues",
+          "signatures",
+          "schedules"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Cô Lin nhờ các đồng nghiệp ('colleagues') ở phòng kinh doanh hỗ trợ chuẩn bị báo cáo tháng."
+      },
+      {
+        "question_stem": "Visitors must sign in with the ______ at the main lobby desk to receive a security badge.",
+        "options": [
+          "projector",
+          "document",
+          "signature",
+          "receptionist"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Khách đến thăm phải đăng ký với nhân viên lễ tân ('receptionist') ở quầy sảnh chính."
+      },
+      {
+        "question_stem": "We need to connect the laptop to the ______ so everyone in the room can see the slides.",
+        "options": [
+          "signature",
+          "projector",
+          "colleague",
+          "schedule"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Kết nối máy tính xách tay với máy chiếu ('projector') để mọi người trong phòng nhìn thấy slide."
+      },
+      {
+        "question_stem": "The manager's ______ is required on all purchase orders over $500.",
+        "options": [
+          "signature",
+          "photocopier",
+          "receptionist",
+          "projector"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chữ ký của giám đốc ('manager's signature') là bắt buộc trên mọi đơn đặt hàng trên 500 đô la."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "The weekly team meeting will be held in the _________ (phòng họp).",
+        "correct_word": "conference room",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "Could you make ten copies of this report on the _________ (máy phô-tô)?",
+        "correct_word": "photocopier",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "We need the director's _________ (chữ ký) on this contract today.",
+        "correct_word": "signature",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "Please check your work _________ (lịch trình) for next week.",
+        "correct_word": "schedule",
+        "first_letter_hint": "s"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "is / The / meeting / in / the / conference / room / .",
+        "correct_sentence": "The meeting is in the conference room."
+      },
+      {
+        "scrambled_text": "Please / give / the / document / to / the / receptionist / .",
+        "correct_sentence": "Please give the document to the receptionist."
+      },
+      {
+        "scrambled_text": "connected / He / his / laptop / to / the / projector / .",
+        "correct_sentence": "He connected his laptop to the projector."
+      },
+      {
+        "scrambled_text": "requires / This / form / your / manager's / signature / .",
+        "correct_sentence": "This form requires your manager's signature."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "[TOEIC Part 7 Office Memo] New Photocopier Installation",
+        "passage_text": "MEMORANDUM\nTo: All Office Staff\nFrom: Facilities Management\nDate: November 10\nSubject: New Photocopier on the 3rd Floor\n\nPlease be advised that a new high-speed photocopier has been installed next to Conference Room A on the third floor. A technician will conduct a 15-minute training session tomorrow at 9:30 AM to show employees how to scan documents directly to email. If you experience any paper jams, please notify the receptionist at extension 101.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Where was the new high-speed photocopier installed?",
+            "answer": "Next to Conference Room A on the third floor."
+          },
+          {
+            "id": 2,
+            "question": "Who should employees contact if there is a paper jam?",
+            "answer": "They should notify the receptionist at extension 101."
+          }
+        ]
+      }
+    ]
+  },
+  "Luyện Thi TOEIC & TOEFL (Chuẩn ETS)|3|TOEIC 450+ Unit 2: Business Travel, Flights & Reservations": {
+    "tracing_pool": [
+      {
+        "word": "itinerary",
+        "phonetic": "/aɪˈtɪn.ər.ər.i/",
+        "meaning_vi": "lịch trình chuyến đi",
+        "image_keyword": "calendar"
+      },
+      {
+        "word": "boarding pass",
+        "phonetic": "/ˈbɔː.dɪŋ pɑːs/",
+        "meaning_vi": "thẻ lên máy bay",
+        "image_keyword": "plane"
+      },
+      {
+        "word": "reservation",
+        "phonetic": "/ˌrez.əˈveɪ.ʃən/",
+        "meaning_vi": "sự đặt chỗ trước (khách sạn/nhà hàng)",
+        "image_keyword": "building"
+      },
+      {
+        "word": "luggage",
+        "phonetic": "/ˈlʌɡ.ɪdʒ/",
+        "meaning_vi": "hành lý",
+        "image_keyword": "bag"
+      },
+      {
+        "word": "departure",
+        "phonetic": "/dɪˈpɑː.tʃər/",
+        "meaning_vi": "sự khởi hành / giờ bay",
+        "image_keyword": "plane"
+      },
+      {
+        "word": "destination",
+        "phonetic": "/ˌdes.tɪˈneɪ.ʃən/",
+        "meaning_vi": "điểm đến",
+        "image_keyword": "city"
+      },
+      {
+        "word": "shuttle bus",
+        "phonetic": "/ˈʃʌt.əl bʌs/",
+        "meaning_vi": "xe buýt đưa đón sân bay",
+        "image_keyword": "bus"
+      },
+      {
+        "word": "complimentary",
+        "phonetic": "/ˌkɒm.plɪˈmen.tər.i/",
+        "meaning_vi": "miễn phí (đi kèm dịch vụ)",
+        "image_keyword": "present"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What document do you need to show at the airport gate?",
+        "a": "Your passport and boarding pass."
+      },
+      {
+        "q": "How can hotel guests get from the airport to the Grand Hotel?",
+        "a": "By taking the complimentary hotel shuttle bus."
+      },
+      {
+        "q": "Did you book a room for Mr. Miller in Tokyo?",
+        "a": "Yes, I made a three-night reservation for him."
+      },
+      {
+        "q": "Where can I find the flight times and hotel addresses?",
+        "a": "They are all listed on your travel itinerary."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "[TOEIC Part 5] All hotel guests enjoy a ______ continental breakfast in the dining lounge from 6:30 AM to 9:30 AM.",
+        "options": [
+          "complimentary",
+          "mandatory",
+          "postponed",
+          "broken"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Trong đề thi TOEIC, 'complimentary breakfast' (bữa sáng miễn phí đi kèm phòng khách sạn) là cụm từ xuất hiện cực kỳ thường xuyên."
+      },
+      {
+        "question_stem": "Passengers are reminded to keep their carry-on ______ with them at all times inside the airport terminal.",
+        "options": [
+          "luggage",
+          "departure",
+          "destination",
+          "itinerary"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'carry-on luggage' nghĩa là hành lý xách tay."
+      },
+      {
+        "question_stem": "Ms. Gomez printed her ______ at the airport kiosk before heading to Departure Gate 14.",
+        "options": [
+          "shuttle bus",
+          "boarding pass",
+          "receptionist",
+          "photocopier"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "In thẻ lên máy bay ('boarding pass') tại quầy tự động ở sân bay."
+      },
+      {
+        "question_stem": "The travel agency sent Mr. Park his updated travel ______, including flight numbers and hotel details.",
+        "options": [
+          "itinerary",
+          "luggage",
+          "passenger",
+          "signature"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'travel itinerary' là bản lịch trình chi tiết của chuyến công tác."
+      },
+      {
+        "question_stem": "Flight VN254 to Hanoi has been delayed, and the new ______ time is 4:45 PM.",
+        "options": [
+          "reservation",
+          "luggage",
+          "departure",
+          "colleague"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'departure time' nghĩa là thời gian khởi hành / giờ cất cánh."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "I would like to make a hotel _________ (đặt phòng trước) for two nights.",
+        "correct_word": "reservation",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "Please show your passport and _________ (thẻ lên máy bay) at Gate 12.",
+        "correct_word": "boarding pass",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "The hotel offers a _________ (miễn phí) shuttle bus to the airport.",
+        "correct_word": "complimentary",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "Your complete travel _________ (lịch trình chuyến đi) has been sent to your email.",
+        "correct_word": "itinerary",
+        "first_letter_hint": "i"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "made / I / a / hotel / reservation / for / three / nights / .",
+        "correct_sentence": "I made a hotel reservation for three nights."
+      },
+      {
+        "scrambled_text": "show / Please / your / boarding / pass / at / the / gate / .",
+        "correct_sentence": "Please show your boarding pass at the gate."
+      },
+      {
+        "scrambled_text": "includes / The / room / rate / a / complimentary / breakfast / .",
+        "correct_sentence": "The room rate includes a complimentary breakfast."
+      },
+      {
+        "scrambled_text": "checked / We / our / travel / itinerary / before / departure / .",
+        "correct_sentence": "We checked our travel itinerary before departure."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "[TOEIC Part 7 E-Ticket & Hotel Confirmation] Business Trip to Singapore",
+        "passage_text": "TRAVEL ITINERARY FOR: Mr. Hoanh Phan\nFlight: SQ185 | Departure: 09:15 AM (Nov 15) | Arrival: 12:15 PM (Changi Airport, Terminal 3)\nHotel Reservation: Marina Bay Business Hotel (Check-in: Nov 15 - Check-out: Nov 18)\nNotes: Please present your passport and boarding pass at Gate B6 at least 40 minutes prior to departure. Upon arrival at Changi Airport, a complimentary hotel shuttle bus departs every 30 minutes from Exit 4. High-speed Wi-Fi and breakfast are included in your booking.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "When must Mr. Phan arrive at Gate B6?",
+            "answer": "At least 40 minutes prior to departure."
+          },
+          {
+            "id": 2,
+            "question": "Where can he catch the complimentary hotel shuttle bus at Changi Airport?",
+            "answer": "From Exit 4 (it departs every 30 minutes)."
+          }
+        ]
+      }
+    ]
+  },
+  "Luyện Thi TOEIC & TOEFL (Chuẩn ETS)|4|TOEIC 650+ Unit 1: Contracts, Negotiations & Human Resources": {
+    "tracing_pool": [
+      {
+        "word": "candidate",
+        "phonetic": "/ˈkæn.dɪ.dət/",
+        "meaning_vi": "ứng viên xin việc",
+        "image_keyword": "student"
+      },
+      {
+        "word": "qualification",
+        "phonetic": "/ˌkwɒl.ɪ.fɪˈkeɪ.ʃən/",
+        "meaning_vi": "bằng cấp / trình độ chuyên môn",
+        "image_keyword": "card"
+      },
+      {
+        "word": "negotiate",
+        "phonetic": "/nɪˈɡəʊ.ʃi.eɪt/",
+        "meaning_vi": "đàm phán / thương lượng",
+        "image_keyword": "friendly"
+      },
+      {
+        "word": "agreement",
+        "phonetic": "/əˈɡriː.mənt/",
+        "meaning_vi": "hợp đồng / thỏa thuận",
+        "image_keyword": "book"
+      },
+      {
+        "word": "promote",
+        "phonetic": "/prəˈməʊt/",
+        "meaning_vi": "thăng chức / quảng bá",
+        "image_keyword": "high"
+      },
+      {
+        "word": "resign",
+        "phonetic": "/rɪˈzaɪn/",
+        "meaning_vi": "từ chức / xin nghỉ việc",
+        "image_keyword": "goodbye"
+      },
+      {
+        "word": "orient",
+        "phonetic": "/ˈɔː.ri.ent/",
+        "meaning_vi": "định hướng hội nhập (nhân viên mới)",
+        "image_keyword": "office"
+      },
+      {
+        "word": "confidential",
+        "phonetic": "/ˌkɒn.fɪˈden.ʃəl/",
+        "meaning_vi": "bảo mật / tuyệt mật",
+        "image_keyword": "locks"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Why did the Human Resources department select Ms. Patel?",
+        "a": "Because she had the strongest qualifications among all candidates."
+      },
+      {
+        "q": "When will the two companies sign the merger agreement?",
+        "a": "As soon as the legal team finishes negotiating the final terms."
+      },
+      {
+        "q": "Can I share this client database with external partners?",
+        "a": "No, all customer records are strictly confidential."
+      },
+      {
+        "q": "Why are we holding a party for Mr. Dawson on Friday?",
+        "a": "He was just promoted to Regional Sales Director."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "[TOEIC Part 5 - Word Family] All job ______ must submit a resume and two letters of recommendation to the HR department.",
+        "options": [
+          "candidacy",
+          "candid",
+          "candidly",
+          "candidates"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Cần một danh từ số nhiều chỉ người làm chủ ngữ cho động từ 'must submit' -> chọn 'candidates' (các ứng viên)."
+      },
+      {
+        "question_stem": "[TOEIC Part 5] After six months of successful ______ , Apex Corp and VietTech signed a five-year supply agreement.",
+        "options": [
+          "negotiate",
+          "negotiated",
+          "negotiations",
+          "negotiating"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Sau tính từ 'successful' và giới từ 'of' cần một danh từ -> 'negotiations' (các cuộc đàm phán)."
+      },
+      {
+        "question_stem": "Please keep the payroll documents in a locked cabinet because employee salary information is strictly ______.",
+        "options": [
+          "complimentary",
+          "renewable",
+          "confidential",
+          "mandatory"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'strictly confidential' nghĩa là tuyệt mật / hoàn toàn bảo mật."
+      },
+      {
+        "question_stem": "Because of her outstanding sales performance this year, Ms. Lan will be ______ to Senior Account Manager.",
+        "options": [
+          "postponed",
+          "promoted",
+          "recycled",
+          "resigned"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'be promoted to + chức vụ' nghĩa là được thăng chức lên vị trí nào."
+      },
+      {
+        "question_stem": "Applicants for the engineering position must possess relevant technical ______ and at least three years of experience.",
+        "options": [
+          "reservations",
+          "qualifications",
+          "destinations",
+          "itineraries"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'technical qualifications' nghĩa là bằng cấp/trình độ chuyên môn kỹ thuật."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "The Human Resources manager interviewed five _________ (ứng viên) this morning.",
+        "correct_word": "candidates",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "Both parties signed the rental _________ (hợp đồng / thỏa thuận) yesterday.",
+        "correct_word": "agreement",
+        "first_letter_hint": "a"
+      },
+      {
+        "sentence_with_blank": "All financial files in this folder are strictly _________ (bảo mật).",
+        "correct_word": "confidential",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "Our legal team is _________ (đang đàm phán) a new contract with the supplier.",
+        "correct_word": "negotiating",
+        "first_letter_hint": "n"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "interviewed / The / manager / three / qualified / candidates / .",
+        "correct_sentence": "The manager interviewed three qualified candidates."
+      },
+      {
+        "scrambled_text": "signed / Both / companies / the / business / agreement / .",
+        "correct_sentence": "Both companies signed the business agreement."
+      },
+      {
+        "scrambled_text": "information / Client / must / remain / strictly / confidential / .",
+        "correct_sentence": "Client information must remain strictly confidential."
+      },
+      {
+        "scrambled_text": "was / She / promoted / to / Sales / Director / .",
+        "correct_sentence": "She was promoted to Sales Director."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "[TOEIC Part 7 HR Email] New Employee Orientation Schedule",
+        "passage_text": "To: New Hires – November Cohort\nFrom: Human Resources Department\nSubject: Mandatory New Employee Orientation\n\nWelcome to Pacific Tech Solutions! Your mandatory orientation session will take place on Monday, November 16, at 8:30 AM in Training Room 204. During the morning session, you will sign your confidentiality agreement and receive your employee ID badge. In the afternoon, department heads will explain your job responsibilities and benefit packages. Please bring copies of your university qualifications and banking details.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What documents will new employees sign during the morning session?",
+            "answer": "They will sign their confidentiality agreement."
+          },
+          {
+            "id": 2,
+            "question": "What must new hires bring with them on Monday?",
+            "answer": "Copies of their university qualifications and banking details."
+          }
+        ]
+      }
+    ]
+  },
+  "Luyện Thi TOEIC & TOEFL (Chuẩn ETS)|4|TOEIC 650+ Unit 2: Customer Service, Warranties & Invoices": {
+    "tracing_pool": [
+      {
+        "word": "invoice",
+        "phonetic": "/ˈɪn.vɔɪs/",
+        "meaning_vi": "hóa đơn thanh toán (bán hàng)",
+        "image_keyword": "card"
+      },
+      {
+        "word": "receipt",
+        "phonetic": "/rɪˈsiːt/",
+        "meaning_vi": "biên lai (đã thu tiền)",
+        "image_keyword": "card"
+      },
+      {
+        "word": "warranty",
+        "phonetic": "/ˈwɒr.ən.ti/",
+        "meaning_vi": "giấy/phiếu bảo hành",
+        "image_keyword": "shield"
+      },
+      {
+        "word": "defective",
+        "phonetic": "/dɪˈfek.tɪv/",
+        "meaning_vi": "bị lỗi (sản phẩm)",
+        "image_keyword": "badly"
+      },
+      {
+        "word": "refund",
+        "phonetic": "/ˈriː.fʌnd/",
+        "meaning_vi": "hoàn tiền",
+        "image_keyword": "luckymoney"
+      },
+      {
+        "word": "replacement",
+        "phonetic": "/rɪˈpleɪs.mənt/",
+        "meaning_vi": "sự thay thế / hàng đổi mới",
+        "image_keyword": "box"
+      },
+      {
+        "word": "shipment",
+        "phonetic": "/ˈʃɪp.mənt/",
+        "meaning_vi": "lô hàng vận chuyển",
+        "image_keyword": "truck"
+      },
+      {
+        "word": "apologize",
+        "phonetic": "/əˈpɒl.ə.dʒaɪz/",
+        "meaning_vi": "xin lỗi",
+        "image_keyword": "polite"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What can customers do if they receive a defective item?",
+        "a": "Request a full refund or a free replacement."
+      },
+      {
+        "q": "What document is required to get a refund at the store?",
+        "a": "The original sales receipt."
+      },
+      {
+        "q": "How long is the manufacturer's warranty on this laptop?",
+        "a": "It covers all repairs for two full years."
+      },
+      {
+        "q": "When is payment due for Invoice #4082?",
+        "a": "Within 30 days of receiving the shipment."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "[TOEIC Part 5] If any electronic device arrives in a ______ condition, we will send a replacement immediately at no extra cost.",
+        "options": [
+          "defective",
+          "defect",
+          "defectively",
+          "defects"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Đứng trước danh từ 'condition' cần một tính từ -> 'defective' (bị lỗi hỏng)."
+      },
+      {
+        "question_stem": "Customers must present their original ______ within 14 days of purchase to receive a full refund.",
+        "options": [
+          "candidate",
+          "colleague",
+          "projector",
+          "receipt"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Khách hàng phải xuất trình biên lai mua hàng gốc ('original receipt') để được hoàn tiền."
+      },
+      {
+        "question_stem": "All home appliances sold at ElectroMart come with a two-year ______ covering parts and labor.",
+        "options": [
+          "itinerary",
+          "departure",
+          "receptionist",
+          "warranty"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'a two-year warranty' nghĩa là chế độ bảo hành 2 năm."
+      },
+      {
+        "question_stem": "Please remit payment within 15 days of receiving the attached ______ for your office furniture order.",
+        "options": [
+          "warranty",
+          "passenger",
+          "invoice",
+          "luggage"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Thanh toán trong vòng 15 ngày kể từ khi nhận được hóa đơn yêu cầu thanh toán ('invoice')."
+      },
+      {
+        "question_stem": "We sincerely ______ for the delay in delivering your shipment and offer a 15% discount on your next order.",
+        "options": [
+          "negotiate",
+          "promote",
+          "apologize",
+          "hibernate"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Cấu trúc chuẩn TOEIC: 'apologize for + Noun' (xin lỗi về sự chậm trễ)."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "The company offered a full _________ (hoàn tiền) for the damaged printer.",
+        "correct_word": "refund",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "This camera comes with a one-year _________ (bảo hành) against defects.",
+        "correct_word": "warranty",
+        "first_letter_hint": "w"
+      },
+      {
+        "sentence_with_blank": "Please keep your _________ (biên lai thu tiền) as proof of purchase.",
+        "correct_word": "receipt",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "The _________ (lô hàng) of monitors will arrive at the warehouse tomorrow.",
+        "correct_word": "shipment",
+        "first_letter_hint": "s"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "comes / This / laptop / with / a / two-year / warranty / .",
+        "correct_sentence": "This laptop comes with a two-year warranty."
+      },
+      {
+        "scrambled_text": "keep / Please / your / receipt / for / a / refund / .",
+        "correct_sentence": "Please keep your receipt for a refund."
+      },
+      {
+        "scrambled_text": "replaced / We / the / defective / part / free / of / charge / .",
+        "correct_sentence": "We replaced the defective part free of charge."
+      },
+      {
+        "scrambled_text": "apologize / We / for / the / delayed / shipment / .",
+        "correct_sentence": "We apologize for the delayed shipment."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "[TOEIC Part 7 Customer Service Email] Order #88291 Replacement",
+        "passage_text": "Dear Mr. Hoanh,\nThank you for contacting Apex Electronics Customer Support. We sincerely apologize that the wireless monitor in your recent shipment (Order #88291) arrived with a defective screen. Because your product is covered under our one-year standard warranty, we have already dispatched a brand-new replacement unit via express courier at no charge. You do not need to pay the previous invoice until the new monitor arrives and is tested.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What was the problem with Mr. Hoanh's wireless monitor?",
+            "answer": "It arrived with a defective screen."
+          },
+          {
+            "id": 2,
+            "question": "How did Apex Electronics resolve the issue?",
+            "answer": "They dispatched a brand-new replacement unit via express courier at no charge."
+          }
+        ]
+      }
+    ]
+  },
+  "Luyện Thi TOEIC & TOEFL (Chuẩn ETS)|5|TOEIC 800+ Unit 1: Corporate Finance, Budgets & Revenue": {
+    "tracing_pool": [
+      {
+        "word": "revenue",
+        "phonetic": "/ˈrev.ən.juː/",
+        "meaning_vi": "doanh thu",
+        "image_keyword": "luckymoney"
+      },
+      {
+        "word": "expenditure",
+        "phonetic": "/ɪkˈspen.dɪ.tʃər/",
+        "meaning_vi": "chi phí / khoản chi tiêu",
+        "image_keyword": "card"
+      },
+      {
+        "word": "budget",
+        "phonetic": "/ˈbʌdʒ.ɪt/",
+        "meaning_vi": "ngân sách",
+        "image_keyword": "bank"
+      },
+      {
+        "word": "forecast",
+        "phonetic": "/ˈfɔː.kɑːst/",
+        "meaning_vi": "dự báo (tài chính / doanh số)",
+        "image_keyword": "high"
+      },
+      {
+        "word": "quarterly",
+        "phonetic": "/ˈkwɔː.təl.i/",
+        "meaning_vi": "hàng quý (3 tháng 1 lần)",
+        "image_keyword": "calendar"
+      },
+      {
+        "word": "reimburse",
+        "phonetic": "/ˌriː.ɪmˈbɜːs/",
+        "meaning_vi": "hoàn trả lại chi phí công tác",
+        "image_keyword": "luckymoney"
+      },
+      {
+        "word": "lucrative",
+        "phonetic": "/ˈluː.krə.tɪv/",
+        "meaning_vi": "sinh lời cao",
+        "image_keyword": "great"
+      },
+      {
+        "word": "substantial",
+        "phonetic": "/səbˈstæn.ʃəl/",
+        "meaning_vi": "đáng kể / lớn",
+        "image_keyword": "big"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "How do employees get reimbursed for travel expenses?",
+        "a": "By submitting an expense report with original receipts to Accounting."
+      },
+      {
+        "q": "Why did the company's quarterly revenue increase by 25%?",
+        "a": "Thanks to the lucrative new software contract in Asia."
+      },
+      {
+        "q": "What did the Chief Financial Officer propose at the board meeting?",
+        "a": "Reducing unnecessary travel expenditures to stay within the budget."
+      },
+      {
+        "q": "What does the financial forecast predict for next year?",
+        "a": "A substantial growth in online sales."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "[TOEIC 800+ Part 5] The accounting department will ______ employees for all approved travel expenses within seven business days.",
+        "options": [
+          "reimbursement",
+          "reimbursed",
+          "reimbursing",
+          "reimburse"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Sau trợ động từ khuyết thiếu 'will' cần một động từ nguyên thể -> 'reimburse' (hoàn trả chi phí công tác)."
+      },
+      {
+        "question_stem": "Thanks to strong holiday sales, the company generated ______ more revenue in the fourth quarter than analysts had forecast.",
+        "options": [
+          "substantial",
+          "substance",
+          "substantially",
+          "substantiate"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Đứng trước bổ nghĩa cho tính từ so sánh hơn 'more' cần một trạng từ -> 'substantially' (nhiều hơn một cách đáng kể)."
+      },
+      {
+        "question_stem": "All department managers must submit their proposed annual ______ to the Chief Financial Officer by Friday.",
+        "options": [
+          "candidates",
+          "warranties",
+          "budgets",
+          "passengers"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'annual budgets' nghĩa là bản ngân sách hàng năm của các phòng ban."
+      },
+      {
+        "question_stem": "To improve profit margins, the board voted to reduce operating ______ by 12 percent.",
+        "options": [
+          "signatures",
+          "itineraries",
+          "expenditures",
+          "rehearsals"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'operating expenditures' nghĩa là chi phí vận hành."
+      },
+      {
+        "question_stem": "Expanding into the Southeast Asian market proved to be a highly ______ decision for our firm.",
+        "options": [
+          "defective",
+          "complimentary",
+          "lucrative",
+          "confidential"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'highly lucrative' nghĩa là mang lại lợi nhuận rất cao."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "The company's _________ (hàng quý) financial report showed a 15% profit increase.",
+        "correct_word": "quarterly",
+        "first_letter_hint": "q"
+      },
+      {
+        "sentence_with_blank": "Accounting will _________ (hoàn trả chi phí) you for your hotel and flight tickets.",
+        "correct_word": "reimburse",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "Our advertising _________ (ngân sách) for next year has been increased.",
+        "correct_word": "budget",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "Total sales _________ (doanh thu) exceeded $5 million this year.",
+        "correct_word": "revenue",
+        "first_letter_hint": "r"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "increased / Quarterly / revenue / by / twenty / percent / .",
+        "correct_sentence": "Quarterly revenue increased by twenty percent."
+      },
+      {
+        "scrambled_text": "will / The / company / reimburse / your / travel / expenses / .",
+        "correct_sentence": "The company will reimburse your travel expenses."
+      },
+      {
+        "scrambled_text": "must / We / stay / within / our / annual / budget / .",
+        "correct_sentence": "We must stay within our annual budget."
+      },
+      {
+        "scrambled_text": "predicts / The / forecast / substantial / growth / next / year / .",
+        "correct_sentence": "The forecast predicts substantial growth next year."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "[TOEIC 800+ Part 7 Financial Report] Q3 Earnings Summary",
+        "passage_text": "EXECUTIVE SUMMARY – THIRD QUARTER FINANCIAL RESULTS\nGlobal Tech Corp achieved record revenue of $18.4 million in the third quarter, representing a substantial 22% increase compared to the same period last year. This growth was primarily driven by lucrative cloud-computing contracts in Vietnam and Singapore. Meanwhile, operating expenditures were reduced by 8% after switching to digital invoicing. Based on our fourth-quarter forecast, the Board of Directors has approved a 10% increase in the R&D budget for the upcoming fiscal year.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What primarily drove Global Tech Corp's 22% revenue increase in Q3?",
+            "answer": "Lucrative cloud-computing contracts in Vietnam and Singapore."
+          },
+          {
+            "id": 2,
+            "question": "What did the Board of Directors approve for the upcoming fiscal year?",
+            "answer": "A 10% increase in the R&D budget."
+          }
+        ]
+      }
+    ]
+  },
+  "Luyện Thi TOEIC & TOEFL (Chuẩn ETS)|5|TOEIC 800+ Unit 2: Marketing Strategy, Supply Chain & Logistics": {
+    "tracing_pool": [
+      {
+        "word": "inventory",
+        "phonetic": "/ˈɪn.vən.tər.i/",
+        "meaning_vi": "hàng tồn kho / kiểm kê kho",
+        "image_keyword": "box"
+      },
+      {
+        "word": "warehouse",
+        "phonetic": "/ˈweə.haʊs/",
+        "meaning_vi": "nhà kho chứa hàng",
+        "image_keyword": "building"
+      },
+      {
+        "word": "commercial",
+        "phonetic": "/kəˈmɜː.ʃəl/",
+        "meaning_vi": "quảng cáo truyền hình / thuộc thương mại",
+        "image_keyword": "tvshow"
+      },
+      {
+        "word": "consumer",
+        "phonetic": "/kənˈsjuː.mər/",
+        "meaning_vi": "người tiêu dùng",
+        "image_keyword": "shopping"
+      },
+      {
+        "word": "competitor",
+        "phonetic": "/kəmˈpet.ɪ.tər/",
+        "meaning_vi": "đối thủ cạnh tranh",
+        "image_keyword": "run"
+      },
+      {
+        "word": "launch",
+        "phonetic": "/lɔːntʃ/",
+        "meaning_vi": "tung ra / ra mắt (sản phẩm mới)",
+        "image_keyword": "rocket"
+      },
+      {
+        "word": "survey",
+        "phonetic": "/ˈsɜː.veɪ/",
+        "meaning_vi": "cuộc khảo sát khách hàng",
+        "image_keyword": "question"
+      },
+      {
+        "word": "distribute",
+        "phonetic": "/dɪˈstrɪb.juːt/",
+        "meaning_vi": "phân phối hàng hóa",
+        "image_keyword": "truck"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "When will the marketing team launch the new smartphone?",
+        "a": "In early December, right before the holiday shopping season."
+      },
+      {
+        "q": "Why is the central warehouse closed this weekend?",
+        "a": "Staff are conducting an annual inventory check."
+      },
+      {
+        "q": "How did we learn about consumer preferences?",
+        "a": "By conducting an online customer satisfaction survey."
+      },
+      {
+        "q": "Why did our market share grow so quickly?",
+        "a": "Our prices are lower than those of our main competitors."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "[TOEIC 800+ Part 5] According to a recent market ______, 78% of consumers prefer eco-friendly packaging.",
+        "options": [
+          "warehouse",
+          "inventory",
+          "survey",
+          "competitor"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'market survey' nghĩa là cuộc khảo sát thị trường."
+      },
+      {
+        "question_stem": "Our automated ______ in Da Nang can store and distribute over 50,000 packages per day.",
+        "options": [
+          "commercial",
+          "consumer",
+          "warehouse",
+          "signature"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Nơi lưu trữ và phân phối 50.000 kiện hàng mỗi ngày là nhà kho tự động ('automated warehouse')."
+      },
+      {
+        "question_stem": "To stay ahead of our ______, we must continuously innovate and improve customer service.",
+        "options": [
+          "inventories",
+          "commercials",
+          "receipts",
+          "competitors"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'stay ahead of our competitors' nghĩa là dẫn trước các đối thủ cạnh tranh."
+      },
+      {
+        "question_stem": "The company plans to ______ its new line of organic beverages in supermarkets nationwide next month.",
+        "options": [
+          "reimburse",
+          "apologize",
+          "resign",
+          "launch"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'launch a new line of products' nghĩa là ra mắt/tung ra dòng sản phẩm mới."
+      },
+      {
+        "question_stem": "Store clerks must check the ______ database to see if the requested shoe size is currently in stock.",
+        "options": [
+          "inventory",
+          "passenger",
+          "auditorium",
+          "itinerary"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'inventory database' là cơ sở dữ liệu kiểm kê hàng tồn kho."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "We are conducting a customer _________ (cuộc khảo sát) to improve our products.",
+        "correct_word": "survey",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "All goods are stored in our main _________ (nhà kho) before shipping.",
+        "correct_word": "warehouse",
+        "first_letter_hint": "w"
+      },
+      {
+        "sentence_with_blank": "The company will _________ (ra mắt / tung ra) its new mobile app on Monday.",
+        "correct_word": "launch",
+        "first_letter_hint": "l"
+      },
+      {
+        "sentence_with_blank": "Our prices are much more affordable than those of our _________ (đối thủ cạnh tranh).",
+        "correct_word": "competitors",
+        "first_letter_hint": "c"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "will / The / company / launch / a / new / product / next / month / .",
+        "correct_sentence": "The company will launch a new product next month."
+      },
+      {
+        "scrambled_text": "conducted / We / an / online / survey / of / consumers / .",
+        "correct_sentence": "We conducted an online survey of consumers."
+      },
+      {
+        "scrambled_text": "is / The / shipment / stored / in / our / central / warehouse / .",
+        "correct_sentence": "The shipment is stored in our central warehouse."
+      },
+      {
+        "scrambled_text": "checked / The / staff / the / store / inventory / yesterday / .",
+        "correct_sentence": "The staff checked the store inventory yesterday."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "[TOEIC 800+ Part 7 Press Release] EcoFresh Launches New Distribution Center",
+        "passage_text": "FOR IMMEDIATE RELEASE\nDA LAT, November 10 — EcoFresh Foods announced today the official launch of its new cold-storage warehouse and distribution center in Lam Dong Province. Equipped with real-time digital inventory tracking, the facility will distribute fresh organic vegetables to supermarkets across Vietnam within 24 hours of harvest. A recent consumer survey revealed that freshness is the top priority for 85% of shoppers, giving EcoFresh a major advantage over its competitors.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What technology is the new EcoFresh warehouse equipped with?",
+            "answer": "It is equipped with real-time digital inventory tracking."
+          },
+          {
+            "id": 2,
+            "question": "What did the recent consumer survey reveal?",
+            "answer": "It revealed that freshness is the top priority for 85% of shoppers."
+          }
+        ]
+      }
+    ]
+  }
+}

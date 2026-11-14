@@ -1,0 +1,188 @@
+/* =============================================================================
+   ADS — ô quảng cáo (AdSense + quảng cáo nhà). Tiền tố .adx- riêng.
+   - Giữ sẵn chiều cao tối thiểu -> trang không nhảy khi quảng cáo tải (CLS).
+   - TUYỆT ĐỐI không in ra giấy, kể cả quảng cáo tự động (Auto ads) Google chèn vào.
+   ============================================================================= */
+.adx-slot {
+    position: relative;
+    box-sizing: border-box;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 6px 10px 8px;
+    font-family: inherit;
+    color: #0f172a;
+}
+
+.adx-label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 4px;
+}
+
+.adx-house {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: inherit;
+}
+
+.adx-icon {
+    flex: 0 0 auto;
+    font-size: 30px;
+    line-height: 1;
+}
+
+.adx-text {
+    flex: 1 1 auto;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.adx-title {
+    font-size: 15px;
+    font-weight: 800;
+    color: #1d4ed8;
+}
+
+.adx-desc {
+    font-size: 13px;
+    color: #475569;
+    line-height: 1.4;
+}
+
+.adx-cta {
+    flex: 0 0 auto;
+    background: #f97316;
+    color: #fff;
+    font-weight: 800;
+    font-size: 13px;
+    padding: 8px 14px;
+    border-radius: 8px;
+    white-space: nowrap;
+}
+
+.adx-remove {
+    position: absolute;
+    top: 5px;
+    right: 10px;
+    font-size: 10.5px;
+    color: #64748b;
+    text-decoration: underline;
+}
+
+/* --- Banner ngang: trên / dưới tờ giấy, trang QR, kho đề --- */
+.adx-banner {
+    width: 100%;
+    max-width: 970px;
+    min-height: 110px;
+    margin: 0 auto;
+}
+
+/* Khoảng cách với khu nút bấm: chống nhấp nhầm (chính sách AdSense) */
+.adx-wrap {
+    width: 100%;
+    padding: 28px 8px 0;
+    box-sizing: border-box;
+}
+
+.adx-wrap.adx-after {
+    padding: 4px 8px 24px;
+}
+
+/* Khung VIP/không có quảng cáo -> không chừa khoảng trắng */
+.adx-wrap:empty,
+.ad-banner-slot:empty {
+    display: none !important;
+}
+
+/* Cột 2 bên: bỏ kiểu viền nét đứt "giữ chỗ" cũ trong print_core.css */
+.ad-banner-slot {
+    border: none !important;
+    padding: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    display: block;
+}
+
+/* --- Cột dọc 2 bên tờ giấy (chỉ màn hình >= 1220px, do .ad-banner-slot quản lý) --- */
+.adx-side {
+    min-height: 600px;
+    border: none;
+    padding: 0;
+}
+
+.adx-side .adx-house {
+    flex-direction: column;
+    text-align: center;
+    gap: 8px;
+}
+
+.adx-side .adx-title {
+    font-size: 14px;
+}
+
+/* Cột hẹp 160px: link "Tắt quảng cáo" xuống dòng riêng thay vì nằm góc phải */
+.adx-side .adx-remove {
+    position: static;
+    display: block;
+    margin-top: 10px;
+    text-align: center;
+}
+
+/* Điện thoại: ô gọn ~100px để tổng diện tích quảng cáo < 30% trang (Better Ads Standards) */
+@media (max-width: 680px) {
+    .adx-house {
+        gap: 10px;
+    }
+
+    .adx-icon {
+        font-size: 24px;
+    }
+
+    .adx-title {
+        font-size: 14px;
+    }
+
+    .adx-desc {
+        font-size: 12px;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+    }
+
+    .adx-cta {
+        padding: 7px 10px;
+        font-size: 12px;
+    }
+
+    .adx-banner {
+        min-height: 92px;
+    }
+}
+
+/* Quảng cáo tự động của Google không được phép chèn vào trong tờ giấy A4 */
+#a4-sheets-wrapper ins.adsbygoogle,
+#a4-sheets-wrapper .google-auto-placed {
+    display: none !important;
+}
+
+@media print {
+
+    .adx-slot,
+    .adx-wrap,
+    ins.adsbygoogle,
+    .google-auto-placed,
+    iframe[id^="aswift"],
+    iframe[id^="google_ads"] {
+        display: none !important;
+    }
+}

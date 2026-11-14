@@ -1,0 +1,2210 @@
+{
+  "Family and Friends|4|Unit 1: They're firefighters!": {
+    "tracing_pool": [
+      {
+        "word": "firefighter",
+        "phonetic": "/ˈfaɪəˌfaɪ.tər/",
+        "meaning_vi": "lính cứu hỏa",
+        "image_keyword": "firefighter"
+      },
+      {
+        "word": "police officer",
+        "phonetic": "/pəˈliːs ˌɒf.ɪ.sər/",
+        "meaning_vi": "cảnh sát",
+        "image_keyword": "police"
+      },
+      {
+        "word": "pilot",
+        "phonetic": "/ˈpaɪ.lət/",
+        "meaning_vi": "phi công",
+        "image_keyword": "pilot"
+      },
+      {
+        "word": "doctor",
+        "phonetic": "/ˈdɒk.tər/",
+        "meaning_vi": "bác sĩ",
+        "image_keyword": "doctor"
+      },
+      {
+        "word": "teacher",
+        "phonetic": "/ˈtiː.tʃər/",
+        "meaning_vi": "giáo viên",
+        "image_keyword": "teacher"
+      },
+      {
+        "word": "student",
+        "phonetic": "/ˈstjuː.dənt/",
+        "meaning_vi": "học sinh",
+        "image_keyword": "student"
+      },
+      {
+        "word": "farmer",
+        "phonetic": "/ˈfɑː.mər/",
+        "meaning_vi": "nông dân",
+        "image_keyword": "farmer"
+      },
+      {
+        "word": "office worker",
+        "phonetic": "/ˈɒf.ɪs ˈwɜː.kər/",
+        "meaning_vi": "nhân viên văn phòng",
+        "image_keyword": "office"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What do they do?",
+        "a": "They're firefighters."
+      },
+      {
+        "q": "Are they police officers?",
+        "a": "Yes, they are."
+      },
+      {
+        "q": "Are you students?",
+        "a": "Yes, we are."
+      },
+      {
+        "q": "What do your parents do?",
+        "a": "They're teachers."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Look at those men! ______ are brave firefighters.",
+        "options": [
+          "He",
+          "She",
+          "It",
+          "They"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'those men' (những người đàn ông kia) là danh từ số nhiều nên dùng đại từ 'They'."
+      },
+      {
+        "question_stem": "My sister and I go to Nguyen Du Primary School. ______ are students.",
+        "options": [
+          "He",
+          "We",
+          "She",
+          "It"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'My sister and I' (Chị tôi và tôi) tương ứng với đại từ chủ ngữ 'We' (Chúng tôi)."
+      },
+      {
+        "question_stem": "Are they doctors? - No, they ______.",
+        "options": [
+          "isn't",
+          "don't",
+          "aren't",
+          "not"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Trả lời phủ định cho 'Are they...?' là 'No, they aren't.'."
+      },
+      {
+        "question_stem": "______ help sick people at the hospital.",
+        "options": [
+          "Pilots",
+          "Doctors",
+          "Farmers",
+          "Students"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Giúp đỡ người bệnh ở bệnh viện là các bác sĩ ('Doctors')."
+      },
+      {
+        "question_stem": "______ fly planes in the sky.",
+        "options": [
+          "Teachers",
+          "Farmers",
+          "Doctors",
+          "Pilots"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Người lái máy bay trên bầu trời là phi công ('Pilots')."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "They are _________ (những người lính cứu hỏa). They fight fires.",
+        "correct_word": "firefighters",
+        "first_letter_hint": "f"
+      },
+      {
+        "sentence_with_blank": "My parents teach at a school. They are _________ (giáo viên).",
+        "correct_word": "teachers",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "Are they _________ (phi công)? - Yes, they are.",
+        "correct_word": "pilots",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "We are _________ (học sinh) in Class 4A.",
+        "correct_word": "students",
+        "first_letter_hint": "s"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "are / They / firefighters / .",
+        "correct_sentence": "They are firefighters."
+      },
+      {
+        "scrambled_text": "they / Are / police / officers / ?",
+        "correct_sentence": "Are they police officers?"
+      },
+      {
+        "scrambled_text": "are / We / students / .",
+        "correct_sentence": "We are students."
+      },
+      {
+        "scrambled_text": "help / Doctors / sick / people / .",
+        "correct_sentence": "Doctors help sick people."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Billy's family jobs",
+        "passage_text": "Hello! I am Tim. Today my family is in the garden. Look at my grandpa and my uncle! They are firefighters. They wear yellow helmets and big coats. Look at my mum and my aunt! They are doctors. They help sick people. And Rosy and I are students!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What do Tim's grandpa and uncle do?",
+            "answer": "They are firefighters."
+          },
+          {
+            "id": 2,
+            "question": "What do Tim's mum and aunt do?",
+            "answer": "They are doctors."
+          }
+        ]
+      }
+    ]
+  },
+  "Family and Friends|4|Unit 2: Does he work in a police station?": {
+    "tracing_pool": [
+      {
+        "word": "hospital",
+        "phonetic": "/ˈhɒs.pɪ.təl/",
+        "meaning_vi": "bệnh viện",
+        "image_keyword": "hospital"
+      },
+      {
+        "word": "airport",
+        "phonetic": "/ˈeə.pɔːt/",
+        "meaning_vi": "sân bay",
+        "image_keyword": "airport"
+      },
+      {
+        "word": "police station",
+        "phonetic": "/pəˈliːs ˌsteɪ.ʃən/",
+        "meaning_vi": "đồn cảnh sát",
+        "image_keyword": "policestation"
+      },
+      {
+        "word": "fire station",
+        "phonetic": "/ˈfaɪər ˌsteɪ.ʃən/",
+        "meaning_vi": "trạm cứu hỏa",
+        "image_keyword": "firestation"
+      },
+      {
+        "word": "store",
+        "phonetic": "/stɔːr/",
+        "meaning_vi": "cửa hàng",
+        "image_keyword": "store"
+      },
+      {
+        "word": "office",
+        "phonetic": "/ˈɒf.ɪs/",
+        "meaning_vi": "văn phòng",
+        "image_keyword": "office"
+      },
+      {
+        "word": "farm",
+        "phonetic": "/fɑːm/",
+        "meaning_vi": "nông trại",
+        "image_keyword": "farm"
+      },
+      {
+        "word": "bank",
+        "phonetic": "/bæŋk/",
+        "meaning_vi": "ngân hàng",
+        "image_keyword": "bank"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Does he work in a police station?",
+        "a": "Yes, he does."
+      },
+      {
+        "q": "Does she work in a store?",
+        "a": "No, she doesn't. She works in a hospital."
+      },
+      {
+        "q": "Where does a pilot work?",
+        "a": "A pilot works in an airport."
+      },
+      {
+        "q": "Do they work in a bank?",
+        "a": "Yes, they do."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "______ he work in a fire station? - Yes, he does.",
+        "options": [
+          "Do",
+          "Does",
+          "Is",
+          "Are"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Chủ ngữ ngôi thứ ba số ít 'he' với động từ thường 'work' dùng trợ động từ 'Does'."
+      },
+      {
+        "question_stem": "My mother is a doctor. She ______ in a big hospital.",
+        "options": [
+          "works",
+          "work",
+          "working",
+          "to work"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chủ ngữ số ít 'She' ở thì hiện tại đơn chia động từ thêm '-s' ('works')."
+      },
+      {
+        "question_stem": "Does your aunt work in an office? - No, she ______.",
+        "options": [
+          "don't",
+          "isn't",
+          "not",
+          "doesn't"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Trả lời phủ định cho 'Does she...?' là 'No, she doesn't.'."
+      },
+      {
+        "question_stem": "My uncle is a pilot. He works in an ______.",
+        "options": [
+          "hospital",
+          "airport",
+          "farm",
+          "store"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Phi công làm việc ở sân bay ('airport')."
+      },
+      {
+        "question_stem": "A firefighter works in a ______.",
+        "options": [
+          "bank",
+          "school",
+          "fire station",
+          "store"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Lính cứu hỏa làm việc tại trạm cứu hỏa ('fire station')."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Does he work in a _________ (đồn cảnh sát)? - Yes, he does.",
+        "correct_word": "police station",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "She works in a _________ (bệnh viện) in the city.",
+        "correct_word": "hospital",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "My brother works in a _________ (ngân hàng).",
+        "correct_word": "bank",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "He is a pilot. He works in an _________ (sân bay).",
+        "correct_word": "airport",
+        "first_letter_hint": "a"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "he / Does / work / in / a / police / station / ?",
+        "correct_sentence": "Does he work in a police station?"
+      },
+      {
+        "scrambled_text": "works / She / in / a / hospital / .",
+        "correct_sentence": "She works in a hospital."
+      },
+      {
+        "scrambled_text": "doesn't / No, / he / .",
+        "correct_sentence": "No, he doesn't."
+      },
+      {
+        "scrambled_text": "work / My / parents / in / an / office / .",
+        "correct_sentence": "My parents work in an office."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about where Lucy's family works",
+        "passage_text": "Hi! My name is Lucy. My dad is a police officer. He works in a police station near our house. My mum is a teacher. She works in a primary school. My brother Ben works in a big store, and my sister Alice works in a bank. Everyone loves their job!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Where does Lucy's dad work?",
+            "answer": "He works in a police station near their house."
+          },
+          {
+            "id": 2,
+            "question": "Does her sister Alice work in a store?",
+            "answer": "No, she doesn't. She works in a bank."
+          }
+        ]
+      }
+    ]
+  },
+  "Family and Friends|4|Unit 3: Would you like a bubble tea?": {
+    "tracing_pool": [
+      {
+        "word": "bubble tea",
+        "phonetic": "/ˈbʌb.əl tiː/",
+        "meaning_vi": "trà sữa trân châu",
+        "image_keyword": "bubbletea"
+      },
+      {
+        "word": "fries",
+        "phonetic": "/fraɪz/",
+        "meaning_vi": "khoai tây chiên",
+        "image_keyword": "fries"
+      },
+      {
+        "word": "noodles",
+        "phonetic": "/ˈnuː.dəlz/",
+        "meaning_vi": "mì sợi / phở",
+        "image_keyword": "noodles"
+      },
+      {
+        "word": "pizza",
+        "phonetic": "/ˈpiːt.sə/",
+        "meaning_vi": "bánh pi-da",
+        "image_keyword": "pizza"
+      },
+      {
+        "word": "orange juice",
+        "phonetic": "/ˈɒr.ɪndʒ dʒuːs/",
+        "meaning_vi": "nước cam ép",
+        "image_keyword": "juice"
+      },
+      {
+        "word": "twenty",
+        "phonetic": "/ˈtwen.ti/",
+        "meaning_vi": "số 20",
+        "image_keyword": "twenty"
+      },
+      {
+        "word": "fifty",
+        "phonetic": "/ˈfɪf.ti/",
+        "meaning_vi": "số 50",
+        "image_keyword": "fifty"
+      },
+      {
+        "word": "one hundred",
+        "phonetic": "/wʌn ˈhʌn.drəd/",
+        "meaning_vi": "số 100",
+        "image_keyword": "hundred"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Would you like a bubble tea?",
+        "a": "Yes, please."
+      },
+      {
+        "q": "Would you like some fries?",
+        "a": "No, thanks."
+      },
+      {
+        "q": "What would you like to eat?",
+        "a": "I'd like some noodles and a pizza, please."
+      },
+      {
+        "q": "How much is the bubble tea?",
+        "a": "It's thirty-five thousand dong."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "______ you like a bubble tea? - Yes, please.",
+        "options": [
+          "Would",
+          "Do",
+          "Are",
+          "Is"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Mẫu câu mời ăn/uống lịch sự: 'Would you like...?'."
+      },
+      {
+        "question_stem": "Would you like some noodles? - No, ______.",
+        "options": [
+          "please",
+          "yes",
+          "do",
+          "thanks"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Từ chối lịch sự lời mời dùng 'No, thanks.'."
+      },
+      {
+        "question_stem": "How ______ is that pizza? - It's eighty thousand dong.",
+        "options": [
+          "many",
+          "old",
+          "tall",
+          "much"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Hỏi giá tiền dùng 'How much is...?'."
+      },
+      {
+        "question_stem": "Would you like ______ fries? - Yes, please.",
+        "options": [
+          "a",
+          "an",
+          "some",
+          "one"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'fries' là danh từ số nhiều nên dùng 'some' trong câu mời."
+      },
+      {
+        "question_stem": "Forty plus sixty (40 + 60) is ______.",
+        "options": [
+          "fifty",
+          "one hundred",
+          "seventy",
+          "eighty"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "40 cộng 60 bằng 100 ('one hundred')."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Would you like a _________ (trà sữa trân châu)? - Yes, please.",
+        "correct_word": "bubble tea",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "Would you like some _________ (mì sợi)? - No, thanks.",
+        "correct_word": "noodles",
+        "first_letter_hint": "n"
+      },
+      {
+        "sentence_with_blank": "I'd like a cheese _________ (bánh pi-da) and some fries.",
+        "correct_word": "pizza",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "The orange juice is _________ (hai mươi) thousand dong.",
+        "correct_word": "twenty",
+        "first_letter_hint": "t"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "you / Would / like / a / bubble / tea / ?",
+        "correct_sentence": "Would you like a bubble tea?"
+      },
+      {
+        "scrambled_text": "like / Would / you / some / noodles / ?",
+        "correct_sentence": "Would you like some noodles?"
+      },
+      {
+        "scrambled_text": "much / How / is / the / pizza / ?",
+        "correct_sentence": "How much is the pizza?"
+      },
+      {
+        "scrambled_text": "is / It / fifty / thousand / dong / .",
+        "correct_sentence": "It is fifty thousand dong."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about ordering food at a café",
+        "passage_text": "Rosy, Tim and Mum are at a nice café. Mum asks: 'What would you like?' Rosy would like some vegetable noodles and an orange juice. Tim would like a cheese pizza, some fries and a bubble tea. The bubble tea is thirty thousand dong and the pizza is seventy thousand dong.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What would Rosy like?",
+            "answer": "She would like some vegetable noodles and an orange juice."
+          },
+          {
+            "id": 2,
+            "question": "How much is the bubble tea?",
+            "answer": "It is thirty thousand dong."
+          }
+        ]
+      }
+    ]
+  },
+  "Family and Friends|4|Unit 4: We have English!": {
+    "tracing_pool": [
+      {
+        "word": "art",
+        "phonetic": "/ɑːt/",
+        "meaning_vi": "môn Mỹ thuật",
+        "image_keyword": "art"
+      },
+      {
+        "word": "math",
+        "phonetic": "/mæθ/",
+        "meaning_vi": "môn Toán",
+        "image_keyword": "math"
+      },
+      {
+        "word": "English",
+        "phonetic": "/ˈɪŋ.ɡlɪʃ/",
+        "meaning_vi": "môn Tiếng Anh",
+        "image_keyword": "english"
+      },
+      {
+        "word": "P.E.",
+        "phonetic": "/ˌpiːˈiː/",
+        "meaning_vi": "môn Thể dục",
+        "image_keyword": "pe"
+      },
+      {
+        "word": "Vietnamese",
+        "phonetic": "/ˌvjet.nəˈmiːz/",
+        "meaning_vi": "môn Tiếng Việt",
+        "image_keyword": "vietnamese"
+      },
+      {
+        "word": "music",
+        "phonetic": "/ˈmjuː.zɪk/",
+        "meaning_vi": "môn Âm nhạc",
+        "image_keyword": "music"
+      },
+      {
+        "word": "schoolyard",
+        "phonetic": "/ˈskuːl.jɑːd/",
+        "meaning_vi": "sân trường",
+        "image_keyword": "schoolyard"
+      },
+      {
+        "word": "computer room",
+        "phonetic": "/kəmˈpjuː.tər ruːm/",
+        "meaning_vi": "phòng máy tính",
+        "image_keyword": "computer"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What do we have on Mondays?",
+        "a": "We have English, math and Vietnamese."
+      },
+      {
+        "q": "When do we have P.E.?",
+        "a": "We have P.E. on Thursdays."
+      },
+      {
+        "q": "Can we take these bags to the art room?",
+        "a": "Yes, you can take your bags."
+      },
+      {
+        "q": "Where do the students play at break time?",
+        "a": "In their big schoolyard."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "What do we have ______ Mondays? - We have math and English.",
+        "options": [
+          "on",
+          "in",
+          "at",
+          "to"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Trước các thứ trong tuần luôn dùng giới từ 'on' (on Mondays)."
+      },
+      {
+        "question_stem": "______ do we have music? - We have music on Fridays.",
+        "options": [
+          "Where",
+          "When",
+          "Who",
+          "How"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Dùng 'When' (Khi nào) để hỏi thời gian học một môn."
+      },
+      {
+        "question_stem": "We have P.E. today. Let's wear ______ sports clothes!",
+        "options": [
+          "we",
+          "us",
+          "our",
+          "they"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Chủ ngữ là 'We' nên dùng tính từ sở hữu 'our' (của chúng ta) trước danh từ."
+      },
+      {
+        "question_stem": "The students are in the computer room. They are using ______ computers.",
+        "options": [
+          "their",
+          "they",
+          "our",
+          "we"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chủ ngữ là 'They' nên dùng tính từ sở hữu 'their' (của họ)."
+      },
+      {
+        "question_stem": "We draw and paint pictures in the ______.",
+        "options": [
+          "schoolyard",
+          "art room",
+          "computer room",
+          "gym"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Vẽ và tô màu tranh ở phòng Mỹ thuật ('art room')."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "What do we have on Tuesdays? - We have _________ (môn Toán) and art.",
+        "correct_word": "math",
+        "first_letter_hint": "m"
+      },
+      {
+        "sentence_with_blank": "When do we have _________ (môn Tiếng Việt)? - Every day!",
+        "correct_word": "Vietnamese",
+        "first_letter_hint": "V"
+      },
+      {
+        "sentence_with_blank": "We play badminton in _________ (của chúng tôi) schoolyard.",
+        "correct_word": "our",
+        "first_letter_hint": "o"
+      },
+      {
+        "sentence_with_blank": "We learn about computers in the _________ (phòng máy tính).",
+        "correct_word": "computer room",
+        "first_letter_hint": "c"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "do / What / we / have / on / Wednesdays / ?",
+        "correct_sentence": "What do we have on Wednesdays?"
+      },
+      {
+        "scrambled_text": "have / We / English / and / music / .",
+        "correct_sentence": "We have English and music."
+      },
+      {
+        "scrambled_text": "do / When / we / have / art / ?",
+        "correct_sentence": "When do we have art?"
+      },
+      {
+        "scrambled_text": "are / These / our / new / bags / .",
+        "correct_sentence": "These are our new bags."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Class 4B's school week",
+        "passage_text": "Hi! We are Minh and Nam. We are in Class 4B. On Mondays, we have Vietnamese, math and English. On Wednesdays, we have art in our bright art room. On Thursdays, we have P.E. in the big schoolyard. Our friends in Class 4A have music on Fridays with their guitars and drums!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What do Minh and Nam have on Mondays?",
+            "answer": "They have Vietnamese, math and English."
+          },
+          {
+            "id": 2,
+            "question": "Where do they have P.E. on Thursdays?",
+            "answer": "They have P.E. in the big schoolyard."
+          }
+        ]
+      }
+    ]
+  },
+  "Family and Friends|4|Unit 5: We're having fun at the beach!": {
+    "tracing_pool": [
+      {
+        "word": "swim",
+        "phonetic": "/swɪm/",
+        "meaning_vi": "bơi lội",
+        "image_keyword": "swim"
+      },
+      {
+        "word": "sail",
+        "phonetic": "/seɪl/",
+        "meaning_vi": "chèo thuyền buồm",
+        "image_keyword": "sail"
+      },
+      {
+        "word": "dive",
+        "phonetic": "/daɪv/",
+        "meaning_vi": "lặn",
+        "image_keyword": "dive"
+      },
+      {
+        "word": "surf",
+        "phonetic": "/sɜːf/",
+        "meaning_vi": "lướt sóng",
+        "image_keyword": "surf"
+      },
+      {
+        "word": "kayak",
+        "phonetic": "/ˈkaɪ.æk/",
+        "meaning_vi": "chèo thuyền kayak",
+        "image_keyword": "kayak"
+      },
+      {
+        "word": "windsurf",
+        "phonetic": "/ˈwɪnd.sɜːf/",
+        "meaning_vi": "lướt ván buồm",
+        "image_keyword": "windsurf"
+      },
+      {
+        "word": "snorkel",
+        "phonetic": "/ˈsnɔː.kəl/",
+        "meaning_vi": "lặn có ống thở",
+        "image_keyword": "snorkel"
+      },
+      {
+        "word": "waterski",
+        "phonetic": "/ˈwɔː.tə.skiː/",
+        "meaning_vi": "lướt ván nước",
+        "image_keyword": "waterski"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What are you doing at the beach?",
+        "a": "I'm surfing on the big waves."
+      },
+      {
+        "q": "What is Billy doing?",
+        "a": "He isn't swimming. He's playing with his ball."
+      },
+      {
+        "q": "What are Tim and Dad doing?",
+        "a": "They're sailing in a small boat."
+      },
+      {
+        "q": "What is Rosy doing?",
+        "a": "She's snorkeling and looking at the fish."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Look at Tom! He is ______ in the sea.",
+        "options": [
+          "swim",
+          "swims",
+          "to swim",
+          "swimming"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Thì hiện tại tiếp diễn: 'He is + V-ing' ('swimming')."
+      },
+      {
+        "question_stem": "I'm not surfing. I ______ kayaking with my brother.",
+        "options": [
+          "is",
+          "am",
+          "are",
+          "do"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Chủ ngữ 'I' đi với động từ to be 'am'."
+      },
+      {
+        "question_stem": "Rosy and Mum ______ waterskiing. They're sitting on the beach.",
+        "options": [
+          "isn't",
+          "aren't",
+          "am not",
+          "don't"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Chủ ngữ số nhiều 'Rosy and Mum' ở câu phủ định thì hiện tại tiếp diễn dùng 'aren't + V-ing'."
+      },
+      {
+        "question_stem": "He isn't windsurfing. He ______ snorkeling.",
+        "options": [
+          "is",
+          "are",
+          "am",
+          "does"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chủ ngữ 'He' đi với 'is + V-ing'."
+      },
+      {
+        "question_stem": "We wear a mask and use a tube to breathe under water when we are ______.",
+        "options": [
+          "sailing",
+          "kayaking",
+          "snorkeling",
+          "running"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Đeo kính lặn và ống thở để ngắm cá dưới nước là 'snorkeling'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "I am _________ (lướt sóng) at the beach.",
+        "correct_word": "surfing",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "He isn't diving. He is _________ (chèo thuyền buồm).",
+        "correct_word": "sailing",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "They are _________ (lặn có ống thở) in the blue sea.",
+        "correct_word": "snorkeling",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "We are _________ (chèo thuyền kayak) on the river.",
+        "correct_word": "kayaking",
+        "first_letter_hint": "k"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "am / I / swimming / in / the / sea / .",
+        "correct_sentence": "I am swimming in the sea."
+      },
+      {
+        "scrambled_text": "isn't / He / surfing / today / .",
+        "correct_sentence": "He isn't surfing today."
+      },
+      {
+        "scrambled_text": "are / They / sailing / in / a / boat / .",
+        "correct_sentence": "They are sailing in a boat."
+      },
+      {
+        "scrambled_text": "having / We / are / fun / at / the / beach / !",
+        "correct_sentence": "We are having fun at the beach!"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about a sunny day at Nha Trang Beach",
+        "passage_text": "Hello! I am Linh. Today my family is having fun at Nha Trang Beach. The sea is blue and the waves are nice. My father and my brother Nam are windsurfing. My sister Mai isn't windsurfing. She is snorkeling and looking at colorful coral. Mum and I are sitting on the sand and drinking coconut water!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What are Linh's father and brother doing?",
+            "answer": "They are windsurfing."
+          },
+          {
+            "id": 2,
+            "question": "Is Mai windsurfing?",
+            "answer": "No, she isn't. She is snorkeling."
+          }
+        ]
+      }
+    ]
+  },
+  "Family and Friends|4|Unit 6: Funny monkeys!": {
+    "tracing_pool": [
+      {
+        "word": "penguin",
+        "phonetic": "/ˈpeŋ.ɡwɪn/",
+        "meaning_vi": "chim cánh cụt",
+        "image_keyword": "penguin"
+      },
+      {
+        "word": "zebra",
+        "phonetic": "/ˈzeb.rə/",
+        "meaning_vi": "ngựa vằn",
+        "image_keyword": "zebra"
+      },
+      {
+        "word": "monkey",
+        "phonetic": "/ˈmʌŋ.ki/",
+        "meaning_vi": "con khỉ",
+        "image_keyword": "monkey"
+      },
+      {
+        "word": "kangaroo",
+        "phonetic": "/ˌkæŋ.ɡəˈruː/",
+        "meaning_vi": "chuột túi",
+        "image_keyword": "kangaroo"
+      },
+      {
+        "word": "camel",
+        "phonetic": "/ˈkæm.əl/",
+        "meaning_vi": "lạc đà",
+        "image_keyword": "camel"
+      },
+      {
+        "word": "lizard",
+        "phonetic": "/ˈlɪz.əd/",
+        "meaning_vi": "thằn lằn",
+        "image_keyword": "lizard"
+      },
+      {
+        "word": "crocodile",
+        "phonetic": "/ˈkrɒk.ə.daɪl/",
+        "meaning_vi": "cá sấu",
+        "image_keyword": "crocodile"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Is the monkey climbing the tree?",
+        "a": "Yes, it is."
+      },
+      {
+        "q": "Are the zebras running?",
+        "a": "No, they aren't. They're eating grass."
+      },
+      {
+        "q": "Is Rosy taking a photo of the penguins?",
+        "a": "Yes, she is."
+      },
+      {
+        "q": "What is the kangaroo doing?",
+        "a": "It's jumping very high."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "______ the lizard sleeping on the rock? - Yes, it is.",
+        "options": [
+          "Are",
+          "Am",
+          "Does",
+          "Is"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'the lizard' là danh từ số ít ở thì hiện tại tiếp diễn nên dùng 'Is'."
+      },
+      {
+        "question_stem": "______ the monkeys eating bananas? - Yes, they are.",
+        "options": [
+          "Is",
+          "Do",
+          "Have",
+          "Are"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'the monkeys' là danh từ số nhiều nên câu hỏi dùng 'Are'."
+      },
+      {
+        "question_stem": "Is the crocodile swimming in the river? - No, it ______.",
+        "options": [
+          "aren't",
+          "isn't",
+          "don't",
+          "not"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Trả lời phủ định cho 'Is it...?' là 'No, it isn't.'."
+      },
+      {
+        "question_stem": "Look at that black and white horse-like animal! It's a ______.",
+        "options": [
+          "kangaroo",
+          "zebra",
+          "lizard",
+          "camel"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Con vật có sọc đen trắng giống ngựa là ngựa vằn ('zebra')."
+      },
+      {
+        "question_stem": "Are the penguins swimming? - Yes, ______ are.",
+        "options": [
+          "it",
+          "we",
+          "they",
+          "he"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'the penguins' là số nhiều nên trả lời 'Yes, they are.'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Look at the _________ (chim cánh cụt)! They are walking on the ice.",
+        "correct_word": "penguins",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "Is the _________ (chuột túi) jumping? - Yes, it is.",
+        "correct_word": "kangaroo",
+        "first_letter_hint": "k"
+      },
+      {
+        "sentence_with_blank": "Are the _________ (những con ngựa vằn) running? - No, they aren't.",
+        "correct_word": "zebras",
+        "first_letter_hint": "z"
+      },
+      {
+        "sentence_with_blank": "The funny monkey is wearing my _________ (cái mũ)!",
+        "correct_word": "hat",
+        "first_letter_hint": "h"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "the / Is / monkey / eating / a / banana / ?",
+        "correct_sentence": "Is the monkey eating a banana?"
+      },
+      {
+        "scrambled_text": "the / Are / penguins / swimming / ?",
+        "correct_sentence": "Are the penguins swimming?"
+      },
+      {
+        "scrambled_text": "aren't / No, / they / .",
+        "correct_sentence": "No, they aren't."
+      },
+      {
+        "scrambled_text": "taking / She / is / a / photo / .",
+        "correct_sentence": "She is taking a photo."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about watching animals at the zoo",
+        "passage_text": "Tim and his friends are at the zoo. First, they look at the penguins. The penguins are swimming fast in the cold pool. Next, they see two big camels and three zebras. The zebras aren't running; they are eating green grass. Look at that funny little monkey in the tree! It is taking Billy's sandwich!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What are the penguins doing?",
+            "answer": "They are swimming fast in the cold pool."
+          },
+          {
+            "id": 2,
+            "question": "Are the zebras running?",
+            "answer": "No, they aren't. They are eating green grass."
+          }
+        ]
+      }
+    ]
+  },
+  "Family and Friends|4|Unit 7: It isn't cold today!": {
+    "tracing_pool": [
+      {
+        "word": "rainy",
+        "phonetic": "/ˈreɪ.ni/",
+        "meaning_vi": "trời mưa",
+        "image_keyword": "rainy"
+      },
+      {
+        "word": "windy",
+        "phonetic": "/ˈwɪn.di/",
+        "meaning_vi": "trời có gió",
+        "image_keyword": "windy"
+      },
+      {
+        "word": "hot",
+        "phonetic": "/hɒt/",
+        "meaning_vi": "nóng",
+        "image_keyword": "hot"
+      },
+      {
+        "word": "cold",
+        "phonetic": "/kəʊld/",
+        "meaning_vi": "lạnh",
+        "image_keyword": "cold"
+      },
+      {
+        "word": "snowy",
+        "phonetic": "/ˈsnəʊ.i/",
+        "meaning_vi": "có tuyết rơi",
+        "image_keyword": "snowy"
+      },
+      {
+        "word": "sunny",
+        "phonetic": "/ˈsʌn.i/",
+        "meaning_vi": "trời nắng",
+        "image_keyword": "sunny"
+      },
+      {
+        "word": "fly a kite",
+        "phonetic": "/flaɪ ə kaɪt/",
+        "meaning_vi": "thả diều",
+        "image_keyword": "kite"
+      },
+      {
+        "word": "make a snowman",
+        "phonetic": "/meɪk ə ˈsnəʊ.mæn/",
+        "meaning_vi": "đắp người tuyết",
+        "image_keyword": "snowman"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What's the weather like?",
+        "a": "It's windy and cool."
+      },
+      {
+        "q": "It's hot and sunny today.",
+        "a": "Put on your sun hat!"
+      },
+      {
+        "q": "It's cold and snowy outside.",
+        "a": "Put on your warm coat and gloves!"
+      },
+      {
+        "q": "It isn't cold today.",
+        "a": "Don't put on your thick coat!"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "What's the ______ like today? - It's sunny and hot.",
+        "options": [
+          "weather",
+          "time",
+          "school",
+          "monkey"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cấu trúc hỏi thời tiết: 'What's the weather like?'."
+      },
+      {
+        "question_stem": "It's very hot today. ______ put on your thick sweater!",
+        "options": [
+          "Not",
+          "Don't",
+          "No",
+          "Aren't"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Câu mệnh lệnh phủ định khuyên đừng làm gì: 'Don't + V nguyên thể!'."
+      },
+      {
+        "question_stem": "It's sunny outside. ______ on your sun hat, please!",
+        "options": [
+          "Make",
+          "Fly",
+          "Go",
+          "Put"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'Put on your sun hat' nghĩa là hãy đội mũ chống nắng vào."
+      },
+      {
+        "question_stem": "It's windy today. Let's go to the park and ______ a kite!",
+        "options": [
+          "make",
+          "wear",
+          "fly",
+          "open"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Trời có gió ('windy') thích hợp để thả diều ('fly a kite')."
+      },
+      {
+        "question_stem": "When it's snowy in winter, children love making a ______.",
+        "options": [
+          "kite",
+          "sun hat",
+          "raincoat",
+          "snowman"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Khi trời có tuyết ('snowy'), trẻ em thích đắp người tuyết ('make a snowman')."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "What's the _________ (thời tiết) like? - It's rainy.",
+        "correct_word": "weather",
+        "first_letter_hint": "w"
+      },
+      {
+        "sentence_with_blank": "_________ (Hãy mặc/đội) on your raincoat because it's raining.",
+        "correct_word": "Put",
+        "first_letter_hint": "P"
+      },
+      {
+        "sentence_with_blank": "_________ (Đừng) forget your umbrella!",
+        "correct_word": "Don't",
+        "first_letter_hint": "D"
+      },
+      {
+        "sentence_with_blank": "Let's make a _________ (người tuyết) in the yard!",
+        "correct_word": "snowman",
+        "first_letter_hint": "s"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "the / What's / weather / like / ?",
+        "correct_sentence": "What's the weather like?"
+      },
+      {
+        "scrambled_text": "on / Put / your / sun / hat / .",
+        "correct_sentence": "Put on your sun hat."
+      },
+      {
+        "scrambled_text": "put / Don't / on / your / coat / .",
+        "correct_sentence": "Don't put on your coat."
+      },
+      {
+        "scrambled_text": "fly / Let's / a / kite / in / the / park / .",
+        "correct_sentence": "Let's fly a kite in the park."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about the changing weather",
+        "passage_text": "In the morning, Tim looks out of the window. It is cold and windy. Mum says: 'Put on your warm coat and your scarf, Tim!' At noon, the sun comes out. Now it is sunny and hot! Tim says: 'It isn't cold now! I can take off my coat and put on my sun hat!'",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What is the weather like in the morning?",
+            "answer": "It is cold and windy."
+          },
+          {
+            "id": 2,
+            "question": "What is the weather like at noon?",
+            "answer": "It is sunny and hot."
+          }
+        ]
+      }
+    ]
+  },
+  "Family and Friends|4|Unit 8: Let's buy presents!": {
+    "tracing_pool": [
+      {
+        "word": "present",
+        "phonetic": "/ˈprez.ənt/",
+        "meaning_vi": "món quà",
+        "image_keyword": "present"
+      },
+      {
+        "word": "card",
+        "phonetic": "/kɑːd/",
+        "meaning_vi": "tấm thiệp chúc mừng",
+        "image_keyword": "card"
+      },
+      {
+        "word": "candle",
+        "phonetic": "/ˈkæn.dəl/",
+        "meaning_vi": "ngọn nến",
+        "image_keyword": "candle"
+      },
+      {
+        "word": "balloon",
+        "phonetic": "/bəˈluːn/",
+        "meaning_vi": "quả bóng bay",
+        "image_keyword": "balloon"
+      },
+      {
+        "word": "cake",
+        "phonetic": "/keɪk/",
+        "meaning_vi": "bánh kem",
+        "image_keyword": "cake"
+      },
+      {
+        "word": "chocolate",
+        "phonetic": "/ˈtʃɒk.lət/",
+        "meaning_vi": "sô-cô-la",
+        "image_keyword": "chocolate"
+      },
+      {
+        "word": "candy",
+        "phonetic": "/ˈkæn.di/",
+        "meaning_vi": "kẹo ngọt",
+        "image_keyword": "candy"
+      },
+      {
+        "word": "nuts",
+        "phonetic": "/nʌts/",
+        "meaning_vi": "các loại hạt",
+        "image_keyword": "nuts"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What do you like?",
+        "a": "I like chocolate and balloons."
+      },
+      {
+        "q": "What does Billy like?",
+        "a": "He likes trains and birthday cakes."
+      },
+      {
+        "q": "Does Mum like candy?",
+        "a": "No, she doesn't. She likes flowers and cards."
+      },
+      {
+        "q": "How many candles are on the cake?",
+        "a": "There are nine candles."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "What ______ he like? - He likes toy cars and balloons.",
+        "options": [
+          "do",
+          "is",
+          "are",
+          "does"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Chủ ngữ ngôi thứ ba số ít 'he' đi với trợ động từ 'does'."
+      },
+      {
+        "question_stem": "Rosy ______ presents and birthday cards.",
+        "options": [
+          "like",
+          "liking",
+          "likes",
+          "to like"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Chủ ngữ số ít 'Rosy' chia động từ thêm '-s' ('likes')."
+      },
+      {
+        "question_stem": "Dad ______ like candy, but he likes nuts and fruit.",
+        "options": [
+          "don't",
+          "isn't",
+          "aren't",
+          "doesn't"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Câu phủ định với chủ ngữ số ít 'Dad' dùng 'doesn't like'."
+      },
+      {
+        "question_stem": "What ______ they like? - They like chocolate cake.",
+        "options": [
+          "does",
+          "are",
+          "do",
+          "is"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Chủ ngữ số nhiều 'they' dùng trợ động từ 'do'."
+      },
+      {
+        "question_stem": "Let's put nine ______ on Billy's birthday cake!",
+        "options": [
+          "candles",
+          "cards",
+          "balloons",
+          "presents"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cắm những ngọn nến ('candles') lên chiếc bánh sinh nhật."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Let's buy a birthday _________ (món quà) for Mum!",
+        "correct_word": "present",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "He _________ (thích) chocolate and cookies.",
+        "correct_word": "likes",
+        "first_letter_hint": "l"
+      },
+      {
+        "sentence_with_blank": "She doesn't like _________ (kẹo ngọt), she likes fruit.",
+        "correct_word": "candy",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "We have colorful _________ (những quả bóng bay) for the party.",
+        "correct_word": "balloons",
+        "first_letter_hint": "b"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "does / What / he / like / ?",
+        "correct_sentence": "What does he like?"
+      },
+      {
+        "scrambled_text": "likes / She / presents / and / cards / .",
+        "correct_sentence": "She likes presents and cards."
+      },
+      {
+        "scrambled_text": "doesn't / He / like / candy / .",
+        "correct_sentence": "He doesn't like candy."
+      },
+      {
+        "scrambled_text": "do / What / they / like / ?",
+        "correct_sentence": "What do they like?"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about buying a birthday present for Dad",
+        "passage_text": "Tomorrow is Dad's birthday. Tim, Rosy and Mum are in the gift shop to buy a present for him. Tim asks: 'What does Dad like?' Rosy says: 'He likes books and nuts, but he doesn't like candy.' So they buy a big book, a box of nuts and a nice birthday card. At home, Mum makes a big cake with candles!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What does Dad like?",
+            "answer": "He likes books and nuts."
+          },
+          {
+            "id": 2,
+            "question": "What do they buy for Dad at the gift shop?",
+            "answer": "They buy a big book, a box of nuts and a nice birthday card."
+          }
+        ]
+      }
+    ]
+  },
+  "Family and Friends|4|Unit 9: What time is it?": {
+    "tracing_pool": [
+      {
+        "word": "get up",
+        "phonetic": "/ɡet ʌp/",
+        "meaning_vi": "thức dậy",
+        "image_keyword": "getup"
+      },
+      {
+        "word": "have breakfast",
+        "phonetic": "/hæv ˈbrek.fəst/",
+        "meaning_vi": "ăn sáng",
+        "image_keyword": "breakfast"
+      },
+      {
+        "word": "go to school",
+        "phonetic": "/ɡəʊ tuː skuːl/",
+        "meaning_vi": "đi học",
+        "image_keyword": "school"
+      },
+      {
+        "word": "go home",
+        "phonetic": "/ɡəʊ həʊm/",
+        "meaning_vi": "về nhà",
+        "image_keyword": "home"
+      },
+      {
+        "word": "have dinner",
+        "phonetic": "/hæv ˈdɪn.ər/",
+        "meaning_vi": "ăn tối",
+        "image_keyword": "dinner"
+      },
+      {
+        "word": "go to bed",
+        "phonetic": "/ɡəʊ tuː bed/",
+        "meaning_vi": "đi ngủ",
+        "image_keyword": "bed"
+      },
+      {
+        "word": "fifteen",
+        "phonetic": "/ˌfɪfˈtiːn/",
+        "meaning_vi": "15 phút",
+        "image_keyword": "fifteen"
+      },
+      {
+        "word": "forty-five",
+        "phonetic": "/ˌfɔː.tiˈfaɪv/",
+        "meaning_vi": "45 phút",
+        "image_keyword": "fortyfive"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What time is it?",
+        "a": "It's seven fifteen."
+      },
+      {
+        "q": "What time do you get up?",
+        "a": "I get up at six o'clock."
+      },
+      {
+        "q": "What time does he go to school?",
+        "a": "He goes to school at six forty-five."
+      },
+      {
+        "q": "What time does she go to bed?",
+        "a": "She goes to bed at nine thirty."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "What time ______ your father get up? - He gets up at five thirty.",
+        "options": [
+          "does",
+          "do",
+          "is",
+          "has"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chủ ngữ ngôi thứ ba số ít 'your father' dùng trợ động từ 'does'."
+      },
+      {
+        "question_stem": "My sister ______ breakfast at six fifteen every morning.",
+        "options": [
+          "have",
+          "having",
+          "has",
+          "to have"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Chủ ngữ số ít 'My sister' chia động từ 'have' thành 'has' ('has breakfast')."
+      },
+      {
+        "question_stem": "He ______ to school at seven o'clock.",
+        "options": [
+          "go",
+          "going",
+          "do",
+          "goes"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Chủ ngữ 'He' đi với động từ 'goes'."
+      },
+      {
+        "question_stem": "I go home ______ four thirty in the afternoon.",
+        "options": [
+          "in",
+          "at",
+          "on",
+          "to"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Trước giờ cụ thể luôn dùng giới từ 'at' (at four thirty)."
+      },
+      {
+        "question_stem": "We have dinner ______ the evening.",
+        "options": [
+          "at",
+          "on",
+          "in",
+          "of"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Trước các buổi trong ngày dùng giới từ 'in' (in the evening)."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "He _________ (thức dậy) up at six o'clock.",
+        "correct_word": "gets",
+        "first_letter_hint": "g"
+      },
+      {
+        "sentence_with_blank": "She _________ (ăn) breakfast at six thirty.",
+        "correct_word": "has",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "What time does he go _________ (về nhà)? - At four fifteen.",
+        "correct_word": "home",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "I go to _________ (đi ngủ) at nine o'clock at night.",
+        "correct_word": "bed",
+        "first_letter_hint": "b"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "time / What / does / he / get / up / ?",
+        "correct_sentence": "What time does he get up?"
+      },
+      {
+        "scrambled_text": "gets / He / up / at / six / o'clock / .",
+        "correct_sentence": "He gets up at six o'clock."
+      },
+      {
+        "scrambled_text": "has / She / breakfast / at / six / thirty / .",
+        "correct_sentence": "She has breakfast at six thirty."
+      },
+      {
+        "scrambled_text": "goes / He / to / school / at / seven / fifteen / .",
+        "correct_sentence": "He goes to school at seven fifteen."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Minh's busy day",
+        "passage_text": "Minh is a pupil in Grade 4. Every day, he gets up at five forty-five. He has breakfast with his family at six fifteen, and then he goes to school at six forty-five. In the afternoon, he goes home at four thirty. His family has dinner at seven o'clock in the evening. Minh does his homework and goes to bed at nine fifteen.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What time does Minh have breakfast?",
+            "answer": "He has breakfast at six fifteen."
+          },
+          {
+            "id": 2,
+            "question": "What time does he go home in the afternoon?",
+            "answer": "He goes home at four thirty."
+          }
+        ]
+      }
+    ]
+  },
+  "Family and Friends|4|Unit 10: Do you really want to come?": {
+    "tracing_pool": [
+      {
+        "word": "museum",
+        "phonetic": "/mjuːˈziː.əm/",
+        "meaning_vi": "viện bảo tàng",
+        "image_keyword": "museum"
+      },
+      {
+        "word": "library",
+        "phonetic": "/ˈlaɪ.brər.i/",
+        "meaning_vi": "thư viện",
+        "image_keyword": "library"
+      },
+      {
+        "word": "shopping mall",
+        "phonetic": "/ˈʃɒp.ɪŋ mɔːl/",
+        "meaning_vi": "trung tâm thương mại",
+        "image_keyword": "mall"
+      },
+      {
+        "word": "supermarket",
+        "phonetic": "/ˈsuː.pəˌmɑː.kɪt/",
+        "meaning_vi": "siêu thị",
+        "image_keyword": "supermarket"
+      },
+      {
+        "word": "movie theater",
+        "phonetic": "/ˈmuː.vi ˌθɪə.tər/",
+        "meaning_vi": "rạp chiếu phim",
+        "image_keyword": "cinema"
+      },
+      {
+        "word": "playground",
+        "phonetic": "/ˈpleɪ.ɡraʊnd/",
+        "meaning_vi": "sân chơi",
+        "image_keyword": "playground"
+      },
+      {
+        "word": "always",
+        "phonetic": "/ˈɔːl.weɪz/",
+        "meaning_vi": "luôn luôn",
+        "image_keyword": "always"
+      },
+      {
+        "word": "never",
+        "phonetic": "/ˈnev.ər/",
+        "meaning_vi": "không bao giờ",
+        "image_keyword": "never"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "How often do you go to the library?",
+        "a": "I always go to the library on Wednesdays."
+      },
+      {
+        "q": "Where do you go on Saturdays?",
+        "a": "We sometimes go to the movie theater."
+      },
+      {
+        "q": "When is your birthday?",
+        "a": "It's in July."
+      },
+      {
+        "q": "Does he go to the shopping mall?",
+        "a": "No, he never goes to the shopping mall."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "I ______ go to the playground on Saturdays. I love playing there! (100%)",
+        "options": [
+          "always",
+          "never",
+          "in",
+          "at"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Mức độ 100% (luôn luôn) dùng trạng từ tần suất 'always'."
+      },
+      {
+        "question_stem": "He doesn't like loud movies, so he ______ goes to the movie theater. (0%)",
+        "options": [
+          "always",
+          "sometimes",
+          "never",
+          "usually"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Mức độ 0% (không bao giờ) dùng trạng từ 'never'."
+      },
+      {
+        "question_stem": "My family goes to the beach ______ July.",
+        "options": [
+          "on",
+          "in",
+          "at",
+          "to"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Trước tên tháng ('July') luôn dùng giới từ 'in'."
+      },
+      {
+        "question_stem": "We visit our grandparents ______ Fridays.",
+        "options": [
+          "in",
+          "at",
+          "of",
+          "on"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Trước các thứ trong tuần ('Fridays') dùng giới từ 'on'."
+      },
+      {
+        "question_stem": "She reads books ______ eight o'clock every evening.",
+        "options": [
+          "on",
+          "at",
+          "in",
+          "from"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Trước giờ giấc cụ thể ('eight o'clock') dùng giới từ 'at'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "We _________ (thỉnh thoảng) go to the museum at the weekend.",
+        "correct_word": "sometimes",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "She _________ (luôn luôn) reads books in the library.",
+        "correct_word": "always",
+        "first_letter_hint": "a"
+      },
+      {
+        "sentence_with_blank": "My mother buys food at the _________ (siêu thị).",
+        "correct_word": "supermarket",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "We watch new films at the _________ (rạp chiếu phim).",
+        "correct_word": "movie theater",
+        "first_letter_hint": "m"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "always / I / go / to / the / playground / .",
+        "correct_sentence": "I always go to the playground."
+      },
+      {
+        "scrambled_text": "sometimes / She / goes / to / the / library / .",
+        "correct_sentence": "She sometimes goes to the library."
+      },
+      {
+        "scrambled_text": "never / He / goes / to / the / shopping / mall / .",
+        "correct_sentence": "He never goes to the shopping mall."
+      },
+      {
+        "scrambled_text": "go / We / to / the / museum / on / Sundays / .",
+        "correct_sentence": "We go to the museum on Sundays."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about Rosy and Tim's weekend places",
+        "passage_text": "At the weekend, Rosy and Tim like going to different places in town. Rosy loves reading, so she always goes to the library on Saturday mornings. Tim loves sports, so he always goes to the swimming pool and the playground. They sometimes go to the movie theater with their parents on Sunday evenings.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Where does Rosy always go on Saturday mornings?",
+            "answer": "She always goes to the library."
+          },
+          {
+            "id": 2,
+            "question": "When do they go to the movie theater?",
+            "answer": "They sometimes go to the movie theater on Sunday evenings."
+          }
+        ]
+      }
+    ]
+  },
+  "Family and Friends|4|Unit 11: In the museum": {
+    "tracing_pool": [
+      {
+        "word": "train",
+        "phonetic": "/treɪn/",
+        "meaning_vi": "tàu hỏa",
+        "image_keyword": "train"
+      },
+      {
+        "word": "helicopter",
+        "phonetic": "/ˈhel.ɪˌkɒp.tər/",
+        "meaning_vi": "máy bay trực thăng",
+        "image_keyword": "helicopter"
+      },
+      {
+        "word": "motorbike",
+        "phonetic": "/ˈməʊ.tə.baɪk/",
+        "meaning_vi": "xe máy",
+        "image_keyword": "motorbike"
+      },
+      {
+        "word": "plane",
+        "phonetic": "/pleɪn/",
+        "meaning_vi": "máy bay",
+        "image_keyword": "plane"
+      },
+      {
+        "word": "trolley",
+        "phonetic": "/ˈtrɒl.i/",
+        "meaning_vi": "tàu điện cổ",
+        "image_keyword": "trolley"
+      },
+      {
+        "word": "bus",
+        "phonetic": "/bʌs/",
+        "meaning_vi": "xe buýt",
+        "image_keyword": "bus"
+      },
+      {
+        "word": "taxi",
+        "phonetic": "/ˈtæk.si/",
+        "meaning_vi": "xe tắc-xi",
+        "image_keyword": "taxi"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Was there a park in our town fifty years ago?",
+        "a": "Yes, there was."
+      },
+      {
+        "q": "Were there any planes two hundred years ago?",
+        "a": "No, there weren't."
+      },
+      {
+        "q": "Were there any horses and trolleys?",
+        "a": "Yes, there were lots of horses and trolleys."
+      },
+      {
+        "q": "Was there a big shopping mall?",
+        "a": "No, there wasn't."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "There ______ a small hotel in our town fifty years ago.",
+        "options": [
+          "were",
+          "are",
+          "is",
+          "was"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'a small hotel' là danh từ số ít và có 'fifty years ago' (quá khứ) nên dùng 'There was'."
+      },
+      {
+        "question_stem": "There ______ some bicycles and buses in the street.",
+        "options": [
+          "was",
+          "is",
+          "am",
+          "were"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'some bicycles and buses' là danh từ số nhiều nên dùng 'There were'."
+      },
+      {
+        "question_stem": "There weren't ______ helicopters or planes two hundred years ago.",
+        "options": [
+          "some",
+          "any",
+          "a",
+          "an"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Trong câu phủ định 'There weren't...' dùng 'any'."
+      },
+      {
+        "question_stem": "There ______ a movie theater in my village 30 years ago.",
+        "options": [
+          "weren't",
+          "aren't",
+          "don't",
+          "wasn't"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'a movie theater' là danh từ số ít nên dùng 'There wasn't'."
+      },
+      {
+        "question_stem": "One hundred years ago, people traveled around the city by ______.",
+        "options": [
+          "helicopter",
+          "spaceship",
+          "computer",
+          "trolley"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "100 năm trước người dân đi lại trong thành phố bằng tàu điện ('trolley')."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "There _________ (đã có - số ít) a train station in our town.",
+        "correct_word": "was",
+        "first_letter_hint": "w"
+      },
+      {
+        "sentence_with_blank": "There _________ (đã có - số nhiều) some motorbikes in the street.",
+        "correct_word": "were",
+        "first_letter_hint": "w"
+      },
+      {
+        "sentence_with_blank": "There weren't _________ (bất kỳ) planes two hundred years ago.",
+        "correct_word": "any",
+        "first_letter_hint": "a"
+      },
+      {
+        "sentence_with_blank": "Look at that old _________ (máy bay trực thăng) in the museum!",
+        "correct_word": "helicopter",
+        "first_letter_hint": "h"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "was / There / a / park / in / our / town / .",
+        "correct_sentence": "There was a park in our town."
+      },
+      {
+        "scrambled_text": "weren't / There / any / buses / or / trains / .",
+        "correct_sentence": "There weren't any buses or trains."
+      },
+      {
+        "scrambled_text": "were / There / some / old / motorbikes / .",
+        "correct_sentence": "There were some old motorbikes."
+      },
+      {
+        "scrambled_text": "wasn't / There / an / airport / fifty / years / ago / .",
+        "correct_sentence": "There wasn't an airport fifty years ago."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about our town 100 years ago",
+        "passage_text": "Today Class 4A is in the history museum. They are looking at old photos of their town one hundred years ago. In the photos, there wasn't an airport or a shopping mall. There weren't any planes, helicopters or modern buses. However, there was a small train station, and there were lots of horses, bicycles and trolleys in the streets!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Was there an airport in the town one hundred years ago?",
+            "answer": "No, there wasn't."
+          },
+          {
+            "id": 2,
+            "question": "What was there in the streets one hundred years ago?",
+            "answer": "There were lots of horses, bicycles and trolleys."
+          }
+        ]
+      }
+    ]
+  },
+  "Family and Friends|4|Unit 12: A clever baby!": {
+    "tracing_pool": [
+      {
+        "word": "young",
+        "phonetic": "/jʌŋ/",
+        "meaning_vi": "trẻ tuổi",
+        "image_keyword": "young"
+      },
+      {
+        "word": "handsome",
+        "phonetic": "/ˈhæn.səm/",
+        "meaning_vi": "đẹp trai",
+        "image_keyword": "handsome"
+      },
+      {
+        "word": "pretty",
+        "phonetic": "/ˈprɪt.i/",
+        "meaning_vi": "xinh đẹp",
+        "image_keyword": "pretty"
+      },
+      {
+        "word": "cheerful",
+        "phonetic": "/ˈtʃɪə.fəl/",
+        "meaning_vi": "vui vẻ / tươi tắn",
+        "image_keyword": "cheerful"
+      },
+      {
+        "word": "friendly",
+        "phonetic": "/ˈfrend.li/",
+        "meaning_vi": "thân thiện",
+        "image_keyword": "friendly"
+      },
+      {
+        "word": "shy",
+        "phonetic": "/ʃaɪ/",
+        "meaning_vi": "rụt rè / nhút nhát",
+        "image_keyword": "shy"
+      },
+      {
+        "word": "relaxed",
+        "phonetic": "/rɪˈlækst/",
+        "meaning_vi": "thư giãn / thoải mái",
+        "image_keyword": "relaxed"
+      },
+      {
+        "word": "worried",
+        "phonetic": "/ˈwʌr.id/",
+        "meaning_vi": "lo lắng",
+        "image_keyword": "worried"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What was Grandpa like when he was young?",
+        "a": "He was tall and handsome."
+      },
+      {
+        "q": "Was Billy shy when he was a baby?",
+        "a": "No, he wasn't. He was very cheerful and friendly!"
+      },
+      {
+        "q": "Did Grandma have long black hair?",
+        "a": "Yes, she had long black hair when she was young."
+      },
+      {
+        "q": "Did they have pizza for lunch?",
+        "a": "No, they didn't. They had sandwiches."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "When my grandpa was young, he ______ very handsome and strong.",
+        "options": [
+          "were",
+          "was",
+          "is",
+          "are"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Chủ ngữ số ít 'he' ở thì quá khứ đơn dùng 'was'."
+      },
+      {
+        "question_stem": "We were on vacation at the beach last week. We ______ very relaxed and happy!",
+        "options": [
+          "was",
+          "were",
+          "are",
+          "have"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Chủ ngữ số nhiều 'We' ở thì quá khứ đơn dùng 'were'."
+      },
+      {
+        "question_stem": "When Mum was a little girl, she ______ short curly hair.",
+        "options": [
+          "has",
+          "have",
+          "had",
+          "was"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Quá khứ đơn của 'have/has' (có) là 'had'."
+      },
+      {
+        "question_stem": "They ______ have computers or mobile phones sixty years ago.",
+        "options": [
+          "didn't",
+          "don't",
+          "weren't",
+          "wasn't"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Câu phủ định của động từ thường 'have' ở quá khứ đơn dùng 'didn't have'."
+      },
+      {
+        "question_stem": "Rosy is always smiling and happy. She is a very ______ girl.",
+        "options": [
+          "cheerful",
+          "worried",
+          "miserable",
+          "shy"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Luôn mỉm cười và vui vẻ là người tươi tắn, vui vẻ ('cheerful')."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "He was a _________ (thông minh/lanh lợi) baby when he was one year old.",
+        "correct_word": "clever",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "Grandma was very _________ (xinh đẹp) when she was young.",
+        "correct_word": "pretty",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "She was _________ (vui vẻ/tươi tắn) and friendly at the party.",
+        "correct_word": "cheerful",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "When Dad was young, he _________ (đã có) black hair.",
+        "correct_word": "had",
+        "first_letter_hint": "h"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "was / He / handsome / then / .",
+        "correct_sentence": "He was handsome then."
+      },
+      {
+        "scrambled_text": "wasn't / She / shy / when / she / was / little / .",
+        "correct_sentence": "She wasn't shy when she was little."
+      },
+      {
+        "scrambled_text": "had / Grandma / long / black / hair / .",
+        "correct_sentence": "Grandma had long black hair."
+      },
+      {
+        "scrambled_text": "were / They / cheerful / and / relaxed / .",
+        "correct_sentence": "They were cheerful and relaxed."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read about looking at old family photos",
+        "passage_text": "Rosy and Tim are looking at old family photos with Grandma. In the first photo, Grandpa was twenty-five years old. He was tall and very handsome, and he had thick black hair. In the second photo, Billy was a little baby. He wasn't shy or worried at all. He was very cheerful and clever! He had a big smile on his face.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What was Grandpa like when he was twenty-five?",
+            "answer": "He was tall and very handsome, and he had thick black hair."
+          },
+          {
+            "id": 2,
+            "question": "What was Billy like when he was a baby?",
+            "answer": "He was very cheerful and clever."
+          }
+        ]
+      }
+    ]
+  }
+}

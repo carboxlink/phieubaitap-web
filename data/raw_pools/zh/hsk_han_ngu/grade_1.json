@@ -1,0 +1,2804 @@
+{
+  "Tiếng Trung HSK & Hán Ngữ|1|Bài 1: Xin chào (你好 - Nǐ hǎo)": {
+    "tracing_pool": [
+      {
+        "word": "你好",
+        "phonetic": "nǐ hǎo",
+        "meaning_vi": "xin chào",
+        "image_keyword": "hello"
+      },
+      {
+        "word": "老师",
+        "phonetic": "lǎoshī",
+        "meaning_vi": "giáo viên",
+        "image_keyword": "teacher"
+      },
+      {
+        "word": "学生",
+        "phonetic": "xuésheng",
+        "meaning_vi": "học sinh",
+        "image_keyword": "student"
+      },
+      {
+        "word": "谢谢",
+        "phonetic": "xièxie",
+        "meaning_vi": "cảm ơn",
+        "image_keyword": "thanks"
+      },
+      {
+        "word": "再见",
+        "phonetic": "zàijiàn",
+        "meaning_vi": "tạm biệt",
+        "image_keyword": "goodbye"
+      },
+      {
+        "word": "中国",
+        "phonetic": "Zhōngguó",
+        "meaning_vi": "Trung Quốc",
+        "image_keyword": "china"
+      },
+      {
+        "word": "越南",
+        "phonetic": "Yuènán",
+        "meaning_vi": "Việt Nam",
+        "image_keyword": "vietnam"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "你好！(Nǐ hǎo!)",
+        "a": "你好！(Xin chào!)"
+      },
+      {
+        "q": "谢谢你！(Xièxie nǐ!)",
+        "a": "不客气！(Đừng khách sáo!)"
+      },
+      {
+        "q": "你是老师吗？(Bạn là giáo viên phải không?)",
+        "a": "是的，我是老师。(Đúng, tôi là giáo viên.)"
+      },
+      {
+        "q": "再见！(Zàijiàn!)",
+        "a": "明天见！(Hẹn mai gặp lại!)"
+      },
+      {
+        "q": "你是哪国人？(Bạn là người nước nào?)",
+        "a": "我是越南人。(Tôi là người Việt Nam.)"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Chữ Hán '老师' có phiên âm Pinyin đúng là gì?",
+        "options": [
+          "xuésheng",
+          "xièxie",
+          "lǎoshī",
+          "zàijiàn"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'老师' (lǎoshī) nghĩa là thầy/cô giáo."
+      },
+      {
+        "question_stem": "你是______人？- 我是越南人。",
+        "options": [
+          "什么 (shénme)",
+          "好 (hǎo)",
+          "不 (bù)",
+          "哪国 (nǎ guó)"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'哪国人' (nǎ guó rén) dùng để hỏi người nước nào."
+      },
+      {
+        "question_stem": "Khi người khác nói '谢谢' (Cảm ơn), bạn đáp lại thế nào?",
+        "options": [
+          "对不起 (Duìbuqǐ)",
+          "我是学生",
+          "不客气 (Bù kèqi)",
+          "你好"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'不客气' nghĩa là 'Không có gì / Đừng khách sáo'."
+      },
+      {
+        "question_stem": "我是______，我学习汉语。(Tôi là học sinh, tôi học tiếng Hán).",
+        "options": [
+          "学生 (xuésheng)",
+          "老师 (lǎoshī)",
+          "再见 (zàijiàn)",
+          "谢谢 (xièxie)"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'学生' (xuésheng) nghĩa là học sinh, sinh viên."
+      },
+      {
+        "question_stem": "Khi 2 thanh 3 đi liền nhau như '你好' (nǐ + hǎo), chữ '你' đọc biến điệu thành:",
+        "options": [
+          "Thanh 1 (nī hǎo)",
+          "Thanh 4 (nì hǎo)",
+          "Giữ nguyên",
+          "Thanh 2 (ní hǎo)"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Quy tắc biến điệu: hai thanh 3 đi liền nhau thì âm tiết đầu đọc thành thanh 2."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "王老师，您_________！(Chào thầy Vương!)",
+        "correct_word": "好",
+        "first_letter_hint": "h (hǎo)"
+      },
+      {
+        "sentence_with_blank": "我是_________人。(Tôi là người Việt Nam).",
+        "correct_word": "越南",
+        "first_letter_hint": "Y (Yuènán)"
+      },
+      {
+        "sentence_with_blank": "_________你！(Cảm ơn bạn!)",
+        "correct_word": "谢谢",
+        "first_letter_hint": "x (xièxie)"
+      },
+      {
+        "sentence_with_blank": "老师，_________！(Thưa thầy, tạm biệt!)",
+        "correct_word": "再见",
+        "first_letter_hint": "z (zàijiàn)"
+      },
+      {
+        "sentence_with_blank": "他是我的汉语_________。(Ông ấy là thầy giáo tiếng Hán của tôi).",
+        "correct_word": "老师",
+        "first_letter_hint": "l (lǎoshī)"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "是 / 我 / 学生 / 越南 / 。",
+        "correct_sentence": "我是越南学生。"
+      },
+      {
+        "scrambled_text": "吗 / 你 / 老师 / 是 / ？",
+        "correct_sentence": "你是老师吗？"
+      },
+      {
+        "scrambled_text": "学习 / 我 / 汉语 / 。",
+        "correct_sentence": "我学习汉语。"
+      },
+      {
+        "scrambled_text": "您 / 王老师 / 好 / ！",
+        "correct_sentence": "王老师您好！"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn văn chữ Hán và trả lời câu hỏi",
+        "passage_text": "大家好！我叫阮明 (Nguyễn Minh)。我是越南人，我是学生。这是王老师，他是中国人。我学习汉语，汉语很有意思！",
+        "questions": [
+          {
+            "id": 1,
+            "question": "阮明是哪国人？ (Nguyễn Minh là người nước nào?)",
+            "answer": "他是越南人。(Cậu ấy là người Việt Nam.)"
+          },
+          {
+            "id": 2,
+            "question": "王老师是哪国人？ (Thầy Vương là người nước nào?)",
+            "answer": "他是中国人。(Thầy ấy là người Trung Quốc.)"
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Trung HSK & Hán Ngữ|1|Bài 2: Cảm ơn bạn (谢谢你 - Xièxie nǐ)": {
+    "tracing_pool": [
+      {
+        "word": "谢谢",
+        "phonetic": "xièxie",
+        "meaning_vi": "cảm ơn",
+        "image_keyword": "thanks"
+      },
+      {
+        "word": "不客气",
+        "phonetic": "bú kèqi",
+        "meaning_vi": "đừng khách sáo / không có gì",
+        "image_keyword": "hello"
+      },
+      {
+        "word": "对不起",
+        "phonetic": "duìbuqǐ",
+        "meaning_vi": "xin lỗi",
+        "image_keyword": "sad"
+      },
+      {
+        "word": "没关系",
+        "phonetic": "méi guānxi",
+        "meaning_vi": "không sao đâu",
+        "image_keyword": "happy"
+      },
+      {
+        "word": "再见",
+        "phonetic": "zàijiàn",
+        "meaning_vi": "tạm biệt",
+        "image_keyword": "goodbye"
+      },
+      {
+        "word": "请",
+        "phonetic": "qǐng",
+        "meaning_vi": "mời / xin vui lòng",
+        "image_keyword": "polite"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "谢谢你！(Xièxie nǐ!)",
+        "a": "不客气！(Bú kèqi!)"
+      },
+      {
+        "q": "对不起！(Duìbuqǐ!)",
+        "a": "没关系！(Méi guānxi!)"
+      },
+      {
+        "q": "老师，再见！(Lǎoshī, zàijiàn!)",
+        "a": "再见！(Zàijiàn!)"
+      },
+      {
+        "q": "请进！(Qǐng jìn!)",
+        "a": "谢谢！(Xièxie!)"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "A: 谢谢你！ - B: ______！",
+        "options": [
+          "没关系",
+          "对不起",
+          "再见",
+          "不客气"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Đáp lại lời cảm ơn '谢谢你' (Cảm ơn bạn) là '不客气' (Đừng khách sáo / Không có gì)."
+      },
+      {
+        "question_stem": "A: 对不起！ - B: ______！",
+        "options": [
+          "不客气",
+          "没关系",
+          "谢谢",
+          "你好"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Đáp lại lời xin lỗi '对不起' (Xin lỗi) là '没关系' (Không sao đâu)."
+      },
+      {
+        "question_stem": "Khi chào tạm biệt thầy cô giáo để ra về, ta nói: 老师，______！",
+        "options": [
+          "谢谢",
+          "再见",
+          "对不起",
+          "不客气"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'再见' (zàijiàn) nghĩa là tạm biệt."
+      },
+      {
+        "question_stem": "Phiên âm Pinyin đúng của từ '对不起' (Xin lỗi) là gì?",
+        "options": [
+          "xièxie",
+          "duìbuqǐ",
+          "bú kèqi",
+          "zàijiàn"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'对不起' đọc là 'duìbuqǐ'."
+      },
+      {
+        "question_stem": "Từ '请坐' (qǐng zuò) có nghĩa là gì?",
+        "options": [
+          "Mời vào",
+          "Mời uống trà",
+          "Tạm biệt",
+          "Mời ngồi"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'请' (mời) + '坐' (ngồi) = Mời ngồi."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "_________ (Cảm ơn - xièxie) 你的帮助！",
+        "correct_word": "谢谢",
+        "first_letter_hint": "谢"
+      },
+      {
+        "sentence_with_blank": "A: 谢谢！ - B: _________ (Không có gì - bú kèqi)！",
+        "correct_word": "不客气",
+        "first_letter_hint": "不"
+      },
+      {
+        "sentence_with_blank": "A: _________ (Xin lỗi - duìbuqǐ)！ - B: 没关系！",
+        "correct_word": "对不起",
+        "first_letter_hint": "对"
+      },
+      {
+        "sentence_with_blank": "明天见，_________ (Tạm biệt - zàijiàn)！",
+        "correct_word": "再见",
+        "first_letter_hint": "再"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "谢谢 / 你 / 的 / 书 / 。",
+        "correct_sentence": "谢谢你的书。"
+      },
+      {
+        "scrambled_text": "老师 / ， / 再见 / ！",
+        "correct_sentence": "老师，再见！"
+      },
+      {
+        "scrambled_text": "请 / 喝 / 茶 / ！",
+        "correct_sentence": "请喝茶！"
+      },
+      {
+        "scrambled_text": "对不起 / ， / 我 / 来晚了 / 。",
+        "correct_sentence": "对不起，我来晚了。"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn hội thoại lịch sự trong lớp học",
+        "passage_text": "大卫：李老师，早上好！\n李老师：你好，大卫！请坐。\n大卫：谢谢老师！\n李老师：不客气。大卫，这是你的汉语书吗？\n大卫：对不起，这不是我的书。这是王明的书。",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Thầy Lý (李老师) mời Đại Vệ làm gì (请坐)?",
+            "answer": "Thầy mời Đại Vệ ngồi (请坐 - Mời ngồi)."
+          },
+          {
+            "id": 2,
+            "question": "Quyển sách tiếng Hán đó là của ai?",
+            "answer": "Đó là sách của Vương Minh (这是王明的书)."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Trung HSK & Hán Ngữ|1|Bài 3: Bạn tên là gì? (你叫什么名字 - Nǐ jiào shénme míngzi)": {
+    "tracing_pool": [
+      {
+        "word": "叫",
+        "phonetic": "jiào",
+        "meaning_vi": "gọi là / tên là",
+        "image_keyword": "name"
+      },
+      {
+        "word": "什么",
+        "phonetic": "shénme",
+        "meaning_vi": "cái gì / gì",
+        "image_keyword": "question"
+      },
+      {
+        "word": "名字",
+        "phonetic": "míngzi",
+        "meaning_vi": "tên",
+        "image_keyword": "card"
+      },
+      {
+        "word": "老师",
+        "phonetic": "lǎoshī",
+        "meaning_vi": "giáo viên / thầy cô",
+        "image_keyword": "teacher"
+      },
+      {
+        "word": "学生",
+        "phonetic": "xuésheng",
+        "meaning_vi": "học sinh / sinh viên",
+        "image_keyword": "student"
+      },
+      {
+        "word": "人",
+        "phonetic": "rén",
+        "meaning_vi": "người",
+        "image_keyword": "boy"
+      },
+      {
+        "word": "中国",
+        "phonetic": "Zhōngguó",
+        "meaning_vi": "Trung Quốc",
+        "image_keyword": "china"
+      },
+      {
+        "word": "越南",
+        "phonetic": "Yuènán",
+        "meaning_vi": "Việt Nam",
+        "image_keyword": "vietnam"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "你叫什么名字？",
+        "a": "我叫李月。"
+      },
+      {
+        "q": "你是老师吗？",
+        "a": "不，我不是老师，我是学生。"
+      },
+      {
+        "q": "你是哪国人？",
+        "a": "我是越南人。"
+      },
+      {
+        "q": "他是中国人吗？",
+        "a": "是，他是中国人。"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "你叫______名字？ - 我叫大卫。",
+        "options": [
+          "哪",
+          "谁",
+          "什么",
+          "吗"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Cấu trúc hỏi tên: '你叫什么名字？' (Bạn tên là gì?)."
+      },
+      {
+        "question_stem": "我是______人。(Tôi là người Việt Nam)",
+        "options": [
+          "越南",
+          "名字",
+          "什么",
+          "学生"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'越南人' (Yuènán rén) nghĩa là người Việt Nam."
+      },
+      {
+        "question_stem": "你是老师______？ - 我不是老师。",
+        "options": [
+          "呢",
+          "什么",
+          "叫",
+          "吗"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Đặt trợ từ nghi vấn '吗' ở cuối câu trần thuật để tạo câu hỏi Có/Không."
+      },
+      {
+        "question_stem": "我______美国人，我是越南人。",
+        "options": [
+          "不叫",
+          "没有",
+          "不",
+          "不是"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Phủ định của động từ '是' (là) là '不是' (không phải là)."
+      },
+      {
+        "question_stem": "Từ '学生' (học sinh) có phiên âm Pinyin là gì?",
+        "options": [
+          "xuésheng",
+          "lǎoshī",
+          "míngzi",
+          "Zhōngguó"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'学生' đọc là 'xuésheng'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "你叫什么_________ (tên - míngzi)？",
+        "correct_word": "名字",
+        "first_letter_hint": "名"
+      },
+      {
+        "sentence_with_blank": "我是_________ (học sinh - xuésheng)，不是老师。",
+        "correct_word": "学生",
+        "first_letter_hint": "学"
+      },
+      {
+        "sentence_with_blank": "他是_________ (Trung Quốc - Zhōngguó) 人。",
+        "correct_word": "中国",
+        "first_letter_hint": "中"
+      },
+      {
+        "sentence_with_blank": "我是_________ (Việt Nam - Yuènán) 人。",
+        "correct_word": "越南",
+        "first_letter_hint": "越"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "你 / 叫 / 什么 / 名字 / ？",
+        "correct_sentence": "你叫什么名字？"
+      },
+      {
+        "scrambled_text": "我 / 不是 / 老师 / ， / 我是 / 学生 / 。",
+        "correct_sentence": "我不是老师，我是学生。"
+      },
+      {
+        "scrambled_text": "他 / 是 / 中国 / 人 / 吗 / ？",
+        "correct_sentence": "他是中国人吗？"
+      },
+      {
+        "scrambled_text": "我 / 是 / 越南 / 人 / 。",
+        "correct_sentence": "我是越南人。"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn giới thiệu của Lý Nguyệt và Đại Vệ",
+        "passage_text": "大家好！我叫李月。我是中国人，我是汉语老师。这是我的学生，他叫大卫。大卫不是中国人，他是美国人。他很喜欢学习汉语。",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Lý Nguyệt (李月) làm nghề gì?",
+            "answer": "Cô ấy là giáo viên tiếng Hán (我是汉语老师)."
+          },
+          {
+            "id": 2,
+            "question": "Đại Vệ (大卫) là người nước nào?",
+            "answer": "Anh ấy là người Mỹ (他是美国人)."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Trung HSK & Hán Ngữ|1|Bài 4: Cô ấy là giáo viên tiếng Hán của tôi (她是我的汉语老师)": {
+    "tracing_pool": [
+      {
+        "word": "她",
+        "phonetic": "tā",
+        "meaning_vi": "cô ấy / bà ấy",
+        "image_keyword": "girl"
+      },
+      {
+        "word": "他",
+        "phonetic": "tā",
+        "meaning_vi": "anh ấy / ông ấy",
+        "image_keyword": "boy"
+      },
+      {
+        "word": "谁",
+        "phonetic": "shéi",
+        "meaning_vi": "ai",
+        "image_keyword": "question"
+      },
+      {
+        "word": "的",
+        "phonetic": "de",
+        "meaning_vi": "của (trợ từ sở hữu)",
+        "image_keyword": "link"
+      },
+      {
+        "word": "汉语",
+        "phonetic": "Hànyǔ",
+        "meaning_vi": "tiếng Hán (tiếng Trung)",
+        "image_keyword": "book"
+      },
+      {
+        "word": "同学",
+        "phonetic": "tóngxué",
+        "meaning_vi": "bạn cùng lớp / bạn học",
+        "image_keyword": "student"
+      },
+      {
+        "word": "朋友",
+        "phonetic": "péngyou",
+        "meaning_vi": "bạn bè",
+        "image_keyword": "friendly"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "她是谁？",
+        "a": "她是我的汉语老师。"
+      },
+      {
+        "q": "他是你的同学吗？",
+        "a": "是，他是我的同学。"
+      },
+      {
+        "q": "你是哪国人？",
+        "a": "我是中国人。你呢？"
+      },
+      {
+        "q": "他是谁？",
+        "a": "他是我的好朋友。"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "她是______？ - 她是我的汉语老师。",
+        "options": [
+          "什么",
+          "谁",
+          "哪",
+          "吗"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Dùng đại từ nghi vấn '谁' (shéi - ai) để hỏi về người."
+      },
+      {
+        "question_stem": "这是我______中国朋友。(Đây là người bạn Trung Quốc của tôi)",
+        "options": [
+          "吗",
+          "呢",
+          "是",
+          "的"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Trợ từ kết cấu '的' (de) biểu thị quan hệ sở hữu (của)."
+      },
+      {
+        "question_stem": "Đâu là chữ 'tā' dùng để chỉ nữ giới (Cô ấy)?",
+        "options": [
+          "她",
+          "他",
+          "它",
+          "你"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chữ '她' có bộ Nữ (女) ở bên trái dùng để chỉ cô ấy/bà ấy."
+      },
+      {
+        "question_stem": "我是越南人，你______？(Tôi là người Việt Nam, còn bạn thì sao?)",
+        "options": [
+          "吗",
+          "呢",
+          "的",
+          "谁"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Trợ từ '呢' (ne) dùng ở cuối câu để hỏi ngược lại 'Còn ... thì sao?'."
+      },
+      {
+        "question_stem": "Từ '朋友' (péngyou) có nghĩa là gì?",
+        "options": [
+          "thầy giáo",
+          "người nhà",
+          "trường học",
+          "bạn bè"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'朋友' nghĩa là bạn bè."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "她是我的_________ (tiếng Hán - Hànyǔ) 老师。",
+        "correct_word": "汉语",
+        "first_letter_hint": "汉"
+      },
+      {
+        "sentence_with_blank": "他是_________ (ai - shéi)？",
+        "correct_word": "谁",
+        "first_letter_hint": "谁"
+      },
+      {
+        "sentence_with_blank": "大卫是我的好_________ (bạn bè - péngyou)。",
+        "correct_word": "朋友",
+        "first_letter_hint": "朋"
+      },
+      {
+        "sentence_with_blank": "李月是我的_________ (bạn học - tóngxué)。",
+        "correct_word": "同学",
+        "first_letter_hint": "同"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "她 / 是 / 我的 / 汉语 / 老师 / 。",
+        "correct_sentence": "她是我的汉语老师。"
+      },
+      {
+        "scrambled_text": "他 / 是 / 你的 / 同学 / 吗 / ？",
+        "correct_sentence": "他是你的同学吗？"
+      },
+      {
+        "scrambled_text": "这 / 是 / 我 / 的 / 朋友 / 。",
+        "correct_sentence": "这是我的朋友。"
+      },
+      {
+        "scrambled_text": "你 / 是 / 哪 / 国 / 人 / ？",
+        "correct_sentence": "你是哪国人？"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn văn giới thiệu bạn học và cô giáo",
+        "passage_text": "你看，这是我们的照片。这位是王老师，她是我们的汉语老师，她是中国人。这个男生叫麦克，他是我的同学，也是我的好朋友。",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Cô Vương (王老师) dạy môn gì?",
+            "answer": "Cô dạy môn tiếng Hán (她是我们的汉语老师)."
+          },
+          {
+            "id": 2,
+            "question": "Mike (麦克) có quan hệ gì với người viết?",
+            "answer": "Mike là bạn cùng lớp và cũng là bạn tốt của người viết (他是我的同学，也是我的好朋友)."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Trung HSK & Hán Ngữ|1|Bài 5: Con gái cô ấy năm nay 20 tuổi (她女儿今年二十岁)": {
+    "tracing_pool": [
+      {
+        "word": "家",
+        "phonetic": "jiā",
+        "meaning_vi": "nhà / gia đình",
+        "image_keyword": "house"
+      },
+      {
+        "word": "有",
+        "phonetic": "yǒu",
+        "meaning_vi": "có",
+        "image_keyword": "hand"
+      },
+      {
+        "word": "口",
+        "phonetic": "kǒu",
+        "meaning_vi": "nhân khẩu (lượng từ chỉ người trong nhà)",
+        "image_keyword": "family"
+      },
+      {
+        "word": "女儿",
+        "phonetic": "nǚ'ér",
+        "meaning_vi": "con gái",
+        "image_keyword": "girl"
+      },
+      {
+        "word": "几",
+        "phonetic": "jǐ",
+        "meaning_vi": "mấy (hỏi số lượng < 10)",
+        "image_keyword": "question"
+      },
+      {
+        "word": "岁",
+        "phonetic": "suì",
+        "meaning_vi": "tuổi",
+        "image_keyword": "cake"
+      },
+      {
+        "word": "今年",
+        "phonetic": "jīnnián",
+        "meaning_vi": "năm nay",
+        "image_keyword": "calendar"
+      },
+      {
+        "word": "多",
+        "phonetic": "duō",
+        "meaning_vi": "nhiều / bao nhiêu",
+        "image_keyword": "many"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "你家有几口人？",
+        "a": "我家有四口人。"
+      },
+      {
+        "q": "你女儿今年几岁了？",
+        "a": "她今年六岁了。"
+      },
+      {
+        "q": "李老师今年多大了？",
+        "a": "她今年三十五岁了。"
+      },
+      {
+        "q": "你有哥哥吗？",
+        "a": "我有哥哥，他今年二十岁。"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "你家有______口人？ - 我家有五口人。",
+        "options": [
+          "几",
+          "什么",
+          "谁",
+          "哪"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hỏi gia đình có mấy người dùng đại từ nghi vấn '几' (jǐ - mấy): '你家有几口人？'."
+      },
+      {
+        "question_stem": "李老师的女儿今年二十______。(Con gái cô Lý năm nay 20 tuổi)",
+        "options": [
+          "岁",
+          "口",
+          "人",
+          "家"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Đơn vị chỉ tuổi trong tiếng Trung là '岁' (suì)."
+      },
+      {
+        "question_stem": "Khi hỏi tuổi của người lớn hoặc bạn bè đồng trang lứa, ta dùng mẫu câu nào?",
+        "options": [
+          "你叫什么名字？",
+          "你是哪国人？",
+          "她是谁？",
+          "你今年多大了？"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'你今年多大了？' nghĩa là 'Năm nay bạn bao nhiêu tuổi?'."
+      },
+      {
+        "question_stem": "Số 78 trong tiếng Trung viết như thế nào?",
+        "options": [
+          "八十七",
+          "十七八",
+          "七八",
+          "七十八"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "78 = 70 (七十) + 8 (八) = 七十八."
+      },
+      {
+        "question_stem": "Từ '女儿' (nǚ'ér) có nghĩa là gì?",
+        "options": [
+          "con gái",
+          "con trai",
+          "mẹ",
+          "chị gái"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'女儿' nghĩa là con gái (trong gia đình)."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "你_________ (gia đình - jiā) 有几口人？",
+        "correct_word": "家",
+        "first_letter_hint": "家"
+      },
+      {
+        "sentence_with_blank": "我家有四_________ (nhân khẩu - kǒu) 人。",
+        "correct_word": "口",
+        "first_letter_hint": "口"
+      },
+      {
+        "sentence_with_blank": "她_________ (con gái - nǚ'ér) 今年七岁了。",
+        "correct_word": "女儿",
+        "first_letter_hint": "女"
+      },
+      {
+        "sentence_with_blank": "张老师_________ (năm nay - jīnnián) 五十岁了。",
+        "correct_word": "今年",
+        "first_letter_hint": "今"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "你 / 家 / 有 / 几口 / 人 / ？",
+        "correct_sentence": "你家有几口人？"
+      },
+      {
+        "scrambled_text": "我 / 家 / 有 / 三口 / 人 / 。",
+        "correct_sentence": "我家有三口人。"
+      },
+      {
+        "scrambled_text": "她 / 女儿 / 今年 / 二十 / 岁 / 。",
+        "correct_sentence": "她女儿今年二十岁。"
+      },
+      {
+        "scrambled_text": "你 / 今年 / 多大 / 了 / ？",
+        "correct_sentence": "你今年多大了？"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn văn về gia đình cô Lý",
+        "passage_text": "这是李老师的家。李老师家有四口人：爸爸、妈妈、李老师和她的女儿。李老师今年三十二岁。她的女儿叫小雨，今年六岁了，很可爱。",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Gia đình cô Lý có mấy người?",
+            "answer": "Gia đình cô ấy có 4 người (李老师家有四口人)."
+          },
+          {
+            "id": 2,
+            "question": "Con gái của cô Lý năm nay mấy tuổi?",
+            "answer": "Bé năm nay 6 tuổi (今年六岁了)."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Trung HSK & Hán Ngữ|1|Bài 6: Tôi biết nói tiếng Hán (我会说汉语 - Wǒ huì shuō Hànyǔ)": {
+    "tracing_pool": [
+      {
+        "word": "会",
+        "phonetic": "huì",
+        "meaning_vi": "biết (kỹ năng qua học tập)",
+        "image_keyword": "clever"
+      },
+      {
+        "word": "说",
+        "phonetic": "shuō",
+        "meaning_vi": "nói",
+        "image_keyword": "head"
+      },
+      {
+        "word": "妈妈",
+        "phonetic": "māma",
+        "meaning_vi": "mẹ",
+        "image_keyword": "mother"
+      },
+      {
+        "word": "菜",
+        "phonetic": "cài",
+        "meaning_vi": "món ăn / rau",
+        "image_keyword": "vegetables"
+      },
+      {
+        "word": "很",
+        "phonetic": "hěn",
+        "meaning_vi": "rất",
+        "image_keyword": "great"
+      },
+      {
+        "word": "好吃",
+        "phonetic": "hǎochī",
+        "meaning_vi": "ngon (đồ ăn)",
+        "image_keyword": "delicious"
+      },
+      {
+        "word": "做",
+        "phonetic": "zuò",
+        "meaning_vi": "nấu / làm",
+        "image_keyword": "cook"
+      },
+      {
+        "word": "写",
+        "phonetic": "xiě",
+        "meaning_vi": "viết",
+        "image_keyword": "pencil"
+      },
+      {
+        "word": "汉字",
+        "phonetic": "Hànzì",
+        "meaning_vi": "chữ Hán",
+        "image_keyword": "book"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "你会说汉语吗？",
+        "a": "我会说汉语。"
+      },
+      {
+        "q": "中国菜好吃吗？",
+        "a": "中国菜很好吃！"
+      },
+      {
+        "q": "你会写汉字吗？",
+        "a": "我不会写这个汉字。"
+      },
+      {
+        "q": "你妈妈会做什么菜？",
+        "a": "我妈妈会做越南菜。"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "你______说汉语吗？ - 我会说一点儿。",
+        "options": [
+          "是",
+          "会",
+          "有",
+          "在"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Động từ năng nguyện '会' (huì) chỉ kỹ năng biết làm gì thông qua học tập (biết nói tiếng Hán, biết viết chữ, biết nấu ăn)."
+      },
+      {
+        "question_stem": "我妈妈做的越南菜很______！(Món Việt Nam mẹ tôi nấu rất ngon!)",
+        "options": [
+          "好看",
+          "好听",
+          "好吃",
+          "名字"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Khen đồ ăn ngon dùng '好吃' (hǎochī)."
+      },
+      {
+        "question_stem": "这个汉字怎么______？(Chữ Hán này đọc như thế nào?)",
+        "options": [
+          "吃",
+          "喝",
+          "菜",
+          "读"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'怎么读' (zěnme dú) nghĩa là đọc như thế nào."
+      },
+      {
+        "question_stem": "我会说汉语，但是我______写汉字。(Tôi biết nói tiếng Hán, nhưng không biết viết chữ Hán)",
+        "options": [
+          "不是",
+          "没有",
+          "不会",
+          "不有"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Phủ định của '会' là '不会' (bú huì - không biết làm)."
+      },
+      {
+        "question_stem": "Từ '汉字' (Hànzì) có nghĩa là gì?",
+        "options": [
+          "chữ Hán",
+          "món ăn",
+          "bạn học",
+          "học sinh"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'汉字' nghĩa là chữ Hán."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "我_________ (biết - huì) 说汉语。",
+        "correct_word": "会",
+        "first_letter_hint": "会"
+      },
+      {
+        "sentence_with_blank": "中国_________ (món ăn - cài) 很好吃。",
+        "correct_word": "菜",
+        "first_letter_hint": "菜"
+      },
+      {
+        "sentence_with_blank": "你会_________ (viết - xiě) 汉字吗？",
+        "correct_word": "写",
+        "first_letter_hint": "写"
+      },
+      {
+        "sentence_with_blank": "我_________ (mẹ - māma) 会做饭。",
+        "correct_word": "妈妈",
+        "first_letter_hint": "妈"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "你 / 会 / 说 / 汉语 / 吗 / ？",
+        "correct_sentence": "你会说汉语吗？"
+      },
+      {
+        "scrambled_text": "中国 / 菜 / 很 / 好吃 / 。",
+        "correct_sentence": "中国菜很好吃。"
+      },
+      {
+        "scrambled_text": "我 / 会 / 写 / 汉字 / 。",
+        "correct_sentence": "我会写汉字。"
+      },
+      {
+        "scrambled_text": "这个 / 字 / 我 / 不会 / 读 / 。",
+        "correct_sentence": "这个字我不会读。"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn văn về tài nấu ăn và học tiếng Hán",
+        "passage_text": "我叫玛丽。我今年十八岁。我是学生，我学习汉语。现在我会说汉语，也会写五十个汉字了。我妈妈很喜欢中国菜，她会做很好吃的中国菜！",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Mary (玛丽) hiện tại biết viết bao nhiêu chữ Hán?",
+            "answer": "Cô ấy biết viết 50 chữ Hán (也会写五十个汉字了)."
+          },
+          {
+            "id": 2,
+            "question": "Mẹ của Mary biết nấu món gì?",
+            "answer": "Bà biết nấu món ăn Trung Quốc rất ngon (她会做很好吃的中国菜)."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Trung HSK & Hán Ngữ|1|Bài 7: Hôm nay ngày mấy? (今天几号 - Jīntiān jǐ hào)": {
+    "tracing_pool": [
+      {
+        "word": "今天",
+        "phonetic": "jīntiān",
+        "meaning_vi": "hôm nay",
+        "image_keyword": "everyday"
+      },
+      {
+        "word": "明天",
+        "phonetic": "míngtiān",
+        "meaning_vi": "ngày mai",
+        "image_keyword": "tomorrow"
+      },
+      {
+        "word": "昨天",
+        "phonetic": "zuótiān",
+        "meaning_vi": "hôm qua",
+        "image_keyword": "calendar"
+      },
+      {
+        "word": "月",
+        "phonetic": "yuè",
+        "meaning_vi": "tháng",
+        "image_keyword": "moon"
+      },
+      {
+        "word": "号",
+        "phonetic": "hào",
+        "meaning_vi": "ngày (trong văn nói)",
+        "image_keyword": "one"
+      },
+      {
+        "word": "星期",
+        "phonetic": "xīngqī",
+        "meaning_vi": "tuần / thứ",
+        "image_keyword": "monday"
+      },
+      {
+        "word": "去",
+        "phonetic": "qù",
+        "meaning_vi": "đi",
+        "image_keyword": "walk"
+      },
+      {
+        "word": "学校",
+        "phonetic": "xuéxiào",
+        "meaning_vi": "trường học",
+        "image_keyword": "school"
+      },
+      {
+        "word": "看书",
+        "phonetic": "kàn shū",
+        "meaning_vi": "đọc sách",
+        "image_keyword": "read"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "今天几月几号？",
+        "a": "今天九月二号。"
+      },
+      {
+        "q": "今天星期几？",
+        "a": "今天星期三。"
+      },
+      {
+        "q": "明天你去哪儿？",
+        "a": "明天我去学校看书。"
+      },
+      {
+        "q": "昨天是星期六吗？",
+        "a": "是，昨天是星期六。"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "今天九______十号，是教师节。(Hôm nay là ngày 10 tháng 9)",
+        "options": [
+          "星",
+          "天",
+          "岁",
+          "月"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Trong tiếng Trung nói Tháng trước Ngày sau: '九月十号' (Tháng 9 ngày 10)."
+      },
+      {
+        "question_stem": "今天______几？ - 今天星期五。",
+        "options": [
+          "星期",
+          "名字",
+          "时候",
+          "什么"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Mẫu câu hỏi thứ trong tuần: '今天星期几？' (Hôm nay thứ mấy?)."
+      },
+      {
+        "question_stem": "明天我去学校______书。(Ngày mai tôi đi đến trường đọc sách)",
+        "options": [
+          "听",
+          "吃",
+          "喝",
+          "看"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Cụm động từ cố định: '看书' (kàn shū - đọc sách)."
+      },
+      {
+        "question_stem": "Chủ nhật trong tiếng Trung được gọi là gì?",
+        "options": [
+          "星期日 / 星期天",
+          "星期七",
+          "星期零",
+          "星期八"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chủ nhật nói là '星期日' (xīngqīrì) hoặc '星期天' (xīngqītiān), tuyệt đối không nói 星期七."
+      },
+      {
+        "question_stem": "Từ '明天' (míngtiān) có nghĩa là gì?",
+        "options": [
+          "ngày mai",
+          "hôm nay",
+          "hôm qua",
+          "năm nay"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'明天' nghĩa là ngày mai."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "_________ (Hôm nay - jīntiān) 是十月二十四号。",
+        "correct_word": "今天",
+        "first_letter_hint": "今"
+      },
+      {
+        "sentence_with_blank": "今天_________ (thứ - xīngqī) 三。",
+        "correct_word": "星期",
+        "first_letter_hint": "星"
+      },
+      {
+        "sentence_with_blank": "_________ (Ngày mai - míngtiān) 我去学校。",
+        "correct_word": "明天",
+        "first_letter_hint": "明"
+      },
+      {
+        "sentence_with_blank": "我喜欢在图书馆_________ (đọc sách - kàn shū)。",
+        "correct_word": "看书",
+        "first_letter_hint": "看"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "今天 / 是 / 五月 / 八号 / 。",
+        "correct_sentence": "今天是五月八号。"
+      },
+      {
+        "scrambled_text": "明天 / 星期 / 几 / ？",
+        "correct_sentence": "明天星期几？"
+      },
+      {
+        "scrambled_text": "我 / 去 / 学校 / 看书 / 。",
+        "correct_sentence": "我去学校看书。"
+      },
+      {
+        "scrambled_text": "昨天 / 是 / 星期日 / 。",
+        "correct_sentence": "昨天是星期日。"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc lịch trình trong tuần của Vương Minh",
+        "passage_text": "今天是十月十二号，星期五。上午我去学校学习汉语。明天是星期六，我不去学校。明天我和中国朋友去书店买书、看书。",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Hôm nay là thứ mấy, ngày mấy?",
+            "answer": "Hôm nay là thứ Sáu, ngày 12 tháng 10 (十月十二号，星期五)."
+          },
+          {
+            "id": 2,
+            "question": "Ngày mai thứ Bảy Vương Minh đi đâu?",
+            "answer": "Cậu ấy cùng bạn Trung Quốc đi hiệu sách mua sách và đọc sách."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Trung HSK & Hán Ngữ|1|Bài 8: Tôi muốn uống trà (我想喝茶 - Wǒ xiǎng hē chá)": {
+    "tracing_pool": [
+      {
+        "word": "想",
+        "phonetic": "xiǎng",
+        "meaning_vi": "muốn / nhớ",
+        "image_keyword": "want"
+      },
+      {
+        "word": "喝",
+        "phonetic": "hē",
+        "meaning_vi": "uống",
+        "image_keyword": "water"
+      },
+      {
+        "word": "茶",
+        "phonetic": "chá",
+        "meaning_vi": "trà",
+        "image_keyword": "teapot"
+      },
+      {
+        "word": "吃",
+        "phonetic": "chī",
+        "meaning_vi": "ăn",
+        "image_keyword": "rice"
+      },
+      {
+        "word": "米饭",
+        "phonetic": "mǐfàn",
+        "meaning_vi": "cơm trắng",
+        "image_keyword": "rice"
+      },
+      {
+        "word": "杯子",
+        "phonetic": "bēizi",
+        "meaning_vi": "cái cốc / ly",
+        "image_keyword": "cup"
+      },
+      {
+        "word": "买",
+        "phonetic": "mǎi",
+        "meaning_vi": "mua",
+        "image_keyword": "shopping"
+      },
+      {
+        "word": "钱",
+        "phonetic": "qián",
+        "meaning_vi": "tiền",
+        "image_keyword": "luckymoney"
+      },
+      {
+        "word": "块",
+        "phonetic": "kuài",
+        "meaning_vi": "đồng / tệ (đơn vị tiền)",
+        "image_keyword": "card"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "你想喝什么？",
+        "a": "我想喝中国茶。"
+      },
+      {
+        "q": "中午你想吃什么？",
+        "a": "我想吃米饭和蔬菜。"
+      },
+      {
+        "q": "这个杯子多少钱？",
+        "a": "二十八块钱。"
+      },
+      {
+        "q": "下午你想去商店买什么？",
+        "a": "我想买一个新杯子。"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "你______喝什么？ - 我想喝茶。",
+        "options": [
+          "是",
+          "有",
+          "岁",
+          "想"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Động từ năng nguyện '想' (xiǎng) nghĩa là muốn làm gì đó."
+      },
+      {
+        "question_stem": "这个杯子______钱？ - 十五块。",
+        "options": [
+          "什么",
+          "多少",
+          "几口",
+          "哪儿"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Cấu trúc hỏi giá tiền: '多少钱？' (duōshao qián - bao nhiêu tiền?)."
+      },
+      {
+        "question_stem": "中午我常吃______和水果。(Buổi trưa tôi thường ăn cơm và hoa quả)",
+        "options": [
+          "杯子",
+          "商店",
+          "米饭",
+          "星期"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'米饭' (mǐfàn) nghĩa là cơm."
+      },
+      {
+        "question_stem": "我想去商店买一______杯子。",
+        "options": [
+          "口",
+          "岁",
+          "月",
+          "个"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Lượng từ phổ biến nhất đi với '杯子' (cái cốc) là '个' (一个杯子)."
+      },
+      {
+        "question_stem": "Từ '买' (mǎi - thanh 3) có nghĩa là gì?",
+        "options": [
+          "bán",
+          "uống",
+          "ăn",
+          "mua"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'买' (mǎi) nghĩa là mua."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "我想_________ (uống - hē) 一杯热茶。",
+        "correct_word": "喝",
+        "first_letter_hint": "喝"
+      },
+      {
+        "sentence_with_blank": "你想_________ (ăn - chī) 米饭吗？",
+        "correct_word": "吃",
+        "first_letter_hint": "吃"
+      },
+      {
+        "sentence_with_blank": "我想去商店_________ (mua - mǎi) 两个杯子。",
+        "correct_word": "买",
+        "first_letter_hint": "买"
+      },
+      {
+        "sentence_with_blank": "这本书多少_________ (tiền - qián)？",
+        "correct_word": "钱",
+        "first_letter_hint": "钱"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "我 / 想 / 喝 / 茶 / 。",
+        "correct_sentence": "我想喝茶。"
+      },
+      {
+        "scrambled_text": "中午 / 你 / 想 / 吃 / 什么 / ？",
+        "correct_sentence": "中午你想吃什么？"
+      },
+      {
+        "scrambled_text": "这个 / 杯子 / 多少 / 钱 / ？",
+        "correct_sentence": "这个杯子多少钱？"
+      },
+      {
+        "scrambled_text": "我 / 想 / 买 / 一个 / 杯子 / 。",
+        "correct_sentence": "我想买一个杯子。"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn hội thoại đi mua sắm buổi chiều",
+        "passage_text": "今天下午，我和妈妈去商店买东西。妈妈想买一些水果和素菜。我想买一个白色的杯子用来喝茶。那个杯子很好看，二十块钱一个。",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Người viết muốn mua chiếc cốc màu gì để uống trà?",
+            "answer": "Một chiếc cốc màu trắng (一个白色的杯子)."
+          },
+          {
+            "id": 2,
+            "question": "Chiếc cốc đó giá bao nhiêu tiền?",
+            "answer": "Giá 20 đồng/tệ một chiếc (二十块钱一个)."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Trung HSK & Hán Ngữ|1|Bài 9: Con trai bạn làm việc ở đâu? (你儿子在哪儿工作)": {
+    "tracing_pool": [
+      {
+        "word": "在",
+        "phonetic": "zài",
+        "meaning_vi": "ở / tại",
+        "image_keyword": "house"
+      },
+      {
+        "word": "哪儿",
+        "phonetic": "nǎr",
+        "meaning_vi": "ở đâu",
+        "image_keyword": "question"
+      },
+      {
+        "word": "工作",
+        "phonetic": "gōngzuò",
+        "meaning_vi": "làm việc / công việc",
+        "image_keyword": "office"
+      },
+      {
+        "word": "儿子",
+        "phonetic": "érzi",
+        "meaning_vi": "con trai",
+        "image_keyword": "boy"
+      },
+      {
+        "word": "医院",
+        "phonetic": "yīyuàn",
+        "meaning_vi": "bệnh viện",
+        "image_keyword": "hospital"
+      },
+      {
+        "word": "医生",
+        "phonetic": "yīshēng",
+        "meaning_vi": "bác sĩ",
+        "image_keyword": "doctor"
+      },
+      {
+        "word": "小猫",
+        "phonetic": "xiǎomāo",
+        "meaning_vi": "mèo con",
+        "image_keyword": "cat"
+      },
+      {
+        "word": "小狗",
+        "phonetic": "xiǎogǒu",
+        "meaning_vi": "chó con",
+        "image_keyword": "dog"
+      },
+      {
+        "word": "椅子",
+        "phonetic": "yǐzi",
+        "meaning_vi": "cái ghế",
+        "image_keyword": "chair"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "你儿子在哪儿工作？",
+        "a": "他在医院工作，他是医生。"
+      },
+      {
+        "q": "你的小猫在哪儿？",
+        "a": "我的小猫在椅子下面。"
+      },
+      {
+        "q": "你爸爸在家吗？",
+        "a": "他不在家，他在学校工作。"
+      },
+      {
+        "q": "那个杯子在哪儿？",
+        "a": "在桌子上面。"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "你儿子在______工作？ - 他在医院工作。",
+        "options": [
+          "什么",
+          "谁",
+          "哪儿",
+          "几"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Hỏi ở đâu dùng đại từ nghi vấn '哪儿' (nǎr): '在哪儿工作？' (Làm việc ở đâu?)."
+      },
+      {
+        "question_stem": "我哥哥是______，他在医院工作。",
+        "options": [
+          "老师",
+          "学生",
+          "医生",
+          "杯子"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Làm việc ở bệnh viện ('在医院工作') là bác sĩ ('医生' - yīshēng)."
+      },
+      {
+        "question_stem": "Trật tự câu chuẩn trong tiếng Trung khi nói 'Làm việc ở đâu' là gì?",
+        "options": [
+          "Chủ ngữ + Động từ + 在 + Địa điểm",
+          "Địa điểm + Chủ ngữ + Động từ",
+          "Động từ + Chủ ngữ + Địa điểm",
+          "Chủ ngữ + 在 + Địa điểm + Động từ"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Trong tiếng Trung phải nói 'Ở đâu + làm gì' (在医院工作 - ở bệnh viện làm việc)."
+      },
+      {
+        "question_stem": "小狗在椅子______。(Chú chó nhỏ ở dưới gầm ghế)",
+        "options": [
+          "多少",
+          "什么",
+          "下面",
+          "工作"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'在椅子下面' nghĩa là ở phía dưới chiếc ghế."
+      },
+      {
+        "question_stem": "Từ '医院' (yīyuàn) có nghĩa là gì?",
+        "options": [
+          "trường học",
+          "bệnh viện",
+          "cửa hàng",
+          "nhà hàng"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'医院' nghĩa là bệnh viện."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "小猫_________ (ở - zài) 椅子下面。",
+        "correct_word": "在",
+        "first_letter_hint": "在"
+      },
+      {
+        "sentence_with_blank": "你姐姐在哪儿_________ (làm việc - gōngzuò)？",
+        "correct_word": "工作",
+        "first_letter_hint": "工"
+      },
+      {
+        "sentence_with_blank": "他在_________ (bệnh viện - yīyuàn) 工作。",
+        "correct_word": "医院",
+        "first_letter_hint": "医"
+      },
+      {
+        "sentence_with_blank": "我爸爸是_________ (bác sĩ - yīshēng)。",
+        "correct_word": "医生",
+        "first_letter_hint": "医"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "你 / 儿子 / 在 / 哪儿 / 工作 / ？",
+        "correct_sentence": "你儿子在哪儿工作？"
+      },
+      {
+        "scrambled_text": "他 / 在 / 医院 / 工作 / 。",
+        "correct_sentence": "他在医院工作。"
+      },
+      {
+        "scrambled_text": "小猫 / 在 / 椅子 / 下面 / 。",
+        "correct_sentence": "小猫在椅子下面。"
+      },
+      {
+        "scrambled_text": "他 / 爸爸 / 是 / 医生 / 。",
+        "correct_sentence": "他爸爸是医生。"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn văn về công việc của gia đình",
+        "passage_text": "我家有四口人。我爸爸是医生，他在大医院工作。我妈妈是老师，她在中学工作。我家有一只很可爱的小猫。你看，小猫现在在椅子下面睡觉呢！",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Bố của người viết làm nghề gì và ở đâu?",
+            "answer": "Ông là bác sĩ, làm việc ở bệnh viện lớn (我爸爸是医生，他在大医院工作)."
+          },
+          {
+            "id": 2,
+            "question": "Chú mèo con đang ở đâu?",
+            "answer": "Chú mèo đang ở dưới gầm ghế (在椅子下面)."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Trung HSK & Hán Ngữ|1|Bài 10: Tôi có thể ngồi đây không? (我能坐这儿吗)": {
+    "tracing_pool": [
+      {
+        "word": "桌子",
+        "phonetic": "zhuōzi",
+        "meaning_vi": "cái bàn",
+        "image_keyword": "table"
+      },
+      {
+        "word": "上",
+        "phonetic": "shàng",
+        "meaning_vi": "trên",
+        "image_keyword": "above"
+      },
+      {
+        "word": "电脑",
+        "phonetic": "diànnǎo",
+        "meaning_vi": "máy tính",
+        "image_keyword": "computer"
+      },
+      {
+        "word": "和",
+        "phonetic": "hé",
+        "meaning_vi": "và",
+        "image_keyword": "link"
+      },
+      {
+        "word": "本",
+        "phonetic": "běn",
+        "meaning_vi": "quyển / cuốn (lượng từ sách)",
+        "image_keyword": "book"
+      },
+      {
+        "word": "里",
+        "phonetic": "lǐ",
+        "meaning_vi": "bên trong",
+        "image_keyword": "inside"
+      },
+      {
+        "word": "前面",
+        "phonetic": "qiánmiàn",
+        "meaning_vi": "phía trước",
+        "image_keyword": "infront"
+      },
+      {
+        "word": "后面",
+        "phonetic": "hòumiàn",
+        "meaning_vi": "phía sau",
+        "image_keyword": "under"
+      },
+      {
+        "word": "能",
+        "phonetic": "néng",
+        "meaning_vi": "có thể (xin phép)",
+        "image_keyword": "hand"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "桌子上有什么？",
+        "a": "桌子上有电脑和一本书。"
+      },
+      {
+        "q": "我能坐这儿吗？",
+        "a": "请坐！这儿没有人。"
+      },
+      {
+        "q": "王明在哪儿？",
+        "a": "他在李月后面。"
+      },
+      {
+        "q": "学校里有什么？",
+        "a": "学校里有很多学生和老师。"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "桌子上有______电脑和一本书。",
+        "options": [
+          "一口",
+          "一岁",
+          "一月",
+          "一个"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Đi với '电脑' (máy tính) ở cấp HSK 1 dùng lượng từ '个' (一个电脑)."
+      },
+      {
+        "question_stem": "我______坐这儿吗？ - 请坐！(Tôi có thể ngồi ở đây được không? - Mời ngồi!)",
+        "options": [
+          "能",
+          "有",
+          "是",
+          "在"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Dùng động từ năng nguyện '能' (néng) trong câu hỏi xin phép '我能...吗？'."
+      },
+      {
+        "question_stem": "这儿______人，请坐！(Ở đây không có người, mời ngồi!)",
+        "options": [
+          "不是",
+          "没有",
+          "不会",
+          "不有"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Phủ định của động từ '有' (có) luôn là '没有' (méiyǒu - không có), không bao giờ dùng '不有'."
+      },
+      {
+        "question_stem": "桌子上有一______汉语书。",
+        "options": [
+          "本",
+          "口",
+          "岁",
+          "杯"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Lượng từ chuyên dùng cho sách vở là '本' (一本汉语书 - một quyển sách tiếng Hán)."
+      },
+      {
+        "question_stem": "Từ '电脑' (diànnǎo) có nghĩa là gì?",
+        "options": [
+          "điện thoại",
+          "máy tính",
+          "ti-vi",
+          "cái bàn"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'电脑' nghĩa là máy vi tính."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "_________ (Cái bàn - zhuōzi) 上有电脑和书。",
+        "correct_word": "桌子",
+        "first_letter_hint": "桌"
+      },
+      {
+        "sentence_with_blank": "我有一台新_________ (máy tính - diànnǎo)。",
+        "correct_word": "电脑",
+        "first_letter_hint": "电"
+      },
+      {
+        "sentence_with_blank": "学校_________ (phía trước - qiánmiàn) 有一个商店。",
+        "correct_word": "前面",
+        "first_letter_hint": "前"
+      },
+      {
+        "sentence_with_blank": "我_________ (có thể - néng) 坐这儿吗？",
+        "correct_word": "能",
+        "first_letter_hint": "能"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "桌子 / 上 / 有 / 一个 / 电脑 / 。",
+        "correct_sentence": "桌子上有一个电脑。"
+      },
+      {
+        "scrambled_text": "我 / 能 / 坐 / 这儿 / 吗 / ？",
+        "correct_sentence": "我能坐这儿吗？"
+      },
+      {
+        "scrambled_text": "他 / 在 / 我 / 后面 / 。",
+        "correct_sentence": "他在我后面。"
+      },
+      {
+        "scrambled_text": "这儿 / 没有 / 人 / ， / 请 / 坐 / 。",
+        "correct_sentence": "这儿没有人，请坐。"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn văn miêu tả phòng học và bàn làm việc",
+        "passage_text": "这是我的房间。房间里有一张桌子和一把椅子。桌子上有一个电脑、一个白色的杯子和三本汉语书。桌子前面是椅子，椅子下面有一只小狗。",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Trên mặt bàn (桌子上) có những đồ vật gì?",
+            "answer": "Trên bàn có 1 chiếc máy tính, 1 cái cốc trắng và 3 quyển sách tiếng Hán."
+          },
+          {
+            "id": 2,
+            "question": "Phía dưới chiếc ghế (椅子下面) có con vật gì?",
+            "answer": "Dưới ghế có một chú chó nhỏ (有一只小狗)."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Trung HSK & Hán Ngữ|1|Bài 11: Bây giờ là mấy giờ? (现在几点 - Xiànzài jǐ diǎn)": {
+    "tracing_pool": [
+      {
+        "word": "现在",
+        "phonetic": "xiànzài",
+        "meaning_vi": "bây giờ / hiện tại",
+        "image_keyword": "clocks"
+      },
+      {
+        "word": "点",
+        "phonetic": "diǎn",
+        "meaning_vi": "giờ (đồng hồ)",
+        "image_keyword": "clocks"
+      },
+      {
+        "word": "分",
+        "phonetic": "fēn",
+        "meaning_vi": "phút",
+        "image_keyword": "clocks"
+      },
+      {
+        "word": "中午",
+        "phonetic": "zhōngwǔ",
+        "meaning_vi": "buổi trưa",
+        "image_keyword": "sun"
+      },
+      {
+        "word": "吃饭",
+        "phonetic": "chīfàn",
+        "meaning_vi": "ăn cơm",
+        "image_keyword": "rice"
+      },
+      {
+        "word": "时候",
+        "phonetic": "shíhou",
+        "meaning_vi": "lúc / khi",
+        "image_keyword": "calendar"
+      },
+      {
+        "word": "回",
+        "phonetic": "huí",
+        "meaning_vi": "quay về / trở về",
+        "image_keyword": "home"
+      },
+      {
+        "word": "电影",
+        "phonetic": "diànyǐng",
+        "meaning_vi": "phim / điện ảnh",
+        "image_keyword": "cinema"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "现在几点？",
+        "a": "现在十点十分。"
+      },
+      {
+        "q": "中午几点吃饭？",
+        "a": "十二点吃饭。"
+      },
+      {
+        "q": "爸爸什么时候回家？",
+        "a": "他下午五点回家。"
+      },
+      {
+        "q": "我们去看电影，好吗？",
+        "a": "太好了！"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "现在______点？ - 现在八点半。",
+        "options": [
+          "几",
+          "什么",
+          "谁",
+          "哪"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hỏi mấy giờ dùng '几点？' (jǐ diǎn)."
+      },
+      {
+        "question_stem": "你什么______去北京？ - 我明天去。",
+        "options": [
+          "时候",
+          "时间",
+          "名字",
+          "星期"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cụm từ cố định hỏi thời gian: '什么时候' (shénme shíhou - khi nào / lúc nào)."
+      },
+      {
+        "question_stem": "中午十二______我们去吃饭。",
+        "options": [
+          "岁",
+          "口",
+          "本",
+          "点"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Đơn vị chỉ giờ trên đồng hồ là '点' (diǎn)."
+      },
+      {
+        "question_stem": "你在北京住______天？ - 住三天。",
+        "options": [
+          "几",
+          "哪",
+          "谁",
+          "吗"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'住几天' nghĩa là ở lại mấy ngày."
+      },
+      {
+        "question_stem": "Từ '电影' (diànyǐng) có nghĩa là gì?",
+        "options": [
+          "máy tính",
+          "ti-vi",
+          "buổi trưa",
+          "bộ phim"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'电影' nghĩa là phim / điện ảnh."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "_________ (Bây giờ - xiànzài) 是上午九点。",
+        "correct_word": "现在",
+        "first_letter_hint": "现"
+      },
+      {
+        "sentence_with_blank": "我们中午十二点_________ (ăn cơm - chīfàn)。",
+        "correct_word": "吃饭",
+        "first_letter_hint": "吃"
+      },
+      {
+        "sentence_with_blank": "你什么_________ (lúc/khi - shíhou) 回家？",
+        "correct_word": "时候",
+        "first_letter_hint": "时"
+      },
+      {
+        "sentence_with_blank": "晚上我们去看_________ (phim - diànyǐng)。",
+        "correct_word": "电影",
+        "first_letter_hint": "电"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "现在 / 十点 / 三十 / 分 / 。",
+        "correct_sentence": "现在十点三十分。"
+      },
+      {
+        "scrambled_text": "你 / 什么 / 时候 / 回家 / ？",
+        "correct_sentence": "你什么时候回家？"
+      },
+      {
+        "scrambled_text": "中午 / 几点 / 吃饭 / ？",
+        "correct_sentence": "中午几点吃饭？"
+      },
+      {
+        "scrambled_text": "我们 / 六点 / 去看 / 电影 / 。",
+        "correct_sentence": "我们六点去看电影。"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc lịch trình một ngày của Đại Vệ",
+        "passage_text": "我现在在学校学习汉语。上午八点上课，中午十二点我和同学在学校吃饭。下午五点我回家。今天晚上七点半，我和朋友去电影院看中国电影。",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Buổi trưa Đại Vệ ăn cơm lúc mấy giờ?",
+            "answer": "Anh ấy ăn cơm lúc 12 giờ trưa (中午十二点吃饭)."
+          },
+          {
+            "id": 2,
+            "question": "Tối nay 7 giờ rưỡi Đại Vệ làm gì?",
+            "answer": "Anh ấy đi xem phim Trung Quốc cùng bạn bè."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Trung HSK & Hán Ngữ|1|Bài 12: Ngày mai thời tiết thế nào? (明天天气怎么样)": {
+    "tracing_pool": [
+      {
+        "word": "天气",
+        "phonetic": "tiānqì",
+        "meaning_vi": "thời tiết",
+        "image_keyword": "sky"
+      },
+      {
+        "word": "怎么样",
+        "phonetic": "zěnmeyàng",
+        "meaning_vi": "như thế nào",
+        "image_keyword": "question"
+      },
+      {
+        "word": "太",
+        "phonetic": "tài",
+        "meaning_vi": "quá / lắm",
+        "image_keyword": "great"
+      },
+      {
+        "word": "热",
+        "phonetic": "rè",
+        "meaning_vi": "nóng",
+        "image_keyword": "hot"
+      },
+      {
+        "word": "冷",
+        "phonetic": "lěng",
+        "meaning_vi": "lạnh",
+        "image_keyword": "cold"
+      },
+      {
+        "word": "下雨",
+        "phonetic": "xià yǔ",
+        "meaning_vi": "mưa / trời mưa",
+        "image_keyword": "rainy"
+      },
+      {
+        "word": "身体",
+        "phonetic": "shēntǐ",
+        "meaning_vi": "sức khỏe / cơ thể",
+        "image_keyword": "strong"
+      },
+      {
+        "word": "水果",
+        "phonetic": "shuǐguǒ",
+        "meaning_vi": "hoa quả / trái cây",
+        "image_keyword": "apple"
+      },
+      {
+        "word": "水",
+        "phonetic": "shuǐ",
+        "meaning_vi": "nước",
+        "image_keyword": "water"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "明天天气怎么样？",
+        "a": "明天天气很好，不冷也不热。"
+      },
+      {
+        "q": "今天下雨吗？",
+        "a": "今天不下雨。"
+      },
+      {
+        "q": "你爸爸身体怎么样？",
+        "a": "他身体很好，谢谢！"
+      },
+      {
+        "q": "天太热了，你想吃什么？",
+        "a": "我想多喝水和吃水果。"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "今天北京的天气______？ - 今天太冷了。",
+        "options": [
+          "什么",
+          "哪儿",
+          "怎么样",
+          "多少"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Dùng đại từ nghi vấn '怎么样' (zěnmeyàng - như thế nào) để hỏi tình trạng thời tiết hoặc sức khỏe."
+      },
+      {
+        "question_stem": "今天______热了，我想喝冷水！(Hôm nay nóng quá rồi!)",
+        "options": [
+          "太",
+          "不",
+          "没",
+          "吗"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cấu trúc cảm thán: '太 + Tính từ + 了' (Quá ... rồi!)."
+      },
+      {
+        "question_stem": "明天会______雨吗？(Ngày mai trời có mưa không?)",
+        "options": [
+          "上",
+          "去",
+          "下",
+          "回"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Cụm từ cố định chỉ trời mưa là '下雨' (xià yǔ)."
+      },
+      {
+        "question_stem": "医生说我们要多喝水，多吃______。(Bác sĩ nói chúng ta cần uống nhiều nước, ăn nhiều trái cây)",
+        "options": [
+          "水果",
+          "天气",
+          "身体",
+          "电影"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'水果' (shuǐguǒ) nghĩa là hoa quả / trái cây."
+      },
+      {
+        "question_stem": "Từ trái nghĩa với '热' (rè - nóng) là từ nào?",
+        "options": [
+          "水",
+          "太",
+          "冷",
+          "雨"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Trái nghĩa với '热' (nóng) là '冷' (lěng - lạnh)."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "今天_________ (thời tiết - tiānqì) 很好。",
+        "correct_word": "天气",
+        "first_letter_hint": "天"
+      },
+      {
+        "sentence_with_blank": "外面太_________ (lạnh - lěng) 了。",
+        "correct_word": "冷",
+        "first_letter_hint": "冷"
+      },
+      {
+        "sentence_with_blank": "今天下午会_________ (mưa - xià yǔ)。",
+        "correct_word": "下雨",
+        "first_letter_hint": "下"
+      },
+      {
+        "sentence_with_blank": "我爱吃新鲜的_________ (trái cây - shuǐguǒ)。",
+        "correct_word": "水果",
+        "first_letter_hint": "水"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "明天 / 天气 / 怎么样 / ？",
+        "correct_sentence": "明天天气怎么样？"
+      },
+      {
+        "scrambled_text": "今天 / 天气 / 不冷 / 也不热 / 。",
+        "correct_sentence": "今天天气不冷也不热。"
+      },
+      {
+        "scrambled_text": "你 / 身体 / 怎么样 / ？",
+        "correct_sentence": "你身体怎么样？"
+      },
+      {
+        "scrambled_text": "今天 / 太 / 热 / 了 / 。",
+        "correct_sentence": "今天太热了。"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn văn về thời tiết và sức khỏe",
+        "passage_text": "今天星期六，外面下雨了，天气有点儿冷。王老师今天不去学校，她在家看书和喝热茶。她妈妈说天冷的时候要多喝温水，多吃水果，身体才会好。",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Thời tiết hôm nay thứ Bảy như thế nào?",
+            "answer": "Bên ngoài trời mưa và hơi lạnh (外面下雨了，天气有点儿冷)."
+          },
+          {
+            "id": 2,
+            "question": "Cô Vương ở nhà làm gì?",
+            "answer": "Cô ấy ở nhà đọc sách và uống trà nóng (在家看书和喝热茶)."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Trung HSK & Hán Ngữ|1|Bài 13: Anh ấy đang học nấu món Trung Quốc (他在学做中国菜呢)": {
+    "tracing_pool": [
+      {
+        "word": "喂",
+        "phonetic": "wéi",
+        "meaning_vi": "a-lô (nghe điện thoại)",
+        "image_keyword": "cellphone"
+      },
+      {
+        "word": "睡觉",
+        "phonetic": "shuìjiào",
+        "meaning_vi": "ngủ",
+        "image_keyword": "sleeping"
+      },
+      {
+        "word": "电视",
+        "phonetic": "diànshì",
+        "meaning_vi": "ti-vi / truyền hình",
+        "image_keyword": "tvshow"
+      },
+      {
+        "word": "喜欢",
+        "phonetic": "xǐhuan",
+        "meaning_vi": "thích",
+        "image_keyword": "love"
+      },
+      {
+        "word": "给",
+        "phonetic": "gěi",
+        "meaning_vi": "cho (giới từ)",
+        "image_keyword": "hand"
+      },
+      {
+        "word": "打电话",
+        "phonetic": "dǎ diànhuà",
+        "meaning_vi": "gọi điện thoại",
+        "image_keyword": "cellphone"
+      },
+      {
+        "word": "吧",
+        "phonetic": "ba",
+        "meaning_vi": "nhé / đi (trợ từ ngữ khí)",
+        "image_keyword": "happy"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "喂，你在做什么呢？",
+        "a": "我在看书呢。"
+      },
+      {
+        "q": "大卫在睡觉吗？",
+        "a": "他没睡觉，他在学做中国菜呢。"
+      },
+      {
+        "q": "你喜欢看电视吗？",
+        "a": "我不喜欢看电视，我喜欢看电影。"
+      },
+      {
+        "q": "你在给谁打电话呢？",
+        "a": "我在给妈妈打电话。"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "喂，你在做什么______？ - 我在听音乐呢。",
+        "options": [
+          "吗",
+          "吧",
+          "的",
+          "呢"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Cấu trúc tiếp diễn '在 + Động từ + 呢' biểu thị hành động đang diễn ra."
+      },
+      {
+        "question_stem": "昨天晚上我______看电视，我在学习。(Tối qua tôi đã không xem tivi)",
+        "options": [
+          "不",
+          "没",
+          "太",
+          "很"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Phủ định cho hành động đã hoặc đang diễn ra dùng '没' (hoặc '没有') trước động từ."
+      },
+      {
+        "question_stem": "下午我______李老师打电话。(Buổi chiều tôi gọi điện thoại cho cô Lý)",
+        "options": [
+          "给",
+          "在",
+          "去",
+          "回"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cấu trúc '给 + Ai đó + 打电话' nghĩa là gọi điện thoại cho ai đó."
+      },
+      {
+        "question_stem": "现在十一点了，我们______吧！(Bây giờ 11 giờ đêm rồi, chúng ta đi ngủ thôi!)",
+        "options": [
+          "睡觉",
+          "做饭",
+          "上课",
+          "买书"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "11 giờ đêm là giờ đi ngủ ('睡觉' - shuìjiào)."
+      },
+      {
+        "question_stem": "Từ '喜欢' (xǐhuan) có nghĩa là gì?",
+        "options": [
+          "thích",
+          "ghét",
+          "ngủ",
+          "gọi điện"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'喜欢' nghĩa là yêu thích."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "他在学做中国菜_________ (đang... đấy - ne)。",
+        "correct_word": "呢",
+        "first_letter_hint": "呢"
+      },
+      {
+        "sentence_with_blank": "弟弟在家看_________ (ti-vi - diànshì) 呢。",
+        "correct_word": "电视",
+        "first_letter_hint": "电"
+      },
+      {
+        "sentence_with_blank": "我_________ (thích - xǐhuan) 喝热茶。",
+        "correct_word": "喜欢",
+        "first_letter_hint": "喜"
+      },
+      {
+        "sentence_with_blank": "妈妈在给爸爸_________ (gọi điện thoại - dǎ diànhuà)。",
+        "correct_word": "打电话",
+        "first_letter_hint": "打"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "你 / 在 / 做什么 / 呢 / ？",
+        "correct_sentence": "你在做什么呢？"
+      },
+      {
+        "scrambled_text": "他 / 在 / 学 / 做 / 中国菜 / 呢 / 。",
+        "correct_sentence": "他在学做中国菜呢。"
+      },
+      {
+        "scrambled_text": "我 / 给 / 朋友 / 打电话 / 。",
+        "correct_sentence": "我给朋友打电话。"
+      },
+      {
+        "scrambled_text": "她 / 没 / 看 / 电视 / 。",
+        "correct_sentence": "她没看电视。"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn hội thoại qua điện thoại",
+        "passage_text": "李月给大卫打电话。\n李月：喂，大卫，你在做什么呢？在睡觉吗？\n大卫：我没睡觉，我在看电视呢。你呢？\n李月：我在家学习汉语呢。下午我们一起去书店买书吧！\n大卫：好啊！",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Lúc Lý Nguyệt gọi điện thì Đại Vệ đang làm gì?",
+            "answer": "Anh ấy không ngủ mà đang xem ti-vi (我没睡觉，我在看电视呢)."
+          },
+          {
+            "id": 2,
+            "question": "Buổi chiều hai người hẹn nhau đi đâu?",
+            "answer": "Họ hẹn nhau cùng đi hiệu sách mua sách (去书店买书)."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Trung HSK & Hán Ngữ|1|Bài 14: Cô ấy đã mua không ít quần áo (她买了不少衣服)": {
+    "tracing_pool": [
+      {
+        "word": "东西",
+        "phonetic": "dōngxi",
+        "meaning_vi": "đồ đạc / đồ vật",
+        "image_keyword": "bag"
+      },
+      {
+        "word": "一点儿",
+        "phonetic": "yìdiǎnr",
+        "meaning_vi": "một chút / một ít",
+        "image_keyword": "once"
+      },
+      {
+        "word": "苹果",
+        "phonetic": "píngguǒ",
+        "meaning_vi": "quả táo",
+        "image_keyword": "apple"
+      },
+      {
+        "word": "看见",
+        "phonetic": "kànjiàn",
+        "meaning_vi": "nhìn thấy",
+        "image_keyword": "eyes"
+      },
+      {
+        "word": "先生",
+        "phonetic": "xiānsheng",
+        "meaning_vi": "ông / ngài / chồng",
+        "image_keyword": "father"
+      },
+      {
+        "word": "开车",
+        "phonetic": "kāichē",
+        "meaning_vi": "lái xe ô tô",
+        "image_keyword": "car"
+      },
+      {
+        "word": "衣服",
+        "phonetic": "yīfu",
+        "meaning_vi": "quần áo",
+        "image_keyword": "shirt"
+      },
+      {
+        "word": "漂亮",
+        "phonetic": "piàoliang",
+        "meaning_vi": "xinh đẹp",
+        "image_keyword": "pretty"
+      },
+      {
+        "word": "不少",
+        "phonetic": "bù shǎo",
+        "meaning_vi": "không ít / nhiều",
+        "image_keyword": "many"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "昨天你去商店买什么了？",
+        "a": "我买了一点儿苹果和不少衣服。"
+      },
+      {
+        "q": "你看见张先生了吗？",
+        "a": "看见了，他去学开车了。"
+      },
+      {
+        "q": "王明什么时候回来？",
+        "a": "他四十分钟后回来。"
+      },
+      {
+        "q": "这件新衣服怎么样？",
+        "a": "非常漂亮！"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "昨天我去商店买______不少漂亮衣服。",
+        "options": [
+          "吗",
+          "了",
+          "呢",
+          "吧"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Trợ từ động thái '了' (le) đứng sau động từ biểu thị hành động đã hoàn thành ('买了' - đã mua)."
+      },
+      {
+        "question_stem": "我想吃______苹果。(Tôi muốn ăn một chút táo)",
+        "options": [
+          "不少",
+          "怎么",
+          "一点儿",
+          "时候"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'一点儿' (yìdiǎnr) đứng trước danh từ nghĩa là một chút, một ít."
+      },
+      {
+        "question_stem": "你______我的小狗了吗？(Bạn có nhìn thấy chú chó nhỏ của tôi không?)",
+        "options": [
+          "看见",
+          "听见",
+          "开车",
+          "睡觉"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'看见' (kànjiàn) nghĩa là nhìn thấy."
+      },
+      {
+        "question_stem": "李先生会______车吗？ - 他会开车。",
+        "options": [
+          "开",
+          "打",
+          "做",
+          "写"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Lái xe ô tô dùng động từ '开' ('开车' - kāichē)."
+      },
+      {
+        "question_stem": "Cụm từ '不少' (bù shǎo - không ít) có nghĩa tương đương với từ nào?",
+        "options": [
+          "一点儿 (một ít)",
+          "没有 (không có)",
+          "很多 (rất nhiều)",
+          "太小 (quá nhỏ)"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'不少' (không ít) đồng nghĩa với '很多' (rất nhiều)."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "她买了不少新_________ (quần áo - yīfu)。",
+        "correct_word": "衣服",
+        "first_letter_hint": "衣"
+      },
+      {
+        "sentence_with_blank": "桌子上放着几个红_________ (quả táo - píngguǒ)。",
+        "correct_word": "苹果",
+        "first_letter_hint": "苹"
+      },
+      {
+        "sentence_with_blank": "姐姐的裙子很_________ (xinh đẹp - piàoliang)。",
+        "correct_word": "漂亮",
+        "first_letter_hint": "漂"
+      },
+      {
+        "sentence_with_blank": "爸爸每天_________ (lái xe - kāichē) 去医院工作。",
+        "correct_word": "开车",
+        "first_letter_hint": "开"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "她 / 买了 / 不少 / 衣服 / 。",
+        "correct_sentence": "她买了不少衣服。"
+      },
+      {
+        "scrambled_text": "我 / 买了 / 一点儿 / 苹果 / 。",
+        "correct_sentence": "我买了一点儿苹果。"
+      },
+      {
+        "scrambled_text": "你 / 看见 / 张先生 / 了 / 吗 / ？",
+        "correct_sentence": "你看见张先生了吗？"
+      },
+      {
+        "scrambled_text": "他 / 去 / 学 / 开车 / 了 / 。",
+        "correct_sentence": "他去学开车了。"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn văn về buổi đi mua sắm cuối tuần",
+        "passage_text": "昨天是星期日，张先生开车带我们去大商店买东西。妈妈买了不少漂亮的衣服。我买了一点儿苹果、香蕉和两本汉语书。中午十二点半我们一起回家吃饭。",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Ông Trương (张先生) đưa mọi người đi cửa hàng bằng phương tiện gì?",
+            "answer": "Ông ấy lái xe ô tô đưa mọi người đi (张先生开车带我们去)."
+          },
+          {
+            "id": 2,
+            "question": "Mẹ đã mua gì ở cửa hàng?",
+            "answer": "Mẹ đã mua không ít quần áo đẹp (妈妈买了不少漂亮的衣服)."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Trung HSK & Hán Ngữ|1|Bài 15: Tôi đi máy bay đến đây (我是坐飞机来的)": {
+    "tracing_pool": [
+      {
+        "word": "认识",
+        "phonetic": "rènshi",
+        "meaning_vi": "quen biết",
+        "image_keyword": "friendly"
+      },
+      {
+        "word": "年",
+        "phonetic": "nián",
+        "meaning_vi": "năm",
+        "image_keyword": "calendar"
+      },
+      {
+        "word": "大学",
+        "phonetic": "dàxué",
+        "meaning_vi": "trường đại học",
+        "image_keyword": "school"
+      },
+      {
+        "word": "饭店",
+        "phonetic": "fàndiàn",
+        "meaning_vi": "khách sạn / nhà hàng",
+        "image_keyword": "building"
+      },
+      {
+        "word": "出租车",
+        "phonetic": "chūzūchē",
+        "meaning_vi": "xe tắc-xi",
+        "image_keyword": "taxi"
+      },
+      {
+        "word": "一起",
+        "phonetic": "yìqǐ",
+        "meaning_vi": "cùng nhau",
+        "image_keyword": "group"
+      },
+      {
+        "word": "高兴",
+        "phonetic": "gāoxìng",
+        "meaning_vi": "vui mừng / phấn khởi",
+        "image_keyword": "happy"
+      },
+      {
+        "word": "听",
+        "phonetic": "tīng",
+        "meaning_vi": "nghe",
+        "image_keyword": "ears"
+      },
+      {
+        "word": "飞机",
+        "phonetic": "fēijī",
+        "meaning_vi": "máy bay",
+        "image_keyword": "plane"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "你们是怎么来北京的？",
+        "a": "我们是坐飞机来的。"
+      },
+      {
+        "q": "你们是什么时候认识的？",
+        "a": "我们是二零二二年九月在大学认识的。"
+      },
+      {
+        "q": "今天你是怎么去饭店的？",
+        "a": "我是坐出租车去的。"
+      },
+      {
+        "q": "认识你很高兴！",
+        "a": "认识你我也很高兴！"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "我是______飞机来越南的。(Tôi đi máy bay đến Việt Nam)",
+        "options": [
+          "开",
+          "打",
+          "买",
+          "坐"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Đi bằng tàu hỏa, máy bay, xe buýt, taxi trong tiếng Trung dùng động từ '坐' (zuò - ngồi): '坐飞机'."
+      },
+      {
+        "question_stem": "Cấu trúc nhấn mạnh thời gian, địa điểm, cách thức của hành động đã xảy ra trong tiếng Trung là gì?",
+        "options": [
+          "在 ... 呢",
+          "太 ... 了",
+          "会 ... 吗",
+          "是 ... 的"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Cấu trúc '是 ... 的' dùng để nhấn mạnh thời gian, địa điểm hoặc phương tiện của hành động trong quá khứ (我是坐飞机来的)."
+      },
+      {
+        "question_stem": "______你很高兴！(Rất vui được làm quen với bạn!)",
+        "options": [
+          "看见",
+          "认识",
+          "喜欢",
+          "工作"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'认识你很高兴' là câu chào kinh điển khi mới quen biết ai đó."
+      },
+      {
+        "question_stem": "我们是坐______去北京饭店的。(Chúng tôi đi xe taxi đến khách sạn Bắc Kinh)",
+        "options": [
+          "电视",
+          "电脑",
+          "衣服",
+          "出租车"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'出租车' (chūzūchē) nghĩa là xe taxi."
+      },
+      {
+        "question_stem": "请大家______老师说话！(Xin mọi người hãy lắng nghe thầy giáo nói!)",
+        "options": [
+          "听",
+          "吃",
+          "喝",
+          "买"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'听' (tīng) nghĩa là nghe."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "我是坐_________ (máy bay - fēijī) 来河内的。",
+        "correct_word": "飞机",
+        "first_letter_hint": "飞"
+      },
+      {
+        "sentence_with_blank": "_________ (Quen biết - rènshi) 你很高兴！",
+        "correct_word": "认识",
+        "first_letter_hint": "认"
+      },
+      {
+        "sentence_with_blank": "我们_________ (cùng nhau - yìqǐ) 去喝茶吧。",
+        "correct_word": "一起",
+        "first_letter_hint": "一"
+      },
+      {
+        "sentence_with_blank": "他是坐_________ (xe tắc-xi - chūzūchē) 来的。",
+        "correct_word": "出租车",
+        "first_letter_hint": "出"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "我 / 是 / 坐 / 飞机 / 来 / 的 / 。",
+        "correct_sentence": "我是坐飞机来的。"
+      },
+      {
+        "scrambled_text": "认识 / 你 / 我 / 很 / 高兴 / ！",
+        "correct_sentence": "认识你我很高兴！"
+      },
+      {
+        "scrambled_text": "你们 / 是 / 怎么 / 去 / 饭店 / 的 / ？",
+        "correct_sentence": "你们是怎么去饭店的？"
+      },
+      {
+        "scrambled_text": "我们 / 是 / 在 / 大学 / 认识 / 的 / 。",
+        "correct_sentence": "我们是在大学认识的。"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn văn về chuyến đi của cô Lý và Đại Vệ",
+        "passage_text": "李月和大卫是好朋友。他们是二零二三年在北京大学认识的。昨天他们一起来越南旅游。他们是坐飞机来的。今天上午，他们坐出租车去饭店吃了很多好吃的越南菜，非常高兴！",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Lý Nguyệt và Đại Vệ quen biết nhau ở đâu?",
+            "answer": "Họ quen biết nhau ở Đại học Bắc Kinh (在北京大学认识的)."
+          },
+          {
+            "id": 2,
+            "question": "Họ đến Việt Nam bằng phương tiện gì?",
+            "answer": "Họ đi máy bay đến (他们是坐飞机来的)."
+          }
+        ]
+      }
+    ]
+  }
+}

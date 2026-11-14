@@ -1,0 +1,30 @@
+{
+  "Global Success": {
+    "3": {
+      "Unit 1: Hello": {"vocab": ["hello", "hi", "goodbye", "bye", "fine", "thank you", "name", "spell"], "grammar": ["Hello, I'm...", "How are you? - Fine, thank you."]},
+      "Unit 2: Our Names": {"vocab": ["name", "what", "my", "your", "how", "old", "seven", "eight", "nine", "ten"], "grammar": ["What's your name? - My name's...", "How old are you? - I'm... years old."]},
+      "Unit 3: Our Friends": {"vocab": ["this", "that", "friend", "teacher", "Mr", "Ms", "yes", "no"], "grammar": ["This is / That's...", "Is this/that...? - Yes, it is / No, it isn't."]},
+      "Unit 4: Our Bodies": {"vocab": ["face", "hand", "ear", "eye", "nose", "mouth", "hair", "touch", "open"], "grammar": ["What's this? - It's a/an...", "Touch your...! / Open your...!"]},
+      "Unit 5: My Hobbies": {"vocab": ["singing", "drawing", "dancing", "swimming", "running", "walking", "cooking", "painting"], "grammar": ["What's your hobby? - It's...", "I like..."]},
+      "Unit 6: Our School": {"vocab": ["school", "classroom", "library", "playground", "computer room", "art room", "music room", "gym"], "grammar": ["Is this our...? - Yes, it is.", "Let's go to the..."]},
+      "Unit 7: Classroom Instructions": {"vocab": ["open", "close", "stand up", "sit down", "come in", "go out", "speak", "English"], "grammar": ["May I...? - Yes, you can.", "Open your book, please!"]},
+      "Unit 8: My School Things": {"vocab": ["pen", "ruler", "book", "school bag", "pencil", "pencil case", "notebook", "eraser"], "grammar": ["I have a...", "Do you have a...? - Yes, I do / No, I don't."]},
+      "Unit 9: Colours": {"vocab": ["red", "blue", "yellow", "green", "brown", "orange", "white", "black"], "grammar": ["What colour is it? - It's...", "What colour are they? - They're..."]},
+      "Unit 10: Break Time Activities": {"vocab": ["chess", "volleyball", "basketball", "badminton", "table tennis", "word puzzles", "chat", "football"], "grammar": ["I play... at break time.", "What do you do at break time?"]}
+    },
+    "4": {
+      "Unit 1: My Friends": {"vocab": ["Vietnam", "America", "Britain", "Australia", "Thailand", "Japan", "Malaysia", "Singapore"], "grammar": ["Where are you from? - I'm from...", "Where is he/she from?"]},
+      "Unit 2: Time and Daily Routines": {"vocab": ["get up", "have breakfast", "go to school", "go to bed", "watch TV", "o'clock", "fifteen", "thirty"], "grammar": ["What time is it?", "What time do you...? - I ... at ..."]},
+      "Unit 3: My Week": {"vocab": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday", "study", "listen", "housework"], "grammar": ["What day is it today?", "What do you do on Mondays?"]},
+      "Unit 4: My Birthday Party": {"vocab": ["January", "February", "March", "April", "May", "chips", "grapes", "jam", "juice", "water"], "grammar": ["When's your birthday? - It's in...", "What do you want to eat/drink?"]},
+      "Unit 5: Things We Can Do": {"vocab": ["ride a bike", "ride a horse", "play the piano", "play the guitar", "roller skate", "swim", "cook", "draw"], "grammar": ["Can you...? - Yes, I can / No, I can't."]},
+      "Unit 6: Our School Facilities": {"vocab": ["mountains", "village", "city", "town", "building", "computer room", "garden", "playground"], "grammar": ["Where's your school? - It's in the...", "How many... are there at your school?"]}
+    },
+    "5": {
+      "Unit 1: All About Me!": {"vocab": ["city", "countryside", "class", "dolphin", "pink", "sandwich", "table tennis", "favourite"], "grammar": ["Can you tell me about yourself?", "What's your favourite...?"]},
+      "Unit 2: Our Homes": {"vocab": ["house", "flat", "building", "tower", "address", "street", "road", "far", "quiet"], "grammar": ["Do you live in this/that...? - Yes, I do.", "What's your address? - It's..."]},
+      "Unit 3: My Foreign Friends": {"vocab": ["Australian", "American", "Japanese", "Malaysian", "friendly", "helpful", "clever", "active"], "grammar": ["What nationality is he/she?", "What's he/she like? - He's/She's..."]},
+      "Unit 4: Our Free-time Activities": {"vocab": ["water the flowers", "play the violin", "surf the Internet", "go for a walk", "always", "usually", "often", "sometimes"], "grammar": ["What do you like doing in your free time?", "What do you do at the weekend?"]}
+    }
+  }
+}
