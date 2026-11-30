@@ -1,0 +1,73 @@
+{% extends "auth/base_auth.html" %}
+{% block title %}Đăng nhập Giáo viên | {{ brand_display }}{% endblock %}
+
+{% block content %}
+<div class="container" style="max-width: 500px;" x-data="{ showPw: false }">
+    <div class="card teacher-card">
+        <div class="card-body p-4 p-md-5 teacher-form">
+            <div class="text-center mb-4">
+                <span class="avatar avatar-lg bg-blue-lt text-blue rounded-circle mb-2">
+                    <i class="ti ti-login fs-1"></i>
+                </span>
+                <h1 class="h2 fw-extrabold mb-1">Đăng nhập Giáo viên</h1>
+                <p class="text-secondary mb-0" style="font-size: 0.98rem;">
+                    Tự động điền Tên Trường/Lớp lên đề thi A4 và lưu kho đề cá nhân
+                </p>
+            </div>
+
+            {% if error %}
+            <div class="alert alert-danger fw-bold d-flex align-items-center gap-2 py-3" role="alert" style="font-size: 0.98rem;">
+                <i class="ti ti-alert-circle fs-2 flex-shrink-0"></i>
+                <div>{{ error }}</div>
+            </div>
+            {% endif %}
+
+            <form action="/login" method="post" autocomplete="on">
+                <input type="hidden" name="next" value="{{ next_url or '/' }}">
+
+                <div class="mb-3">
+                    <label class="form-label" for="inp-identifier">
+                        <i class="ti ti-mail text-primary me-1"></i>Email hoặc Số điện thoại
+                    </label>
+                    <input id="inp-identifier" type="text" name="identifier" class="form-control"
+                        required autofocus value="{{ identifier or '' }}"
+                        placeholder="Ví dụ: colan@gmail.com hoặc 0912345678">
+                </div>
+
+                <div class="mb-4">
+                    <label class="form-label" for="inp-password">
+                        <i class="ti ti-lock text-primary me-1"></i>Mật khẩu
+                    </label>
+                    <div class="input-group pw-group">
+                        <input id="inp-password" :type="showPw ? 'text' : 'password'" name="password"
+                            class="form-control" required placeholder="Nhập mật khẩu của thầy/cô">
+                        <button type="button" class="btn btn-pw-toggle" @click="showPw = !showPw">
+                            <i class="ti me-1" :class="showPw ? 'ti-eye-off' : 'ti-eye'"></i>
+                            <span x-text="showPw ? 'Ẩn mật khẩu' : 'Hiện mật khẩu'">Hiện mật khẩu</span>
+                        </button>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-lg w-100 fw-bold py-3" style="font-size: 1.08rem;">
+                    <i class="ti ti-login me-2"></i>ĐĂNG NHẬP NGAY
+                </button>
+            </form>
+
+            {% if has_google %}
+            <div class="hr-text my-4 text-secondary fw-semibold">Hoặc đăng nhập nhanh</div>
+            <a href="/auth/google" class="btn btn-outline-danger btn-lg w-100 fw-bold">
+                <i class="ti ti-brand-google me-2"></i>Tiếp tục bằng tài khoản Gmail
+            </a>
+            {% endif %}
+
+            <div class="text-center mt-4 pt-3 border-top">
+                <span class="text-secondary" style="font-size: 0.98rem;">Thầy/cô chưa có tài khoản?</span>
+                <a href="/register" class="fw-extrabold text-primary ms-1" style="font-size: 1.02rem;">
+                    Đăng ký miễn phí tại đây →
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 130" width="480" height="130" role="img" aria-label="Nâng cấp Giáo Viên VIP">
+  <defs>
+    <linearGradient id="vipBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="60%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="130" rx="12" fill="url(#vipBg)"/>
+  <circle cx="430" cy="25" r="58" fill="#ffffff" fill-opacity="0.08"/>
+  <circle cx="390" cy="115" r="46" fill="#f59e0b" fill-opacity="0.16"/>
+  <rect x="20" y="22" width="64" height="86" rx="10" fill="#ffffff" fill-opacity="0.15" stroke="#fde68a" stroke-width="1.5"/>
+  <text x="52" y="62" text-anchor="middle" font-size="30" font-family="sans-serif" fill="#fde047">★</text>
+  <text x="52" y="88" text-anchor="middle" font-size="11" font-weight="800" font-family="sans-serif" fill="#ffffff">VIP A4</text>
+  <text x="102" y="44" font-size="13" font-weight="700" font-family="sans-serif" fill="#fde047">PHIEUBAITAP.NET · DÀNH CHO THẦY CÔ</text>
+  <text x="102" y="71" font-size="18" font-weight="800" font-family="sans-serif" fill="#ffffff">In Ngay 0 Giây · Không Quảng Cáo</text>
+  <text x="102" y="96" font-size="12.5" font-weight="500" font-family="sans-serif" fill="#e0f2fe">Ẩn watermark cuối trang · Điền sẵn Tên Trường &amp; Lớp</text>
+</svg>
+

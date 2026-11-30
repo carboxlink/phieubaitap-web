@@ -20,7 +20,7 @@ from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT_FILE = ROOT / "project_and_db_audit.txt"
+OUT_FILE = ROOT / "scripts" / "project_and_db_audit.txt"
 DB_DIR = ROOT / "databases"
 MAX_BYTES = 1024 * 1024
 

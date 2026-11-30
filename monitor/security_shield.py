@@ -1,0 +1,234 @@
+import datetime as dt
+import json
+import threading
+import time
+from collections import defaultdict, deque
+from typing import Deque, Dict
+
+from fastapi import Request
+from fastapi.responses import HTMLResponse, JSONResponse
+from starlette.middleware.base import BaseHTTPMiddleware
+
+from core.config import settings
+
+# Whitelist tuyệt đối cho Search Crawlers & AI Answer Engines (SEO / GEO)
+SEO_AI_BOT_TOKENS = (
+    "googlebot",
+    "bingbot",
+    "gptbot",
+    "chatgpt-user",
+    "oai-searchbot",
+    "claudebot",
+    "claude-web",
+    "anthropic-ai",
+    "perplexitybot",
+    "applebot",
+    "duckduckbot",
+    "slurp",
+    "yandexbot",
+    "facebookexternalhit",
+    "twitterbot",
+    "zalopc",
+)
+
+# Công cụ cào dữ liệu thô bị chặn trực tiếp
+HARD_BLOCK_SCRAPERS = (
+    "scrapy",
+    "httrack",
+    "sqlmap",
+    "nikto",
+    "masscan",
+    "zgrab",
+    "webcopier",
+    "teleport",
+)
+
+# Client tự động bị chặn trên các endpoint sinh đề / khai thác kho câu hỏi
+AUTOMATION_CLI_UAS = (
+    "python-requests",
+    "curl/",
+    "wget/",
+    "postmanruntime",
+    "go-http-client",
+    "libwww-perl",
+    "aiohttp/",
+)
+
+PROTECTED_HARVEST_PREFIXES = ("/generate", "/api/v1/", "/api/cabinet/")
+MAX_GENERATIONS_PER_MINUTE = 15
+WINDOW_SECONDS = 60.0
+
+_rate_lock = threading.Lock()
+_ip_windows: Dict[str, Deque[float]] = defaultdict(deque)
+
+
+def reset_rate_limiter_state() -> None:
+    with _rate_lock:
+        _ip_windows.clear()
+
+
+def _extract_client_ip(request: Request) -> str:
+    xff = (request.headers.get("x-forwarded-for") or "").split(",")[0].strip()
+    if xff:
+        return xff
+    return request.client.host if request.client else "unknown"
+
+
+def _is_seo_or_ai_bot(ua_lower: str) -> bool:
+    return any(tok in ua_lower for tok in SEO_AI_BOT_TOKENS)
+
+
+def _is_local_debug_bypass(request: Request, client_ip: str) -> bool:
+    is_local = client_ip in ("127.0.0.1", "::1", "localhost", "testclient")
+    if not is_local:
+        return False
+    return (
+        request.query_params.get("debug_guard") == "off"
+        or (request.headers.get("x-debug-guard") or "").lower() == "off"
+    )
+
+
+def _friendly_error_response(request: Request, status_code: int, message: str, retry_after: int = 0):
+    path = request.url.path
+    accept = (request.headers.get("accept") or "").lower()
+    headers = {"Retry-After": str(retry_after)} if retry_after else {}
+    if path.startswith("/api/") or "application/json" in accept:
+        return JSONResponse(
+            status_code=status_code,
+            content={"ok": False, "detail": message},
+            headers=headers,
+        )
+    html = (
+        "<!DOCTYPE html><html lang='vi'><head><meta charset='UTF-8'>"
+        "<meta name='viewport' content='width=device-width,initial-scale=1'>"
+        f"<title>Thông báo bảo vệ hệ thống | {settings.BRAND_DISPLAY}</title>"
+        "<style>body{font-family:system-ui,-apple-system,sans-serif;background:#f1f5f9;color:#0f172a;"
+        "display:flex;align-items:center;justify-content:center;min-height:90vh;margin:0;padding:16px}"
+        ".box{max-width:520px;background:#fff;border:1.5px solid #cbd5e1;border-radius:14px;padding:28px;"
+        "box-shadow:0 10px 25px rgba(15,23,42,.08);text-align:center}"
+        "a{display:inline-block;margin-top:16px;padding:10px 20px;background:#2563eb;color:#fff;"
+        "text-decoration:none;border-radius:999px;font-weight:700}</style></head>"
+        f"<body><div class='box'><h2>🛡️ Bảo vệ tài nguyên {settings.BRAND_DISPLAY}</h2>"
+        f"<p>{message}</p><a href='/'>Quay lại Trang chủ</a></div></body></html>"
+    )
+    return HTMLResponse(content=html, status_code=status_code, headers=headers)
+
+
+def _attach_security_headers(response, path: str = ""):
+    response.headers.setdefault("X-Frame-Options", "SAMEORIGIN")
+    response.headers.setdefault("Content-Security-Policy", "frame-ancestors 'self';")
+    response.headers.setdefault("X-Content-Type-Options", "nosniff")
+    response.headers.setdefault("Referrer-Policy", "strict-origin-when-cross-origin")
+    if settings.is_local_dev and not path.startswith("/static/audio/cache/"):
+        response.headers["Cache-Control"] = "no-cache, no-store, must-revalidate"
+        response.headers["Pragma"] = "no-cache"
+        response.headers["Expires"] = "0"
+    return response
+
+
+class SecurityShieldMiddleware(BaseHTTPMiddleware):
+    """Middleware chống cào dữ liệu hàng loạt, giới hạn tần suất theo IP và gắn Security Headers."""
+
+    async def dispatch(self, request: Request, call_next):
+        path = request.url.path
+        if path.startswith(("/static/", "/print_engine/", "/favicon.ico")):
+            resp = await call_next(request)
+            return _attach_security_headers(resp, path)
+
+        ua_lower = (request.headers.get("user-agent") or "").lower()
+        client_ip = _extract_client_ip(request)
+
+        # 1. Cho phép tuyệt đối Googlebot, Bingbot, GPTBot, ClaudeBot, PerplexityBot...
+        if _is_seo_or_ai_bot(ua_lower):
+            resp = await call_next(request)
+            return _attach_security_headers(resp)
+
+        # 2. Chế độ Bypass dành riêng cho kiểm thử tự động tại localhost (?debug_guard=off)
+        if _is_local_debug_bypass(request, client_ip):
+            resp = await call_next(request)
+            return _attach_security_headers(resp)
+
+        # 3. Chặn cứng các công cụ cào web hàng loạt (Scrapy, HTTrack, sqlmap...)
+        if any(bad in ua_lower for bad in HARD_BLOCK_SCRAPERS):
+            resp = _friendly_error_response(
+                request,
+                403,
+                "Hệ thống từ chối truy cập từ công cụ thu thập dữ liệu tự động nhằm bảo vệ bản quyền học liệu.",
+            )
+            return _attach_security_headers(resp)
+
+        is_harvest_route = any(path.startswith(pref) for pref in PROTECTED_HARVEST_PREFIXES)
+        if is_harvest_route:
+            # Chặn script cào trực tiếp vào endpoint tạo đề / API kho câu hỏi
+            if any(cli in ua_lower for cli in AUTOMATION_CLI_UAS):
+                resp = _friendly_error_response(
+                    request,
+                    403,
+                    "Vui lòng tạo và làm bài tập trực tiếp trên trình duyệt tại PhieuBaiTap.net.",
+                )
+                return _attach_security_headers(resp)
+
+            # Sliding-window Rate Limit: tối đa 15 lượt tạo đề / gọi API mỗi phút trên 1 IP
+            now = time.monotonic()
+            with _rate_lock:
+                dq = _ip_windows[client_ip]
+                while dq and (now - dq[0]) > WINDOW_SECONDS:
+                    dq.popleft()
+                if len(dq) >= MAX_GENERATIONS_PER_MINUTE:
+                    resp = _friendly_error_response(
+                        request,
+                        429,
+                        "Thầy/cô thao tác hơi nhanh (vượt quá 15 yêu cầu/phút). Vui lòng đợi khoảng 1 phút rồi thử lại nhé!",
+                        retry_after=60,
+                    )
+                    return _attach_security_headers(resp)
+                dq.append(now)
+
+        resp = await call_next(request)
+        return _attach_security_headers(resp, path)
+
+
+def build_security_context(
+    request: Request,
+    user=None,
+    short_id: str = "8f2a9",
+    wm_ctx: dict | None = None,
+) -> dict:
+    """Khởi tạo ngữ cảnh bảo mật & chế độ Học sinh (Zero Answer Leakage) cho Jinja2."""
+    mode_val = (request.query_params.get("mode") or request.query_params.get("view") or "").strip().lower()
+    student_mode = mode_val in ("student", "practice", "exam")
+    is_admin = bool(user and getattr(user, "is_admin", False))
+    is_vip = bool((wm_ctx or {}).get("effective_is_vip")) or bool(
+        user and (getattr(user, "is_vip", False) or is_admin)
+    )
+    wm_enabled = bool((wm_ctx or {}).get("wm_enabled", True))
+    wm_text = str((wm_ctx or {}).get("wm_text") or settings.BRAND_DISPLAY)
+
+    today_str = dt.date.today().strftime("%d/%m/%Y")
+    if user:
+        teacher_tag = (
+            getattr(user, "school_name", None)
+            or getattr(user, "full_name", None)
+            or (getattr(user, "email", "") or "").split("@")[0]
+        )
+        user_wm = f"{teacher_tag} · {today_str}" if teacher_tag else f"{today_str} · #{short_id}"
+    else:
+        user_wm = f"{today_str} · Mã đề #{short_id}"
+
+    sec_cfg = {
+        "is_dev": bool(settings.is_local_dev),
+        "is_admin": is_admin,
+        "is_vip": is_vip,
+        "allow_print": True,
+        "allow_direct_print": bool(user is not None),
+        "wm_enabled": wm_enabled,
+        "wm_text": wm_text,
+        "user_watermark": user_wm,
+        "session_tag": short_id or "A4",
+        "student_mode": student_mode,
+    }
+    return {
+        "student_mode": student_mode,
+        "security_config_json": json.dumps(sec_cfg, ensure_ascii=False),
+    }
+

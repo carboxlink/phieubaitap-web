@@ -1,0 +1,56 @@
+# ==============================================================================
+# CẤU HÌNH LITESTREAM (benbjohnson/litestream) CHO PHIEUBAITAP.NET
+# ------------------------------------------------------------------------------
+# Đồng bộ thời gian thực (mỗi 1 giây) các phân mảnh SQLite WAL lên:
+#   1. Bản gương cục bộ cô lập (backups/litestream_mirror/)
+#   2. Kho lưu trữ đám mây S3 / Cloudflare R2 / Backblaze B2 (Object Lock WORM)
+#
+# Cách chạy cùng FastAPI:
+#   litestream replicate -config litestream.yml -exec "uvicorn main:app --host 127.0.0.1 --port 8000"
+# Cách khôi phục theo mốc thời gian (Point-in-Time Recovery):
+#   litestream restore -config litestream.yml -timestamp 2026-11-15T14:00:00Z databases/core_users.db
+# ==============================================================================
+addr: "127.0.0.1:9090"
+
+dbs:
+  - path: databases/core_users.db
+    meta-path: backups/litestream_meta/core_users.meta
+    monitor-interval: 1s
+    checkpoint-interval: 1m
+    min-checkpoint-page-count: 1000
+    max-checkpoint-page-count: 10000
+    replicas:
+      - type: file
+        path: backups/litestream_mirror/core_users.db
+        sync-interval: 1s
+        retention: 168h
+        validation-interval: 6h
+      - type: s3
+        bucket: ${LITESTREAM_BUCKET}
+        path: phieubaitap/core_users.db
+        endpoint: ${LITESTREAM_ENDPOINT}
+        region: ${LITESTREAM_REGION}
+        access-key-id: ${LITESTREAM_ACCESS_KEY_ID}
+        secret-access-key: ${LITESTREAM_SECRET_ACCESS_KEY}
+        sync-interval: 1s
+        retention: 720h
+        validation-interval: 12h
+
+  - path: databases/core_system.db
+    meta-path: backups/litestream_meta/core_system.meta
+    monitor-interval: 1s
+    checkpoint-interval: 2m
+    replicas:
+      - type: file
+        path: backups/litestream_mirror/core_system.db
+        sync-interval: 1s
+        retention: 168h
+      - type: s3
+        bucket: ${LITESTREAM_BUCKET}
+        path: phieubaitap/core_system.db
+        endpoint: ${LITESTREAM_ENDPOINT}
+        region: ${LITESTREAM_REGION}
+        access-key-id: ${LITESTREAM_ACCESS_KEY_ID}
+        secret-access-key: ${LITESTREAM_SECRET_ACCESS_KEY}
+        sync-interval: 2s
+        retention: 720h

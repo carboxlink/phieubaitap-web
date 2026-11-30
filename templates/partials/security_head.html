@@ -1,0 +1,27 @@
+{# ============================================================================
+   SECURITY HEAD PARTIAL — CHỐNG SAO CHÉP, CHỐNG XÓA WATERMARK & PRINT TOKEN
+   ============================================================================ #}
+{% set _sec_user = current_user if current_user is defined else (user if user is defined else None) -%}
+{% set _sec_admin = True if (_sec_user and _sec_user.is_admin) else False -%}
+{% set _sec_vip = True if (effective_is_vip is defined and effective_is_vip) else (True if (_sec_user and (_sec_user.is_vip or _sec_admin)) else False) -%}
+<link rel="stylesheet" href="/static/css/security-guard.css">
+{% if security_config_json is defined and security_config_json -%}
+<script>window.__PBT_SECURITY_CONFIG__ = {{ security_config_json | safe }};</script>
+{% else -%}
+<script>
+    window.__PBT_SECURITY_CONFIG__ = {{ {
+        "is_dev": False,
+        "is_admin": _sec_admin,
+        "is_vip": _sec_vip,
+        "allow_print": True,
+        "allow_direct_print": True if _sec_user else False,
+        "wm_enabled": (wm_enabled if wm_enabled is defined else True),
+        "wm_text": (wm_text if wm_text is defined else (brand_display | default("PhieuBaiTap.net"))),
+        "user_watermark": (_sec_user.school_name or _sec_user.full_name or "Giáo viên") if _sec_user else "",
+        "session_tag": (short_id | default("A4")),
+        "student_mode": (student_mode if student_mode is defined else False)
+    } | tojson | safe }};
+</script>
+{% endif -%}
+<script defer src="/static/js/security-guard.js"></script>
+

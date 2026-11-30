@@ -1,0 +1,173 @@
+{
+  "Global Success|6|Unit 1: My New School (Kiểm tra Giữa kỳ I)": {
+    "tracing_pool": [
+      {"word": "boarding school", "phonetic": "/ˈbɔːdɪŋ skuːl/", "meaning_vi": "trường nội trú", "image_keyword": "school"},
+      {"word": "calculator", "phonetic": "/ˈkælkjuleɪtə(r)/", "meaning_vi": "máy tính bỏ túi", "image_keyword": "computer"},
+      {"word": "compass", "phonetic": "/ˈkʌmpəs/", "meaning_vi": "com-pa vẽ hình tròn", "image_keyword": "circle"},
+      {"word": "uniform", "phonetic": "/ˈjuːnɪfɔːm/", "meaning_vi": "đồng phục học sinh", "image_keyword": "uniform"},
+      {"word": "smart", "phonetic": "/smɑːt/", "meaning_vi": "bảnh bao, gọn gàng", "image_keyword": "clever"},
+      {"word": "classmate", "phonetic": "/ˈklɑːsmeɪt/", "meaning_vi": "bạn cùng lớp", "image_keyword": "friend"}
+    ],
+    "matching_pool": [
+      {"q": "Hi, Phong. How is your first week at your new school?", "a": "It's great! All my new classmates are very friendly."},
+      {"q": "May I borrow your calculator for a minute, Duy?", "a": "Sure, here you are."},
+      {"q": "How do you usually go to school every morning?", "a": "My dad drives me there, or I ride my bicycle."},
+      {"q": "Would you like to join our English speaking club?", "a": "Yes, I'd love to! When does the club meet?"},
+      {"q": "Excuse me, where is the school library?", "a": "It's on the second floor, next to the computer room."},
+      {"q": "Mom, this is Vy, my new classmate.", "a": "Nice to meet you, Vy! Welcome to our house."}
+    ],
+    "mcq_pool": [
+      {"question_stem": "Duy ______ to school by bicycle every morning with his best friend.", "options": ["go", "goes", "going", "is go"], "correct_option_index": 1, "explanation_vi": "Thì hiện tại đơn với chủ ngữ ngôi thứ 3 số ít 'Duy' và trạng từ 'every morning' -> chia 'goes'."},
+      {"question_stem": "Students at Sunrise Boarding School always wear their school ______ on Mondays.", "options": ["uniforms", "calculators", "subjects", "compasses"], "correct_option_index": 0, "explanation_vi": "'wear school uniforms' = mặc đồng phục học sinh."},
+      {"question_stem": "Keep quiet, please! The students ______ an English listening test in Room 204.", "options": ["take", "takes", "are taking", "took"], "correct_option_index": 2, "explanation_vi": "Câu mệnh lệnh 'Keep quiet, please!' báo hiệu hành động đang diễn ra -> thì hiện tại tiếp diễn 'are taking'."},
+      {"question_stem": "We need a ______ to draw accurate circles in our Maths lesson today.", "options": ["dictionary", "compass", "pencil sharpener", "textbook"], "correct_option_index": 1, "explanation_vi": "'compass' (chiếc com-pa) dùng để vẽ hình tròn trong môn Toán."},
+      {"question_stem": "My sister ______ late for school because she always gets up at 5:45 a.m.", "options": ["is never", "never is", "is always", "always is"], "correct_option_index": 0, "explanation_vi": "Trạng từ tần suất 'never' đứng SAU động từ to be 'is' -> 'is never'."},
+      {"question_stem": "In ______ lessons, we learn about countries, rivers, mountains, and climates around the world.", "options": ["History", "Physics", "Geography", "Music"], "correct_option_index": 2, "explanation_vi": "Môn Địa lý ('Geography') học về các quốc gia, sông ngòi, núi non và khí hậu."},
+      {"question_stem": "There ______ thirty-five classrooms and a modern science lab in my new secondary school.", "options": ["is", "am", "be", "are"], "correct_option_index": 3, "explanation_vi": "Danh từ đứng ngay sau là số nhiều 'thirty-five classrooms' -> dùng 'There are'."},
+      {"question_stem": "Phong enjoys ______ football with his classmates in the schoolyard after class.", "options": ["play", "playing", "to playing", "plays"], "correct_option_index": 1, "explanation_vi": "Cấu trúc 'enjoy + V-ing' (yêu thích làm việc gì)."},
+      {"question_stem": "Our English teacher is very ______. She always explains difficult grammar rules patiently.", "options": ["dedicated", "lazy", "noisy", "careless"], "correct_option_index": 0, "explanation_vi": "'dedicated' (tận tâm, nhiệt huyết) phù hợp với ngữ cảnh cô giáo kiên nhẫn giảng bài."},
+      {"question_stem": "______ you ______ judo with Mi in the school gym on Saturday mornings?", "options": ["Do / play", "Do / do", "Are / doing", "Does / do"], "correct_option_index": 1, "explanation_vi": "Võ judo đi với động từ 'do' ('do judo'); câu hỏi hiện tại đơn với 'you' -> 'Do ... do'."},
+      {"question_stem": "Look at those boys over there! They ______ smart in their new white shirts.", "options": ["look", "are looking", "looks", "looked"], "correct_option_index": 0, "explanation_vi": "'look + tính từ' (trông có vẻ...) là động từ chỉ trạng thái, dùng ở hiện tại đơn 'look'."},
+      {"question_stem": "Lan lives ______ a small village in Bac Giang, so she studies at a boarding school.", "options": ["on", "at", "in", "under"], "correct_option_index": 2, "explanation_vi": "Giới từ 'in' đi trước danh từ chỉ ngôi làng, thị trấn, thành phố ('in a small village')."}
+    ],
+    "fill_pool": [
+      {"sentence_with_blank": "Students often borrow English storybooks from the school _________.", "correct_word": "library", "first_letter_hint": "l"},
+      {"sentence_with_blank": "My brother _________ homework in his study room every evening after dinner.", "correct_word": "does", "first_letter_hint": "d"},
+      {"sentence_with_blank": "Dream School is an _________ school where students learn subjects in English.", "correct_word": "international", "first_letter_hint": "i"},
+      {"sentence_with_blank": "We _________ our bicycles to school together every weekday.", "correct_word": "ride", "first_letter_hint": "r"},
+      {"sentence_with_blank": "My favourite _________ at secondary school is Science because I love experiments.", "correct_word": "subject", "first_letter_hint": "s"},
+      {"sentence_with_blank": "Please put your pens, rulers, and erasers neatly inside your pencil _________.", "correct_word": "case", "first_letter_hint": "c"}
+    ],
+    "scramble_pool": [
+      {"scrambled_text": "usually / Duy / his / rides / school / bicycle / to / .", "correct_sentence": "Duy usually rides his bicycle to school."},
+      {"scrambled_text": "favourite / My / is / subject / English / at / school / .", "correct_sentence": "My favourite subject at school is English."},
+      {"scrambled_text": "wearing / The / smart / students / are / uniforms / today / .", "correct_sentence": "The students are wearing smart uniforms today."},
+      {"scrambled_text": "many / How / there / classrooms / are / in / school / your / ?", "correct_sentence": "How many classrooms are there in your school?"}
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read the passage about Dream Boarding School",
+        "passage_text": "Sunrise is a famous boarding school in Sydney, Australia. Over 600 students live and study there from Monday to Friday, and they return home to their families at the weekend. Sunrise is surrounded by green hills and a large sports field. In the morning, students attend core classes such as Maths, Science, History, and English. In the afternoon, they can join clubs like robotics, painting, swimming, or drama. Most students say they love Sunrise because the teachers are caring and the clubs help them become confident and independent.",
+        "questions": [
+          {"id": 1, "question": "Where is Sunrise Boarding School located?", "answer": "It is located in Sydney, Australia."},
+          {"id": 2, "question": "When do the students return home to their families?", "answer": "They return home at the weekend."},
+          {"id": 3, "question": "What core subjects do students study in the morning?", "answer": "They study Maths, Science, History, and English."},
+          {"id": 4, "question": "Why do most students love studying at Sunrise?", "answer": "Because the teachers are caring and the clubs help them become confident and independent."}
+        ]
+      }
+    ]
+  },
+  "Global Success|7|Unit 3: Community Service (Kiểm tra Định kỳ)": {
+    "tracing_pool": [
+      {"word": "volunteer", "phonetic": "/ˌvɒlənˈtɪə(r)/", "meaning_vi": "tình nguyện viên", "image_keyword": "helpful"},
+      {"word": "donate", "phonetic": "/dəʊˈneɪt/", "meaning_vi": "quyên góp, hiến tặng", "image_keyword": "gift"},
+      {"word": "nursing home", "phonetic": "/ˈnɜːsɪŋ həʊm/", "meaning_vi": "viện dưỡng lão", "image_keyword": "grandma"},
+      {"word": "homeless", "phonetic": "/ˈhəʊmləs/", "meaning_vi": "vô gia cư", "image_keyword": "home"},
+      {"word": "litter", "phonetic": "/ˈlɪtə(r)/", "meaning_vi": "rác thải bừa bãi", "image_keyword": "litter"},
+      {"word": "rural area", "phonetic": "/ˈrʊərəl ˈeəriə/", "meaning_vi": "vùng nông thôn", "image_keyword": "countryside"}
+    ],
+    "matching_pool": [
+      {"q": "We collected over 300 warm coats for children in Ha Giang!", "a": "Wonderful! That will keep them warm this winter."},
+      {"q": "What did your Green Club do last Sunday morning?", "a": "We picked up plastic litter along My Khe Beach."},
+      {"q": "Why do you enjoy doing volunteer work, Minh?", "a": "Because it helps people in need and teaches me life skills."},
+      {"q": "How can our class help the elderly at the nursing home?", "a": "We can read newspapers to them and clean their garden."},
+      {"q": "Did you plant those young trees in the schoolyard yesterday?", "a": "Yes, our class planted twenty trees with Mr Nam."},
+      {"q": "Let's organise a book fair to raise funds for flooded schools!", "a": "That sounds like a great idea! Let's plan it today."}
+    ],
+    "mcq_pool": [
+      {"question_stem": "Last autumn, our school ______ more than 500 textbooks to children in mountainous areas.", "options": ["donate", "donates", "donated", "is donating"], "correct_option_index": 2, "explanation_vi": "Dấu hiệu 'Last autumn' (mùa thu năm ngoái) -> chia thì quá khứ đơn 'donated'."},
+      {"question_stem": "Every Saturday, Trang and her friends ______ free meals for poor patients at the hospital.", "options": ["cook", "cooked", "are cooking", "will cooked"], "correct_option_index": 0, "explanation_vi": "'Every Saturday' chỉ thói quen lặp lại ở hiện tại -> dùng hiện tại đơn 'cook'."},
+      {"question_stem": "Students in Grade 7 picked ______ plastic bottles around Hoan Kiem Lake yesterday morning.", "options": ["on", "up", "in", "at"], "correct_option_index": 1, "explanation_vi": "Cụm động từ 'pick up' = nhặt lên, thu gom (rác thải)."},
+      {"question_stem": "______ you ______ the elderly people at the local nursing home two days ago?", "options": ["Did / visited", "Do / visit", "Did / visit", "Were / visit"], "correct_option_index": 2, "explanation_vi": "Câu hỏi quá khứ đơn với 'two days ago' -> mượn trợ động từ 'Did + S + V nguyên thể (visit)'."},
+      {"question_stem": "We exchanged used paper ______ small potted plants at the Green Recycling Fair.", "options": ["for", "with", "to", "from"], "correct_option_index": 0, "explanation_vi": "Cấu trúc 'exchange A for B' = đổi A lấy B."},
+      {"question_stem": "Doing community service helps teenagers become more ______ and responsible citizens.", "options": ["selfish", "caring", "bored", "careless"], "correct_option_index": 1, "explanation_vi": "'caring' (biết quan tâm, sẻ chia) phù hợp với ý nghĩa hoạt động cộng đồng."},
+      {"question_stem": "Tom ______ to Da Nang with his Volunteer Club in 2024 to clean up the coastline.", "options": ["go", "goes", "went", "gone"], "correct_option_index": 2, "explanation_vi": "'in 2024' là mốc thời gian trong quá khứ -> quá khứ đơn của 'go' là 'went'."},
+      {"question_stem": "Many street children need ______ clothes, clean water, and textbooks for the new school year.", "options": ["warm", "warmly", "warmth", "warmer than"], "correct_option_index": 0, "explanation_vi": "Trước danh từ 'clothes' cần một tính từ -> 'warm' (ấm áp)."},
+      {"question_stem": "Our club tutors primary students in English ______ Tuesday and Thursday evenings.", "options": ["in", "at", "on", "for"], "correct_option_index": 2, "explanation_vi": "Trước các thứ trong tuần hoặc buổi của một thứ cụ thể ('Tuesday and Thursday evenings') dùng giới từ 'on'."},
+      {"question_stem": "They didn't ______ money; instead, they cooked nutritious porridge for homeless people.", "options": ["raised", "raising", "raises", "raise"], "correct_option_index": 3, "explanation_vi": "Sau trợ động từ phủ định 'didn't' bắt buộc dùng động từ nguyên thể 'raise'."}
+    ],
+    "fill_pool": [
+      {"sentence_with_blank": "Last weekend, our club _________ old clothes and comic books to rural children.", "correct_word": "donated", "first_letter_hint": "d"},
+      {"sentence_with_blank": "Teenagers can _________ primary children in Maths and English after school.", "correct_word": "tutor", "first_letter_hint": "t"},
+      {"sentence_with_blank": "We visited lonely _________ people at Sunlight Nursing Home last Sunday.", "correct_word": "elderly", "first_letter_hint": "e"},
+      {"sentence_with_blank": "Planting more _________ along the streets makes our neighbourhood greener and cooler.", "correct_word": "trees", "first_letter_hint": "t"},
+      {"sentence_with_blank": "Our school organised a charity fair to raise _________ for flooded villages.", "correct_word": "funds", "first_letter_hint": "f"},
+      {"sentence_with_blank": "Volunteers cleaned the _________ playground so children could play safely.", "correct_word": "community", "first_letter_hint": "c"}
+    ],
+    "scramble_pool": [
+      {"scrambled_text": "planted / Last / thirty / Sunday / we / trees / in / park / the / .", "correct_sentence": "Last Sunday we planted thirty trees in the park."},
+      {"scrambled_text": "books / Our / donated / school / children / to / mountainous / areas / in / .", "correct_sentence": "Our school donated books to children in mountainous areas."},
+      {"scrambled_text": "you / Did / join / clean-up / the / beach / yesterday / ?", "correct_sentence": "Did you join the beach clean-up yesterday?"},
+      {"scrambled_text": "elderly / We / read / stories / the / to / nursing / at / home / the / .", "correct_sentence": "We read stories to the elderly at the nursing home."}
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read the passage about the Green Hands Club",
+        "passage_text": "Green Hands is a student volunteer club at Quang Trung Lower Secondary School in Hue. Founded three years ago with only twelve members, the club now has over eighty active students from Grades 6 to 9. Every month, the club carries out two main projects. First, on the first Sunday of the month, members collect used paper, plastic bottles, and aluminium cans to recycle and exchange them for notebooks. Second, at the end of each semester, they send those notebooks, along with warm jackets and school bags, to primary students in A Luoi, a mountainous district. Through these meaningful activities, students learn teamwork and environmental responsibility.",
+        "questions": [
+          {"id": 1, "question": "How many active members does the Green Hands Club have now?", "answer": "It now has over eighty active members."},
+          {"id": 2, "question": "What do club members collect on the first Sunday of every month?", "answer": "They collect used paper, plastic bottles, and aluminium cans."},
+          {"id": 3, "question": "Who receives the notebooks, warm jackets, and school bags?", "answer": "Primary students in A Luoi mountainous district receive them."},
+          {"id": 4, "question": "What skills and values do students learn from the club's activities?", "answer": "They learn teamwork and environmental responsibility."}
+        ]
+      }
+    ]
+  },
+  "Global Success|8|Unit 7: Environmental Protection (Kiểm tra Học kỳ II)": {
+    "tracing_pool": [
+      {"word": "carbon footprint", "phonetic": "/ˌkɑːbən ˈfʊtprɪnt/", "meaning_vi": "dấu chân các-bon", "image_keyword": "forest"},
+      {"word": "endangered species", "phonetic": "/ɪnˈdeɪndʒəd ˈspiːʃiːz/", "meaning_vi": "loài có nguy cơ tuyệt chủng", "image_keyword": "turtle"},
+      {"word": "ecosystem", "phonetic": "/ˈiːkəʊsɪstəm/", "meaning_vi": "hệ sinh thái", "image_keyword": "ocean"},
+      {"word": "single-use plastic", "phonetic": "/ˌsɪŋɡl ˈjuːs ˈplæstɪk/", "meaning_vi": "nhựa dùng một lần", "image_keyword": "bottle"},
+      {"word": "habitat", "phonetic": "/ˈhæbɪtæt/", "meaning_vi": "môi trường sống tự nhiên", "image_keyword": "tree"},
+      {"word": "renewable energy", "phonetic": "/rɪˈnjuːəbl ˈenədʒi/", "meaning_vi": "năng lượng tái tạo", "image_keyword": "sun"}
+    ],
+    "matching_pool": [
+      {"q": "What do you mean by 'carbon footprint', Ms Hoa?", "a": "It means the total amount of greenhouse gases our activities produce."},
+      {"q": "Why shouldn't we throw plastic bags into rivers and oceans?", "a": "Because marine animals may mistake them for food and die."},
+      {"q": "What should we do before leaving the classroom?", "a": "We must turn off all the lights, fans, and air conditioners."},
+      {"q": "How can shoppers reduce single-use plastic waste?", "a": "They should bring reusable cloth bags when going to the market."},
+      {"q": "Where do sea turtles often lay their eggs in Viet Nam?", "a": "They lay their eggs on quiet sandy beaches in Con Dao National Park."},
+      {"q": "Shall we join the Earth Hour event this Saturday night?", "a": "Definitely! Let's switch off non-essential lights for one hour."}
+    ],
+    "mcq_pool": [
+      {"question_stem": "We should turn off all electrical appliances ______ we leave the classroom.", "options": ["before", "until", "although", "despite"], "correct_option_index": 0, "explanation_vi": "Mệnh đề trạng ngữ chỉ thời gian: 'before we leave' (trước khi chúng ta rời phòng học)."},
+      {"question_stem": "Con Dao National Park provides a safe natural ______ for many rare marine species.", "options": ["pollution", "habitat", "footprint", "rubbish"], "correct_option_index": 1, "explanation_vi": "'natural habitat' = môi trường sống tự nhiên."},
+      {"question_stem": "As soon as the rain ______, the volunteers will continue cleaning up the riverside.", "options": ["will stop", "stopped", "stops", "is stopping"], "correct_option_index": 2, "explanation_vi": "Trong mệnh đề thời gian bắt đầu bằng 'As soon as', dùng thì hiện tại đơn ('stops') để chỉ tương lai."},
+      {"question_stem": "Cutting down too many forests ______ serious floods and landslides in mountainous regions.", "options": ["causes", "protects", "recycles", "reduces"], "correct_option_index": 0, "explanation_vi": "'cause floods and landslides' = gây ra lũ lụt và sạt lở đất."},
+      {"question_stem": "Instead of buying bottled water every day, students are encouraged to use ______ water bottles.", "options": ["single-use", "reusable", "toxic", "disposable"], "correct_option_index": 1, "explanation_vi": "'reusable water bottles' = bình đựng nước tái sử dụng nhiều lần."},
+      {"question_stem": "While my father was planting trees in the garden, my mother ______ organic waste for compost.", "options": ["sorts", "sorted", "was sorting", "has sorted"], "correct_option_index": 2, "explanation_vi": "Hai hành động diễn ra song song trong quá khứ nối bằng 'While' -> cả hai chia quá khứ tiếp diễn ('was sorting')."},
+      {"question_stem": "Many wild animals are in danger of ______ because of illegal hunting and habitat loss.", "options": ["extinction", "protection", "collection", "celebration"], "correct_option_index": 0, "explanation_vi": "Cụm cố định 'in danger of extinction' = có nguy cơ tuyệt chủng."},
+      {"question_stem": "Using public transport like buses and skytrains helps ______ air pollution in big cities.", "options": ["increase", "reduce", "waste", "damage"], "correct_option_index": 1, "explanation_vi": "'reduce air pollution' = giảm ô nhiễm không khí."},
+      {"question_stem": "Don't unplug the computer ______ you have saved all your project files properly.", "options": ["until", "while", "as soon as", "when"], "correct_option_index": 0, "explanation_vi": "'Don't ... until ...' = Đừng làm gì cho đến khi đã làm xong việc kia."},
+      {"question_stem": "Solar power and wind power are clean sources of ______ energy for the future.", "options": ["exhausted", "harmful", "renewable", "chemical"], "correct_option_index": 2, "explanation_vi": "'renewable energy' = năng lượng tái tạo (mặt trời, gió)."}
+    ],
+    "fill_pool": [
+      {"sentence_with_blank": "Using cloth bags instead of plastic ones helps reduce our carbon _________.", "correct_word": "footprint", "first_letter_hint": "f"},
+      {"sentence_with_blank": "Cuc Phuong is the oldest national _________ in Viet Nam with rich biodiversity.", "correct_word": "park", "first_letter_hint": "p"},
+      {"sentence_with_blank": "Factories must treat industrial _________ carefully before releasing it into rivers.", "correct_word": "waste", "first_letter_hint": "w"},
+      {"sentence_with_blank": "The Sao La is one of the most critically _________ animals in Southeast Asia.", "correct_word": "endangered", "first_letter_hint": "e"},
+      {"sentence_with_blank": "Remember to _________ paper, glass, and plastic into separate recycling bins.", "correct_word": "sort", "first_letter_hint": "s"},
+      {"sentence_with_blank": "Coral reefs play a vital role in maintaining the marine _________.", "correct_word": "ecosystem", "first_letter_hint": "e"}
+    ],
+    "scramble_pool": [
+      {"scrambled_text": "turn / We / lights / off / should / the / leaving / before / room / the / .", "correct_sentence": "We should turn off the lights before leaving the room."},
+      {"scrambled_text": "bring / Shoppers / reusable / should / bags / when / shopping / going / .", "correct_sentence": "Shoppers should bring reusable bags when going shopping."},
+      {"scrambled_text": "protecting / National / play / parks / an / role / important / in / wildlife / .", "correct_sentence": "National parks play an important role in protecting wildlife."},
+      {"scrambled_text": "reduce / Public / helps / transport / traffic / and / jams / air / pollution / .", "correct_sentence": "Public transport helps reduce traffic jams and air pollution."}
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read the passage about Protecting Sea Turtles in Con Dao",
+        "passage_text": "Every summer from May to October, hundreds of green sea turtles swim back to the quiet beaches of Con Dao National Park in southern Viet Nam to lay their eggs. However, baby turtles face many threats from plastic pollution, artificial beach lights, and rising sea temperatures. To protect these endangered creatures, park rangers and trained volunteers patrol the beaches every night. When a mother turtle finishes laying eggs in a vulnerable spot, rangers gently move the nest to a safe hatchery. Once the baby turtles hatch, volunteers guide them safely into the sea before sunrise. Thanks to this conservation programme, over 150,000 baby turtles reach the ocean safely each year.",
+        "questions": [
+          {"id": 1, "question": "When do green sea turtles return to Con Dao beaches to lay their eggs?", "answer": "They return every summer from May to October."},
+          {"id": 2, "question": "What threats do baby turtles face according to the passage?", "answer": "They face threats from plastic pollution, artificial beach lights, and rising sea temperatures."},
+          {"id": 3, "question": "Why do park rangers move some turtle nests to a hatchery?", "answer": "To keep the eggs safe when they are laid in a vulnerable spot."},
+          {"id": 4, "question": "How many baby turtles reach the ocean safely each year thanks to the programme?", "answer": "Over 150,000 baby turtles reach the ocean safely each year."}
+        ]
+      }
+    ]
+  }
+}
+

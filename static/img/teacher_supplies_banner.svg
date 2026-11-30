@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 130" width="480" height="130" role="img" aria-label="Dụng cụ in ấn cho Giáo viên">
+  <defs>
+    <linearGradient id="supBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#065f46"/>
+      <stop offset="65%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="130" rx="12" fill="url(#supBg)"/>
+  <circle cx="435" cy="24" r="54" fill="#ffffff" fill-opacity="0.1"/>
+  <rect x="20" y="24" width="66" height="82" rx="10" fill="#ffffff" fill-opacity="0.95"/>
+  <rect x="31" y="38" width="44" height="6" rx="3" fill="#059669"/>
+  <rect x="31" y="51" width="36" height="5" rx="2.5" fill="#94a3b8"/>
+  <rect x="31" y="62" width="42" height="5" rx="2.5" fill="#94a3b8"/>
+  <rect x="31" y="76" width="28" height="16" rx="4" fill="#fef3c7" stroke="#f59e0b"/>
+  <text x="45" y="88" text-anchor="middle" font-size="9" font-weight="800" font-family="sans-serif" fill="#b45309">A4 80g</text>
+  <text x="104" y="44" font-size="12.5" font-weight="700" font-family="sans-serif" fill="#a7f3d0">GÓC DỤNG CỤ GIÁO VIÊN · CHÍNH HÃNG</text>
+  <text x="104" y="71" font-size="17.5" font-weight="800" font-family="sans-serif" fill="#ffffff">Giấy A4 Double A &amp; Máy In Đảo Mặt</text>
+  <text x="104" y="96" font-size="12.5" font-weight="500" font-family="sans-serif" fill="#ecfdf5">Bản in sắc nét, không kẹt giấy mùa thi cử</text>
+</svg>
+

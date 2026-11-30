@@ -2,7 +2,7 @@ import csv, json, sqlite3, sys, zipfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-import db_router  # noqa: E402  (kho đề: DATABASE là nguồn chính)
+from core import db_router  # noqa: E402  (kho đề: DATABASE là nguồn chính)
 
 DB_FILE = Path("databases/core_system.db")
 OUT_DIR = Path("exports_for_ai")

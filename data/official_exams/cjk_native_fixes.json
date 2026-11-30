@@ -1,0 +1,200 @@
+{
+  "reading_fixes": {
+    "Tiếng Nhật Minna no Nihongo|5|Bài 2: Cái này là cái gì? (これは なんですか)": {
+      "questions": [
+        {"id": 1, "question": "この 本は 何の 本ですか (Quyển sách này là sách gì?)", "answer": "日本語の 本です (Đó là sách tiếng Nhật)."},
+        {"id": 2, "question": "あの 黒い かばんは だれのですか (Chiếc cặp màu đen đằng kia là của ai?)", "answer": "山田さんの かばんです (Là của Yamada)."}
+      ]
+    },
+    "Tiếng Nhật Minna no Nihongo|5|Bài 3: Chỗ này là đâu? (ここは どこですか)": {
+      "questions": [
+        {"id": 1, "question": "その 白い 時計は どこの 時計ですか (Chiếc đồng hồ màu trắng là của nước nào?)", "answer": "日本の 時計です (Là đồng hồ của Nhật Bản)."},
+        {"id": 2, "question": "その 時計は いくらですか (Chiếc đồng hồ giá bao nhiêu tiền?)", "answer": "4,800円です (Giá 4.800 yên)."}
+      ]
+    },
+    "Tiếng Nhật Minna no Nihongo|5|Bài 4: Bây giờ là mấy giờ? (いま なんじですか)": {
+      "questions": [
+        {"id": 1, "question": "ミラーさんは 毎朝 何時に 起きますか (Mỗi sáng Miller thức dậy lúc mấy giờ?)", "answer": "6時半に 起きます (Thức dậy lúc 6 giờ rưỡi)."},
+        {"id": 2, "question": "毎晩 何時から 何時まで 日本語を 勉強しますか (Mỗi tối học tiếng Nhật từ mấy giờ đến mấy giờ?)", "answer": "午後 9時から 10時半まで 勉強します (Từ 9 giờ đến 10 giờ rưỡi tối)."}
+      ]
+    },
+    "Tiếng Nhật Minna no Nihongo|5|Bài 5: Tôi đi Nhật Bản (にほんへ いきます)": {
+      "questions": [
+        {"id": 1, "question": "先週の 日曜日に だれと 京都へ 行きましたか (Chủ nhật tuần trước đã đi Kyoto cùng ai?)", "answer": "友だちと 京都へ 行きました (Đi cùng bạn)."},
+        {"id": 2, "question": "大阪から 京都まで 何で 行きましたか (Đi từ Osaka đến Kyoto bằng phương tiện gì?)", "answer": "電車で 行きました (Đi bằng tàu điện)."}
+      ]
+    },
+    "Tiếng Nhật Minna no Nihongo|5|Bài 6: Tôi ăn bánh mì và uống trà (パンを たべます)": {
+      "questions": [
+        {"id": 1, "question": "ランさんは 毎朝 何を 食べますか (Mỗi sáng Lan ăn gì?)", "answer": "パンと サラダを 食べます (Ăn bánh mì và salad)."},
+        {"id": 2, "question": "日曜日に スーパーで 何を 買いますか (Chủ nhật mua gì ở siêu thị?)", "answer": "新鮮な 野菜と 果物を 買います (Mua rau củ và trái cây tươi)."}
+      ]
+    },
+    "Tiếng Nhật Minna no Nihongo|5|Bài 7: Tặng quà và Công cụ (プレゼントを あげます)": {
+      "questions": [
+        {"id": 1, "question": "カリナさんは 山田さんに 何を もらいましたか (Karina nhận được gì từ Yamada?)", "answer": "きれいな 花を もらいました (Nhận được những bông hoa đẹp)."},
+        {"id": 2, "question": "カリナさんは 何で 母に メールと 写真を 送りましたか (Gửi email và ảnh cho mẹ bằng gì?)", "answer": "パソコンで 送りました (Gửi bằng máy tính cá nhân)."}
+      ]
+    },
+    "Tiếng Nhật Minna no Nihongo|5|Bài 8: Tính từ miêu tả (さくらは きれいです)": {
+      "questions": [
+        {"id": 1, "question": "ダラットは どんな 町ですか (Đà Lạt là thành phố như thế nào?)", "answer": "とても 静かで きれいな 町です (Rất yên tĩnh và đẹp)."},
+        {"id": 2, "question": "ダラットの 野菜と 果物は どうですか (Rau củ và trái cây ở Đà Lạt thế nào?)", "answer": "新鮮で、とても おいしいです (Tươi và rất ngon)."}
+      ]
+    },
+    "Tiếng Nhật Minna no Nihongo|5|Bài 9: Sở thích và Năng lực (おんがくが すきです)": {
+      "questions": [
+        {"id": 1, "question": "山田さんは 何が 上手ですか (Anh Yamada giỏi môn gì?)", "answer": "ギターが とても 上手です (Chơi đàn guitar rất giỏi)."},
+        {"id": 2, "question": "サントスさんの 奥さんは 料理が 上手ですか (Vợ anh Santos nấu ăn có giỏi không?)", "answer": "はい、料理が とても 上手です (Có, nấu ăn rất giỏi)."}
+      ]
+    },
+    "Tiếng Nhật Minna no Nihongo|5|Bài 10: Sự tồn tại của người và vật (コンビニが あります)": {
+      "questions": [
+        {"id": 1, "question": "駅の 前に 何が ありますか (Phía trước nhà ga có gì?)", "answer": "大きい スーパーと 銀行が あります (Có siêu thị lớn và ngân hàng)."},
+        {"id": 2, "question": "マンションの うしろに 何が ありますか (Phía sau chung cư có gì?)", "answer": "静かな 公園が あります (Có công viên yên tĩnh)."}
+      ]
+    },
+    "Tiếng Hàn Tổng Hợp & TOPIK|1|Bài 2: Trường học và Đồ vật (학교 - Trường học)": {
+      "questions": [
+        {"id": 1, "question": "책상 위에 무엇이 있습니까? (Trên bàn học có những gì?)", "answer": "컴퓨터와 한국어 책이 있습니다 (Có máy tính và sách tiếng Hàn)."},
+        {"id": 2, "question": "교실에 텔레비전이 있습니까? (Trong lớp học có ti-vi không?)", "answer": "아니요, 텔레비전은 없습니다 (Không, không có ti-vi)."}
+      ]
+    },
+    "Tiếng Hàn Tổng Hợp & TOPIK|1|Bài 3: Sinh hoạt hằng ngày (일상생활 - Sinh hoạt)": {
+      "questions": [
+        {"id": 1, "question": "남 씨는 아침에 어디에서 운동합니까? (Buổi sáng Nam tập thể dục ở đâu?)", "answer": "공원에서 운동합니다 (Tập thể dục ở công viên)."},
+        {"id": 2, "question": "남 씨는 아침에 집에서 무엇을 먹습니까? (Buổi sáng Nam ăn gì ở nhà?)", "answer": "빵과 과일을 먹습니다 (Ăn bánh mì và trái cây)."}
+      ]
+    },
+    "Tiếng Hàn Tổng Hợp & TOPIK|1|Bài 4: Ngày tháng và Thứ trong tuần (날짜와 요일)": {
+      "questions": [
+        {"id": 1, "question": "흐엉 씨는 무슨 요일부터 무슨 요일까지 한국어를 공부합니까? (Hương học tiếng Hàn từ thứ mấy đến thứ mấy?)", "answer": "월요일부터 금요일까지 공부합니다 (Từ thứ Hai đến thứ Sáu)."},
+        {"id": 2, "question": "10월 24일 토요일은 무슨 날입니까? (Thứ Bảy ngày 24/10 là ngày gì?)", "answer": "흐엉 씨의 생일입니다 (Là ngày sinh nhật của Hương)."}
+      ]
+    },
+    "Tiếng Hàn Tổng Hợp & TOPIK|1|Bài 5: Công việc trong ngày (하루 일과 - Giờ giấc)": {
+      "questions": [
+        {"id": 1, "question": "투안 씨는 오전 몇 시에 공장에 출근합니까? (Tuấn đi làm lúc mấy giờ sáng?)", "answer": "오전 일곱 시 반에 출근합니다 (Đi làm lúc 7 giờ 30 phút sáng)."},
+        {"id": 2, "question": "투안 씨는 오후 몇 시에 퇴근합니까? (Buổi chiều Tuấn tan làm lúc mấy giờ?)", "answer": "오후 다섯 시 반에 퇴근합니다 (Tan làm lúc 5 giờ 30 phút chiều)."}
+      ]
+    },
+    "Tiếng Hàn Tổng Hợp & TOPIK|1|Bài 6: Cuối tuần (주말 - Hoạt động quá khứ)": {
+      "questions": [
+        {"id": 1, "question": "민수 씨는 토요일 오전에 집에서 무엇을 했습니까? (Sáng thứ Bảy Min-su đã làm gì ở nhà?)", "answer": "방을 청소하고 빨래를 했습니다 (Dọn phòng và giặt quần áo)."},
+        {"id": 2, "question": "일요일에 민수 씨는 친구들과 어디에 갔습니까? (Chủ nhật Min-su đã đi đâu cùng các bạn?)", "answer": "산에 등산을 갔습니다 (Đi leo núi cùng các bạn)."}
+      ]
+    },
+    "Tiếng Hàn Tổng Hợp & TOPIK|1|Bài 7: Mua sắm và Đơn vị đếm (물건 사기 - Mua đồ)": {
+      "questions": [
+        {"id": 1, "question": "사과 한 개에 얼마입니까? (Một quả táo giá bao nhiêu tiền?)", "answer": "한 개에 천 원입니다 (Một quả giá 1.000 Won)."},
+        {"id": 2, "question": "수진 씨는 사과 몇 개와 오렌지 몇 개를 샀습니까? (Su-jin đã mua mấy quả táo và cam?)", "answer": "사과 네 개하고 오렌지 세 개를 샀습니다 (Mua 4 quả táo và 3 quả cam)."}
+      ]
+    },
+    "Tiếng Hàn Tổng Hợp & TOPIK|1|Bài 8: Ẩm thực và Gọi món (음식 - Nhà hàng)": {
+      "questions": [
+        {"id": 1, "question": "두 사람은 점심에 무슨 음식을 시켰습니까? (Hai người đã gọi món gì cho bữa trưa?)", "answer": "야채 비빔밥과 따뜻한 국수를 시켰습니다 (Gọi cơm trộn rau củ và mì nước ấm)."},
+        {"id": 2, "question": "식사 후에 두 사람은 무엇을 마셨습니까? (Sau bữa ăn họ đã uống gì?)", "answer": "시원한 오렌지 주스를 마셨습니다 (Uống nước cam ép mát)."}
+      ]
+    },
+    "Tiếng Hàn Tổng Hợp & TOPIK|1|Bài 9: Nhà cửa và Gia đình (집과 가족 - Vị trí)": {
+      "questions": [
+        {"id": 1, "question": "호안 씨의 집 앞에는 무엇이 있습니까? (Phía trước nhà của Hoan có gì?)", "answer": "작은 정원과 주차장이 있습니다 (Có khu vườn nhỏ và bãi đậu xe)."},
+        {"id": 2, "question": "호안 씨의 남동생은 어디에 삽니까? (Em trai của Hoan sống ở đâu?)", "answer": "바다가 있는 나트랑에 삽니다 (Sống ở thành phố biển Nha Trang)."}
+      ]
+    },
+    "Tiếng Hàn Tổng Hợp & TOPIK|1|Bài 10: Giao thông và An toàn (교통과 안전 - EPS-TOPIK)": {
+      "questions": [
+        {"id": 1, "question": "투안 씨는 매일 무엇을 타고 출근합니까? (Hằng ngày Tuấn đi làm bằng phương tiện gì?)", "answer": "자전거를 타고 출근합니다 (Đi làm bằng xe đạp)."},
+        {"id": 2, "question": "공장에서 일할 때 머리와 발에 무엇을 착용해야 합니까? (Khi làm việc ở nhà máy phải đội và đi gì?)", "answer": "머리에 안전모를 쓰고 발에 안전화를 신어야 합니다 (Đội mũ bảo hộ và đi giày bảo hộ)."}
+      ]
+    },
+    "Tiếng Trung HSK & Hán Ngữ|1|Bài 2: Cảm ơn bạn (谢谢你 - Xièxie nǐ)": {
+      "questions": [
+        {"id": 1, "question": "李老师请大卫做什么？ (Thầy Lý mời Đại Vệ làm gì?)", "answer": "李老师请大卫坐 (Thầy mời Đại Vệ ngồi)."},
+        {"id": 2, "question": "那本汉语书是谁的？ (Quyển sách tiếng Hán đó là của ai?)", "answer": "那是王明的汉语书 (Đó là sách tiếng Hán của Vương Minh)."}
+      ]
+    },
+    "Tiếng Trung HSK & Hán Ngữ|1|Bài 3: Bạn tên là gì? (你叫什么名字 - Nǐ jiào shénme míngzi)": {
+      "questions": [
+        {"id": 1, "question": "李月是哪国人？她做什么工作？ (Lý Nguyệt là người nước nào và làm nghề gì?)", "answer": "她是中国人，她是汉语老师 (Cô ấy là người Trung Quốc, giáo viên tiếng Hán)."},
+        {"id": 2, "question": "大卫是哪国人？ (Đại Vệ là người nước nào?)", "answer": "他是美国人 (Anh ấy là người Mỹ)."}
+      ]
+    },
+    "Tiếng Trung HSK & Hán Ngữ|1|Bài 4: Cô ấy là giáo viên tiếng Hán của tôi (她是我的汉语老师)": {
+      "questions": [
+        {"id": 1, "question": "王老师教什么课？ (Cô Vương dạy môn gì?)", "answer": "她是汉语老师 (Cô dạy môn tiếng Hán)."},
+        {"id": 2, "question": "麦克是谁？ (Mike là ai?)", "answer": "麦克是“我”的同学和好朋友 (Là bạn cùng lớp và bạn tốt của người viết)."}
+      ]
+    },
+    "Tiếng Trung HSK & Hán Ngữ|1|Bài 5: Con gái cô ấy năm nay 20 tuổi (她女儿今年二十岁)": {
+      "questions": [
+        {"id": 1, "question": "李老师家有几口人？ (Gia đình cô Lý có mấy người?)", "answer": "李老师家有四口人 (Gia đình cô ấy có 4 người)."},
+        {"id": 2, "question": "李老师的女儿今年几岁了？ (Con gái cô Lý năm nay mấy tuổi?)", "answer": "她今年六岁了 (Bé năm nay 6 tuổi)."}
+      ]
+    },
+    "Tiếng Trung HSK & Hán Ngữ|1|Bài 6: Tôi biết nói tiếng Hán (我会说汉语 - Wǒ huì shuō Hànyǔ)": {
+      "questions": [
+        {"id": 1, "question": "玛丽现在会写多少个汉字？ (Hiện tại Mary biết viết bao nhiêu chữ Hán?)", "answer": "她会写五十个汉字了 (Cô ấy biết viết 50 chữ Hán)."},
+        {"id": 2, "question": "玛丽的妈妈会做什么菜？ (Mẹ của Mary biết nấu món gì?)", "answer": "她会做很好吃的中国菜 (Bà biết nấu món Trung Quốc rất ngon)."}
+      ]
+    },
+    "Tiếng Trung HSK & Hán Ngữ|1|Bài 7: Hôm nay ngày mấy? (今天几号 - Jīntiān jǐ hào)": {
+      "passage_text": "我叫王明。今天是十月十二号，星期五。上午我去学校学习汉语。明天是星期六，我不去学校。明天我和中国朋友去书店买书、看书。",
+      "questions": [
+        {"id": 1, "question": "今天是几月几号，星期几？ (Hôm nay là ngày mấy tháng mấy, thứ mấy?)", "answer": "今天是十月十二号，星期五 (Thứ Sáu, ngày 12 tháng 10)."},
+        {"id": 2, "question": "明天星期六王明去哪儿？ (Ngày mai thứ Bảy Vương Minh đi đâu?)", "answer": "他和中国朋友去书店买书、看书 (Cùng bạn Trung Quốc đi hiệu sách)."}
+      ]
+    },
+    "Tiếng Trung HSK & Hán Ngữ|1|Bài 8: Tôi muốn uống trà (我想喝茶 - Wǒ xiǎng hē chá)": {
+      "passage_text": "今天下午，我和妈妈去商店买东西。妈妈想买一些水果和蔬菜。我想买一个白色的杯子用来喝茶。那个杯子很好看，二十块钱一个。",
+      "questions": [
+        {"id": 1, "question": "“我”想买什么颜色的杯子？ (Người viết muốn mua chiếc cốc màu gì?)", "answer": "一个白色的杯子 (Một chiếc cốc màu trắng)."},
+        {"id": 2, "question": "那个杯子多少钱一个？ (Chiếc cốc đó giá bao nhiêu tiền một chiếc?)", "answer": "二十块钱一个 (Giá 20 đồng/tệ một chiếc)."}
+      ]
+    },
+    "Tiếng Trung HSK & Hán Ngữ|1|Bài 9: Con trai bạn làm việc ở đâu? (你儿子在哪儿工作)": {
+      "questions": [
+        {"id": 1, "question": "爸爸做什么工作？他在哪儿工作？ (Bố làm nghề gì và ở đâu?)", "answer": "爸爸是医生，在大医院工作 (Ông là bác sĩ, làm việc ở bệnh viện lớn)."},
+        {"id": 2, "question": "小猫现在在哪儿睡觉呢？ (Chú mèo con đang ngủ ở đâu?)", "answer": "小猫在椅子下面睡觉呢 (Đang ngủ ở dưới gầm ghế)."}
+      ]
+    },
+    "Tiếng Trung HSK & Hán Ngữ|1|Bài 10: Tôi có thể ngồi đây không? (我能坐这儿吗)": {
+      "questions": [
+        {"id": 1, "question": "桌子上有什么东西？ (Trên mặt bàn có những đồ vật gì?)", "answer": "有一个电脑、一个白色的杯子和三本汉语书 (Máy tính, cốc trắng và 3 quyển sách tiếng Hán)."},
+        {"id": 2, "question": "椅子下面有什么？ (Phía dưới chiếc ghế có con vật gì?)", "answer": "椅子下面有一只小狗 (Có một chú chó nhỏ)."}
+      ]
+    },
+    "Tiếng Trung HSK & Hán Ngữ|1|Bài 11: Bây giờ là mấy giờ? (现在几点 - Xiànzài jǐ diǎn)": {
+      "passage_text": "我叫大卫，现在在学校学习汉语。上午八点上课，中午十二点我和同学在学校吃饭。下午五点我回家。今天晚上七点半，我和朋友去电影院看中国电影。",
+      "questions": [
+        {"id": 1, "question": "大卫中午几点在学校吃饭？ (Buổi trưa Đại Vệ ăn cơm ở trường lúc mấy giờ?)", "answer": "中午十二点在学校吃饭 (Ăn cơm lúc 12 giờ trưa)."},
+        {"id": 2, "question": "今天晚上七点半大卫去哪儿？ (Tối nay 7 giờ rưỡi Đại Vệ đi đâu?)", "answer": "他和朋友去电影院看中国电影 (Đi rạp chiếu phim xem phim Trung Quốc)."}
+      ]
+    },
+    "Tiếng Trung HSK & Hán Ngữ|1|Bài 12: Ngày mai thời tiết thế nào? (明天天气怎么样)": {
+      "questions": [
+        {"id": 1, "question": "今天星期六天气怎么样？ (Thời tiết hôm nay thứ Bảy như thế nào?)", "answer": "外面下雨了，天气有点儿冷 (Trời mưa và hơi lạnh)."},
+        {"id": 2, "question": "王老师今天在家做什么？ (Cô Vương hôm nay ở nhà làm gì?)", "answer": "她在家看书和喝热茶 (Đọc sách và uống trà nóng)."}
+      ]
+    },
+    "Tiếng Trung HSK & Hán Ngữ|1|Bài 13: Anh ấy đang học nấu món Trung Quốc (他在学做中国菜呢)": {
+      "questions": [
+        {"id": 1, "question": "李月打电话的时候，大卫在做什么呢？ (Khi Lý Nguyệt gọi điện thì Đại Vệ đang làm gì?)", "answer": "大卫在看电视呢 (Đại Vệ đang xem ti-vi)."},
+        {"id": 2, "question": "下午他们一起去哪儿？ (Buổi chiều họ cùng đi đâu?)", "answer": "下午他们一起去书店买书 (Cùng đi hiệu sách mua sách)."}
+      ]
+    },
+    "Tiếng Trung HSK & Hán Ngữ|1|Bài 14: Cô ấy đã mua không ít quần áo (她买了不少衣服)": {
+      "questions": [
+        {"id": 1, "question": "张先生怎么带大家去大商店？ (Ông Trương đưa mọi người đi cửa hàng bằng cách nào?)", "answer": "张先生开车带大家去大商店 (Ông lái xe ô tô đưa mọi người đi)."},
+        {"id": 2, "question": "妈妈在大商店买了什么？ (Mẹ đã mua gì ở cửa hàng?)", "answer": "妈妈买了不少漂亮的衣服 (Mẹ mua không ít quần áo đẹp)."}
+      ]
+    },
+    "Tiếng Trung HSK & Hán Ngữ|1|Bài 15: Tôi đi máy bay đến đây (我是坐飞机来的)": {
+      "questions": [
+        {"id": 1, "question": "李月和大卫是在哪儿认识的？ (Lý Nguyệt và Đại Vệ quen biết nhau ở đâu?)", "answer": "他们是在北京大学认识的 (Quen nhau ở Đại học Bắc Kinh)."},
+        {"id": 2, "question": "他们是怎么来越南旅游的？ (Họ đến Việt Nam du lịch bằng phương tiện gì?)", "answer": "他们是坐飞机来的 (Họ đi máy bay đến)."}
+      ]
+    }
+  }
+}
+

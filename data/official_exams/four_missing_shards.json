@@ -1,0 +1,1618 @@
+{
+  "Cambridge (Starters, Movers, Flyers, KET, PET)|2|Cambridge Pre-A1 Starters: Animals, Colours & Family": {
+    "tracing_pool": [
+      {
+        "word": "giraffe",
+        "phonetic": "/dʒəˈrɑːf/",
+        "meaning_vi": "con hươu cao cổ",
+        "image_keyword": "giraffe"
+      },
+      {
+        "word": "hippo",
+        "phonetic": "/ˈhɪp.əʊ/",
+        "meaning_vi": "con hà mã",
+        "image_keyword": "hippo"
+      },
+      {
+        "word": "cousin",
+        "phonetic": "/ˈkʌz.ən/",
+        "meaning_vi": "anh/chị/em họ",
+        "image_keyword": "cousin"
+      },
+      {
+        "word": "armchair",
+        "phonetic": "/ˈɑːm.tʃeər/",
+        "meaning_vi": "ghế bành",
+        "image_keyword": "armchair"
+      },
+      {
+        "word": "pineapple",
+        "phonetic": "/ˈpaɪnˌæp.əl/",
+        "meaning_vi": "quả dứa",
+        "image_keyword": "pineapple"
+      },
+      {
+        "word": "helicopter",
+        "phonetic": "/ˈhel.ɪˌkɒp.tər/",
+        "meaning_vi": "máy bay trực thăng",
+        "image_keyword": "helicopter"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What animal has a very long neck?",
+        "a": "It is a tall giraffe."
+      },
+      {
+        "q": "Where is your grandmother sitting?",
+        "a": "She is sitting in the blue armchair."
+      },
+      {
+        "q": "Would you like some fresh pineapple?",
+        "a": "Yes, please! I love sweet fruit."
+      },
+      {
+        "q": "How many cousins have you got?",
+        "a": "I have got three cousins."
+      },
+      {
+        "q": "Can a hippo swim in the river?",
+        "a": "Yes, it can swim very well."
+      },
+      {
+        "q": "Whose toy helicopter is on the mat?",
+        "a": "It is my little brother's helicopter."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Look at that brown ______! It has a very long tail and likes bananas.",
+        "options": [
+          "monkey",
+          "hippo",
+          "duck",
+          "frog"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Con khỉ (monkey) có đuôi dài và thích ăn chuối."
+      },
+      {
+        "question_stem": "There ______ two green armchairs in our living room.",
+        "options": [
+          "are",
+          "is",
+          "am",
+          "be"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Danh từ số nhiều 'two green armchairs' đi với 'are'."
+      },
+      {
+        "question_stem": "______ camera is this on the table? — It's my dad's.",
+        "options": [
+          "Whose",
+          "Who",
+          "Where",
+          "What"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hỏi quyền sở hữu của đồ vật dùng 'Whose'."
+      },
+      {
+        "question_stem": "Lucy is ______ a picture of a yellow helicopter.",
+        "options": [
+          "drawing",
+          "draw",
+          "draws",
+          "to draw"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Thì hiện tại tiếp diễn: is + V-ing (drawing)."
+      },
+      {
+        "question_stem": "Can you ride a bike, Sam? — Yes, I ______.",
+        "options": [
+          "can",
+          "do",
+          "am",
+          "have"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Câu hỏi bắt đầu bằng 'Can you...' trả lời ngắn là 'Yes, I can.'"
+      },
+      {
+        "question_stem": "We eat dinner in the ______ room with our family.",
+        "options": [
+          "dining",
+          "bedroom",
+          "bathroom",
+          "hall"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Phòng ăn là 'dining room'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "A _________ is eating green leaves from a tall tree.",
+        "correct_word": "giraffe",
+        "first_letter_hint": "g"
+      },
+      {
+        "sentence_with_blank": "Grandpa is reading a newspaper in his favourite _________.",
+        "correct_word": "armchair",
+        "first_letter_hint": "a"
+      },
+      {
+        "sentence_with_blank": "My mother buys a sweet yellow _________ at the market.",
+        "correct_word": "pineapple",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "Look up at the sky! A red _________ is flying.",
+        "correct_word": "helicopter",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "A big grey _________ is swimming in the water.",
+        "correct_word": "hippo",
+        "first_letter_hint": "h"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "giraffe / The / has / neck / a / long / .",
+        "correct_sentence": "The giraffe has a long neck."
+      },
+      {
+        "scrambled_text": "sitting / in / She / is / armchair / the / .",
+        "correct_sentence": "She is sitting in the armchair."
+      },
+      {
+        "scrambled_text": "you / Do / like / juice / pineapple / ?",
+        "correct_sentence": "Do you like pineapple juice?"
+      },
+      {
+        "scrambled_text": "flying / The / helicopter / is / high / .",
+        "correct_sentence": "The helicopter is flying high."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "A Trip to Starters Zoo",
+        "passage_text": "Today is Sunday. Ben and his cousin May go to the city zoo with their parents. First, they see two tall giraffes eating green leaves. Next to the lake, three fat hippos are swimming in the cool water. May takes photos with her new camera, and Ben buys a pineapple ice cream.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Who goes to the city zoo with Ben?",
+            "answer": "His cousin May and their parents."
+          },
+          {
+            "id": 2,
+            "question": "What are the two tall giraffes eating?",
+            "answer": "They are eating green leaves."
+          },
+          {
+            "id": 3,
+            "question": "How many hippos are swimming in the cool water?",
+            "answer": "Three fat hippos are swimming."
+          }
+        ]
+      }
+    ]
+  },
+  "Cambridge (Starters, Movers, Flyers, KET, PET)|4|Cambridge A1 Movers: Health, Weather & Weekend Trips": {
+    "tracing_pool": [
+      {
+        "word": "toothache",
+        "phonetic": "/ˈtuːθ.eɪk/",
+        "meaning_vi": "đau răng",
+        "image_keyword": "toothache"
+      },
+      {
+        "word": "temperature",
+        "phonetic": "/ˈtem.prə.tʃər/",
+        "meaning_vi": "sốt cao / nhiệt độ",
+        "image_keyword": "temperature"
+      },
+      {
+        "word": "rainbow",
+        "phonetic": "/ˈreɪn.bəʊ/",
+        "meaning_vi": "cầu vồng",
+        "image_keyword": "rainbow"
+      },
+      {
+        "word": "waterfall",
+        "phonetic": "/ˈwɔː.tə.fɔːl/",
+        "meaning_vi": "thác nước",
+        "image_keyword": "waterfall"
+      },
+      {
+        "word": "sweater",
+        "phonetic": "/ˈswet.ər/",
+        "meaning_vi": "áo len dài tay",
+        "image_keyword": "sweater"
+      },
+      {
+        "word": "countryside",
+        "phonetic": "/ˈkʌn.tri.saɪd/",
+        "meaning_vi": "vùng nông thôn",
+        "image_keyword": "countryside"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What is the matter with Daisy?",
+        "a": "She has a terrible toothache."
+      },
+      {
+        "q": "Why must you put on your warm sweater?",
+        "a": "Because it is windy and cold outside."
+      },
+      {
+        "q": "Where did your family go last Saturday?",
+        "a": "We had a picnic near a beautiful waterfall."
+      },
+      {
+        "q": "What did you see in the sky after the rain?",
+        "a": "We saw a bright seven-colour rainbow."
+      },
+      {
+        "q": "Who should Peter see when he has a toothache?",
+        "a": "He should go to see the dentist."
+      },
+      {
+        "q": "How often do you visit your grandparents in the countryside?",
+        "a": "Twice a month at weekends."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Jack ate too many sweets yesterday, so now he has a ______.",
+        "options": [
+          "toothache",
+          "headache",
+          "cough",
+          "cold"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Ăn quá nhiều kẹo gây đau răng (toothache)."
+      },
+      {
+        "question_stem": "The mountain waterfall is ______ than the small river near our village.",
+        "options": [
+          "louder",
+          "loud",
+          "loudest",
+          "more loud"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "So sánh hơn của tính từ ngắn 'loud' là 'louder'."
+      },
+      {
+        "question_stem": "Where ______ you go with your uncle last weekend?",
+        "options": [
+          "did",
+          "do",
+          "were",
+          "are"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Thì quá khứ đơn với động từ thường 'go' dùng trợ động từ 'did'."
+      },
+      {
+        "question_stem": "You have a high temperature. You ______ stay in bed and drink warm water.",
+        "options": [
+          "must",
+          "mustn't",
+          "can't",
+          "weren't"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Lời khuyên bắt buộc khi bị sốt: 'must stay in bed'."
+      },
+      {
+        "question_stem": "Look! A colourful ______ appeared in the sky after the heavy rain.",
+        "options": [
+          "rainbow",
+          "cloud",
+          "snow",
+          "wind"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Sau cơn mưa xuất hiện cầu vồng (rainbow)."
+      },
+      {
+        "question_stem": "My aunt knitted a wool ______ for me to wear in winter.",
+        "options": [
+          "sweater",
+          "sandals",
+          "shorts",
+          "sunglasses"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Áo len mặc mùa đông là 'sweater'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Tom has a bad _________, so his mum takes him to the dentist.",
+        "correct_word": "toothache",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "After the storm, we saw a lovely _________ over the hill.",
+        "correct_word": "rainbow",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "We swam in the clear pool under the _________.",
+        "correct_word": "waterfall",
+        "first_letter_hint": "w"
+      },
+      {
+        "sentence_with_blank": "Remember to wear a thick _________ when you climb the mountain.",
+        "correct_word": "sweater",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "Life in the _________ is peaceful and quiet.",
+        "correct_word": "countryside",
+        "first_letter_hint": "c"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "has / Daisy / toothache / a / terrible / .",
+        "correct_sentence": "Daisy has a terrible toothache."
+      },
+      {
+        "scrambled_text": "saw / We / a / rainbow / after / the / rain / .",
+        "correct_sentence": "We saw a rainbow after the rain."
+      },
+      {
+        "scrambled_text": "visited / They / a / waterfall / in / countryside / the / .",
+        "correct_sentence": "They visited a waterfall in the countryside."
+      },
+      {
+        "scrambled_text": "put / Please / on / warm / your / sweater / .",
+        "correct_sentence": "Please put on your warm sweater."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Charlie's Weekend in the Countryside",
+        "passage_text": "Last Saturday, Charlie and his sister Clare travelled by train to their grandparents' farm in the countryside. In the morning, it rained lightly, so they wore their red sweaters. When the sun came out at noon, a huge rainbow appeared above the waterfall. Grandpa took them fishing by the river, and Grandma cooked delicious vegetable soup for dinner.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "How did Charlie and Clare travel to their grandparents' farm?",
+            "answer": "They travelled by train."
+          },
+          {
+            "id": 2,
+            "question": "What appeared above the waterfall when the sun came out?",
+            "answer": "A huge rainbow appeared above the waterfall."
+          },
+          {
+            "id": 3,
+            "question": "What did Grandma cook for dinner?",
+            "answer": "She cooked delicious vegetable soup."
+          }
+        ]
+      }
+    ]
+  },
+  "Cambridge (Starters, Movers, Flyers, KET, PET)|5|Cambridge A2 Flyers & KET: Jobs, Space & Environment": {
+    "tracing_pool": [
+      {
+        "word": "astronaut",
+        "phonetic": "/ˈæs.trə.nɔːt/",
+        "meaning_vi": "phi hành gia",
+        "image_keyword": "astronaut"
+      },
+      {
+        "word": "journalist",
+        "phonetic": "/ˈdʒɜː.nə.lɪst/",
+        "meaning_vi": "nhà báo",
+        "image_keyword": "journalist"
+      },
+      {
+        "word": "environment",
+        "phonetic": "/ɪnˈvaɪ.rən.mənt/",
+        "meaning_vi": "môi trường",
+        "image_keyword": "environment"
+      },
+      {
+        "word": "museum",
+        "phonetic": "/mjuːˈziː.əm/",
+        "meaning_vi": "viện bảo tàng",
+        "image_keyword": "museum"
+      },
+      {
+        "word": "instrument",
+        "phonetic": "/ˈɪn.strə.mənt/",
+        "meaning_vi": "nhạc cụ / dụng cụ",
+        "image_keyword": "instrument"
+      },
+      {
+        "word": "competition",
+        "phonetic": "/ˌkɒm.pəˈtɪʃ.ən/",
+        "meaning_vi": "cuộc thi đấu",
+        "image_keyword": "competition"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What does your brother want to be in the future?",
+        "a": "He dreams of becoming an astronaut to explore space."
+      },
+      {
+        "q": "Who interviewed the winner of the music competition?",
+        "a": "A famous journalist from the city newspaper."
+      },
+      {
+        "q": "How can students help protect the environment?",
+        "a": "By recycling paper, plastic bottles, and planting trees."
+      },
+      {
+        "q": "Have you ever visited the Science Museum?",
+        "a": "Yes, I went there with my class last month."
+      },
+      {
+        "q": "Which musical instrument can Sarah play best?",
+        "a": "She plays the violin wonderfully."
+      },
+      {
+        "q": "What time does the chess competition begin?",
+        "a": "It starts at half past eight tomorrow morning."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "An ______ wears a special spacesuit and travels in a rocket.",
+        "options": [
+          "astronaut",
+          "architect",
+          "actor",
+          "artist"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Phi hành gia (astronaut) mặc đồ bảo hộ không gian và bay bằng tên lửa."
+      },
+      {
+        "question_stem": "Have you ever ______ part in an international English competition?",
+        "options": [
+          "taken",
+          "take",
+          "took",
+          "taking"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Thì hiện tại hoàn thành: Have you ever + V3/ed (taken part in)."
+      },
+      {
+        "question_stem": "If we recycle more plastic, we ______ keep our environment cleaner.",
+        "options": [
+          "will",
+          "would",
+          "did",
+          "had"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Câu điều kiện loại 1: If + S + V(s/es), S + will + V."
+      },
+      {
+        "question_stem": "The Science ______ is closed on Mondays for maintenance.",
+        "options": [
+          "Museum",
+          "Airport",
+          "Station",
+          "Bridge"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Bảo tàng Khoa học (Science Museum)."
+      },
+      {
+        "question_stem": "My aunt works as a ______; she writes articles for a travel magazine.",
+        "options": [
+          "journalist",
+          "mechanic",
+          "dentist",
+          "pilot"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Người viết báo/tạp chí là nhà báo (journalist)."
+      },
+      {
+        "question_stem": "The guitar is the first musical ______ I learned to play at school.",
+        "options": [
+          "instrument",
+          "dictionary",
+          "envelope",
+          "umbrella"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Đàn guitar là một nhạc cụ (musical instrument)."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Neil Armstrong was a famous _________ who walked on the Moon.",
+        "correct_word": "astronaut",
+        "first_letter_hint": "a"
+      },
+      {
+        "sentence_with_blank": "A _________ asked the scientist many interesting questions.",
+        "correct_word": "journalist",
+        "first_letter_hint": "j"
+      },
+      {
+        "sentence_with_blank": "Planting more trees is a great way to protect the _________.",
+        "correct_word": "environment",
+        "first_letter_hint": "e"
+      },
+      {
+        "sentence_with_blank": "We saw dinosaur bones at the Natural History _________.",
+        "correct_word": "museum",
+        "first_letter_hint": "m"
+      },
+      {
+        "sentence_with_blank": "Helen won first prize in the school singing _________.",
+        "correct_word": "competition",
+        "first_letter_hint": "c"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "wants / to / He / be / an / astronaut / .",
+        "correct_sentence": "He wants to be an astronaut."
+      },
+      {
+        "scrambled_text": "must / We / protect / natural / our / environment / .",
+        "correct_sentence": "We must protect our natural environment."
+      },
+      {
+        "scrambled_text": "won / She / the / competition / science / school / .",
+        "correct_sentence": "She won the school science competition."
+      },
+      {
+        "scrambled_text": "visited / Have / you / the / Science / Museum / ?",
+        "correct_sentence": "Have you visited the Science Museum?"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Young Inventors Competition at the Science Museum",
+        "passage_text": "Every spring, the National Science Museum organizes a Young Inventors Competition for students aged 10 to 14. This year, over two hundred students presented creative projects to protect the environment. Emma and Oliver designed a solar-powered robot that collects plastic waste from rivers. A science journalist wrote an article about their invention, and a real astronaut presented them with gold medals.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Where does the Young Inventors Competition take place every spring?",
+            "answer": "At the National Science Museum."
+          },
+          {
+            "id": 2,
+            "question": "What does Emma and Oliver's solar-powered robot do?",
+            "answer": "It collects plastic waste from rivers."
+          },
+          {
+            "id": 3,
+            "question": "Who presented Emma and Oliver with gold medals?",
+            "answer": "A real astronaut presented them with gold medals."
+          }
+        ]
+      }
+    ]
+  },
+  "Luyện Thi IELTS (Academic & General)|11|IELTS Academic Unit 1: Urbanization, Environment & Renewable Energy": {
+    "tracing_pool": [
+      {
+        "word": "sustainable",
+        "phonetic": "/səˈsteɪ.nə.bəl/",
+        "meaning_vi": "bền vững",
+        "image_keyword": "sustainable"
+      },
+      {
+        "word": "urbanization",
+        "phonetic": "/ˌɜː.bən.aɪˈzeɪ.ʃən/",
+        "meaning_vi": "đô thị hóa",
+        "image_keyword": "urbanization"
+      },
+      {
+        "word": "renewable",
+        "phonetic": "/rɪˈnjuː.ə.bəl/",
+        "meaning_vi": "có thể tái tạo",
+        "image_keyword": "renewable"
+      },
+      {
+        "word": "infrastructure",
+        "phonetic": "/ˈɪn.frəˌstrʌk.tʃər/",
+        "meaning_vi": "cơ sở hạ tầng",
+        "image_keyword": "infrastructure"
+      },
+      {
+        "word": "emission",
+        "phonetic": "/iˈmɪʃ.ən/",
+        "meaning_vi": "khí thải / sự phát thải",
+        "image_keyword": "emission"
+      },
+      {
+        "word": "biodiversity",
+        "phonetic": "/ˌbaɪ.əʊ.daɪˈvɜː.sə.ti/",
+        "meaning_vi": "đa dạng sinh học",
+        "image_keyword": "biodiversity"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What is the primary benefit of renewable energy?",
+        "a": "It significantly reduces greenhouse gas emissions."
+      },
+      {
+        "q": "How does rapid urbanization affect major cities?",
+        "a": "It puts heavy pressure on public infrastructure and housing."
+      },
+      {
+        "q": "Why should governments invest in public transport?",
+        "a": "To alleviate traffic congestion and improve air quality."
+      },
+      {
+        "q": "What threatens marine biodiversity the most?",
+        "a": "Ocean warming and plastic pollution."
+      },
+      {
+        "q": "How can modern architecture become more sustainable?",
+        "a": "By integrating solar panels and energy-efficient materials."
+      },
+      {
+        "q": "What role do urban green spaces play?",
+        "a": "They cool down cities and enhance residents' mental well-being."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Transitioning to ______ energy sources such as wind and solar power is vital to combat climate change.",
+        "options": [
+          "renewable",
+          "exhaustible",
+          "temporary",
+          "artificial"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'Renewable energy sources' là các nguồn năng lượng tái tạo."
+      },
+      {
+        "question_stem": "Rapid ______ has led to a dramatic increase in demand for affordable housing in metropolitan areas.",
+        "options": [
+          "urbanization",
+          "agriculture",
+          "deforestation",
+          "isolation"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Sự đô thị hóa nhanh chóng (Rapid urbanization)."
+      },
+      {
+        "question_stem": "Not only ______ carbon emissions, but electric vehicles also lower noise pollution in city centres.",
+        "options": [
+          "do they reduce",
+          "they reduce",
+          "reduce they",
+          "are they reducing"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Đảo ngữ với 'Not only' đứng đầu câu: Not only + trợ động từ + S + V."
+      },
+      {
+        "question_stem": "Preserving tropical rainforests is essential for maintaining global ______.",
+        "options": [
+          "biodiversity",
+          "infrastructure",
+          "congestion",
+          "commuting"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Duy trì đa dạng sinh học toàn cầu (global biodiversity)."
+      },
+      {
+        "question_stem": "The government has allocated billions of dollars to upgrade ageing transport ______.",
+        "options": [
+          "infrastructure",
+          "emission",
+          "consumption",
+          "vegetation"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Nâng cấp cơ sở hạ tầng giao thông (transport infrastructure)."
+      },
+      {
+        "question_stem": "______ stricter environmental regulations been enforced earlier, air quality would be much better today.",
+        "options": [
+          "Had",
+          "If",
+          "Were",
+          "Should"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Đảo ngữ câu điều kiện hỗn hợp (loại 3 + 2): Had + S + V3/ed."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Investing in _________ agriculture helps protect soil fertility for future generations.",
+        "correct_word": "sustainable",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "Solar and wind power are the fastest-growing _________ energy technologies.",
+        "correct_word": "renewable",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "Modernizing railway _________ encourages commuters to leave their cars at home.",
+        "correct_word": "infrastructure",
+        "first_letter_hint": "i"
+      },
+      {
+        "sentence_with_blank": "Coral reefs support an extraordinary level of marine _________.",
+        "correct_word": "biodiversity",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "Many countries have pledged to achieve net-zero carbon _________ by 2050.",
+        "correct_word": "emission",
+        "first_letter_hint": "e"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "reduces / Renewable / energy / greenhouse / emissions / gas / .",
+        "correct_sentence": "Renewable energy reduces greenhouse gas emissions."
+      },
+      {
+        "scrambled_text": "Rapid / puts / urbanization / pressure / on / infrastructure / .",
+        "correct_sentence": "Rapid urbanization puts pressure on infrastructure."
+      },
+      {
+        "scrambled_text": "must / We / protect / biodiversity / for / generations / future / .",
+        "correct_sentence": "We must protect biodiversity for future generations."
+      },
+      {
+        "scrambled_text": "Sustainable / development / balances / growth / and / protection / environmental / .",
+        "correct_sentence": "Sustainable development balances growth and environmental protection."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "IELTS Academic Reading: Designing Sustainable Smart Cities",
+        "passage_text": "Over the past three decades, rapid urbanization has transformed global demographics, with more than half of the world's population now residing in urban centres. While cities serve as engines of economic innovation, they also account for nearly 70 percent of global carbon emissions. In response, urban planners are adopting sustainable smart-city frameworks that combine renewable energy grids, electrified public transit infrastructure, and vertical green spaces to preserve local biodiversity and reduce urban heat islands.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What proportion of global carbon emissions do cities account for?",
+            "answer": "Nearly 70 percent of global carbon emissions."
+          },
+          {
+            "id": 2,
+            "question": "What three elements do sustainable smart-city frameworks combine?",
+            "answer": "Renewable energy grids, electrified public transit infrastructure, and vertical green spaces."
+          },
+          {
+            "id": 3,
+            "question": "What is the purpose of integrating vertical green spaces in urban areas?",
+            "answer": "To preserve local biodiversity and reduce urban heat islands."
+          }
+        ]
+      }
+    ]
+  },
+  "Luyện Thi IELTS (Academic & General)|12|IELTS Academic Unit 2: Artificial Intelligence, Education & Global Workforce": {
+    "tracing_pool": [
+      {
+        "word": "automation",
+        "phonetic": "/ˌɔː.təˈmeɪ.ʃən/",
+        "meaning_vi": "tự động hóa",
+        "image_keyword": "automation"
+      },
+      {
+        "word": "curriculum",
+        "phonetic": "/kəˈrɪk.jə.ləm/",
+        "meaning_vi": "chương trình giảng dạy",
+        "image_keyword": "curriculum"
+      },
+      {
+        "word": "innovation",
+        "phonetic": "/ˌɪn.əˈveɪ.ʃən/",
+        "meaning_vi": "đổi mới sáng tạo",
+        "image_keyword": "innovation"
+      },
+      {
+        "word": "productivity",
+        "phonetic": "/ˌprɒd.ʌkˈtɪv.ə.ti/",
+        "meaning_vi": "năng suất lao động",
+        "image_keyword": "productivity"
+      },
+      {
+        "word": "collaborate",
+        "phonetic": "/kəˈlæb.ə.reɪt/",
+        "meaning_vi": "hợp tác làm việc",
+        "image_keyword": "collaborate"
+      },
+      {
+        "word": "proficiency",
+        "phonetic": "/prəˈfɪʃ.ən.si/",
+        "meaning_vi": "sự thông thạo / năng lực",
+        "image_keyword": "proficiency"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "How is artificial intelligence reshaping higher education?",
+        "a": "By personalizing learning pathways for individual students."
+      },
+      {
+        "q": "What impact does workplace automation have on employees?",
+        "a": "It requires workers to continuously upskill in digital literacy."
+      },
+      {
+        "q": "Why do international companies value cross-cultural collaboration?",
+        "a": "Diverse teams foster greater creativity and innovation."
+      },
+      {
+        "q": "How can schools modernize their academic curriculum?",
+        "a": "By combining foundational theory with critical thinking and coding."
+      },
+      {
+        "q": "What factor contributes most to long-term workplace productivity?",
+        "a": "A healthy work-life balance supported by smart technology."
+      },
+      {
+        "q": "Why is foreign language proficiency still advantageous in the AI era?",
+        "a": "It builds authentic human trust and nuanced cultural understanding."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Technological ______ has enabled remote teams across continents to collaborate seamlessly.",
+        "options": [
+          "innovation",
+          "stagnation",
+          "limitation",
+          "hesitation"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Đổi mới công nghệ (Technological innovation)."
+      },
+      {
+        "question_stem": "Many universities are revising their ______ to equip graduates with data analysis skills.",
+        "options": [
+          "curriculum",
+          "certificate",
+          "attendance",
+          "dormitory"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cải tiến chương trình giảng dạy (curriculum)."
+      },
+      {
+        "question_stem": "While ______ can handle repetitive tasks, human empathy and ethical judgment remain irreplaceable.",
+        "options": [
+          "automation",
+          "recreation",
+          "persuasion",
+          "nutrition"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Tự động hóa (automation) xử lý các tác vụ lặp lại."
+      },
+      {
+        "question_stem": "Studies indicate that flexible working hours can significantly boost employee ______.",
+        "options": [
+          "productivity",
+          "redundancy",
+          "absenteeism",
+          "monopoly"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Tăng năng suất làm việc của nhân viên (employee productivity)."
+      },
+      {
+        "question_stem": "Achieving high ______ in academic English requires consistent reading and analytical writing.",
+        "options": [
+          "proficiency",
+          "coincidence",
+          "deficiency",
+          "reluctance"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Đạt độ thông thạo cao (high proficiency)."
+      },
+      {
+        "question_stem": "Researchers from twelve countries ______ on the breakthrough medical study last year.",
+        "options": [
+          "collaborated",
+          "competed",
+          "hesitated",
+          "postponed"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Phối hợp / hợp tác nghiên cứu: collaborated on."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Industrial _________ has transformed modern manufacturing plants.",
+        "correct_word": "automation",
+        "first_letter_hint": "a"
+      },
+      {
+        "sentence_with_blank": "Critical thinking should be at the core of every school _________.",
+        "correct_word": "curriculum",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "Scientific _________ drives sustainable economic growth.",
+        "correct_word": "innovation",
+        "first_letter_hint": "i"
+      },
+      {
+        "sentence_with_blank": "Digital tools help improve team _________ when used thoughtfully.",
+        "correct_word": "productivity",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "High language _________ opens doors to global scholarships.",
+        "correct_word": "proficiency",
+        "first_letter_hint": "p"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "drives / Scientific / innovation / economic / growth / .",
+        "correct_sentence": "Scientific innovation drives economic growth."
+      },
+      {
+        "scrambled_text": "Schools / are / updating / their / curriculum / digital / .",
+        "correct_sentence": "Schools are updating their digital curriculum."
+      },
+      {
+        "scrambled_text": "Global / teams / collaborate / online / platforms / through / .",
+        "correct_sentence": "Global teams collaborate through online platforms."
+      },
+      {
+        "scrambled_text": "Smart / automation / improves / workplace / productivity / .",
+        "correct_sentence": "Smart automation improves workplace productivity."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "AI Tutors and the Future of Lifelong Learning",
+        "passage_text": "As automation accelerates across global industries, lifelong learning has shifted from an optional pursuit to an economic necessity. Educational institutions are increasingly integrating artificial intelligence tutors into their curriculum to provide immediate diagnostic feedback. Rather than replacing teachers, these tools free educators from routine grading so they can mentor students in complex problem-solving, ethical reasoning, and collaborative innovation.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Why are educational institutions integrating AI tutors into their curriculum?",
+            "answer": "To provide immediate diagnostic feedback to students."
+          },
+          {
+            "id": 2,
+            "question": "How do AI tools help teachers in the classroom?",
+            "answer": "They free educators from routine grading so they can mentor students."
+          },
+          {
+            "id": 3,
+            "question": "What higher-order skills can educators focus on mentoring?",
+            "answer": "Complex problem-solving, ethical reasoning, and collaborative innovation."
+          }
+        ]
+      }
+    ]
+  },
+  "Friends Plus|6|Friends Plus Grade 6 - Unit 1: Towns and Cities": {
+    "tracing_pool": [
+      {
+        "word": "monument",
+        "phonetic": "/ˈmɒn.jə.mənt/",
+        "meaning_vi": "đài tưởng niệm",
+        "image_keyword": "monument"
+      },
+      {
+        "word": "square",
+        "phonetic": "/skweər/",
+        "meaning_vi": "quảng trường",
+        "image_keyword": "square"
+      },
+      {
+        "word": "theatre",
+        "phonetic": "/ˈθɪə.tər/",
+        "meaning_vi": "nhà hát",
+        "image_keyword": "theatre"
+      },
+      {
+        "word": "bridge",
+        "phonetic": "/brɪdʒ/",
+        "meaning_vi": "cây cầu",
+        "image_keyword": "bridge"
+      },
+      {
+        "word": "library",
+        "phonetic": "/ˈlaɪ.brər.i/",
+        "meaning_vi": "thư viện",
+        "image_keyword": "library"
+      },
+      {
+        "word": "passenger",
+        "phonetic": "/ˈpæs.ən.dʒər/",
+        "meaning_vi": "hành khách",
+        "image_keyword": "passenger"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Is there a historic monument in your town?",
+        "a": "Yes, there is a tall stone monument in the main square."
+      },
+      {
+        "q": "How many bridges cross the river in Da Nang?",
+        "a": "There are several famous bridges, including Dragon Bridge."
+      },
+      {
+        "q": "Why do you like studying at the city library?",
+        "a": "Because it is quieter and more modern than the café."
+      },
+      {
+        "q": "Where can tourists watch traditional water puppet shows?",
+        "a": "At the municipal theatre near the lake."
+      },
+      {
+        "q": "How many passengers can this cruise ship carry?",
+        "a": "It can carry over two thousand passengers."
+      },
+      {
+        "q": "Is the new shopping centre far from the train station?",
+        "a": "No, it's only five minutes on foot."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "There ______ any noisy factories near our residential neighbourhood.",
+        "options": [
+          "aren't",
+          "isn't",
+          "is",
+          "am"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Danh từ số nhiều 'factories' trong câu phủ định đi với 'aren't'."
+      },
+      {
+        "question_stem": "The public library is much ______ than the busy shopping street.",
+        "options": [
+          "quieter",
+          "quiet",
+          "more quietest",
+          "quietest"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "So sánh hơn với 'than': quieter."
+      },
+      {
+        "question_stem": "Thousands of ______ take the metro to the city square every morning.",
+        "options": [
+          "passengers",
+          "monuments",
+          "bridges",
+          "theatres"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hành khách đi tàu điện ngầm là 'passengers'."
+      },
+      {
+        "question_stem": "______ there a sports centre near your school? — Yes, there is.",
+        "options": [
+          "Is",
+          "Are",
+          "Do",
+          "Have"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cấu trúc câu hỏi số ít: Is there a...?"
+      },
+      {
+        "question_stem": "Golden ______ in Ba Na Hills is famous for its giant stone hands.",
+        "options": [
+          "Bridge",
+          "Square",
+          "Library",
+          "Theatre"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cầu Vàng Đà Nẵng: Golden Bridge."
+      },
+      {
+        "question_stem": "Ho Chi Minh City is ______ than Hue, but Hue has many ancient monuments.",
+        "options": [
+          "more modern",
+          "moderner",
+          "most modern",
+          "as modern"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "So sánh hơn của tính từ 2 âm tiết 'modern' là 'more modern'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Tourists love taking photos in front of the historical _________.",
+        "correct_word": "monument",
+        "first_letter_hint": "m"
+      },
+      {
+        "sentence_with_blank": "Families gather at the central _________ on festival evenings.",
+        "correct_word": "square",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "We walked across the wooden _________ over the stream.",
+        "correct_word": "bridge",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "Students can borrow English books from the school _________.",
+        "correct_word": "library",
+        "first_letter_hint": "l"
+      },
+      {
+        "sentence_with_blank": "We bought tickets to watch a musical play at the city _________.",
+        "correct_word": "theatre",
+        "first_letter_hint": "t"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "is / There / a / monument / in / square / the / .",
+        "correct_sentence": "There is a monument in the square."
+      },
+      {
+        "scrambled_text": "library / The / is / quieter / than / the / market / .",
+        "correct_sentence": "The library is quieter than the market."
+      },
+      {
+        "scrambled_text": "cross / Many / bridges / the / Han / River / .",
+        "correct_sentence": "Many bridges cross the Han River."
+      },
+      {
+        "scrambled_text": "watched / We / a / play / at / the / theatre / .",
+        "correct_sentence": "We watched a play at the theatre."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Exploring Oasis of the Seas and Modern Cities",
+        "passage_text": "Imagine a floating town on the ocean! Oasis of the Seas is one of the largest passenger ships in the world. On board, there is a central park with real trees, a large theatre, a quiet library, and twenty restaurants. However, many travellers still prefer exploring historic towns on land, where they can walk across ancient stone bridges and admire centuries-old monuments in the main square.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What makes Central Park on the ship special?",
+            "answer": "It has real trees on board the ship."
+          },
+          {
+            "id": 2,
+            "question": "Where can passengers read quietly on the ship?",
+            "answer": "In the quiet library on board."
+          },
+          {
+            "id": 3,
+            "question": "What can travellers admire in historic towns on land?",
+            "answer": "Ancient stone bridges and centuries-old monuments in the main square."
+          }
+        ]
+      }
+    ]
+  },
+  "Friends Global|10|Friends Global Grade 10 - Unit 2: Adventure & Extreme Landscapes": {
+    "tracing_pool": [
+      {
+        "word": "expedition",
+        "phonetic": "/ˌek.spəˈdɪʃ.ən/",
+        "meaning_vi": "cuộc thám hiểm",
+        "image_keyword": "expedition"
+      },
+      {
+        "word": "cliff",
+        "phonetic": "/klɪf/",
+        "meaning_vi": "vách đá dựng đứng",
+        "image_keyword": "cliff"
+      },
+      {
+        "word": "courageous",
+        "phonetic": "/kəˈreɪ.dʒəs/",
+        "meaning_vi": "dũng cảm / can đảm",
+        "image_keyword": "courageous"
+      },
+      {
+        "word": "exhausted",
+        "phonetic": "/ɪɡˈzɔː.stɪd/",
+        "meaning_vi": "kiệt sức",
+        "image_keyword": "exhausted"
+      },
+      {
+        "word": "backpack",
+        "phonetic": "/ˈbæk.pæk/",
+        "meaning_vi": "ba lô leo núi",
+        "image_keyword": "backpack"
+      },
+      {
+        "word": "summit",
+        "phonetic": "/ˈsʌm.ɪt/",
+        "meaning_vi": "đỉnh núi cao nhất",
+        "image_keyword": "summit"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What were the climbers doing when the snowstorm started?",
+        "a": "They were pitching their tents near the mountain summit."
+      },
+      {
+        "q": "How did the hikers feel after walking twenty kilometres?",
+        "a": "They felt completely exhausted but proud."
+      },
+      {
+        "q": "Why did the rescue team receive a medal?",
+        "a": "Because they were extraordinarily courageous during the flood."
+      },
+      {
+        "q": "What essential gear did you pack in your backpack?",
+        "a": "A compass, a torch, a first-aid kit, and water."
+      },
+      {
+        "q": "Where do sea birds build their nests?",
+        "a": "High up on the rocky coastal cliffs."
+      },
+      {
+        "q": "How long did the scientific expedition in Antarctica last?",
+        "a": "It lasted for three months."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "While the explorers ______ through the narrow canyon, they discovered an ancient cave.",
+        "options": [
+          "were trekking",
+          "trekked",
+          "trek",
+          "have trekked"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hành động đang diễn ra trong quá khứ (While + Past Continuous) thì hành động khác xen vào."
+      },
+      {
+        "question_stem": "After climbing the steep ______ for six hours, the team finally reached the summit.",
+        "options": [
+          "cliff",
+          "pavement",
+          "corridor",
+          "balcony"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Leo vách đá dốc (steep cliff)."
+      },
+      {
+        "question_stem": "The climbers were utterly ______ after battling freezing winds all night.",
+        "options": [
+          "exhausted",
+          "exhausting",
+          "excite",
+          "boredom"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Tính từ đuôi -ed mô tả cảm xúc/trạng thái của người: exhausted (kiệt sức)."
+      },
+      {
+        "question_stem": "It was ______ of the young fisherman to dive into the rough sea to save the child.",
+        "options": [
+          "courageous",
+          "timid",
+          "careless",
+          "reluctant"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'Courageous' = dũng cảm, gan dạ."
+      },
+      {
+        "question_stem": "Make sure your ______ isn't too heavy before setting off on a three-day hike.",
+        "options": [
+          "backpack",
+          "wardrobe",
+          "bookshelf",
+          "suitcase"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Đi bộ đường dài (hike) mang theo ba lô (backpack)."
+      },
+      {
+        "question_stem": "At 3,143 metres, Fansipan is the highest ______ in Indochina.",
+        "options": [
+          "summit",
+          "valley",
+          "desert",
+          "shore"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Đỉnh núi cao nhất (highest summit)."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "The research team organized a scientific _________ into Son Doong Cave.",
+        "correct_word": "expedition",
+        "first_letter_hint": "e"
+      },
+      {
+        "sentence_with_blank": "Waves crashed powerfully against the tall limestone _________.",
+        "correct_word": "cliff",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "The _________ firefighters rescued everyone from the burning building.",
+        "correct_word": "courageous",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "All the runners were _________ when they crossed the finish line.",
+        "correct_word": "exhausted",
+        "first_letter_hint": "e"
+      },
+      {
+        "sentence_with_blank": "The mountaineers raised their flag at the _________ at sunrise.",
+        "correct_word": "summit",
+        "first_letter_hint": "s"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "reached / The / climbers / the / summit / at / dawn / .",
+        "correct_sentence": "The climbers reached the summit at dawn."
+      },
+      {
+        "scrambled_text": "carried / He / a / heavy / backpack / up / cliff / the / .",
+        "correct_sentence": "He carried a heavy backpack up the cliff."
+      },
+      {
+        "scrambled_text": "were / They / exhausted / after / the / long / expedition / .",
+        "correct_sentence": "They were exhausted after the long expedition."
+      },
+      {
+        "scrambled_text": "saved / The / courageous / guide / the / hikers / lost / .",
+        "correct_sentence": "The courageous guide saved the lost hikers."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Conquering the Roof of Indochina",
+        "passage_text": "Last November, a group of ten university students joined a two-day trekking expedition to conquer Fansipan, the highest summit in Vietnam. Each hiker carried a waterproof backpack containing warm clothes, energy bars, and a headlamp. While they were ascending a steep rocky cliff on the second morning, thick fog surrounded the trail. Thanks to their courageous local guide, everyone reached the summit safely and watched a breathtaking sunrise above the clouds.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "How long did the trekking expedition to Fansipan last?",
+            "answer": "It lasted for two days."
+          },
+          {
+            "id": 2,
+            "question": "What happened while they were ascending the steep rocky cliff?",
+            "answer": "Thick fog surrounded the trail."
+          },
+          {
+            "id": 3,
+            "question": "Who helped the students reach the summit safely?",
+            "answer": "Their courageous local guide."
+          }
+        ]
+      }
+    ]
+  },
+  "Ngữ pháp / Chuyên đề chung|8|Chuyên Đề Ngữ Pháp Trọng Tâm: Hệ Thống 12 Thì, Câu Bị Động & Câu Điều Kiện": {
+    "tracing_pool": [
+      {
+        "word": "passive",
+        "phonetic": "/ˈpæs.ɪv/",
+        "meaning_vi": "thể bị động",
+        "image_keyword": "passive"
+      },
+      {
+        "word": "conditional",
+        "phonetic": "/kənˈdɪʃ.ən.əl/",
+        "meaning_vi": "câu điều kiện",
+        "image_keyword": "conditional"
+      },
+      {
+        "word": "relative",
+        "phonetic": "/ˈrel.ə.tɪv/",
+        "meaning_vi": "mệnh đề quan hệ",
+        "image_keyword": "relative"
+      },
+      {
+        "word": "reported",
+        "phonetic": "/rɪˈpɔː.tɪd/",
+        "meaning_vi": "câu tường thuật",
+        "image_keyword": "reported"
+      },
+      {
+        "word": "subjunctive",
+        "phonetic": "/səbˈdʒʌŋk.tɪv/",
+        "meaning_vi": "thức giả định",
+        "image_keyword": "subjunctive"
+      },
+      {
+        "word": "inversion",
+        "phonetic": "/ɪnˈvɜː.ʃən/",
+        "meaning_vi": "cấu trúc đảo ngữ",
+        "image_keyword": "inversion"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "If I had known about the traffic jam,",
+        "a": "I would have taken the metro this morning."
+      },
+      {
+        "q": "The Temple of Literature, which was built in 1070,",
+        "a": "was Vietnam's first national university."
+      },
+      {
+        "q": "She asked me whether I was going to attend",
+        "a": "the English speaking club the following day."
+      },
+      {
+        "q": "Hardly had the bell rung",
+        "a": "when the students entered the examination room."
+      },
+      {
+        "q": "English is spoken as an official language",
+        "a": "in more than fifty countries around the world."
+      },
+      {
+        "q": "I wish my brother would turn down",
+        "a": "the volume of his television while I am studying."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "This ancient wooden bridge ______ by local craftsmen more than two hundred years ago.",
+        "options": [
+          "was built",
+          "built",
+          "has built",
+          "is building"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Câu bị động thì quá khứ đơn (two hundred years ago): was/were + V3/ed."
+      },
+      {
+        "question_stem": "If I ______ you, I would spend at least thirty minutes reading English every day.",
+        "options": [
+          "were",
+          "am",
+          "will be",
+          "had been"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Câu điều kiện loại 2 cho lời khuyên: If I were you, I would + V."
+      },
+      {
+        "question_stem": "The scientist ______ invented the world wide web is Sir Tim Berners-Lee.",
+        "options": [
+          "who",
+          "which",
+          "whose",
+          "where"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Đại từ quan hệ 'who' làm chủ ngữ chỉ người ('The scientist')."
+      },
+      {
+        "question_stem": "Lan said that she ______ her grandparents in Hue the following weekend.",
+        "options": [
+          "would visit",
+          "will visit",
+          "visits",
+          "visited"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Câu tường thuật với 'the following weekend': lùi 'will visit' thành 'would visit'."
+      },
+      {
+        "question_stem": "We ______ friends since we started primary school eight years ago.",
+        "options": [
+          "have been",
+          "were",
+          "are",
+          "had been"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Mệnh đề trước 'since + Past Simple' chia thì Hiện tại hoàn thành (have been)."
+      },
+      {
+        "question_stem": "Seldom ______ such a well-organized student science exhibition.",
+        "options": [
+          "have I seen",
+          "I have seen",
+          "I saw",
+          "did I saw"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Đảo ngữ với trạng từ phủ định 'Seldom' đầu câu: Seldom + have + S + V3."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "In a _________ sentence, the object of an active verb becomes the subject.",
+        "correct_word": "passive",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "A second _________ sentence describes an unreal situation in the present.",
+        "correct_word": "conditional",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "We use a _________ pronoun like 'who' or 'which' to connect two clauses.",
+        "correct_word": "relative",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "In _________ speech, we usually shift the verb tense one step back.",
+        "correct_word": "reported",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "Negative adverbs at the beginning of a sentence require subject-auxiliary _________.",
+        "correct_word": "inversion",
+        "first_letter_hint": "i"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "was / The / letter / sent / yesterday / morning / .",
+        "correct_sentence": "The letter was sent yesterday morning."
+      },
+      {
+        "scrambled_text": "were / If / I / you / I / would / study / harder / .",
+        "correct_sentence": "If I were you I would study harder."
+      },
+      {
+        "scrambled_text": "boy / The / who / won / the / prize / is / my / friend / .",
+        "correct_sentence": "The boy who won the prize is my friend."
+      },
+      {
+        "scrambled_text": "said / She / that / she / loved / learning / English / .",
+        "correct_sentence": "She said that she loved learning English."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Mastering English Grammar Through Context",
+        "passage_text": "Many learners memorize grammar formulas in isolation, yet struggle when writing essays or speaking in real-life situations. Linguists emphasize that structures such as passive voice, conditional sentences, and relative clauses are best mastered through meaningful context. For instance, passive voice is frequently used in scientific reports to emphasize results rather than the researcher, whereas conditional sentences allow speakers to hypothesize and give polite advice.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Why is passive voice frequently used in scientific reports?",
+            "answer": "To emphasize results rather than the researcher."
+          },
+          {
+            "id": 2,
+            "question": "How are structures like conditional sentences and relative clauses best mastered?",
+            "answer": "Through meaningful context."
+          },
+          {
+            "id": 3,
+            "question": "What do conditional sentences allow speakers to do?",
+            "answer": "To hypothesize and give polite advice."
+          }
+        ]
+      }
+    ]
+  }
+}

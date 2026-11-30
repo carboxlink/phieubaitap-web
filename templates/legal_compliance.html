@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Điều khoản &amp; Chính sách bảo mật | {{ brand_display }}</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/core@1.0.0-beta20/dist/css/tabler.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.13.5/dist/cdn.min.js"></script>
+    <style>
+        body {
+            background: #f8fafc;
+            color: #0f172a;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+        .legal-card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 16px;
+            box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+        }
+        .legal-nav-btn {
+            text-align: left;
+            font-weight: 700;
+            padding: 12px 16px;
+            border-radius: 10px;
+            border: 1px solid transparent;
+            transition: all 0.15s ease;
+        }
+        .legal-nav-btn.is-active {
+            background: #eff6ff;
+            color: #1d4ed8;
+            border-color: #bfdbfe;
+        }
+        .legal-sec h3 {
+            color: #1e3a8a;
+            font-weight: 800;
+            margin-top: 1.25rem;
+            margin-bottom: 0.5rem;
+            font-size: 1.08rem;
+        }
+        .legal-sec p, .legal-sec li {
+            line-height: 1.68;
+            color: #334155;
+            font-size: 0.96rem;
+        }
+    </style>
+</head>
+<body x-data="{ tab: '{{ active_tab | default('bao-mat') }}' }"
+      x-init="if (window.location.hash) { const h = window.location.hash.replace('#', ''); if (['bao-mat','mien-phi','ban-quyen'].includes(h)) tab = h; }">
+
+    <header class="navbar navbar-expand-md bg-white border-bottom sticky-top py-2">
+        <div class="container-xl d-flex align-items-center justify-content-between">
+            <a href="/" class="navbar-brand fw-extrabold text-primary d-flex align-items-center gap-2 m-0">
+                <i class="ti ti-shield-check fs-2"></i>
+                <span>{{ brand_display }} — Trung Tâm Pháp Lý</span>
+            </a>
+            <div class="d-flex gap-2">
+                <a href="/donate" class="btn btn-outline-primary btn-sm fw-bold">
+                    <i class="ti ti-heart me-1"></i>Ủng hộ tự nguyện
+                </a>
+                <a href="/" class="btn btn-primary btn-sm fw-bold">
+                    <i class="ti ti-arrow-left me-1"></i>Quay lại Trang chủ
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container-xl py-4">
+        <!-- BẢNG CÔNG BỐ THÔNG TIN CHỦ SỞ HỮU THEO ĐIỀU 29 NGHỊ ĐỊNH 52/2013/NĐ-CP & 85/2021/NĐ-CP -->
+        <div class="legal-card p-4 mb-4 border-primary" style="border-left: 5px solid #2563eb;">
+            <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
+                <div>
+                    <span class="badge bg-blue text-white fw-extrabold px-2 py-1 mb-1">
+                            PHẦN MỀM MIỄN PHÍ TRỌN ĐỜI
+                    </span>
+                    <h1 class="h2 fw-extrabold m-0 text-dark">
+                        Thông Tin Pháp Lý &amp; Điều Kiện Giao Dịch Chung — {{ brand_display }}
+                    </h1>
+                </div>
+                <span class="badge bg-green-lt text-green fw-bold px-3 py-2">
+                    <i class="ti ti-circle-check me-1"></i>Tuân thủ NĐ 52/2013, NĐ 85/2021 &amp; NĐ 13/2023/NĐ-CP
+                </span>
+            </div>
+
+            <div class="row g-3 small">
+                <div class="col-md-4">
+                    <div class="p-3 rounded bg-light border h-100">
+                        <div class="text-secondary fw-bold text-uppercase">1. Đơn vị chủ quản / Chủ sở hữu</div>
+                        <div class="fw-extrabold text-dark mt-1">{{ legal.entity_name }}</div>
+                        <div class="text-secondary mt-1">Người đại diện chịu trách nhiệm: <strong>{{ legal.representative }}</strong></div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-3 rounded bg-light border h-100">
+                        <div class="text-secondary fw-bold text-uppercase">2. Mã số thuế / Đăng ký kinh doanh</div>
+                        <div class="fw-extrabold text-primary mt-1">{{ legal.tax_id }}</div>
+                        <div class="text-secondary mt-1">{{ legal.issue_info }}</div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-3 rounded bg-light border h-100">
+                        <div class="text-secondary fw-bold text-uppercase">3. Trụ sở &amp; Kênh tiếp nhận hỗ trợ</div>
+                        <div class="fw-bold text-dark mt-1"><i class="ti ti-map-pin me-1"></i>{{ legal.address }}</div>
+                        <div class="text-secondary mt-1">
+                            Hotline: <strong>{{ legal.phone }}</strong> · Email: <strong>{{ legal.email }}</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-4">
+            <!-- MENU ĐIỀU HƯỚNG 5 CHÍNH SÁCH BẮT BUỘC -->
+            <div class="col-lg-4">
+                <div class="legal-card p-3 sticky-top" style="top: 76px;">
+                    <div class="fw-extrabold text-secondary small text-uppercase px-2 mb-2">
+                        Thông tin phần mềm miễn phí
+                    </div>
+                    <div class="d-grid gap-1">
+                        <button type="button" class="btn legal-nav-btn"
+                                :class="{ 'is-active': tab === 'mien-phi' }"
+                                @click="tab = 'mien-phi'; history.replaceState(null, '', '#mien-phi')">
+                            <i class="ti ti-gift me-2"></i>1. Phần mềm miễn phí trọn đời
+                        </button>
+                        <button type="button" class="btn legal-nav-btn"
+                                :class="{ 'is-active': tab === 'bao-mat' }"
+                                @click="tab = 'bao-mat'; history.replaceState(null, '', '#bao-mat')">
+                            <i class="ti ti-user-shield me-2"></i>2. Không thu thập dữ liệu cá nhân
+                        </button>
+                        <button type="button" class="btn legal-nav-btn"
+                                :class="{ 'is-active': tab === 'ban-quyen' }"
+                                @click="tab = 'ban-quyen'; history.replaceState(null, '', '#ban-quyen')">
+                            <i class="ti ti-copyright me-2"></i>5. Tuyên bố bản quyền &amp; Nhãn hiệu SGK
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- NỘI DUNG CHI TIẾT TỪNG CHÍNH SÁCH -->
+            <div class="col-lg-8">
+                <div class="legal-card p-4 p-md-5 legal-sec">
+
+                    <!-- TAB 1: ĐIỀU KIỆN GIAO DỊCH CHUNG (ĐIỀU 32 NGHỊ ĐỊNH 52/2013/NĐ-CP) -->
+                    <section x-show="tab === 'mien-phi'">
+                        <span class="badge bg-green-lt text-green fw-bold mb-2">Không tài khoản · Không thanh toán</span>
+                        <h2 class="fw-extrabold text-dark mb-3">1. Phần Mềm Miễn Phí Trọn Đời</h2>
+                        <p>
+                            <strong>{{ brand_display }}</strong> là phần mềm tạo, trộn, xem đáp án, nghe phát âm và in phiếu bài tập chuẩn A4 dành cho giáo viên và phụ huynh. Tất cả tính năng cơ bản đều miễn phí trọn đời.
+                        </p>
+                        <h3>1.1. Phạm vi dịch vụ cung cấp</h3>
+                        <ul>
+                            <li>Cung cấp kho bài tập biên soạn sẵn, công cụ trộn mã đề (101–104), dàn trang A4 và in/xuất PDF trên thiết bị của người dùng.</li>
+                            <li>Cung cấp tính năng tạo Phòng thi trực tuyến có đồng hồ đếm ngược (<code>/thi/{room_code}</code>) để Giáo viên giao bài và thống kê điểm số học tập của học sinh.</li>
+                            <li>Các tính năng chính được cung cấp miễn phí; ứng dụng có thể hiển thị quảng cáo tài trợ và nhận donate tự nguyện, không gắn quyền lợi trả phí.</li>
+                        </ul>
+                        <h3>1.2. Quyền và nghĩa vụ của Người dùng (Giáo viên / Phụ huynh)</h3>
+                        <ul>
+                            <li>Cung cấp thông tin đăng ký trung thực (Họ tên, Email/Số điện thoại) để phục vụ định danh tài khoản, khôi phục mật khẩu và lưu tủ đề.</li>
+                            <li>Được toàn quyền in ấn, phát hành bản giấy A4 hoặc gửi đường dẫn phòng thi cho học sinh của lớp/trường mình phụ trách nhằm mục đích giảng dạy và ôn tập.</li>
+                            <li>Không sử dụng phần mềm tự động (Bot/Scraper) để sao chép hàng loạt cơ sở dữ liệu câu hỏi nhằm bán lại hoặc xây dựng dịch vụ cạnh tranh trái phép.</li>
+                        </ul>
+                        <h3>1.3. Giới hạn trách nhiệm</h3>
+                        <p>
+                            Phiếu bài tập được chọn và trộn từ kho đề biên soạn sẵn. Giáo viên có thể dùng công cụ <em>"Sửa chữ trực tiếp trên giấy A4"</em> để rà soát nội dung trước khi in.
+                        </p>
+                    </section>
+
+                    <!-- TAB 2: CHÍNH SÁCH BẢO VỆ DỮ LIỆU CÁ NHÂN & DỮ LIỆU HỌC SINH (NGHỊ ĐỊNH 13/2023/NĐ-CP) -->
+                    <section x-show="tab === 'bao-mat'">
+                        <span class="badge bg-green-lt text-green fw-bold mb-2">Nghị định 13/2023/NĐ-CP &amp; Luật Bảo vệ dữ liệu cá nhân (Điều 20 - Bảo vệ trẻ em)</span>
+                        <h2 class="fw-extrabold text-dark mb-3">2. Chính Sách Bảo Vệ Dữ Liệu Cá Nhân &amp; An Toàn Dữ Liệu Học Sinh</h2>
+                        <p>
+                            <strong>{{ brand_display }}</strong> đóng vai trò là Bên Kiểm soát và Xử lý dữ liệu cá nhân theo quy định tại Nghị định 13/2023/NĐ-CP của Chính phủ về Bảo vệ dữ liệu cá nhân. Chúng tôi cam kết nguyên tắc <strong>Thu thập tối thiểu — Minh bạch mục đích — Không thương mại hóa dữ liệu người học</strong>.
+                        </p>
+                        <h3>2.1. Loại dữ liệu cá nhân được thu thập và mục đích xử lý</h3>
+                        <ul>
+                            <li><strong>Đối với Giáo viên / Phụ huynh:</strong> Họ tên, Email, Số điện thoại, thông tin trường/lớp và tủ đề đã lưu. Mục đích: xác thực tài khoản và cung cấp các tính năng tương ứng.</li>
+                            <li><strong>Đối với Học sinh tham gia Phòng thi (<code>/thi/{room_code}</code>):</strong> Họ tên học sinh, Lớp, Số báo danh (nếu có), câu trả lời và điểm số bài kiểm tra. Mục đích duy nhất: Chấm điểm tự động và trả kết quả về bảng điểm riêng tư của chính Giáo viên đã tạo phòng thi đó.</li>
+                        </ul>
+                        <h3>2.2. Quy định đặc biệt bảo vệ dữ liệu Trẻ em / Học sinh dưới 16 tuổi (Điều 20 Nghị định 13/2023/NĐ-CP)</h3>
+                        <ul>
+                            <li>Học sinh không cần tạo tài khoản cá nhân, không cần cung cấp số điện thoại, email hay địa chỉ nhà riêng khi làm bài tập trên hệ thống.</li>
+                            <li>Việc học sinh nhập Họ tên và Lớp trong Phòng thi trực tuyến được thực hiện dưới sự hướng dẫn, giám sát và ủy quyền hợp pháp của Giáo viên phụ trách lớp hoặc Phụ huynh học sinh.</li>
+                            <li><strong>Tuyệt đối nghiêm cấm:</strong> Hệ thống không hiển thị quảng cáo nhắm mục tiêu theo hành vi đối với học sinh trong phòng thi, không chia sẻ, mua bán hoặc chuyển giao dữ liệu học sinh cho bất kỳ bên thứ ba nào.</li>
+                        </ul>
+                        <h3>2.3. Quyền của Chủ thể dữ liệu (Điều 9 Nghị định 13/2023/NĐ-CP)</h3>
+                        <p>
+                            Giáo viên và Phụ huynh có toàn quyền xem, chỉnh sửa thông tin cá nhân tại trang <code>/profile</code>, khóa/ẩn phòng thi bất kỳ lúc nào tại <code>/exam-rooms</code>, hoặc gửi yêu cầu xóa vĩnh viễn tài khoản và dữ liệu bài nộp qua email <strong>{{ legal.email }}</strong> (xử lý trong vòng 72 giờ theo luật định).
+                        </p>
+                    </section>
+
+                    <!-- TAB 3: DONATE TỰ NGUYỆN VÀ QUẢNG CÁO -->
+                    <section x-show="tab === 'thanh-toan'">
+                        <span class="badge bg-green-lt text-green fw-bold mb-2">Tự nguyện</span>
+                        <h2 class="fw-extrabold text-dark mb-3">3. Donate &amp; quảng cáo tài trợ</h2>
+                        <p>Donate hoàn toàn tự nguyện, không phải mua hàng và không mở khóa tính năng hoặc quyền lợi riêng.</p>
+                        <p>Ứng dụng có thể hiển thị quảng cáo được đánh dấu rõ ràng. Quảng cáo và nội dung tài trợ không được đưa vào trang bài tập khi in.</p>
+                        <p>Liên kết giới thiệu phần mềm/dịch vụ đối tác (nếu có) sẽ được nhận diện là nội dung tài trợ; người dùng chủ động quyết định có truy cập hoặc cài đặt hay không. Ứng dụng không tự cài phần mềm khác.</p>
+                        <a href="/donate" class="btn btn-outline-primary fw-bold">Tùy chọn ủng hộ dự án</a>
+                    </section>
+
+                    <!-- TAB 4: HỖ TRỢ VÀ PHẢN HỒI -->
+                    <section x-show="tab === 'hoan-tien'">
+                        <span class="badge bg-purple-lt text-purple fw-bold mb-2">Hỗ trợ người dùng</span>
+                        <h2 class="fw-extrabold text-dark mb-3">4. Hỗ trợ &amp; phản hồi</h2>
+                        <h3>4.2. Quy trình tiếp nhận và xử lý khiếu nại</h3>
+                        <p>
+                            Gửi phản hồi về nội dung, quảng cáo hoặc quyền riêng tư đến Hotline/Zalo <strong>{{ legal.phone }}</strong> hoặc Email <strong>{{ legal.email }}</strong>. Không gửi thông tin tài khoản ngân hàng hoặc dữ liệu nhạy cảm qua biểu mẫu công khai.
+                        </p>
+                    </section>
+
+                    <!-- TAB 5: TUYÊN BỐ BẢN QUYỀN & NHÃN HIỆU SÁCH GIÁO KHOA (LUẬT SỞ HỮU TRÍ TUỆ) -->
+                    <section x-show="tab === 'ban-quyen'">
+                        <span class="badge bg-red-lt text-red fw-bold mb-2">Luật Sở hữu trí tuệ Việt Nam</span>
+                        <h2 class="fw-extrabold text-dark mb-3">5. Tuyên Bố Miễn Trừ Bản Quyền &amp; Nhãn Hiệu Sách Giáo Khoa</h2>
+                        <p>
+                            Nhằm đảm bảo sự minh bạch tuyệt đối về quyền sở hữu trí tuệ theo Luật Sở hữu trí tuệ Việt Nam:
+                        </p>
+                        <ul>
+                            <li><strong>Tính độc lập của học liệu:</strong> Các đề bài tập, câu hỏi trắc nghiệm, đoạn văn đọc hiểu và giao diện dàn trang trên <strong>{{ brand_display }}</strong> được xây dựng từ kho học liệu do đội ngũ biên soạn.</li>
+                            <li><strong>Dẫn chiếu khung chương trình (Descriptive Fair Reference):</strong> Tên các bộ sách giáo khoa (như <em>Global Success, Family and Friends, i-Learn Smart Start, Wonderful World, Friends Global</em>) và tên các kỳ thi chứng chỉ quốc tế (<em>Cambridge Starters/Movers/Flyers, IELTS, TOEIC, HSK, JLPT, TOPIK</em>) thuộc quyền sở hữu nhãn hiệu của các Nhà xuất bản và Tổ chức khảo thí tương ứng.</li>
+                            <li>Việc <strong>{{ brand_display }}</strong> hiển thị tên các bộ sách và đơn vị bài học (Unit) chỉ nhằm mục đích <strong>mô tả phạm vi từ vựng và cấu trúc ngữ pháp tương thích</strong> theo Chương trình Giáo dục phổ thông 2018 để Giáo viên và Phụ huynh dễ dàng tra cứu bài ôn tập bổ trợ.</li>
+                            <li>Website <strong>không sao chép, không số hóa trái phép</strong> hình ảnh minh họa gốc, bản thu âm gốc hay bố cục trang in của bất kỳ xuất bản phẩm thương mại nào, và không đại diện hay liên kết chính thức với các Nhà xuất bản nêu trên.</li>
+                        </ul>
+                    </section>
+
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

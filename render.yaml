@@ -1,0 +1,34 @@
+services:
+  - type: web
+    name: phieubaitap-web
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: BASE_URL
+        value: https://phieubaitap.net
+      - key: PUBLIC_BASE_URL
+        value: https://phieubaitap.net
+      - key: SECRET_KEY
+        generateValue: true
+      - key: SESSION_SECRET_KEY
+        generateValue: true
+      - key: ACTIVE_LANGUAGES
+        value: en,vi
+      - key: TTS_STATIC_ONLY
+        value: "True"
+      - key: TTS_CDN_BASE_URL
+        value: ""
+      - key: DONATE_QR_IMAGE_URL
+        value: /static/img/donate-qr.jpg
+      - key: DONATE_URL
+        value: ""
+      - key: ADS_ENABLED
+        value: "True"
+      - key: ADSENSE_ENABLED
+        value: "False"
+      - key: ADSENSE_CLIENT_ID
+        value: ""
+      - key: ADSENSE_SLOTS
+        value: ""

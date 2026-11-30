@@ -30,11 +30,12 @@ function _akExplanations() {
 function _akShortTitle(sec, pairs, comma) {
     const t = (sec.querySelector(".read-title-text") || sec.querySelector(".ws-section-title"))?.innerText || "";
     const clean = t.replace(/\s+/g, " ").trim();
-    const m = clean.match(/^(Question \d+|Câu \d+|Section \d+|Phần \d+|Part \d+|PART \d+[^–—:-]*|もんだい\d+|セクション\d+[^–—]*|第.部分|※ \[[^\]]+\])/);
+    const m = clean.match(/^(I\. TRẮC NGHIỆM|II\. TỰ LUẬN|Question \d+|Câu \d+|Bài \d+|Section \d+|Phần \d+|Part \d+|PART \d+[^–—:-]*|もんだい\d+|セクション\d+[^–—]*|第.部分|※ \[[^\]]+\])/);
     if (m) return m[1].trim();
-    const first = pairs[0]?.num, last = pairs[pairs.length - 1]?.num;
+    const isVi = comma || /tiếng việt|tiền tiểu học|hành trang|toán|khoa học tự nhiên|khtn/i.test(typeof CURRENT_BOOK === "string" ? CURRENT_BOOK : "");
+    const first = pairs[0]?.num || "1", last = pairs[pairs.length - 1]?.num || String(pairs.length);
     const range = first === last ? first : `${first}–${last}`;
-    return `${comma ? "Câu" : "Questions"} ${range}`;
+    return `${isVi ? "Câu" : "Questions"} ${range}`;
 }
 
 function rebuildAnswerKey(style, bp, sections, points) {
@@ -47,8 +48,11 @@ function rebuildAnswerKey(style, bp, sections, points) {
     if (points) {
         const note = document.createElement("div");
         note.className = "ak-generated ak-guide";
+        const isStem = /toán|khoa học tự nhiên|khtn/i.test(typeof CURRENT_BOOK === "string" ? CURRENT_BOOK : "");
         note.textContent = comma
-            ? "Hướng dẫn chấm: Tổng 10,0 điểm. Điểm từng câu ghi trong ngoặc. Câu tự luận chấm theo ý đúng, sai chính tả trừ không quá 1/2 số điểm của câu."
+            ? (isStem
+                ? "Hướng dẫn chấm: Tổng 10,0 điểm. Điểm từng câu ghi trong ngoặc. Chấm theo từng bước giải / lập luận khoa học; học sinh làm cách khác đúng vẫn cho điểm tối đa."
+                : "Hướng dẫn chấm: Tổng 10,0 điểm. Điểm từng câu ghi trong ngoặc. Câu tự luận chấm theo ý đúng, sai chính tả trừ không quá 1/2 số điểm của câu.")
             : "Marking guide: Total 10.0 points. Points per question are shown in brackets.";
         ak.appendChild(note);
     }
@@ -62,8 +66,8 @@ function rebuildAnswerKey(style, bp, sections, points) {
         const box = document.createElement("div");
         box.className = "ws-section ak-generated";
         const ptsTxt = p && p.each ? ` — ${fmtExamPts(p.each, comma)} ${comma ? "điểm/câu" : "pt each"}` : "";
-        const pairs = items.map(it => ({
-            num: it.dataset.num || (it.querySelector(".q-num")?.textContent || "").replace(/[.\s]+$/, ""),
+        const pairs = items.map((it, idx) => ({
+            num: it.dataset.num || (it.querySelector(".q-num")?.textContent || "").replace(/[.\s]+$/, "") || String(idx + 1),
             ans: _akOptionLabel(it.dataset.ans, style, hasMatchTable),
             orig: it.dataset.origId,
         }));
@@ -90,8 +94,8 @@ function rebuildAnswerKey(style, bp, sections, points) {
     const codeLabel = document.getElementById("exam-code-label");
     const akCode = document.getElementById("ak-code-label");
     if (codeLabel && akCode) {
-        const letter = (codeLabel.textContent.match(/[A-C]\s*$/) || ["A"])[0].trim();
-        akCode.textContent = codeLabel.textContent.includes("MÃ ĐỀ") ? codeLabel.textContent : `MÃ ĐỀ: ${letter}`;
+        const token = (codeLabel.textContent.match(/(\d{3}|[A-D])\s*$/i) || ["101"])[0].trim();
+        akCode.textContent = codeLabel.textContent.includes("MÃ ĐỀ") ? codeLabel.textContent : `MÃ ĐỀ: ${token}`;
     }
 }
 
@@ -101,7 +105,8 @@ function renderToeicAnswerSheet(sections) {
     if (!grid) return;
     const cells = [];
     sections.forEach(sec => {
-        sec.querySelectorAll("[data-ans][data-choice]").forEach(it => {
+        sec.querySelectorAll("[data-choice]").forEach(it => {
+            if (!it.hasAttribute("data-ans") && !it.hasAttribute("data-q-item")) return;
             const bubbles = it.dataset.choice.split("").map(c => `(${c})`).join(" ");
             cells.push(`<div><b>${_akEsc(it.dataset.num)}.</b> ${bubbles}</div>`);
         });

@@ -1,18 +1,5 @@
 """
-NGĂN 6 — QUẢNG CÁO (AdSense + Quảng cáo nhà / Affiliate)
-=========================================================
-Một hàm render duy nhất cho mọi trang: `ad_slot(key, variant)` trả về HTML an toàn.
-
-- ADSENSE_CLIENT + ADSENSE_SLOTS có giá trị  -> thẻ <ins class="adsbygoogle"> thật.
-- Chưa có AdSense                             -> "quảng cáo nhà" từ analytics/house_ads.json
-                                                 (link affiliate Shopee, sách, nâng VIP...),
-                                                 đếm lượt nhấp qua /go/{id}.
-- VIP / ADS_ENABLED=False                     -> không render gì.
-
-Nguyên tắc an toàn (chính sách AdSense + Better Ads Standards):
-  * Mọi ô quảng cáo có nhãn "Quảng cáo" và class no-print -> KHÔNG BAO GIỜ in ra giấy.
-  * Không đặt sát nút "Tạo đề" / "In" (tránh nhấp nhầm -> bị khóa tài khoản).
-  * Ô quảng cáo giữ sẵn chiều cao tối thiểu để trang không bị nhảy (CLS).
+NGĂN 6 — DỊCH VỤ QUẢNG CÁO THÔNG MINH (AdSense Lazy-Load + House Ads / Affiliate)
 """
 import json
 import logging
@@ -21,28 +8,26 @@ import threading
 from pathlib import Path
 from typing import Dict, List, Optional
 
-from fastapi import APIRouter
-from fastapi.responses import PlainTextResponse, RedirectResponse, Response
 from markupsafe import Markup, escape
 
-from config import settings
+from analytics.models import DEFAULT_HOUSE_CAMPAIGNS, AdCampaign
+from core.config import settings
+from core.database import SiteSetting, UserSessionLocal
 
 log = logging.getLogger("ads")
-router = APIRouter()
 
 HOUSE_ADS_FILE = Path(__file__).resolve().parent / "house_ads.json"
 _cache_lock = threading.Lock()
 _house_cache: Dict[str, object] = {"mtime": None, "ads": []}
+ALL_POSITIONS = ("sidebar_right", "print_modal", "in_feed", "header_banner")
 
 
 def _slot_ids() -> Dict[str, str]:
-    """ADSENSE_SLOTS="home_top:111,side:333" -> {"home_top": "111", "side": "333"}"""
     pairs = (p.split(":", 1) for p in settings.ADSENSE_SLOTS.split(",") if ":" in p)
     return {k.strip(): v.strip() for k, v in pairs if k.strip() and v.strip()}
 
 
 def load_house_ads() -> List[dict]:
-    """Đọc house_ads.json (cache theo mtime: sửa file là có hiệu lực, không cần khởi động lại)."""
     if not HOUSE_ADS_FILE.exists():
         return []
     mtime = HOUSE_ADS_FILE.stat().st_mtime_ns
@@ -66,93 +51,236 @@ def _lang_code(book_series: str) -> str:
         return "ja"
     if any(k in b for k in ("topik", "hàn")):
         return "ko"
-    if "tiếng việt" in b:
+    if any(k in b for k in ("tiếng việt", "tiền tiểu học", "hành trang", "toán", "khoa học tự nhiên", "khtn")):
         return "vi"
     return "en"
 
 
-class AdRenderer:
-    """Gắn vào context Jinja: {{ ad_slot('home_top') }} / {{ ad_head }}. Một trang không lặp lại cùng 1 quảng cáo nhà."""
-
-    def __init__(self, user=None, book_series: str = "") -> None:
-        self.enabled = settings.ADS_ENABLED and not (user is not None and getattr(user, "is_vip", False))
-        self.lang = _lang_code(book_series)
-        self.slots = _slot_ids()
-        self.client = settings.ADSENSE_CLIENT.strip()
-        self._used: set = set()
-
-    @property
-    def head(self) -> Markup:
-        if not (self.enabled and self.client):
-            return Markup("")
-        return Markup('<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js'
-                      f'?client={escape(self.client)}" crossorigin="anonymous"></script>')
-
-    def _pick_house(self, key: str) -> Optional[dict]:
-        pool = [a for a in load_house_ads()
-                if a["id"] not in self._used
-                and key in a.get("slots", [key])
-                and self.lang in a.get("langs", [self.lang])]
-        if not pool:
-            return None
-        ad = random.choices(pool, weights=[max(1, int(a.get("weight", 1))) for a in pool])[0]
-        self._used.add(ad["id"])
-        return ad
-
-    def __call__(self, key: str, variant: str = "banner") -> Markup:
-        if not self.enabled:
-            return Markup("")
-        inner = ""
-        if self.client and self.slots.get(key):
-            test = ' data-adtest="on"' if settings.ADS_TEST_MODE else ""
-            # Banner -> chỉ quảng cáo NGANG (thấp, ~90-100px) để trên điện thoại tổng diện tích
-            # quảng cáo không vượt 30% trang; cột bên -> quảng cáo DỌC 160x600.
-            ad_format = "vertical" if variant == "side" else "horizontal"
-            inner = (f'<ins class="adsbygoogle" style="display:block" data-ad-client="{escape(self.client)}" '
-                     f'data-ad-slot="{escape(self.slots[key])}" data-ad-format="{ad_format}" '
-                     f'data-full-width-responsive="true"{test}></ins>'
-                     '<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>')
-        else:
-            ad = self._pick_house(key)
-            if ad is None:
-                return Markup("")
-            icon = f'<span class="adx-icon" aria-hidden="true">{escape(ad.get("icon", ""))}</span>' if ad.get("icon") else ""
-            inner = (f'<a class="adx-house" href="/go/{escape(ad["id"])}" target="_blank" '
-                     f'rel="sponsored nofollow noopener">{icon}'
-                     f'<span class="adx-text"><b class="adx-title">{escape(ad.get("title", ""))}</b>'
-                     f'<span class="adx-desc">{escape(ad.get("desc", ""))}</span></span>'
-                     f'<span class="adx-cta">{escape(ad.get("cta", "Xem ngay"))}</span></a>')
-        return Markup(
-            f'<aside class="adx-slot adx-{escape(variant)} no-print no-print-ad" data-ad-key="{escape(key)}" '
-            f'aria-label="Quảng cáo"><div class="adx-label">Quảng cáo</div>{inner}'
-            '<a class="adx-remove" href="/pricing">Tắt quảng cáo – Nâng VIP</a></aside>')
+def _match_target_score(target: Optional[str], book_series: str, grade: Optional[int]) -> int:
+    t = (target or "all").strip().lower()
+    if not t or t in ("all", "*"):
+        return 1
+    tokens = {x.strip() for x in t.replace(";", ",").split(",") if x.strip()}
+    haystack = f"{book_series or ''} {_lang_code(book_series)}".lower()
+    if grade is not None and (f"grade_{grade}" in tokens or str(grade) in tokens):
+        return 100
+    if any(tok in haystack for tok in tokens):
+        return 100
+    return -1
 
 
-def ads_context(user=None, book_series: str = "") -> dict:
-    """Context chuẩn cho mọi template: {"ad_slot": callable, "ad_head": Markup}."""
-    renderer = AdRenderer(user, book_series)
-    return {"ad_slot": renderer, "ad_head": renderer.head}
+def _serialize_campaign(c: AdCampaign, env_slot_id: str = "") -> dict:
+    click_url = f"/go/campaign/{c.id}" if c.id else (c.target_url or "/donate")
+    return {
+        "id": c.id,
+        "title": c.title,
+        "slot_position": c.slot_position,
+        "ad_type": c.ad_type,
+        "image_url": c.image_url or "",
+        "target_url": c.target_url or "/donate",
+        "click_url": click_url,
+        "adsense_slot_id": (c.adsense_slot_id or env_slot_id or "").strip(),
+        "description": c.description or "",
+        "cta_text": c.cta_text or "Xem chi tiết",
+    }
 
 
-# --------------------------------------------------------------------------- routes
-@router.get("/ads.txt", include_in_schema=False)
-def ads_txt():
-    """Bắt buộc với AdSense: xác nhận website được phép bán quảng cáo cho publisher này."""
-    client = settings.ADSENSE_CLIENT.strip()
-    if not client.startswith("ca-pub-"):
-        return Response(status_code=404)
-    return PlainTextResponse(f"google.com, {client[3:]}, DIRECT, f08c47fec0942fa0\n")
+def _ad_matches_grade_and_audience(ad: dict, grade: Optional[int], exclude_adult: bool) -> bool:
+    if exclude_adult and ad.get("audience") == "adult":
+        return False
+    if grade is not None:
+        if ad.get("min_grade") is not None and grade < int(ad["min_grade"]):
+            return False
+        if ad.get("max_grade") is not None and grade > int(ad["max_grade"]):
+            return False
+    return True
 
 
-@router.get("/go/{ad_id}", include_in_schema=False)
-def house_ad_click(ad_id: str):
-    """Đếm lượt nhấp quảng cáo nhà rồi chuyển hướng. Chỉ tới URL có trong house_ads.json (chống open-redirect)."""
-    ad = next((a for a in load_house_ads() if a["id"] == ad_id), None)
-    if ad is None or not ad.get("url"):
-        return RedirectResponse(url="/", status_code=302)
+def _pick_house_for_smart_slot(pos: str, lang: str, used: set, grade: Optional[int] = None, exclude_adult: bool = False) -> Optional[dict]:
+    ads = [a for a in load_house_ads() if _ad_matches_grade_and_audience(a, grade, exclude_adult)]
+    pool = [
+        a for a in ads
+        if a["id"] not in used
+        and (not a.get("slots") or pos in a.get("slots", []))
+        and (not a.get("langs") or lang in a.get("langs", []))
+    ]
+    if not pool:
+        pool = [a for a in ads if a["id"] not in used and (not a.get("langs") or lang in a.get("langs", []))]
+    if not pool:
+        return None
+    chosen = random.choices(pool, weights=[max(1, int(a.get("weight", 1))) for a in pool])[0]
+    used.add(chosen["id"])
+    url = str(chosen.get("url") or "/donate").strip()
+    click_url = url if url.startswith("/") else f"/go/{chosen['id']}"
+    icon = f"{chosen.get('icon', '').strip()} " if chosen.get("icon") else ""
+    return {
+        "id": chosen["id"],
+        "title": f"{icon}{chosen.get('title', '')}".strip(),
+        "slot_position": pos,
+        "ad_type": "affiliate_banner",
+        "image_url": str(chosen.get("image_url") or ""),
+        "target_url": url,
+        "click_url": click_url,
+        "adsense_slot_id": "",
+        "description": str(chosen.get("desc") or chosen.get("description") or ""),
+        "cta_text": str(chosen.get("cta") or chosen.get("cta_text") or "Xem ngay"),
+        "position": pos,
+        "prefer_adsense": False,
+    }
+
+
+def get_smart_ads_map(book_series: str = "", grade: Optional[int] = None, exclude_adult: bool = False) -> Dict[str, dict]:
+    lang = _lang_code(book_series)
+    used: set = set()
+    house_out: Dict[str, dict] = {}
+    for pos in ALL_POSITIONS:
+        picked = _pick_house_for_smart_slot(pos, lang, used, grade=grade, exclude_adult=exclude_adult)
+        if not picked and used:
+            picked = _pick_house_for_smart_slot(pos, lang, set(), grade=grade, exclude_adult=exclude_adult)
+        if picked:
+            house_out[pos] = picked
+    if house_out:
+        return house_out
+
+    env_slots = _slot_ids()
+    db = UserSessionLocal()
     try:
-        from database import SessionLocal, SiteSetting
-        db = SessionLocal()
+        rows = (
+            db.query(AdCampaign)
+            .filter(AdCampaign.is_active.is_(True))
+            .order_by(AdCampaign.priority.desc(), AdCampaign.id.asc())
+            .all()
+        )
+        eligible: List[tuple[int, AdCampaign]] = []
+        for r in rows:
+            if r.ad_type == "vip_promo":
+                continue
+            sc = _match_target_score(r.target_subject_or_grade, book_series, grade)
+            if sc > 0:
+                eligible.append((sc * 1000 + int(r.priority or 0), r))
+        eligible.sort(key=lambda x: x[0], reverse=True)
+
+        house_pool = [r for _, r in eligible if r.ad_type == "affiliate_banner"]
+        aff_default = next(iter(house_pool), None)
+
+        out: Dict[str, dict] = {}
+        for pos in ALL_POSITIONS:
+            direct = next((r for _, r in eligible if r.slot_position == pos), None)
+            preferred_house = aff_default
+            house_row = (
+                direct
+                if (direct and direct.ad_type == "affiliate_banner")
+                else preferred_house
+            )
+            if house_row is None:
+                raw_def = DEFAULT_HOUSE_CAMPAIGNS[0 if pos in ("print_modal", "header_banner") else 1]
+                fallback_dict = {**raw_def, "id": 0, "click_url": raw_def["target_url"]}
+            else:
+                fallback_dict = _serialize_campaign(house_row, env_slots.get(pos, ""))
+
+            slot_id = (direct.adsense_slot_id if (direct and direct.adsense_slot_id) else env_slots.get(pos, "")) or ""
+            use_adsense = bool(
+                settings.is_adsense_active
+                and ((direct and direct.ad_type == "adsense") or (not direct and slot_id))
+            )
+            out[pos] = {
+                **fallback_dict,
+                "position": pos,
+                "adsense_slot_id": slot_id.strip(),
+                "prefer_adsense": use_adsense,
+            }
+        return out
+    except Exception as exc:
+        log.warning("Không đọc được bảng ad_campaigns, dùng fallback mặc định: %s", exc)
+        return {
+            pos: {
+                **DEFAULT_HOUSE_CAMPAIGNS[1],
+                "id": 0,
+                "position": pos,
+                "click_url": DEFAULT_HOUSE_CAMPAIGNS[1]["target_url"],
+                "adsense_slot_id": "",
+                "prefer_adsense": False,
+            }
+            for pos in ALL_POSITIONS
+        }
+    finally:
+        db.close()
+
+
+class AdRenderer:
+    def __init__(self, user=None, book_series: str = "", force_vip: Optional[bool] = None) -> None:
+        self.enabled, self.lang = settings.ADS_ENABLED, _lang_code(book_series)
+    @property
+    def head(self) -> Markup: return Markup("")
+    def __call__(self, key: str, variant: str = "banner") -> Markup: return Markup("")
+
+
+def get_rail_ads(book_series: str = "", grade: Optional[int] = None, exclude_adult: bool = False) -> List[dict]:
+    lang = _lang_code(book_series)
+    out: List[dict] = []
+    for a in load_house_ads():
+        if a["id"] == "support-project" or str(a.get("url") or "").strip() == "/donate": continue
+        if a.get("langs") and lang not in a.get("langs", []): continue
+        if exclude_adult and a.get("audience") == "adult": continue
+        if grade is not None and ((a.get("max_grade") is not None and int(grade) > int(a["max_grade"])) or (a.get("min_grade") is not None and int(grade) < int(a["min_grade"]))): continue
+        icon = f"{a.get('icon', '').strip()} " if a.get("icon") else ""
+        out.append({"id": a["id"], "title": f"{icon}{a.get('title', '')}".strip(), "description": str(a.get("desc") or a.get("description") or ""), "cta_text": str(a.get("cta") or "Xem ngay"), "click_url": f"/go/{a['id']}", "audience": str(a.get("audience") or "edu")})
+    return out
+
+
+def ads_context(
+    user=None,
+    book_series: str = "",
+    grade: Optional[int] = None,
+    force_vip: Optional[bool] = None,
+    student_mode: bool = False,
+) -> dict:
+    renderer = AdRenderer(user, book_series, force_vip=False)
+    if not settings.ADS_ENABLED or student_mode:
+        return {"ad_slot": renderer, "ad_head": Markup(""), "ads_enabled": False, "adsense_enabled": False, "adsense_client_id": "", "ads_test_mode": False, "smart_ads": {}}
+    return {
+        "ad_slot": renderer, "ad_head": Markup(""), "ads_enabled": True, "adsense_enabled": False,
+        "adsense_client_id": "", "ads_test_mode": settings.ADS_TEST_MODE,
+        "smart_ads": get_smart_ads_map(book_series, grade, exclude_adult=student_mode),
+        "rail_ads": [] if student_mode else get_rail_ads(book_series, grade, exclude_adult=False),
+    }
+
+
+def build_ads_txt() -> Optional[str]:
+    client = settings.effective_adsense_client
+    if not client.startswith("ca-pub-"):
+        return None
+    return f"google.com, {client[3:]}, DIRECT, f08c47fec0942fa0\n"
+
+
+def _is_safe_redirect_target(url: str) -> bool:
+    u = (url or "").strip()
+    return u.startswith("/") or u.startswith("https://") or u.startswith("http://")
+
+
+def resolve_and_record_campaign_click(campaign_id: int) -> Optional[str]:
+    db = UserSessionLocal()
+    try:
+        camp = db.get(AdCampaign, campaign_id)
+        if camp is None or not camp.is_active or not _is_safe_redirect_target(camp.target_url or ""):
+            return None
+        camp.click_count = int(camp.click_count or 0) + 1
+        db.commit()
+        return str(camp.target_url).strip()
+    except Exception as exc:
+        db.rollback()
+        log.warning("Không ghi nhận được click campaign #%s: %s", campaign_id, exc)
+        return None
+    finally:
+        db.close()
+
+
+def resolve_and_record_ad_click(ad_id: str) -> Optional[str]:
+    ad = next((a for a in load_house_ads() if a["id"] == ad_id), None)
+    if ad is None or not _is_safe_redirect_target(str(ad.get("url") or "")):
+        return None
+    try:
+        db = UserSessionLocal()
         try:
             key = f"adclick:{ad_id}"
             row = db.get(SiteSetting, key)
@@ -163,6 +291,6 @@ def house_ad_click(ad_id: str):
             db.commit()
         finally:
             db.close()
-    except Exception as exc:  # đếm lỗi không được chặn người dùng
+    except Exception as exc:
         log.warning("Không ghi được lượt nhấp %s: %s", ad_id, exc)
-    return RedirectResponse(url=ad["url"], status_code=302)
+    return str(ad["url"])

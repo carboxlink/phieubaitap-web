@@ -1,0 +1,101 @@
+{% extends "auth/base_auth.html" %}
+{% block title %}Tủ Đề Trên Máy | {{ brand_display }}{% endblock %}
+
+{% block content %}
+<div class="container-xl py-4" style="max-width: 1080px;"
+     x-data="{
+       q: '',
+       items: [],
+       styleLabels: {
+         standard: 'Phiếu Bài Tập Chuẩn',
+         exam_15m: 'Đề Kiểm Tra 15 Phút',
+         exam_term: 'Đề Kiểm Tra Định Kỳ',
+         exam_lop10: 'Đề Tuyển Sinh Lớp 10',
+         exam_thpt: 'Đề Thi TN THPT',
+         exam_ioe: 'Đề Luyện Thi IOE',
+         exam_cambridge: 'Đề Cambridge YLE',
+         exam_toefl: 'Đề Thi TOEFL',
+         exam_toeic: 'Đề Thi TOEIC L&R',
+         exam_trangnguyen: 'Đề Trạng Nguyên / Violympic',
+         visual: 'Phiếu Trực Quan Hình Ảnh',
+         vocab_games: 'Trò Chơi Từ Vựng',
+         exam_hsk12: 'Đề Thi HSK 1–2',
+         exam_hsk34: 'Đề Thi HSK 3–4',
+         zh_tianzi: 'Tập Viết Chữ Hán Ô Điền Tự',
+         exam_jlpt: 'Đề Thi JLPT',
+         exam_jft: 'Đề Thi JFT-Basic',
+         exam_topik: 'Đề Thi TOPIK I',
+         exam_epstopik: 'Đề Thi EPS-TOPIK'
+       }
+     }"
+     x-init="items = JSON.parse(localStorage.getItem('pbt_local_cabinet') || '[]')">
+    <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-4">
+        <div>
+            <h1 class="h2 fw-extrabold m-0 text-dark">
+                <i class="ti ti-archive text-primary me-2"></i>Tủ Đề Trên Máy
+            </h1>
+            <p class="text-secondary mt-2 mb-0">
+                Các đề chỉ được lưu trong trình duyệt/máy này. Không có tài khoản, email hay dữ liệu cá nhân nào được gửi lên server.
+            </p>
+        </div>
+        <a href="/" class="btn btn-primary fw-bold">
+            <i class="ti ti-plus me-1"></i>Tạo &amp; In Đề Mới
+        </a>
+    </div>
+
+    <div class="card shadow-sm">
+        <div class="card-header d-flex flex-wrap align-items-center justify-content-between gap-2">
+            <h3 class="card-title fw-bold m-0">Bộ Đề Đã Lưu</h3>
+            <div class="input-icon" style="min-width: 260px;">
+                <span class="input-icon-addon"><i class="ti ti-search"></i></span>
+                <input type="search" x-model="q" class="form-control form-control-sm"
+                       placeholder="Tìm theo tên đề hoặc mã đề">
+            </div>
+        </div>
+
+        <div class="table-responsive" x-show="items.length">
+            <table class="table table-vcenter card-table mb-0">
+                <thead>
+                    <tr>
+                        <th>Mã Đề</th>
+                        <th>Tiêu đề</th>
+                        <th>Ngày lưu</th>
+                        <th class="text-end">Thao tác</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <template x-for="item in items" :key="item.id">
+                        <tr x-show="!q || ((item.title || '') + ' ' + (item.exam_code || '')).toLowerCase().includes(q.toLowerCase())">
+                            <td><span class="badge bg-azure-lt text-azure fw-bold" x-text="'Mã ' + (item.exam_code || '101')"></span></td>
+                            <td>
+                                <div class="fw-bold" x-text="item.title"></div>
+                                <div class="text-secondary small" x-text="'Kiểu: ' + (styleLabels[item.style] || item.style || 'Phiếu Bài Tập Chuẩn')"></div>
+                            </td>
+                            <td class="text-secondary small"
+                                x-text="item.saved_at ? new Date(item.saved_at).toLocaleString('vi-VN') : ''"></td>
+                            <td class="text-end">
+                                <a :href="'/?wid=' + encodeURIComponent(item.worksheet_id) + '&style=' + encodeURIComponent(item.style) + '&code=' + encodeURIComponent(item.exam_code || '101')"
+                                   class="btn btn-success btn-sm fw-bold">
+                                    <i class="ti ti-printer me-1"></i>Mở &amp; In
+                                </a>
+                                <button type="button" class="btn btn-outline-danger btn-sm"
+                                        title="Xóa khỏi máy"
+                                        @click="items = items.filter(x => x.id !== item.id); localStorage.setItem('pbt_local_cabinet', JSON.stringify(items))">
+                                    <i class="ti ti-trash"></i>
+                                </button>
+                            </td>
+                        </tr>
+                    </template>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="card-body text-center py-5" x-show="!items.length">
+            <i class="ti ti-bookmarks text-secondary" style="font-size: 2.5rem;"></i>
+            <h4 class="fw-bold mt-2 mb-1">Tủ đề đang trống</h4>
+            <p class="text-secondary mb-3">Tạo đề rồi bấm "Lưu vào Tủ đề" để lưu trực tiếp trên máy.</p>
+            <a href="/" class="btn btn-primary fw-bold">Tạo phiếu bài tập đầu tiên</a>
+        </div>
+    </div>
+</div>
+{% endblock %}

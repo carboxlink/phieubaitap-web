@@ -1,0 +1,196 @@
+{
+  "version": "2025.2",
+  "description": "Ma trận đề thi thực tế hiện hành của Bộ GD&ĐT (GDPT 2018), Sở GD&ĐT (Tuyển sinh Lớp 10), Global Success (Lớp 3-12) và ETS TOEIC",
+  "blueprints": {
+    "exam_15m_global_success": {
+      "title": "ĐỀ KIỂM TRA THƯỜNG XUYÊN 15 PHÚT — GLOBAL SUCCESS",
+      "curriculum": "global_success",
+      "grades": [3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "duration_minutes": 15,
+      "total_questions": 20,
+      "max_score": 10.0,
+      "target_a4_pages": 1,
+      "cognitive_distribution": {
+        "nhan_biet": 8,
+        "thong_hieu": 6,
+        "van_dung": 4,
+        "van_dung_cao": 2
+      },
+      "sections": [
+        { "part": 1, "name": "Phonetics", "skill_type": "phonetics", "count": 2, "format": "mcq" },
+        { "part": 2, "name": "Word Stress", "skill_type": "stress", "count": 2, "format": "mcq" },
+        { "part": 3, "name": "Vocabulary", "skill_type": "vocabulary", "count": 6, "format": "mcq" },
+        { "part": 4, "name": "Grammar", "skill_type": "grammar", "count": 6, "format": "mcq" },
+        { "part": 5, "name": "Communication", "skill_type": "communication", "count": 2, "format": "mcq" },
+        { "part": 6, "name": "Sentence Transformation", "skill_type": "rewrite", "count": 2, "format": "rewrite" }
+      ]
+    },
+    "exam_45m_midterm_global_success": {
+      "title": "ĐỀ KIỂM TRA GIỮA KỲ (45 PHÚT) — GLOBAL SUCCESS",
+      "curriculum": "global_success",
+      "grades": [6, 7, 8, 9, 10, 11, 12],
+      "duration_minutes": 45,
+      "total_questions": 35,
+      "max_score": 10.0,
+      "target_a4_pages": 3,
+      "cognitive_distribution": {
+        "nhan_biet": 14,
+        "thong_hieu": 11,
+        "van_dung": 7,
+        "van_dung_cao": 3
+      },
+      "sections": [
+        { "part": 1, "name": "Phonetics", "skill_type": "phonetics", "count": 2, "format": "mcq" },
+        { "part": 2, "name": "Word Stress", "skill_type": "stress", "count": 2, "format": "mcq" },
+        { "part": 3, "name": "Vocabulary & Collocations", "skill_type": "vocabulary", "count": 6, "format": "mcq" },
+        { "part": 4, "name": "Grammar in Context", "skill_type": "grammar", "count": 6, "format": "mcq" },
+        { "part": 5, "name": "Error Identification", "skill_type": "error_id", "count": 2, "format": "mcq" },
+        { "part": 6, "name": "Everyday Communication", "skill_type": "communication", "count": 2, "format": "mcq" },
+        { "part": 7, "name": "Guided Cloze Passage", "skill_type": "cloze", "passage_type": "cloze_text", "count": 5, "format": "mcq" },
+        { "part": 8, "name": "Reading Comprehension", "skill_type": "reading", "passage_type": "reading_short", "count": 6, "format": "mcq" },
+        { "part": 9, "name": "Sentence Rewrite", "skill_type": "rewrite", "count": 4, "format": "rewrite" }
+      ]
+    },
+    "exam_semester_global_success": {
+      "title": "ĐỀ KIỂM TRA CUỐI HỌC KỲ — GLOBAL SUCCESS (CHUẨN BỘ GD&ĐT)",
+      "curriculum": "global_success",
+      "grades": [3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "duration_minutes": 60,
+      "total_questions": 40,
+      "max_score": 10.0,
+      "target_a4_pages": 4,
+      "cognitive_distribution": {
+        "nhan_biet": 16,
+        "thong_hieu": 12,
+        "van_dung": 8,
+        "van_dung_cao": 4
+      },
+      "sections": [
+        { "part": 1, "name": "Pronunciation (Underlined Sounds)", "skill_type": "phonetics", "count": 2, "format": "mcq" },
+        { "part": 2, "name": "Primary Word Stress", "skill_type": "stress", "count": 2, "format": "mcq" },
+        { "part": 3, "name": "Lexical Choice (Vocabulary)", "skill_type": "vocabulary", "count": 6, "format": "mcq" },
+        { "part": 4, "name": "Grammatical Structures", "skill_type": "grammar", "count": 6, "format": "mcq" },
+        { "part": 5, "name": "Error Identification", "skill_type": "error_id", "count": 2, "format": "mcq" },
+        { "part": 6, "name": "Communication Exchanges", "skill_type": "communication", "count": 2, "format": "mcq" },
+        { "part": 7, "name": "Dialogue / Paragraph Arrangement", "skill_type": "arrangement", "count": 2, "format": "mcq" },
+        { "part": 8, "name": "Guided Cloze Passage", "skill_type": "cloze", "passage_type": "cloze_text", "count": 6, "format": "mcq" },
+        { "part": 9, "name": "Reading Comprehension", "skill_type": "reading", "passage_type": "reading_short", "count": 8, "format": "mcq" },
+        { "part": 10, "name": "Sentence Transformation & Combination", "skill_type": "rewrite", "count": 4, "format": "rewrite" }
+      ]
+    },
+    "exam_vao_10": {
+      "title": "ĐỀ THI TUYỂN SINH VÀO LỚP 10 THPT — CHUẨN SỞ GD&ĐT",
+      "curriculum": "vao_10",
+      "grades": [9],
+      "duration_minutes": 60,
+      "total_questions": 40,
+      "optional_variants": { "50_questions_60_minutes": 50 },
+      "max_score": 10.0,
+      "target_a4_pages": 4,
+      "cognitive_distribution": {
+        "nhan_biet": 14,
+        "thong_hieu": 14,
+        "van_dung": 8,
+        "van_dung_cao": 4
+      },
+      "sections": [
+        { "part": 1, "name": "Pronunciation", "skill_type": "phonetics", "count": 2, "format": "mcq" },
+        { "part": 2, "name": "Word Stress", "skill_type": "stress", "count": 2, "format": "mcq" },
+        { "part": 3, "name": "Vocabulary & Phrasal Verbs", "skill_type": "vocabulary", "count": 5, "format": "mcq" },
+        { "part": 4, "name": "Grammar & Tenses", "skill_type": "grammar", "count": 5, "format": "mcq" },
+        { "part": 5, "name": "Error Identification", "skill_type": "error_id", "count": 2, "format": "mcq" },
+        { "part": 6, "name": "Communication", "skill_type": "communication", "count": 2, "format": "mcq" },
+        { "part": 7, "name": "Text / Dialogue Arrangement", "skill_type": "arrangement", "count": 2, "format": "mcq" },
+        { "part": 8, "name": "Guided Cloze Passage", "skill_type": "cloze", "passage_type": "cloze_text", "count": 6, "format": "mcq" },
+        { "part": 9, "name": "Reading Comprehension", "skill_type": "reading", "passage_type": "reading_short", "count": 8, "format": "mcq" },
+        { "part": 10, "name": "Sentence Transformation", "skill_type": "rewrite", "count": 6, "format": "mcq_or_rewrite" }
+      ]
+    },
+    "exam_thpt_2025": {
+      "title": "KỲ THI TỐT NGHIỆP THPT FORM MỚI 2025–2026 — BỘ GD&ĐT",
+      "curriculum": "thpt_qg",
+      "grades": [12],
+      "duration_minutes": 50,
+      "total_questions": 40,
+      "max_score": 10.0,
+      "target_a4_pages": 4,
+      "cognitive_distribution": {
+        "nhan_biet": 12,
+        "thong_hieu": 14,
+        "van_dung": 9,
+        "van_dung_cao": 5
+      },
+      "sections": [
+        {
+          "part": 1,
+          "name": "Read the following announcement and mark A, B, C, or D (Questions 1–6)",
+          "skill_type": "cloze",
+          "passage_type": "announcement",
+          "count": 6,
+          "format": "mcq"
+        },
+        {
+          "part": 2,
+          "name": "Read the following leaflet/advertisement and mark A, B, C, or D (Questions 7–12)",
+          "skill_type": "cloze",
+          "passage_type": "advertisement",
+          "count": 6,
+          "format": "mcq"
+        },
+        {
+          "part": 3,
+          "name": "Mark A, B, C, or D to indicate the best arrangement of utterances or sentences (Questions 13–17)",
+          "skill_type": "arrangement",
+          "count": 5,
+          "format": "mcq"
+        },
+        {
+          "part": 4,
+          "name": "Read the passage and mark A, B, C, or D to fill each clause/sentence blank (Questions 18–22)",
+          "skill_type": "cloze",
+          "passage_type": "cloze_text",
+          "count": 5,
+          "format": "mcq"
+        },
+        {
+          "part": 5,
+          "name": "Read the following passage and mark A, B, C, or D (8 Questions: 23–30)",
+          "skill_type": "reading",
+          "passage_type": "reading_short",
+          "count": 8,
+          "format": "mcq"
+        },
+        {
+          "part": 6,
+          "name": "Read the following passage and mark A, B, C, or D (10 Questions: 31–40)",
+          "skill_type": "reading",
+          "passage_type": "reading_long",
+          "count": 10,
+          "format": "mcq"
+        }
+      ]
+    },
+    "exam_toeic_ets": {
+      "title": "ETS TOEIC® READING PRACTICE TEST (PARTS 5, 6 & 7)",
+      "curriculum": "toeic",
+      "grades": [12],
+      "duration_minutes": 75,
+      "total_questions": 24,
+      "official_full_test": { "listening_questions": 100, "reading_questions": 100, "duration_minutes": 120, "max_score": 990 },
+      "max_score": 495,
+      "target_a4_pages": 3,
+      "cognitive_distribution": {
+        "nhan_biet": 8,
+        "thong_hieu": 8,
+        "van_dung": 5,
+        "van_dung_cao": 3
+      },
+      "sections": [
+        { "part": 5, "name": "Part 5: Incomplete Sentences", "skill_type": "grammar", "count": 10, "format": "mcq" },
+        { "part": 6, "name": "Part 6: Text Completion", "skill_type": "cloze", "passage_type": "cloze_text", "count": 6, "format": "mcq" },
+        { "part": 7, "name": "Part 7: Reading Comprehension", "skill_type": "reading", "passage_type": "reading_short", "count": 8, "format": "mcq" }
+      ]
+    }
+  }
+}
+

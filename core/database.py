@@ -2,28 +2,43 @@ import logging
 import os
 from datetime import datetime
 from pathlib import Path
-from sqlalchemy import create_engine, Column, Integer, String, Boolean, Float, DateTime, Text, event
+from sqlalchemy import Boolean, Column, DateTime, Float, Integer, String, Text, create_engine, event
 from sqlalchemy.orm import declarative_base, sessionmaker
 
+from analytics.models import AdCampaign, seed_default_ad_campaigns
+from auth.exam_room_models import ExamRoom, ExamSubmission, ensure_exam_room_tables
+from core.user_db import (
+    USER_DB_PATH,
+    SavedWorksheet,
+    SiteSetting,
+    User,
+    UserBase,
+    UserSessionLocal,
+    init_user_db,
+    user_engine,
+)
+
 # ---------------------------------------------------------------------------
-# CORE SYSTEM DB: chỉ chứa dữ liệu hệ thống (users, worksheets /q/..., transactions,
-# site_settings). Ngân hàng câu hỏi nằm ở databases/{lang}/{curriculum}.db -> xem db_router.py
-# Đường dẫn TUYỆT ĐỐI theo vị trí file (trước đây "./worksheet_saas.db" phụ thuộc thư mục chạy).
+# CORE SYSTEM DB (`databases/core_system.db`): lưu lịch sử đề (/q/...) & giao dịch.
+# Bảng `users` & `site_settings` tách riêng tại `databases/core_users.db` (core/user_db.py).
+# Ngân hàng câu hỏi nằm riêng ở `databases/{lang}/{curriculum}.db` (core/db_router.py).
 # ---------------------------------------------------------------------------
-_ROOT = Path(__file__).resolve().parent
+_ROOT = Path(__file__).resolve().parent.parent
 CORE_DB_PATH = Path(os.getenv("CORE_DB_PATH", _ROOT / "databases" / "core_system.db"))
 _LEGACY_DB_PATH = _ROOT / "worksheet_saas.db"
 
 if not CORE_DB_PATH.exists() and _LEGACY_DB_PATH.exists():
-    # Chưa chạy scripts/shard_databases.py -> vẫn dùng DB cũ, KHÔNG tạo DB rỗng che mất dữ liệu thật
     logging.getLogger("database").warning(
         "Chưa có %s -> tạm dùng %s. Hãy chạy: python scripts/shard_databases.py",
-        CORE_DB_PATH, _LEGACY_DB_PATH.name)
+        CORE_DB_PATH,
+        _LEGACY_DB_PATH.name,
+    )
     CORE_DB_PATH = _LEGACY_DB_PATH
 
 CORE_DB_PATH.parent.mkdir(parents=True, exist_ok=True)
 DATABASE_URL = f"sqlite:///{CORE_DB_PATH.as_posix()}"
 engine = create_engine(DATABASE_URL, connect_args={"check_same_thread": False})
+
 
 @event.listens_for(engine, "connect")
 def set_sqlite_pragma(dbapi_connection, connection_record):
@@ -32,27 +47,10 @@ def set_sqlite_pragma(dbapi_connection, connection_record):
     cursor.execute("PRAGMA synchronous=NORMAL;")
     cursor.close()
 
+
 SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
 Base = declarative_base()
 
-class User(Base):
-    __tablename__ = "users"
-    id = Column(Integer, primary_key=True, index=True)
-    email = Column(String(255), unique=True, index=True, nullable=False)
-    full_name = Column(String(255))
-    avatar_url = Column(String(500))
-    credits = Column(Integer, default=3)
-    is_vip = Column(Boolean, default=False)
-    vip_expires_at = Column(DateTime, nullable=True)
-    custom_header_title = Column(String(255), nullable=True)
-    custom_footer_contact = Column(String(255), nullable=True)
-    utm_source = Column(String(100), nullable=True, index=True)
-    utm_medium = Column(String(100), nullable=True)
-    utm_campaign = Column(String(150), nullable=True, index=True)
-    total_worksheets_created = Column(Integer, default=0)
-    total_spent_vnd = Column(Integer, default=0, index=True)
-    last_active_at = Column(DateTime, default=datetime.utcnow)
-    created_at = Column(DateTime, default=datetime.utcnow)
 
 class Worksheet(Base):
     __tablename__ = "worksheets"
@@ -71,6 +69,7 @@ class Worksheet(Base):
     qr_scan_count = Column(Integer, default=0)
     created_at = Column(DateTime, default=datetime.utcnow)
 
+
 class Transaction(Base):
     __tablename__ = "transactions"
     id = Column(Integer, primary_key=True, index=True)
@@ -84,12 +83,46 @@ class Transaction(Base):
     created_at = Column(DateTime, default=datetime.utcnow)
     completed_at = Column(DateTime, nullable=True)
 
-class SiteSetting(Base):
-    """Cấu hình web dạng key/value (banner, thông báo, giá khuyến mãi...)."""
-    __tablename__ = "site_settings"
-    key = Column(String(100), primary_key=True)
-    value = Column(Text)
-    updated_at = Column(DateTime, default=datetime.utcnow, onupdate=datetime.utcnow)
 
-def init_db():
+# SessionMaker đa nguồn cho SQLAdmin: định tuyến tự động User/SiteSetting/AdCampaign -> core_users.db
+# và Worksheet/Transaction -> core_system.db
+AdminSessionLocal = sessionmaker(
+    autocommit=False,
+    autoflush=False,
+    binds={
+        User: user_engine,
+        SiteSetting: user_engine,
+        SavedWorksheet: user_engine,
+        AdCampaign: user_engine,
+        Worksheet: engine,
+        Transaction: engine,
+    },
+)
+
+
+def init_db() -> None:
     Base.metadata.create_all(bind=engine)
+    init_user_db(legacy_db_path=CORE_DB_PATH)
+    ensure_exam_room_tables()
+    seed_default_ad_campaigns()
+
+
+__all__ = [
+    "CORE_DB_PATH",
+    "USER_DB_PATH",
+    "engine",
+    "user_engine",
+    "SessionLocal",
+    "UserSessionLocal",
+    "AdminSessionLocal",
+    "Base",
+    "UserBase",
+    "User",
+    "SavedWorksheet",
+    "AdCampaign",
+    "Worksheet",
+    "Transaction",
+    "SiteSetting",
+    "init_db",
+    "init_user_db",
+]

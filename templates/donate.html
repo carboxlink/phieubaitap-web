@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ủng hộ dự án | {{ brand_display }}</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/core@1.0.0-beta20/dist/css/tabler.min.css">
+</head>
+<body class="bg-light">
+    <main class="container py-5" style="max-width: 640px;">
+        <section class="card shadow-sm">
+            <div class="card-body p-4 p-md-5 text-center">
+                <div class="display-5 mb-2" aria-hidden="true">☕</div>
+                <h1 class="h2 fw-bold">Ủng hộ {{ brand_display }}</h1>
+                <p class="text-secondary">
+                    Nếu ứng dụng hữu ích, bạn có thể tự nguyện ủng hộ chi phí duy trì và phát triển.
+                    Donate không mua lượt dùng và không mở khóa quyền lợi riêng; tất cả tính năng đều miễn phí.
+                </p>
+                {% if donate_qr_image_url %}
+                <img src="{{ donate_qr_image_url }}" alt="Mã QR ủng hộ dự án"
+                     class="img-fluid d-block mx-auto rounded border my-3" style="max-height: 360px; width: auto;">
+                {% endif %}
+                <div class="alert alert-light border text-dark d-flex flex-wrap align-items-center justify-content-center gap-2 py-2 px-3 my-3">
+                    <span class="fw-bold">TPBank · STK: <code id="donate-stk" class="fs-4 text-primary">10003334345</code> · PHAN VAN HOANH</span>
+                    <button type="button" id="btn-copy-stk" class="btn btn-sm btn-outline-primary fw-bold"
+                            onclick="navigator.clipboard?.writeText('10003334345').then(() => { this.textContent = '✓ Đã sao chép STK'; setTimeout(() => { this.textContent = 'Sao chép STK'; }, 2000); })">
+                        Sao chép STK
+                    </button>
+                </div>
+                {% if donate_url %}
+                <a class="btn btn-primary btn-lg w-100" href="{{ donate_url }}"
+                   target="_blank" rel="noopener noreferrer">Mở trang ủng hộ</a>
+                {% elif not donate_qr_image_url %}
+                <p class="alert alert-info mb-0">
+                    Kênh ủng hộ chưa được cấu hình. Vui lòng liên hệ
+                    <a href="mailto:{{ support_email }}">{{ support_email }}</a>.
+                </p>
+                {% endif %}
+                <div class="mt-3"><a class="btn btn-link" href="/">Quay lại ứng dụng</a></div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

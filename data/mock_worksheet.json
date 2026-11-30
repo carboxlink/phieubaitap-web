@@ -2,7 +2,7 @@
   "worksheet_title": "PHIẾU BÀI TẬP CUỐI TUẦN - UNIT 4: OUR BODIES",
   "book_series": "Global Success",
   "grade": 3,
-  "unit_topic": "Unit 4: Our Bodies (Cơ thể của chúng ta)",
+  "unit_topic": "Unit 4: Our Bodies",
   "audio_vocabulary_list": [
     "face",
     "hand",
@@ -14,43 +14,172 @@
     "Touch your hair, please!"
   ],
   "tracing_section": [
-    {"word": "face", "phonetic": "/feɪs/", "meaning_vi": "khuôn mặt", "image_keyword": "face"},
-    {"word": "hand", "phonetic": "/hænd/", "meaning_vi": "bàn tay", "image_keyword": "hand"},
-    {"word": "nose", "phonetic": "/nəʊz/", "meaning_vi": "cái mũi", "image_keyword": "nose"},
-    {"word": "mouth", "phonetic": "/maʊθ/", "meaning_vi": "cái miệng", "image_keyword": "mouth"}
+    {
+      "word": "face",
+      "phonetic": "/feɪs/",
+      "meaning_vi": "khuôn mặt",
+      "image_keyword": "face"
+    },
+    {
+      "word": "hand",
+      "phonetic": "/hænd/",
+      "meaning_vi": "bàn tay",
+      "image_keyword": "hand"
+    },
+    {
+      "word": "nose",
+      "phonetic": "/nəʊz/",
+      "meaning_vi": "cái mũi",
+      "image_keyword": "nose"
+    },
+    {
+      "word": "mouth",
+      "phonetic": "/maʊθ/",
+      "meaning_vi": "cái miệng",
+      "image_keyword": "mouth"
+    }
   ],
   "matching_section": [
-    {"id": 1, "left_column_word": "What's this?", "right_column_match": "A. Okay! (Chạm vào tóc)", "correct_match_letter": "B"},
-    {"id": 2, "left_column_word": "Touch your hair!", "right_column_match": "B. It's a hand.", "correct_match_letter": "A"},
-    {"id": 3, "left_column_word": "Open your mouth!", "right_column_match": "C. Yes, it is.", "correct_match_letter": "D"},
-    {"id": 4, "left_column_word": "Is this your ear?", "right_column_match": "D. Sure! (Mở miệng ra)", "correct_match_letter": "C"}
+    {
+      "id": 1,
+      "left_column_word": "What's this?",
+      "right_column_match": "A. Okay! I'm touching my hair.",
+      "correct_match_letter": "B"
+    },
+    {
+      "id": 2,
+      "left_column_word": "Touch your hair!",
+      "right_column_match": "B. It's a hand.",
+      "correct_match_letter": "A"
+    },
+    {
+      "id": 3,
+      "left_column_word": "Open your mouth!",
+      "right_column_match": "C. Yes, it is.",
+      "correct_match_letter": "D"
+    },
+    {
+      "id": 4,
+      "left_column_word": "Is this your ear?",
+      "right_column_match": "D. Sure! My mouth is open.",
+      "correct_match_letter": "C"
+    }
   ],
   "mcq_section": [
-    {"id": 1, "question_stem": "What ______ this? - It's an eye.", "options": ["am", "is", "are", "be"], "correct_option_index": 1, "explanation_vi": "Chủ ngữ số ít 'this' đi với động từ to be 'is'."},
-    {"id": 2, "question_stem": "It is ______ ear.", "options": ["a", "an", "two", "some"], "correct_option_index": 1, "explanation_vi": "'ear' bắt đầu bằng nguyên âm 'e' nên dùng mạo từ 'an'."},
-    {"id": 3, "question_stem": "______ your nose, please!", "options": ["Touch", "Open", "Walk", "Speak"], "correct_option_index": 0, "explanation_vi": "'Touch your nose' nghĩa là 'Hãy chạm vào mũi của bạn'."},
-    {"id": 4, "question_stem": "Open your ______, please!", "options": ["hair", "ear", "mouth", "nose"], "correct_option_index": 2, "explanation_vi": "'Open your mouth' nghĩa là 'Hãy há miệng ra'."}
+    {
+      "id": 1,
+      "question_stem": "What ______ this? - It's an eye.",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "correct_option_index": 1,
+      "explanation_vi": "Chủ ngữ số ít 'this' đi với động từ to be 'is'."
+    },
+    {
+      "id": 2,
+      "question_stem": "It is ______ ear.",
+      "options": [
+        "a",
+        "an",
+        "two",
+        "some"
+      ],
+      "correct_option_index": 1,
+      "explanation_vi": "'ear' bắt đầu bằng nguyên âm 'e' nên dùng mạo từ 'an'."
+    },
+    {
+      "id": 3,
+      "question_stem": "______ your nose, please!",
+      "options": [
+        "Touch",
+        "Open",
+        "Walk",
+        "Speak"
+      ],
+      "correct_option_index": 0,
+      "explanation_vi": "'Touch your nose' nghĩa là 'Hãy chạm vào mũi của bạn'."
+    },
+    {
+      "id": 4,
+      "question_stem": "Open your ______, please!",
+      "options": [
+        "hair",
+        "ear",
+        "mouth",
+        "nose"
+      ],
+      "correct_option_index": 2,
+      "explanation_vi": "'Open your mouth' nghĩa là 'Hãy há miệng ra'."
+    }
   ],
   "fill_blank_section": {
-    "word_bank": ["eye", "touch", "open", "hand"],
+    "word_bank": [
+      "eye",
+      "Touch",
+      "Open",
+      "hand"
+    ],
     "questions": [
-      {"id": 1, "sentence_with_blank": "What's this? - It's a _________.", "correct_word": "hand", "first_letter_hint": "h"},
-      {"id": 2, "sentence_with_blank": "It is an _________.", "correct_word": "eye", "first_letter_hint": "e"},
-      {"id": 3, "sentence_with_blank": "_________ your hair, please!", "correct_word": "Touch", "first_letter_hint": "T"},
-      {"id": 4, "sentence_with_blank": "_________ your eyes, please!", "correct_word": "Open", "first_letter_hint": "O"}
+      {
+        "id": 1,
+        "sentence_with_blank": "I wave my _________ to say hello.",
+        "correct_word": "hand",
+        "first_letter_hint": "h"
+      },
+      {
+        "id": 2,
+        "sentence_with_blank": "It is an _________ on my face.",
+        "correct_word": "eye",
+        "first_letter_hint": "e"
+      },
+      {
+        "id": 3,
+        "sentence_with_blank": "_________ your hair with your fingers, please!",
+        "correct_word": "Touch",
+        "first_letter_hint": "T"
+      },
+      {
+        "id": 4,
+        "sentence_with_blank": "_________ your mouth and say 'Ah', please!",
+        "correct_word": "Open",
+        "first_letter_hint": "O"
+      }
     ]
   },
   "scramble_section": [
-    {"id": 1, "scrambled_text": "is / What / this / ?", "correct_sentence": "What is this?"},
-    {"id": 2, "scrambled_text": "an / It / is / ear / .", "correct_sentence": "It is an ear."},
-    {"id": 3, "scrambled_text": "your / Touch / nose / !", "correct_sentence": "Touch your nose!"}
+    {
+      "id": 1,
+      "scrambled_text": "is / What / this / ?",
+      "correct_sentence": "What is this?"
+    },
+    {
+      "id": 2,
+      "scrambled_text": "an / It / is / ear / .",
+      "correct_sentence": "It is an ear."
+    },
+    {
+      "id": 3,
+      "scrambled_text": "your / Touch / nose / !",
+      "correct_sentence": "Touch your nose!"
+    }
   ],
   "reading_section": {
     "passage_title": "Read and answer the questions",
     "passage_text": "Hi, my name is Minh. Look at my face! This is my nose and this is my mouth. I have two eyes and two ears. Every morning, I wash my face and my hands.",
     "questions": [
-      {"id": 1, "question": "What is the boy's name?", "answer": "His name is Minh."},
-      {"id": 2, "question": "How many eyes and ears does he have?", "answer": "He has two eyes and two ears."}
+      {
+        "id": 1,
+        "question": "What is the boy's name?",
+        "answer": "His name is Minh."
+      },
+      {
+        "id": 2,
+        "question": "How many eyes and ears does he have?",
+        "answer": "He has two eyes and two ears."
+      }
     ]
   }
 }

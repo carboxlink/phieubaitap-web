@@ -18,7 +18,9 @@ venv/
 databases/*.db*
 databases/**/*.db*
 databases/backups/
+databases/_backup_legacy/
 databases/**/.*.tmp
+backups/
 
 # Audit, Dump & Temporary Reports
 *_audit.txt
@@ -28,13 +30,24 @@ scripts/*.txt
 data/audit_report.txt
 data/exports/
 exports_for_ai/
+test_artifacts/
+live_server.log
 *.bak
 _smoke*.py
 _verify*.py
 _audit*.py
+
+# Local TTS Models & Generated Audio Cache
+models/
+static/audio/cache/
 
 # IDE & OS
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Build & Deploy Artifacts
+dist/
+build/
+

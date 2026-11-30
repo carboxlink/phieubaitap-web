@@ -11,72 +11,83 @@
 (function () {
     const SEEN_KEY = "pbt_wizard_seen_v1";
     // Cờ quốc gia (🇬🇧...) hiện thành chữ "GB" trên Windows -> dùng câu chào của chính ngôn ngữ đó
-    const LANG_GREETING = { "Tiếng Anh": "Hello", "Tiếng Trung": "你好", "Tiếng Nhật": "こんにちは", "Tiếng Hàn": "안녕", "Tiếng Việt": "Xin chào" };
+    const LANG_GREETING = { "Tiếng Anh": "Hello", "Toán học": "1 + 2 = 3", "Tiếng Việt": "Xin chào", "KHTN (6–9)": "Khoa học", "Tiền Tiểu học": "Bé 5–6 tuổi", "Tiếng Trung": "你好", "Tiếng Nhật": "こんにちは", "Tiếng Hàn": "안녕" };
     const langName = l => l.replace(/^[^\p{L}]+/u, "").trim();      // "🇬🇧 Tiếng Anh" -> "Tiếng Anh"
     const STYLE_FRIENDLY = {
         standard: ["📄", "Phiếu bài tập", "Đủ các dạng bài, có đáp án"],
+        pre_primary_fun: ["🎨", "Tô màu & Kéo bút chì nối hình", "Tranh SVG rỗng ruột cho bé 5–6 tuổi"],
+        math_review: ["📝", "Đề Ôn Tập Toán 1 Trang A4", "Tranh nét đen trắng, sơ đồ mũi tên & ô ly"],
+        math_vertical: ["🧮", "Phiếu Đặt Tính Rồi Tính", "Cộng, trừ, nhân, chia khung chữ T (Lớp 1–5)"],
+        math_clock: ["🕒", "Phiếu Xem Đồng Hồ Kim SVG", "Đọc giờ & vẽ kim đồng hồ chuẩn GDPT 2018"],
+        exam_15m: ["⏱️", "Đề kiểm tra 15 phút", "Gọn đúng 01 trang A4 · thang 10"],
         exam_term: ["📋", "Đề kiểm tra định kỳ", "Chuẩn Bộ GD&ĐT (thang 10 điểm)"],
+        exam_lop10: ["🎯", "Đề tuyển sinh Lớp 10", "Chuẩn Sở GD&ĐT · 40 câu · 60'"],
         vocab_games: ["🧩", "Trò chơi chữ", "Vừa chơi vừa học từ mới"],
         visual: ["🖼️", "Học bằng hình", "Hợp với bé lớp 1–2"],
-        exam_ioe: ["🏆", "Luyện thi IOE", "Chuẩn 200 câu · 30 phút · 2.000đ"],
+        exam_ioe: ["🏆", "Luyện thi IOE", "Chuẩn 40 câu · 30 phút · 400đ"],
         exam_cambridge: ["🎓", "Luyện Cambridge YLE", "Starters / Movers / Flyers (5 Khiên)"],
-        exam_thpt: ["🏫", "Đề thi THPT", "Trắc nghiệm A–D · 50 phút · thang 10"],
-        exam_toefl: ["🦅", "Luyện TOEFL", "Primary (A–C) / Junior (A–D)"],
-        exam_toeic: ["💼", "Luyện TOEIC L&R", "Chuẩn ETS 200 câu · 120' · 990đ"],
-        exam_hsk12: ["🏮", "Luyện HSK 1–2", "Trắc nghiệm có Pinyin · 200đ"],
-        exam_hsk34: ["🐉", "Luyện HSK 3–4", "Đọc & Viết chữ Hán · 300đ"],
+        exam_thpt: ["🏫", "Đề thi TN THPT", "40 câu trắc nghiệm A–D · 50' · thang 10"],
+        exam_toefl: ["🦅", "Đề thi TOEFL ETS", "Primary (36 câu) / Junior (42 câu)"],
+        exam_toeic: ["💼", "Đề thi TOEIC L&R", "Chuẩn ETS 50 câu · Đủ Part 1, 2, 5, 6, 7"],
+        exam_hsk12: ["🏮", "Đề thi HSK 1–2", "20 câu trắc nghiệm có Pinyin · 100đ"],
+        exam_hsk34: ["🐉", "Mở rộng HSK 3–4", "40 câu Đọc & Viết chữ Hán · 60'"],
         zh_tianzi: ["✍️", "Tập viết chữ Hán", "Viết vào ô chữ điền (田)"],
-        exam_jlpt: ["🌸", "Luyện JLPT N5–N4", "Trắc nghiệm 1–4 & câu ★ · 180đ"],
-        exam_jft: ["🗾", "Luyện JFT-Basic", "Chuẩn Tokutei A2 · 60' · 250đ"],
-        exam_topik: ["🌺", "Luyện TOPIK I", "Trắc nghiệm ①–④ · 100' · 200đ"],
-        exam_epstopik: ["👷", "Luyện EPS-TOPIK", "Trắc nghiệm ①–④ · 50' · 200đ"],
+        exam_jlpt: ["🌸", "Đề thi JLPT N5–N4", "35 câu trắc nghiệm 1–4 & câu ★ · 50'"],
+        exam_jft: ["🗾", "Đề thi JFT-Basic", "Chuẩn Tokutei A2 · 36 câu · 45'"],
+        exam_topik: ["🌺", "Đề thi TOPIK I", "40 câu trắc nghiệm ①–④ · 60' · 100đ"],
+        exam_epstopik: ["👷", "Đề thi EPS-TOPIK", "40 câu trắc nghiệm ①–④ · 50' · 200đ"],
         exam_trangnguyen: ["📜", "Trạng Nguyên Tiếng Việt", "Chuẩn 30 câu · 30 phút · 300đ"],
     };
-    // Sắp xếp tự nhiên theo số bài: "Unit 2" trước "Unit 10", Bài 1 lên đầu
-    const unitNum = u => { const m = String(u).match(/(\d+)/); return m ? parseInt(m[1], 10) : 9999; };
     const state = { lang: "", book: "", grade: "", unit: "", style: "" };
     let stepIdx = 0, root = null, lastFocus = null;
 
     const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
     const books = () => sortBooksForLanguage(state.lang, Object.keys(LANG_TREE[state.lang] || {}));
     const grades = () => Object.keys((LANG_TREE[state.lang] || {})[state.book] || {}).sort((a, b) => parseInt(a) - parseInt(b));
-    const units = () => [...((((LANG_TREE[state.lang] || {})[state.book] || {})[state.grade]) || [])]
-        .sort((a, b) => unitNum(a) - unitNum(b));
+    const units = () => (typeof sortUnitsNaturally === "function"
+        ? sortUnitsNaturally((((LANG_TREE[state.lang] || {})[state.book] || {})[state.grade]) || [])
+        : [...((((LANG_TREE[state.lang] || {})[state.book] || {})[state.grade]) || [])]);
     const styles = () => filterStylesFor(state.lang, state.book, state.grade);
     const isCert = () => isCertificationBook(state.book);
 
     // ---------- Định nghĩa các bước (câu chữ ngắn, thân quen) ----------
     const STEPS = [
         {
-            key: "lang", ask: "Bạn muốn học tiếng gì?", hint: "Chào bạn! 👋 Bấm vào một ô nhé.",
+            key: "lang", ask: "Bạn muốn học môn / ngôn ngữ gì?", hint: "Chào bạn! 👋 Bấm vào một ô nhé.",
             options: () => Object.keys(LANG_TREE).map(l => {
                 const name = langName(l);
                 return { value: l, greet: LANG_GREETING[name] || "🌏", title: name };
             }),
         },
         {
-            key: "book", ask: "Bạn học sách nào?", hint: "Là sách đang học ở lớp. Chưa biết thì hỏi bố mẹ hoặc thầy cô nhé!",
+            key: "book", ask: "Bạn chọn bộ sách hay chương trình nào?", hint: "Sách giáo khoa trên lớp hoặc chứng chỉ quốc tế.",
             options: () => books().map(b => {
                 const gs = Object.keys(LANG_TREE[state.lang][b] || {}).map(Number).sort((x, y) => x - y);
-                const range = isCertificationBook(b) ? "Luyện thi" : (gs.length > 1 ? `Lớp ${gs[0]}–${gs[gs.length - 1]}` : `Lớp ${gs[0]}`);
-                return { value: b, icon: "📘", title: b, desc: range };
+                let range = gs.length > 1 ? `Lớp ${gs[0]}–${gs[gs.length - 1]}` : `Lớp ${gs[0]}`;
+                if (b.includes("TOEIC")) range = "Mục tiêu 450+ → 800+";
+                else if (b.includes("TOEFL")) range = "Tiểu học & THCS";
+                else if (isCertificationBook(b)) range = "Luyện thi chứng chỉ";
+                return { value: b, icon: isCertificationBook(b) ? "🎓" : "📘", title: b, desc: range };
             }),
         },
         {
-            key: "grade", ask: () => isCert() ? "Bạn đang ở trình độ nào?" : "Bạn học lớp mấy?",
-            hint: () => isCert() ? "Chọn mức gần với bạn nhất nhé." : "Bấm vào số lớp của bạn.",
+            key: "grade", ask: () => isCert() ? "Bạn chọn mục tiêu / cấp độ nào?" : "Bạn học lớp mấy?",
+            hint: () => isCert() ? "Chọn cấp độ phù hợp với mục tiêu của bạn." : "Bấm vào khối lớp tương ứng.",
             options: () => grades().map(g => isCert()
                 ? { value: g, icon: "🎯", title: formatGradeLabel(state.book, g) }
-                : { value: g, big: g, title: `Lớp ${g}` }),
+                : { value: g, big: g, title: formatGradeLabel(state.book, g) }),
         },
         {
-            key: "unit", ask: "Hôm nay học bài nào?", hint: "⭐ là bài có sẵn nhiều câu hỏi hay.", list: true,
+            key: "unit", ask: () => isCert() ? "Chọn chuyên đề / bài học:" : "Hôm nay ôn bài nào?",
+            hint: "Các bài được sắp xếp đúng thứ tự từ Bài 1 trở đi.", list: true,
             options: () => units().map(u => ({
-                value: u, title: u, star: POOL_KEYS.has(`${state.book}|${state.grade}|${u}`),
+                value: u,
+                title: typeof formatUnitDisplayLabel === "function" ? formatUnitDisplayLabel(state.book, u) : u,
+                star: false,
             })),
         },
         {
-            key: "style", ask: "Bạn thích kiểu phiếu nào?", hint: "Chưa chắc thì chọn ô đầu tiên nhé.",
+            key: "style", ask: "Chọn mẫu phiếu hoặc cấu trúc đề:", hint: "Ô đầu tiên là mẫu đề khuyên dùng cho cấp độ này.",
             options: () => styles().map(st => {
                 const f = STYLE_FRIENDLY[st.value];
                 if (f) return { value: st.value, icon: f[0], title: f[1], desc: f[2] };
@@ -84,7 +95,7 @@
                 return { value: st.value, icon: m[1], title: m[2] };
             }),
         },
-        { key: "done", ask: "Xong rồi! 🎉", hint: "Bấm nút xanh để tạo phiếu nha." },
+        { key: "done", ask: "Sẵn sàng rồi! 🎉", hint: "Kiểm tra nhanh lựa chọn rồi bấm nút xanh bên dưới." },
     ];
 
     const textOf = v => (typeof v === "function" ? v() : v);
@@ -142,14 +153,16 @@
         const body = root.querySelector(".pw-body");
 
         if (step.key === "done") {
+            const isEx = String(state.style || "").startsWith("exam_");
+            const uDisp = typeof formatUnitDisplayLabel === "function" ? formatUnitDisplayLabel(state.book, state.unit) : state.unit;
             const chips = [["lang", "🗣️", langName(state.lang)], ["book", "📘", state.book],
-                ["grade", "🏷️", formatGradeLabel(state.book, state.grade)], ["unit", "📖", state.unit],
+                ["grade", "🏷️", formatGradeLabel(state.book, state.grade)], ["unit", "📖", uDisp],
                 ["style", "📄", (STYLE_FRIENDLY[state.style] || [])[1] || state.style]];
             body.innerHTML = `
                 <div class="pw-summary">${chips.map(([k, ic, v]) =>
                     `<button type="button" class="pw-chip" data-goto="${k}" title="Bấm để đổi">${ic} ${esc(v)} <span>✎</span></button>`).join("")}</div>
-                <button type="button" class="pw-go">✨ Tạo phiếu ngay</button>
-                <p class="pw-note">Phiếu có sẵn đáp án ở trang sau. In ra giấy là dùng được!</p>`;
+                <button type="button" class="pw-go">✨ ${isEx ? "Tạo đề thi ngay" : "Tạo phiếu bài tập ngay"}</button>
+                <p class="pw-note">Đầy đủ câu hỏi chuẩn A4 kèm tờ đáp án riêng ở cuối. Xuất PDF hoặc in giấy dùng ngay!</p>`;
             body.querySelectorAll(".pw-chip").forEach(c => c.addEventListener("click", () => {
                 stepIdx = STEPS.findIndex(s => s.key === c.dataset.goto); render();
             }));

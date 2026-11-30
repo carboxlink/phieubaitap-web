@@ -1,0 +1,62 @@
+/* =============================================================================
+   MATH PRACTICE PACK CSS (Prefix: .ex-mp- — Isolated per GEMINI.md Law 4)
+   - Phiếu Đặt tính rồi tính (Lớp 1–5) & Phiếu Xem đồng hồ kim SVG (Lớp 1–5).
+   ============================================================================= */
+.ex-mp-calc-grid {
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px 14px; margin-top: 8px;
+}
+.ex-mp-calc-box {
+    border: 1.5px dashed #cbd5e1; border-radius: 8px; padding: 8px 12px 10px;
+    background: #fff; break-inside: avoid; font-family: 'Courier New', Consolas, monospace;
+}
+.ex-mp-calc-num { font-size: 11px; font-weight: 800; color: #64748b; font-family: inherit; margin-bottom: 4px; }
+.ex-mp-vert {
+    display: grid; grid-template-columns: 20px 1fr; align-items: baseline;
+    font-size: 18px; font-weight: 800; color: #0f172a; line-height: 1.35;
+}
+.ex-mp-op { text-align: center; font-size: 17px; color: #1e293b; }
+.ex-mp-val { text-align: right; letter-spacing: 2px; }
+.ex-mp-line { grid-column: 1 / -1; border-top: 2px solid #0f172a; margin: 4px 0 2px; height: 24px; }
+.ex-mp-div {
+    display: grid; grid-template-columns: 1.1fr 0.9fr;
+    font-size: 18px; font-weight: 800; color: #0f172a; line-height: 1.35;
+}
+.ex-mp-div-left { border-right: 2px solid #0f172a; padding: 2px 8px 34px 2px; text-align: right; letter-spacing: 1.5px; }
+.ex-mp-div-right { display: flex; flex-direction: column; }
+.ex-mp-div-divisor { border-bottom: 2px solid #0f172a; padding: 2px 4px 3px 8px; text-align: left; letter-spacing: 1.5px; }
+.ex-mp-div-quot { min-height: 30px; }
+
+.ex-mp-two-col {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px 18px; margin-top: 6px; font-size: 13.5px;
+}
+.ex-mp-row-item {
+    border: 1px solid #cbd5e1; border-radius: 6px; padding: 6px 10px;
+    background: #fff; display: flex; align-items: center; justify-content: space-between;
+    break-inside: avoid;
+}
+.ex-mp-blank-box {
+    display: inline-block; min-width: 34px; height: 24px; border: 1.5px solid #0f172a;
+    border-radius: 5px; vertical-align: middle; margin: 0 4px; background: #f8fafc;
+}
+.ex-mp-sign-circle {
+    display: inline-block; width: 26px; height: 26px; border: 1.5px solid #0f172a;
+    border-radius: 999px; vertical-align: middle; margin: 0 6px; background: #fff;
+}
+
+.ex-mp-clock-grid {
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px 12px; margin-top: 8px;
+}
+.ex-mp-clock-card {
+    border: 1.5px solid #94a3b8; border-radius: 10px; padding: 8px 6px;
+    background: #fff; text-align: center; break-inside: avoid;
+}
+.ex-mp-clock-svg { width: 112px; height: 112px; display: block; margin: 0 auto 4px; }
+.ex-mp-clock-label { font-size: 12.5px; font-weight: 700; color: #0f172a; }
+.ex-mp-clock-ans { font-size: 12.5px; color: #334155; margin-top: 3px; font-weight: 600; }
+
+@media print {
+    .ex-mp-blank-box { background: #ffffff !important; }
+}

@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phòng Thi Trực Tuyến: {{ room.title }} ({{ room.room_code }}) | {{ brand_display }}</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/core@1.0.0-beta20/dist/css/tabler.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+    <link rel="stylesheet" href="/static/css/mobile-exam.css">
+    <style>
+        body {
+            background: #f1f5f9;
+            font-family: "Plus Jakarta Sans", "Lexend", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            color: #0f172a;
+        }
+
+        .exam-sticky-header {
+            position: sticky;
+            top: 0;
+            z-index: 1020;
+            background: #0f172a;
+            color: #ffffff;
+            box-shadow: 0 4px 20px rgba(15, 23, 42, 0.22);
+            border-bottom: 3px solid #2563eb;
+        }
+
+        .exam-timer-box {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 14px;
+            border-radius: 999px;
+            font-family: "JetBrains Mono", "Consolas", monospace;
+            font-size: 1.25rem;
+            font-weight: 800;
+            background: #1e293b;
+            color: #38bdf8;
+            border: 2px solid #38bdf8;
+            letter-spacing: 1px;
+        }
+
+        .exam-timer-box.is-warning {
+            background: #451a03;
+            color: #fbbf24;
+            border-color: #f59e0b;
+        }
+
+        .exam-timer-box.is-danger {
+            background: #7f1d1d;
+            color: #fecaca;
+            border-color: #ef4444;
+            animation: pulseDanger 0.9s infinite alternate;
+        }
+
+        @keyframes pulseDanger {
+            from {
+                transform: scale(1);
+            }
+
+            to {
+                transform: scale(1.05);
+            }
+        }
+
+        .exam-paper-card {
+            max-width: 860px;
+            margin: 24px auto;
+            background: #ffffff;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+            border: 1px solid #cbd5e1;
+            padding: 28px 32px;
+        }
+
+        .sec-heading {
+            background: #eff6ff;
+            border-left: 4px solid #2563eb;
+            padding: 8px 14px;
+            font-weight: 800;
+            font-size: 1rem;
+            color: #1e3a8a;
+            border-radius: 0 8px 8px 0;
+            margin-bottom: 14px;
+        }
+
+        .mcq-opt-btn {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            width: 100%;
+            text-align: left;
+            padding: 10px 14px;
+            border-radius: 10px;
+            border: 1.5px solid #cbd5e1;
+            background: #f8fafc;
+            font-weight: 600;
+            color: #1e293b;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+
+        .mcq-opt-btn:hover:not(:disabled) {
+            border-color: #3b82f6;
+            background: #eff6ff;
+        }
+
+        .mcq-opt-btn.is-picked {
+            border-color: #2563eb;
+            background: #dbeafe;
+            color: #1e3a8a;
+            box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.18);
+        }
+
+        .mcq-opt-btn.is-correct {
+            border-color: #16a34a !important;
+            background: #dcfce7 !important;
+            color: #14532d !important;
+        }
+
+        .mcq-opt-btn.is-wrong {
+            border-color: #dc2626 !important;
+            background: #fee2e2 !important;
+            color: #7f1d1d !important;
+        }
+
+        .exam-text-inp {
+            border: 1.5px solid #94a3b8;
+            border-radius: 8px;
+            padding: 7px 12px;
+            font-weight: 600;
+            color: #0f172a;
+            background: #ffffff;
+        }
+
+        .exam-text-inp:focus {
+            outline: none;
+            border-color: #2563eb;
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+        }
+
+        .exam-text-inp.is-correct {
+            border-color: #16a34a !important;
+            background: #f0fdf4 !important;
+            color: #15803d !important;
+        }
+
+        .exam-text-inp.is-wrong {
+            border-color: #dc2626 !important;
+            background: #fef2f2 !important;
+            color: #b91c1c !important;
+        }
+
+        [x-cloak] {
+            display: none !important;
+        }
+    </style>
+</head>
+
+<body x-data="studentExamRoomApp()">
+
+    {% if not room.is_open %}
+    <!-- =====================================================================
+         TRƯỜNG HỢP 1: GIÁO VIÊN ĐANG ẨN / TẠM KHÓA BÀI THI
+         ===================================================================== -->
+    <div class="container py-5" style="max-width: 580px;">
+        <div class="card shadow-lg border-0 text-center p-4">
+            <div class="mb-3">
+                <span class="avatar avatar-xl bg-amber-lt text-amber rounded-circle">
+                    <i class="ti ti-lock fs-1"></i>
+                </span>
+            </div>
+            <span class="badge bg-amber text-dark fw-extrabold mx-auto mb-2 px-3 py-1">
+                PHÒNG THI ĐANG TẠM ẨN / CHƯA ĐẾN GIỜ MỞ ĐỀ
+            </span>
+            <h2 class="fw-extrabold text-dark mb-1">{{ room.title }}</h2>
+            <p class="text-secondary fw-semibold mb-3">
+                Mã phòng: <code>{{ room.room_code }}</code> · Giáo viên: <strong>{{ room.teacher_name }}</strong>
+                {% if room.school_name %}({{ room.school_name }}){% endif %}
+            </p>
+            <div class="alert alert-warning bg-amber-lt border-0 text-dark fw-semibold text-start mb-4">
+                <i class="ti ti-info-circle me-1"></i>
+                Hiện tại Giáo viên đang <strong>ẩn bài thi</strong> hoặc <strong>đã khóa nhận bài</strong>. Em vui lòng
+                chờ hiệu lệnh mở đề từ Giáo viên rồi bấm nút tải lại bên dưới nhé!
+            </div>
+            <button type="button" class="btn btn-primary btn-lg fw-bold w-100" onclick="window.location.reload()">
+                <i class="ti ti-refresh me-1"></i>Tải lại trang khi Giáo viên mở đề
+            </button>
+        </div>
+    </div>
+
+    {% else %}
+    <!-- =====================================================================
+         TRƯỜNG HỢP 2: BÀI THI ĐANG MỞ — CỔNG ĐĂNG KÝ THÍ SINH & ĐỒNG HỒ THI
+         ===================================================================== -->
+
+    <!-- THANH ĐỒNG HỒ ĐẾM NGƯỢC KỲ THI CHÍNH THỨC (HIỆN KHI ĐANG THI / ĐÃ NỘP) -->
+    <header class="exam-sticky-header py-2 px-3" x-show="phase !== 'register'" x-cloak>
+        <div class="container-xl d-flex flex-wrap align-items-center justify-content-between gap-2"
+            style="max-width: 960px;">
+            <div>
+                <div class="fw-extrabold d-flex align-items-center gap-2" style="font-size: 0.95rem;">
+                    <span class="badge bg-blue text-white">Mã {{ room.exam_code }}</span>
+                    <span>{{ room.title }}</span>
+                </div>
+                <div class="small text-light opacity-75 fw-semibold">
+                    Thí sinh: <strong class="text-white" x-text="studentName"></strong>
+                    · Lớp: <strong class="text-white" x-text="studentClass"></strong>
+                    <span x-show="studentCode"> · SBD: <strong class="text-white" x-text="studentCode"></strong></span>
+                </div>
+            </div>
+
+            <div class="d-flex align-items-center gap-3">
+                <div class="text-end d-none d-sm-block">
+                    <div class="small text-light opacity-75">Tiến độ làm bài</div>
+                    <div class="fw-extrabold text-info">
+                        <span x-text="answeredCount">0</span> / {{ total_questions }} câu
+                    </div>
+                </div>
+
+                <!-- ĐỒNG HỒ ĐẾM NGƯỢC KỸ THUẬT SỐ -->
+                <div class="exam-timer-box"
+                    :class="{ 'is-warning': timeLimitSec > 0 && remainingSec <= 120 && remainingSec > 30, 'is-danger': timeLimitSec > 0 && remainingSec <= 30 }">
+                    <i class="ti ti-alarm"></i>
+                    <span id="exam-countdown-display" x-text="formattedTimer">15:00</span>
+                </div>
+
+                <button type="button" id="btn-submit-exam" class="btn btn-success fw-extrabold px-3 shadow-sm"
+                    x-show="phase === 'testing'" :disabled="submitting" @click="submitExam(false)">
+                    <i class="ti ti-send me-1"></i>
+                    <span x-text="submitting ? 'Đang nộp...' : 'NỘP BÀI THI'">NỘP BÀI THI</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- BƯỚC 1: PHẦN ĐIỀN THÔNG TIN HỌC SINH THAM GIA THI TRƯỚC KHI BẤM GIỜ -->
+    <div class="container py-4" style="max-width: 620px;" x-show="phase === 'register'">
+        <div class="card shadow-lg border-0 overflow-hidden">
+            <div class="bg-primary text-white p-4">
+                <div class="d-flex align-items-center justify-content-between mb-2">
+                    <span class="badge bg-white text-primary fw-extrabold px-2 py-1">
+                        <i class="ti ti-certificate me-1"></i>PHÒNG THI TRỰC TUYẾN CHÍNH THỨC
+                    </span>
+                    <span class="badge bg-blue-lt text-white fw-bold">Mã phòng: {{ room.room_code }}</span>
+                </div>
+                <h1 class="h2 fw-extrabold m-0">{{ room.title }}</h1>
+                <div class="mt-1 opacity-90 fw-semibold small">
+                    {{ room.book_series }} — Khối {{ room.grade }} · Mã đề: <strong>{{ room.exam_code }}</strong>
+                </div>
+            </div>
+
+            <div class="card-body p-4">
+                <!-- Thông số kỳ thi -->
+                <div class="row g-2 mb-3 text-center">
+                    <div class="col-4">
+                        <div class="p-2 rounded bg-light border">
+                            <div class="text-secondary small fw-bold">Giáo viên ra đề</div>
+                            <div class="fw-extrabold text-dark mt-1">{{ room.teacher_name }}</div>
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="p-2 rounded bg-light border">
+                            <div class="text-secondary small fw-bold">Số lượng câu hỏi</div>
+                            <div class="fw-extrabold text-primary mt-1">{{ total_questions }} câu</div>
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="p-2 rounded bg-amber-lt border border-warning">
+                            <div class="text-secondary small fw-bold">Thời gian làm bài</div>
+                            <div class="fw-extrabold text-dark mt-1">
+                                {% if room.time_limit_minutes > 0 %}
+                                ⏱️ {{ room.time_limit_minutes }} phút
+                                {% else %}
+                                ♾️ Tự do
+                                {% endif %}
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                {% if room.note %}
+                <div class="alert alert-info bg-blue-lt border-0 py-2 px-3 mb-3 text-dark small fw-semibold">
+                    <i class="ti ti-message-circle-2 text-blue me-1"></i>
+                    <strong>Lời dặn của Giáo viên:</strong> {{ room.note }}
+                </div>
+                {% endif %}
+
+                <h4 class="fw-extrabold text-dark mb-3">
+                    <i class="ti ti-id-badge-2 text-primary me-1"></i>Thông tin học sinh tham gia thi
+                </h4>
+
+                <div class="mb-3">
+                    <label class="form-label fw-bold" for="inp-student-name">
+                        1. Họ và tên học sinh <span class="text-danger">*</span>
+                    </label>
+                    <input type="text" id="inp-student-name" class="form-control form-control-lg fw-bold"
+                        x-model="studentName" maxlength="150" placeholder="Nhập đầy đủ Họ và tên (VD: Nguyễn Minh Anh)"
+                        required>
+                </div>
+
+                <div class="row g-2 mb-3">
+                    <div class="col-sm-6">
+                        <label class="form-label fw-bold" for="inp-student-class">
+                            2. Lớp <span class="text-danger">*</span>
+                        </label>
+                        <input type="text" id="inp-student-class" class="form-control form-control-lg fw-bold"
+                            x-model="studentClass" maxlength="60" placeholder="VD: 6A1, 3B..." required>
+                    </div>
+                    <div class="col-sm-6">
+                        <label class="form-label fw-bold" for="inp-student-code">
+                            3. Số báo danh / STT trong lớp
+                        </label>
+                        <input type="text" id="inp-student-code" class="form-control form-control-lg fw-semibold"
+                            x-model="studentCode" maxlength="40" placeholder="VD: SBD 12 (Nếu có)">
+                    </div>
+                </div>
+
+                <div id="reg-error-box" class="alert alert-danger py-2 px-3 mb-3 small fw-bold" x-show="regError"
+                    x-text="regError" x-cloak></div>
+
+                <div class="alert alert-warning bg-amber-lt border-0 py-2 px-3 mb-3 text-dark small fw-semibold">
+                    <i class="ti ti-clock-play me-1"></i>
+                    <strong>Quy chế phòng thi:</strong> Ngay khi bấm nút bắt đầu bên dưới, đề thi sẽ mở ra và
+                    <strong>đồng hồ đếm ngược sẽ bắt đầu chạy</strong>. Khi hết giờ, hệ thống sẽ tự động thu bài và gửi
+                    kết quả về tài khoản của Giáo viên.
+                </div>
+
+                <button type="button" id="btn-start-exam"
+                    class="btn btn-primary btn-lg w-100 fw-extrabold shadow-sm py-3" @click="startOfficialExam()">
+                    <i class="ti ti-player-play-filled me-1"></i>
+                    XÁC NHẬN THÔNG TIN &amp; BẮT ĐẦU TÍNH GIỜ LÀM BÀI
+                </button>
+
+                <div class="mt-3 pt-2 border-top text-secondary" style="font-size: 0.76rem; line-height: 1.45;">
+                    <i class="ti ti-user-shield text-success me-1"></i>
+                    <strong>Bảo vệ dữ liệu học sinh (Điều 20 NĐ 13/2023/NĐ-CP):</strong> Thông tin Họ tên &amp; Lớp của
+                    học sinh chỉ được thu thập theo ủy quyền của Giáo viên/Phụ huynh để chấm điểm bài kiểm tra này,
+                    tuyệt đối không dùng cho quảng cáo hay chia sẻ cho bên thứ ba. <a href="/phap-ly#bao-mat"
+                        target="_blank" class="fw-bold text-primary">Xem Chính sách bảo mật</a>.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- BƯỚC 2 & 3: TỜ ĐỀ THI CHÍNH THỨC & PHIẾU BÁO ĐIỂM SAU KHI NỘP -->
+    <main class="container-xl pb-5" style="padding-bottom: 110px !important;" x-show="phase !== 'register'" x-cloak>
+
+        <!-- PHIẾU BÁO ĐIỂM SAU KHI NỘP BÀI -->
+        <div id="exam-result-banner" class="card border-success shadow-lg my-4 mx-auto"
+            style="max-width: 860px; border-width: 2px;" x-show="phase === 'submitted'" x-cloak>
+            <div class="card-body p-4">
+                <div class="d-flex flex-wrap align-items-center justify-content-between gap-3">
+                    <div>
+                        <span class="badge bg-green text-white fw-extrabold px-3 py-1 mb-2">
+                            <i class="ti ti-circle-check me-1"></i>ĐÃ GỬI KẾT QUẢ VỀ TÀI KHOẢN GIÁO VIÊN {{
+                            room.teacher_name | upper }}
+                        </span>
+                        <h2 class="fw-extrabold text-dark m-0">
+                            Thí sinh: <span x-text="studentName"></span> (<span x-text="studentClass"></span>)
+                        </h2>
+                        <div class="text-secondary fw-semibold mt-1">
+                            Thời gian hoàn thành: <strong x-text="formattedDuration"></strong>
+                            · Hình thức nộp: <strong
+                                x-text="autoSubmitted ? 'Hết giờ tự động thu bài' : 'Nộp bài chủ động'"></strong>
+                        </div>
+                    </div>
+                    <div class="text-center p-3 rounded-3 bg-green-lt border border-success" style="min-width: 190px;">
+                        <div class="small fw-bold text-uppercase text-success">ĐIỂM SỐ CHÍNH THỨC</div>
+                        <div class="display-5 fw-extrabold text-success my-1">
+                            <span id="final-score-10" x-text="resultData ? resultData.score_10 : '0'">0</span><span
+                                class="fs-2">/10</span>
+                        </div>
+                        <div class="badge bg-green text-white fw-bold">
+                            Đúng <span id="final-correct-count" x-text="resultData ? resultData.correct : 0">0</span> /
+                            <span x-text="resultData ? resultData.total : {{ total_questions }}">{{ total_questions
+                                }}</span> câu
+                        </div>
+                    </div>
+                </div>
+                {% if room.allow_review_answers %}
+                <div class="alert alert-info bg-blue-lt border-0 mt-3 mb-0 py-2 px-3 small fw-semibold text-dark">
+                    <i class="ti ti-eye-check me-1"></i>
+                    Em có thể kéo xuống dưới để xem chi tiết các câu trả lời <strong>Đúng (Màu xanh)</strong> và
+                    <strong>Chưa đúng (Màu đỏ kèm đáp án chuẩn)</strong>.
+                </div>
+                {% else %}
+                <div class="alert alert-secondary border-0 mt-3 mb-0 py-2 px-3 small fw-semibold text-dark">
+                    <i class="ti ti-shield-lock me-1"></i>
+                    Kết quả chi tiết từng câu đã được lưu vào bảng điểm của Giáo viên <strong>{{ room.teacher_name
+                        }}</strong>.
+                </div>
+                {% endif %}
+            </div>
+        </div>
+
+        <!-- TỜ BÀI THI TƯƠNG TÁC (ZERO ANSWER LEAKAGE — AUTO MOBILE-FIRST LAYOUT) -->
+        <div class="exam-paper-card" id="student-exam-paper">
+            <!-- Thanh chuyển đổi giao diện Điện thoại (Từng phần / Cuộn thẻ) vs Máy tính -->
+            <div class="mob-mode-switcher" x-show="phase === 'testing'">
+                <div class="d-flex flex-wrap align-items-center gap-2">
+                    <span class="badge bg-blue text-white flex-shrink-0"><i class="ti ti-device-mobile me-1"></i>Chế độ
+                        Điện thoại</span>
+                    <span class="small fw-bold text-dark">Tự động tối ưu thao tác chạm (Không dùng cấu trúc A4)</span>
+                </div>
+                <div class="mob-mode-pills">
+                    <button type="button" id="btn-mode-step" class="mob-mode-pill"
+                        :class="{ 'is-active': viewMode === 'step' }" @click="setViewMode('step')">
+                        📱 Làm từng phần (<span x-text="activePartIndex + 1">1</span>/<span
+                            x-text="totalParts">1</span>)
+                    </button>
+                    <button type="button" id="btn-mode-scroll" class="mob-mode-pill"
+                        :class="{ 'is-active': viewMode === 'scroll' }" @click="setViewMode('scroll')">
+                        📜 Xem toàn đề
+                    </button>
+                </div>
+            </div>
+
+            <div class="d-flex flex-wrap justify-content-between align-items-start border-bottom pb-3 mb-4 gap-2">
+                <div>
+                    <div class="text-secondary fw-bold small text-uppercase">
+                        {{ room.school_name or 'PHÒNG KHẢO THÍ & KIỂM TRA TRỰC TUYẾN' }} — GV: {{ room.teacher_name }}
+                    </div>
+                    <h2 class="fw-extrabold text-dark m-0 mt-1">{{ room.title | replace('UNIT 1:', 'BỘ ĐỀ SỐ 01:') | replace('UNIT 2:', 'BỘ ĐỀ SỐ 02:') | replace('Unit 1:', 'Bộ đề số 01:') | replace('Unit 2:', 'Bộ đề số 02:') | replace('(PART 1 & 2)', '(FULL TEST L&R)') | replace('(Part 1 & 2)', '(Full Test L&R)') }}</h2>
+                    <div class="text-secondary small fw-semibold mt-1">
+                        Chương trình: {{ room.book_series }} — {{ 'Mục tiêu TOEIC' if 'TOEIC' in room.book_series else ('Cấp độ ' ~ room.grade if ('TOEFL' in room.book_series or 'IELTS' in room.book_series or 'Cambridge' in room.book_series) else 'Khối ' ~ room.grade) }} | {{ room.unit_name | replace('Unit 1:', 'Bộ đề số 01:') | replace('Unit 2:', 'Bộ đề số 02:') | replace('Step 1:', 'Bộ đề số 01:') | replace('Step 2:', 'Bộ đề số 02:') | replace('(Part 1 & 2)', '(Full Test L&R)') }}
+                    </div>
+                </div>
+                <div class="badge bg-dark text-white px-3 py-2 fs-5 fw-extrabold">
+                    MÃ ĐỀ: {{ room.exam_code }}
+                </div>
+            </div>
+
+            {% if worksheet.tracing_section %}
+            <div class="mb-4 exam-part-block" data-part-title="Part 1. Từ vựng & Phát âm">
+                <div class="sec-heading">Part 1. Vocabulary &amp; Pronunciation (Chạm vào biểu tượng loa 🔊 để nghe phát âm)
+                </div>
+                <div class="row g-2">
+                    {% for item in worksheet.tracing_section %}
+                    <div class="col-md-4 col-sm-6">
+                        <div class="p-2 rounded border bg-light d-flex align-items-center justify-content-between">
+                            <div>
+                                <strong class="text-dark">{{ item.word }}</strong>
+                                <span class="text-secondary small">{{ item.phonetic }} <span x-show="phase === 'submitted'" x-cloak>({{ item.meaning_vi }})</span></span>
+                            </div>
+                            <button type="button" class="btn btn-sm btn-outline-primary py-0 px-2"
+                                data-text="{{ item.word }}" onclick="speakWord(this.dataset.text)">🔊</button>
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+            {% endif %}
+
+            {% if worksheet.matching_section %}
+            <div class="mb-4 exam-part-block" data-part-title="Part 2. Ghép câu tương ứng">
+                <div class="sec-heading">Part 2. Match Column A with Column B (Chạm chọn câu trả lời đúng tương ứng)
+                </div>
+
+                <!-- Bố cục Thẻ Chạm Điện Thoại (H5P Mobile Tap-to-Match — không cần kéo ngang bảng 3 cột) -->
+                <div class="mob-match-cards">
+                    {% for pair in worksheet.matching_section %}
+                    <div class="mob-match-card" data-mob-match-id="{{ pair.id }}">
+                        <div class="fw-extrabold text-dark mb-2 d-flex align-items-center justify-content-between">
+                            <span><span class="badge bg-blue-lt text-blue me-1">Câu {{ pair.id }}</span> {{
+                                pair.left_column_word }}</span>
+                            <button type="button" class="btn btn-sm btn-ghost-primary py-0 px-2"
+                                data-text="{{ pair.left_column_word }}"
+                                onclick="speakWord(this.dataset.text)">🔊</button>
+                        </div>
+                        <div class="small text-secondary fw-bold mb-1">Chạm chọn câu ghép đúng:</div>
+                        {% for opt_pair in worksheet.matching_section %}
+                        {% set opt_letter = opt_pair.right_column_match.split('.', 1)[0].strip() %}
+                        <button type="button" class="mob-match-opt-btn" data-match-letter="{{ opt_letter }}"
+                            :disabled="phase === 'submitted'"
+                            onclick="window.PBTMobileExam && PBTMobileExam.pickMobileMatch(this, '{{ pair.id }}', '{{ opt_letter }}')">
+                            <span class="badge bg-white text-dark border fw-extrabold">{{ opt_letter }}</span>
+                            <span>{{ opt_pair.right_column_match.split('.', 1)[-1].strip() }}</span>
+                        </button>
+                        {% endfor %}
+                    </div>
+                    {% endfor %}
+                </div>
+
+                <!-- Bảng 3 cột truyền thống cho màn hình Máy tính (ẩn trên Điện thoại) -->
+                <div class="table-responsive desktop-matching-table">
+                    <table class="table table-bordered align-middle mb-0">
+                        <thead class="bg-light">
+                            <tr>
+                                <th style="width: 44%;">Cột A (Câu hỏi)</th>
+                                <th style="width: 16%; text-align: center;">Chọn đáp án</th>
+                                <th style="width: 40%;">Cột B (Phương án ghép)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for pair in worksheet.matching_section %}
+                            <tr>
+                                <td class="fw-semibold">
+                                    <strong>{{ pair.id }}.</strong> {{ pair.left_column_word }}
+                                    <button type="button" class="btn btn-sm btn-ghost-primary py-0 px-1 ms-1"
+                                        data-text="{{ pair.left_column_word }}"
+                                        onclick="speakWord(this.dataset.text)">🔊</button>
+                                </td>
+                                <td class="text-center">
+                                    <select
+                                        class="form-select form-select-sm fw-extrabold text-center exam-text-inp er-ans-inp"
+                                        data-q-sec="matching" data-q-id="{{ pair.id }}"
+                                        :disabled="phase === 'submitted'" @change="refreshProgress()">
+                                        <option value="">-- Chọn --</option>
+                                        <option value="A">A</option>
+                                        <option value="B">B</option>
+                                        <option value="C">C</option>
+                                        <option value="D">D</option>
+                                    </select>
+                                    <div class="small fw-bold text-danger mt-1 d-none er-expected-hint"
+                                        id="hint-matching-{{ pair.id }}"></div>
+                                </td>
+                                <td class="fw-semibold text-secondary">{{ pair.right_column_match }}</td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            {% endif %}
+
+            {% if worksheet.mcq_section %}
+            <div class="mb-4 exam-part-block" data-part-title="Part 3. Trắc nghiệm A/B/C/D">
+                <div class="sec-heading">Part 3. Multiple Choice (Chọn phương án đúng A, B, C hoặc D)</div>
+                {% set letters = ['A', 'B', 'C', 'D'] %}
+                <div class="d-grid gap-3">
+                    {% for q in worksheet.mcq_section %}
+                    <div class="p-3 rounded-3 border bg-white er-mcq-card" data-q-sec="mcq" data-q-id="{{ q.id }}">
+                        <div class="fw-bold text-dark mb-2" style="font-size: 1rem;">
+                            <span class="badge bg-blue-lt text-blue me-1">Câu {{ q.id }}</span>
+                            <span>{{ q.question_stem }}</span>
+                        </div>
+                        <div class="row g-2">
+                            {% for opt in q.options %}
+                            <div class="col-sm-6">
+                                <button type="button" class="mcq-opt-btn" data-opt-letter="{{ letters[loop.index0] }}"
+                                    :disabled="phase === 'submitted'" @click="pickMcqOption($event.currentTarget)">
+                                    <span class="badge bg-white text-dark border fw-extrabold">{{ letters[loop.index0]
+                                        }}</span>
+                                    <span>{{ opt }}</span>
+                                </button>
+                            </div>
+                            {% endfor %}
+                        </div>
+                        <div class="small fw-semibold text-primary mt-2 d-none er-mcq-explain"
+                            id="explain-mcq-{{ q.id }}"></div>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+            {% endif %}
+
+            {% if worksheet.fill_blank_section and worksheet.fill_blank_section.questions %}
+            <div class="mb-4 exam-part-block" data-part-title="Part 4. Điền từ vào chỗ trống">
+                <div class="sec-heading">Part 4. Fill in the Blanks (Chạm từ gợi ý hoặc nhập từ vào chỗ trống)</div>
+                {% if worksheet.fill_blank_section.word_bank %}
+                <div class="p-2 mb-3 rounded border bg-amber-lt fw-bold text-dark">
+                    <span class="badge bg-amber text-dark me-2">Word Bank (Từ gợi ý):</span>
+                    {% for w in worksheet.fill_blank_section.word_bank %}
+                    <code class="fs-4 text-dark mx-1">{{ w }}</code>{% if not loop.last %} · {% endif %}
+                    {% endfor %}
+                </div>
+                {% endif %}
+                <div class="d-grid gap-3">
+                    {% for item in worksheet.fill_blank_section.questions %}
+                    <div class="p-3 rounded-3 border bg-light">
+                        <div class="fw-bold text-dark mb-2">
+                            <strong>{{ item.id }}.</strong> {{ item.sentence_with_blank }}
+                        </div>
+                        <div class="d-flex flex-wrap align-items-center gap-2">
+                            <input type="text" class="exam-text-inp er-ans-inp" style="min-width: 210px;"
+                                data-q-sec="fill" data-q-id="{{ item.id }}" :disabled="phase === 'submitted'"
+                                @input="refreshProgress()" placeholder="Chạm từ bên dưới hoặc gõ...">
+                            <span class="small fw-bold text-danger d-none er-expected-hint"
+                                id="hint-fill-{{ item.id }}"></span>
+                        </div>
+                        {% if worksheet.fill_blank_section.word_bank %}
+                        <div class="mob-wordbank-chips">
+                            {% for w in worksheet.fill_blank_section.word_bank %}
+                            <button type="button" class="mob-wb-chip" :disabled="phase === 'submitted'"
+                                onclick="window.PBTMobileExam && PBTMobileExam.tapWordBankChip(this, '{{ item.id }}', '{{ w }}')">
+                                + {{ w }}
+                            </button>
+                            {% endfor %}
+                        </div>
+                        {% endif %}
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+            {% endif %}
+
+            {% if worksheet.scramble_section %}
+            <div class="mb-4 exam-part-block" data-part-title="Part 5. Sắp xếp từ thành câu">
+                <div class="sec-heading">Part 5. Reorder the Words (Chạm lần lượt các thẻ từ bên dưới để ghép câu như
+                    Duolingo)</div>
+                <div class="d-grid gap-3">
+                    {% for item in worksheet.scramble_section %}
+                    <div class="p-3 rounded-3 border bg-light">
+                        <div class="fw-bold text-dark mb-1">
+                            <strong>{{ item.id }}.</strong> {{ item.scrambled_text }}
+                        </div>
+                        <!-- Khay thẻ từ chạm ghép câu kiểu Duolingo -->
+                        <div class="mob-scram-tokens" data-q-id="{{ item.id }}"
+                            data-raw-scrambled="{{ item.scrambled_text }}"></div>
+                        <input type="text" class="form-control exam-text-inp er-ans-inp" data-q-sec="scramble"
+                            data-q-id="{{ item.id }}" :disabled="phase === 'submitted'" @input="refreshProgress()"
+                            placeholder="Chạm các thẻ từ phía trên hoặc gõ câu hoàn chỉnh...">
+                        <div class="small fw-bold text-danger mt-1 d-none er-expected-hint"
+                            id="hint-scramble-{{ item.id }}"></div>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+            {% endif %}
+
+            {% if worksheet.reading_section %}
+            <div class="mb-4 exam-part-block" data-part-title="Part 6. Đọc hiểu đoạn văn">
+                <div class="sec-heading d-flex align-items-center justify-content-between">
+                    <span>Part 6. Reading: {{ worksheet.reading_section.passage_title }} (Đọc đoạn văn và trả lời câu
+                        hỏi)</span>
+                    <button type="button" class="btn btn-sm btn-primary py-0 px-2"
+                        data-text="{{ worksheet.reading_section.passage_text }}"
+                        onclick="speakWord(this.dataset.text)">🔊 Nghe bài đọc</button>
+                </div>
+                <div class="p-3 rounded border bg-light mb-3 fw-semibold" style="line-height: 1.7; font-size: 1rem;">
+                    {{ worksheet.reading_section.passage_text }}
+                </div>
+                <div class="d-grid gap-3">
+                    {% for rq in worksheet.reading_section.questions %}
+                    <div class="p-3 rounded border bg-white">
+                        <div class="fw-bold text-dark mb-2">
+                            <strong>{{ rq.id }}.</strong> {{ rq.question }}
+                        </div>
+                        <input type="text" class="form-control exam-text-inp er-ans-inp" data-q-sec="reading"
+                            data-q-id="{{ rq.id }}" :disabled="phase === 'submitted'" @input="refreshProgress()"
+                            placeholder="Nhập câu trả lời của em...">
+                        <div class="small fw-bold text-danger mt-1 d-none er-expected-hint"
+                            id="hint-reading-{{ rq.id }}"></div>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+            {% endif %}
+
+            <!-- CHÂN TỜ BÀI THI: NÚT NỘP BÀI CHÍNH THỨC (HIỆN KHI XEM TOÀN ĐỀ) -->
+            <div class="border-top pt-3 mt-4 flex-wrap align-items-center justify-content-between gap-2"
+                :class="(phase === 'testing' && viewMode !== 'step') ? 'd-flex' : 'd-none'">
+                <div class="text-secondary fw-semibold small">
+                    <i class="ti ti-shield-check text-success me-1"></i>
+                    Đã hoàn thành <strong x-text="answeredCount">0</strong> / <strong>{{ total_questions }}</strong> câu
+                    hỏi. Hãy kiểm tra kỹ trước khi bấm Nộp bài!
+                </div>
+                <button type="button" id="btn-submit-exam-bottom"
+                    class="btn btn-success btn-lg fw-extrabold px-4 shadow-sm" :disabled="submitting"
+                    @click="submitExam(false)">
+                    <i class="ti ti-send me-1"></i>NỘP BÀI THI &amp; GỬI KẾT QUẢ CHO GIÁO VIÊN
+                </button>
+            </div>
+        </div>
+
+        <!-- THANH ĐIỀU HƯỚNG NGÓN CÁI DƯỚI ĐÁY MÀN HÌNH ĐIỆN THOẠI (MOODLE / SURVEYJS STEPPER BAR) -->
+        <div class="mob-sticky-bottom-bar" x-show="phase === 'testing' && viewMode === 'step'" x-cloak>
+            <div class="container-xl d-flex align-items-center justify-content-between gap-2" style="max-width: 860px;">
+                <button type="button" class="btn btn-outline-secondary fw-bold px-3" :disabled="activePartIndex <= 0"
+                    @click="prevPart()">
+                    <i class="ti ti-chevron-left me-1"></i>Phần trước
+                </button>
+                <div class="text-center">
+                    <div class="fw-extrabold text-primary small" x-text="activePartTitle">Part 1</div>
+                    <div class="text-secondary" style="font-size: 0.75rem;">
+                        Đã làm <strong x-text="answeredCount">0</strong>/{{ total_questions }} câu
+                    </div>
+                </div>
+                <button type="button" class="btn btn-primary fw-extrabold px-3"
+                    x-show="activePartIndex < totalParts - 1" @click="nextPart()">
+                    Phần tiếp <i class="ti ti-chevron-right ms-1"></i>
+                </button>
+                <button type="button" class="btn btn-success fw-extrabold px-3"
+                    x-show="activePartIndex >= totalParts - 1" :disabled="submitting" @click="submitExam(false)">
+                    <i class="ti ti-send me-1"></i>Nộp bài
+                </button>
+            </div>
+        </div>
+    </main>
+    {% endif %}
+
+    <script>
+        window.SPEECH_LANG = "{{ speech_lang | default('en-US') }}";
+    </script>
+    <script src="/print_engine/voice.js"></script>
+    <script src="/static/js/mobile-exam.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.3/dist/cdn.min.js"></script>
+    <script>
+        function studentExamRoomApp() {
+            const roomCode = "{{ room.room_code }}";
+            const limitMinutes = Number({{ room.time_limit_minutes | default(15) }});
+        const totalLimitSec = limitMinutes > 0 ? limitMinutes * 60 : 0;
+        const storageKey = "pbt_exam_session_" + roomCode;
+
+        return {
+            phase: "register",
+            studentName: "",
+            studentClass: "{{ room.class_name or '' }}",
+            studentCode: "",
+            regError: "",
+            timeLimitSec: totalLimitSec,
+            remainingSec: totalLimitSec,
+            elapsedSec: 0,
+            timerHandle: null,
+            answeredCount: 0,
+            submitting: false,
+            autoSubmitted: false,
+            resultData: null,
+            viewMode: window.innerWidth < 768 ? "step" : "scroll",
+            activePartIndex: 0,
+            totalParts: 1,
+            activePartTitle: "Phần 1",
+
+            get formattedTimer() {
+                if (this.timeLimitSec <= 0) {
+                    const m = String(Math.floor(this.elapsedSec / 60)).padStart(2, "0");
+                    const s = String(this.elapsedSec % 60).padStart(2, "0");
+                    return `${m}:${s}`;
+                }
+                const rem = Math.max(0, this.remainingSec);
+                const m = String(Math.floor(rem / 60)).padStart(2, "0");
+                const s = String(rem % 60).padStart(2, "0");
+                return `${m}:${s}`;
+            },
+
+            get formattedDuration() {
+                const d = this.resultData ? Number(this.resultData.duration_seconds || this.elapsedSec) : this.elapsedSec;
+                const m = Math.floor(d / 60);
+                const s = d % 60;
+                return m > 0 ? `${m} phút ${s} giây` : `${s} giây`;
+            },
+
+            init() {
+                if (window.PBTMobileExam) {
+                    window.PBTMobileExam.initScrambleTokenBuilders();
+                }
+                this.$nextTick(() => this.syncPartVisibility());
+                try {
+                    const saved = JSON.parse(sessionStorage.getItem(storageKey) || "null");
+                    if (saved && saved.phase === "testing" && saved.studentName) {
+                        this.studentName = saved.studentName;
+                        this.studentClass = saved.studentClass || this.studentClass;
+                        this.studentCode = saved.studentCode || "";
+                        const spent = Math.max(0, Math.floor((Date.now() - saved.startedAt) / 1000));
+                        this.elapsedSec = spent;
+                        if (this.timeLimitSec > 0) {
+                            this.remainingSec = Math.max(0, this.timeLimitSec - spent);
+                        }
+                        this.phase = "testing";
+                        this.startTicker(saved.startedAt);
+                        this.$nextTick(() => this.syncPartVisibility());
+                    }
+                } catch (_e) { }
+            },
+
+            setViewMode(mode) {
+                this.viewMode = mode;
+                if (window.PBTMobileExam) {
+                    window.PBTMobileExam.syncBodyMobileClass(mode === "step");
+                }
+                this.syncPartVisibility();
+            },
+
+            syncPartVisibility() {
+                const blocks = Array.from(document.querySelectorAll(".exam-part-block"));
+                this.totalParts = Math.max(1, blocks.length);
+                if (this.activePartIndex >= blocks.length) this.activePartIndex = 0;
+                const showAll = this.viewMode !== "step" || this.phase === "submitted";
+                blocks.forEach((el, idx) => {
+                    el.style.display = (showAll || idx === this.activePartIndex) ? "" : "none";
+                    if (idx === this.activePartIndex) {
+                        this.activePartTitle = el.dataset.partTitle || ("Phần " + (idx + 1));
+                    }
+                });
+            },
+
+            nextPart() {
+                if (this.activePartIndex < this.totalParts - 1) {
+                    this.activePartIndex += 1;
+                    this.syncPartVisibility();
+                    window.scrollTo({ top: 0, behavior: "smooth" });
+                }
+            },
+
+            prevPart() {
+                if (this.activePartIndex > 0) {
+                    this.activePartIndex -= 1;
+                    this.syncPartVisibility();
+                    window.scrollTo({ top: 0, behavior: "smooth" });
+                }
+            },
+
+            startOfficialExam() {
+                this.regError = "";
+                const cleanName = (this.studentName || "").trim();
+                const cleanClass = (this.studentClass || "").trim();
+                if (cleanName.length < 2) {
+                    this.regError = "Vui lòng nhập đầy đủ Họ và tên học sinh trước khi vào thi!";
+                    return;
+                }
+                if (!cleanClass) {
+                    this.regError = "Vui lòng nhập tên Lớp của em (ví dụ: 6A1, 3B...)!";
+                    return;
+                }
+                const startedAt = Date.now();
+                this.elapsedSec = 0;
+                this.remainingSec = this.timeLimitSec;
+                this.phase = "testing";
+                try {
+                    sessionStorage.setItem(storageKey, JSON.stringify({
+                        phase: "testing",
+                        studentName: cleanName,
+                        studentClass: cleanClass,
+                        studentCode: (this.studentCode || "").trim(),
+                        startedAt: startedAt
+                    }));
+                } catch (_e) { }
+                this.startTicker(startedAt);
+                this.$nextTick(() => this.syncPartVisibility());
+                window.scrollTo({ top: 0, behavior: "smooth" });
+            },
+
+            startTicker(startedAt) {
+                if (this.timerHandle) clearInterval(this.timerHandle);
+                this.timerHandle = setInterval(() => {
+                    if (this.phase !== "testing") {
+                        clearInterval(this.timerHandle);
+                        return;
+                    }
+                    const spent = Math.max(1, Math.floor((Date.now() - startedAt) / 1000));
+                    this.elapsedSec = spent;
+                    if (this.timeLimitSec > 0) {
+                        this.remainingSec = Math.max(0, this.timeLimitSec - spent);
+                        if (this.remainingSec <= 0) {
+                            clearInterval(this.timerHandle);
+                            this.submitExam(true);
+                        }
+                    }
+                }, 1000);
+            },
+
+            pickMcqOption(btnEl) {
+                if (this.phase !== "testing") return;
+                const card = btnEl.closest(".er-mcq-card");
+                if (!card) return;
+                card.querySelectorAll(".mcq-opt-btn").forEach(b => b.classList.remove("is-picked"));
+                btnEl.classList.add("is-picked");
+                card.dataset.studentVal = btnEl.dataset.optLetter || "";
+                this.refreshProgress();
+            },
+
+            collectAnswers() {
+                const answers = { matching: {}, mcq: {}, fill: {}, scramble: {}, reading: {} };
+                document.querySelectorAll(".er-ans-inp[data-q-sec][data-q-id]").forEach(inp => {
+                    const sec = inp.dataset.qSec;
+                    const qid = inp.dataset.qId;
+                    const val = (inp.value || "").trim();
+                    if (answers[sec] && val) answers[sec][qid] = val;
+                });
+                document.querySelectorAll(".er-mcq-card[data-q-id]").forEach(card => {
+                    const qid = card.dataset.qId;
+                    if (card.dataset.studentVal) answers.mcq[qid] = card.dataset.studentVal;
+                });
+                return answers;
+            },
+
+            refreshProgress() {
+                const ans = this.collectAnswers();
+                let count = 0;
+                Object.values(ans).forEach(secObj => {
+                    count += Object.keys(secObj || {}).length;
+                });
+                this.answeredCount = count;
+            },
+
+            async submitExam(isAutoTimeout) {
+                if (this.submitting || this.phase === "submitted") return;
+                this.submitting = true;
+                this.autoSubmitted = Boolean(isAutoTimeout);
+                if (this.timerHandle) clearInterval(this.timerHandle);
+
+                try {
+                    const payload = {
+                        student_name: (this.studentName || "").trim(),
+                        student_class: (this.studentClass || "").trim(),
+                        student_code: (this.studentCode || "").trim(),
+                        answers: this.collectAnswers(),
+                        duration_seconds: Math.max(1, this.elapsedSec),
+                        auto_submitted: Boolean(isAutoTimeout)
+                    };
+                    const res = await fetch(`/api/exam-rooms/${roomCode}/submit`, {
+                        method: "POST",
+                        headers: { "Content-Type": "application/json" },
+                        body: JSON.stringify(payload)
+                    });
+                    const data = await res.json();
+                    if (!res.ok || !data.ok) {
+                        alert(data.detail || "Không thể nộp bài lúc này. Vui lòng thử lại!");
+                        this.submitting = false;
+                        return;
+                    }
+                    this.resultData = data;
+                    this.phase = "submitted";
+                    this.viewMode = "scroll";
+                    this.syncPartVisibility();
+                    try { sessionStorage.removeItem(storageKey); } catch (_e) { }
+                    if (data.allow_review_answers && data.details) {
+                        this.renderAnswerReview(data.details);
+                    }
+                    window.scrollTo({ top: 0, behavior: "smooth" });
+                } catch (_err) {
+                    alert("Lỗi kết nối mạng khi nộp bài. Em vui lòng bấm Nộp bài lại nhé!");
+                } finally {
+                    this.submitting = false;
+                }
+            },
+
+            renderAnswerReview(details) {
+                document.querySelectorAll(".er-ans-inp[data-q-sec][data-q-id]").forEach(inp => {
+                    const sec = inp.dataset.qSec;
+                    const qid = inp.dataset.qId;
+                    const row = (details[sec] || {})[qid];
+                    if (!row) return;
+                    inp.classList.add(row.is_correct ? "is-correct" : "is-wrong");
+                    if (!row.is_correct && row.expected) {
+                        const hint = document.getElementById(`hint-${sec}-${qid}`);
+                        if (hint) {
+                            hint.textContent = "Đáp án đúng: " + row.expected;
+                            hint.classList.remove("d-none");
+                        }
+                    }
+                });
+                document.querySelectorAll(".er-mcq-card[data-q-id]").forEach(card => {
+                    const qid = card.dataset.qId;
+                    const row = (details.mcq || {})[qid];
+                    if (!row) return;
+                    card.querySelectorAll(".mcq-opt-btn").forEach(btn => {
+                        const letter = btn.dataset.optLetter;
+                        if (letter === row.expected) btn.classList.add("is-correct");
+                        else if (btn.classList.contains("is-picked") && !row.is_correct) btn.classList.add("is-wrong");
+                    });
+                    if (row.explanation_vi) {
+                        const exp = document.getElementById(`explain-mcq-${qid}`);
+                        if (exp) {
+                            exp.textContent = "💡 Giải thích: " + row.explanation_vi;
+                            exp.classList.remove("d-none");
+                        }
+                    }
+                });
+            }
+        };
+        }
+    </script>
+</body>
+
+</html>

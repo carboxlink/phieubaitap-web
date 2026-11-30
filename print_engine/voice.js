@@ -1,197 +1,279 @@
 /* =============================================================================
-   PBT VOICE — ĐỌC TO ĐA NGÔN NGỮ (Web Speech API của trình duyệt, 0đ, không tải server)
+   PBT HYBRID VOICE ENGINE — KOKORO v1.0 (EN/JA/KO/ZH) + VIENEU-TTS (VI)
    -----------------------------------------------------------------------------
-   Văn bản trong đề thường TRỘN nhiều thứ tiếng:
-     "저는 ___ 사람입니다. (Tôi là người Việt Nam)."  /  "本 (ほん)"  /  "(Xin lỗi - duìbuqǐ)"
-   -> Tách theo chữ viết: Hangul=ko, Kana=ja, Hán=zh (hoặc ja nếu đề tiếng Nhật), Latin có
-      dấu tiếng Việt=vi, Latin thường=ngôn ngữ của đề. Mỗi đoạn đọc bằng ĐÚNG giọng của nó.
-   -> Bỏ qua: chỗ trống "____", phiên âm IPA /.../, pinyin/romaji trong ngoặc, furigana lặp.
+   - Thay thế hoàn toàn giọng đọc robot của trình duyệt bằng Hybrid Neural TTS
+     chạy cục bộ trên Server (/api/tts/generate) xuất MP3 96kbps chuẩn Loudnorm.
+   - Hỗ trợ đúng 5 ngôn ngữ: Tiếng Anh (en), Tiếng Nhật (ja), Tiếng Hàn (ko),
+     Tiếng Việt (vi), Tiếng Trung (zh) & tự động đọc song ngữ Việt – Ngoại.
    ============================================================================= */
 (function (root) {
-    const VI = "ăâđêôơưãẽĩõũỹảẻỉỏủỷạẹịọụỵằắẳẵặầấẩẫậềếểễệồốổỗộờớởỡợừứửữựĂÂĐÊÔƠƯ";
-    const RE_VI = new RegExp(`[${VI}]`, "i");
-    const RE_PINYIN = /[āēīōūǎěǐǒǔǖǘǚǜü]/i;
-    const LANG_NAME = { en: "Tiếng Anh", zh: "Tiếng Trung", ja: "Tiếng Nhật", ko: "Tiếng Hàn", vi: "Tiếng Việt", fr: "Tiếng Pháp" };
-    const LANG_TAG = { en: "en-US", zh: "zh-CN", ja: "ja-JP", ko: "ko-KR", vi: "vi-VN", fr: "fr-FR" };
-    const SAMPLE = { en: "Hello! How are you?", zh: "你好！", ja: "こんにちは。", ko: "안녕하세요?", vi: "Xin chào các bạn!", fr: "Bonjour !" };
-    const RATES = { slow: 0.7, normal: 0.9, fast: 1.05 };
-
-    function charKind(ch) {
-        const c = ch.codePointAt(0);
-        if ((c >= 0xAC00 && c <= 0xD7AF) || (c >= 0x1100 && c <= 0x11FF) || (c >= 0x3130 && c <= 0x318F)) return "ko";
-        if ((c >= 0x3040 && c <= 0x30FF) || (c >= 0x31F0 && c <= 0x31FF)) return "kana";
-        if ((c >= 0x3400 && c <= 0x9FFF) || (c >= 0xF900 && c <= 0xFAFF)) return "han";
-        if (/\p{L}/u.test(ch)) return "latin";
-        return "other";                                     // số, dấu câu, khoảng trắng
-    }
-
-    /** Một cụm chữ Latin thuộc tiếng nào (hoặc null = bỏ qua vì là phiên âm). */
-    function latinLang(txt, base, inParens) {
-        const hasVi = RE_VI.test(txt), hasPy = RE_PINYIN.test(txt);
-        // Dấu sắc/huyền/nặng thường (á à í...) không có trong romaji/romanization Hàn -> là tiếng Việt;
-        // riêng đề tiếng Trung thì pinyin cũng dùng các dấu này -> chỉ nhận là Việt khi có >= 2 từ
-        const hasAccent = /[áàíìúùóòéèýỳ]/i.test(txt);
-        if (hasVi && !hasPy) return "vi";
-        if (hasPy) return null;                              // pinyin: đã có chữ Hán đọc rồi
-        if (hasAccent && (base !== "zh" || txt.trim().split(/\s+/).length >= 2)) return "vi";
-        if (base === "vi") return "vi";
-        if (base === "en" || base === "fr") return inParens ? "vi" : base;   // ngoặc = nghĩa tiếng Việt
-        if (inParens) return null;                           // romaji / romanization: "hon", "keom-pyu-teo"
-        return txt.replace(/[^\p{L}]/gu, "").length <= 2 ? null : "vi";      // nhãn "A:", "B:"
-    }
-
-    function runsOf(text, base, inParens) {
-        const out = [];
-        let cur = null, pending = "";
-        for (const ch of text) {
-            const k = charKind(ch);
-            if (k === "other") { if (cur) cur.text += ch; else pending += ch; continue; }
-            const lang = k === "ko" ? "ko" : k === "kana" ? "ja" : k === "han" ? (base === "ja" ? "ja" : "zh") : "latin";
-            if (cur && cur.kind === lang) { cur.text += ch; continue; }
-            cur = { kind: lang, text: pending + ch };
-            pending = "";
-            out.push(cur);
-        }
-        return out.map(r => ({ lang: r.kind === "latin" ? latinLang(r.text, base, inParens) : r.kind, text: r.text }));
-    }
-
-    /** Tách văn bản thành [{lang, text}] theo đúng thứ tiếng; đã lọc phần không cần đọc. */
-    function segment(text, baseTag) {
-        const base = String(baseTag || "en").slice(0, 2).toLowerCase();
-        const clean = String(text || "")
-            .replace(/\/[^/\n]*[ˈˌəɪʊæʌɔːθðŋʃʒ][^/\n]*\//g, " ")   // IPA /ˈmjuː.zɪk/
-            .replace(/_{2,}|\.{4,}|…+/g, " , ")                    // chỗ trống -> ngắt nhịp
-            .replace(/(\p{L})\s*\/\s*(?=\p{L})/gu, "$1, ")           // "ngày/đêm" -> "ngày, đêm"
-            .replace(/[➔→⟶]/g, " ");
-        const parts = clean.split(/(\([^()]*\)|（[^（）]*）)/);
-        let segs = [];
-        parts.forEach(p => {
-            if (!p) return;
-            const paren = /^[(（].*[)）]$/.test(p);
-            if (!paren) { segs.push(...runsOf(p, base, false)); return; }
-            const inner = p.slice(1, -1);
-            const prev = segs[segs.length - 1];
-            // Furigana: "本 (ほん)" -> không đọc lặp phần kana trong ngoặc
-            if (base === "ja" && /^[\u3040-\u30FF\s]+$/.test(inner) && prev && prev.lang === "ja") return;
-            inner.split(/\s+[-–]\s+/).forEach(piece => segs.push(...runsOf(piece, base, true)));
-        });
-        segs = segs.filter(s => s.lang && /[\p{L}\p{N}]/u.test(s.text));
-        const merged = [];
-        segs.forEach(s => {
-            const last = merged[merged.length - 1];
-            if (last && last.lang === s.lang) last.text += " " + s.text; else merged.push({ ...s });
-        });
-        return merged.map(s => ({ lang: s.lang, text: s.text.replace(/\s+/g, " ").replace(/^[\s,.;:!?。，、！？：；]+/, "").trim() }))
-            .filter(s => /[\p{L}\p{N}]/u.test(s.text));
-    }
-
-    // ---------------------------------------------------------------- phần trình duyệt
-    if (typeof window === "undefined") { root.PBTVoiceCore = { segment }; return; }
-    const synth = window.speechSynthesis;
-    const store = {
-        get rate() { return localStorage.getItem("pbt_voice_rate") || "normal"; },
-        set rate(v) { localStorage.setItem("pbt_voice_rate", v); },
-        get readVi() { return localStorage.getItem("pbt_voice_vi") !== "0"; },
-        set readVi(v) { localStorage.setItem("pbt_voice_vi", v ? "1" : "0"); },
+    const SUPPORTED_LANGS = ["en", "ja", "ko", "vi", "zh"];
+    const LANG_NAME = {
+        en: "Tiếng Anh (English)",
+        ja: "Tiếng Nhật (日本語)",
+        ko: "Tiếng Hàn (한국어)",
+        vi: "Tiếng Việt",
+        zh: "Tiếng Trung (中文)"
     };
-    let base = "en", token = 0, queue = [], warned = new Set(), stopBtn = null;
 
-    function bestVoice(lang) {
-        const all = synth ? synth.getVoices() : [];
-        if (!all.length) return undefined;                  // chưa biết (trình duyệt chưa nạp danh sách)
-        const want = LANG_TAG[lang].toLowerCase(), pre = lang;
-        const norm = v => v.lang.replace("_", "-").toLowerCase();
-        let c = all.filter(v => norm(v) === want);
-        if (!c.length) c = all.filter(v => norm(v).startsWith(pre));
-        if (!c.length) return null;
-        const score = v => (/natural|neural|online|premium|enhanced/i.test(v.name) ? 3 : 0)
-            + (/google|microsoft/i.test(v.name) ? 1 : 0) + (v.default ? 0.5 : 0);
-        return c.sort((a, b) => score(b) - score(a))[0];
+    const VOICE_CATALOG = {
+        en: [
+            { id: "en_female_warm", label: "Cô giáo giọng Mỹ (Ấm áp, chuẩn bản xứ)", sample: "Number 1. Listen carefully and circle the word: elephant." },
+            { id: "en_female_uk", label: "Cô giáo giọng Anh – Anh (Chuẩn SGK / Cambridge)", sample: "Hello class! Today we are learning Unit 4: Our Bodies." },
+            { id: "en_male_clear", label: "Thầy giáo giọng Mỹ – Anh (Trầm rõ)", sample: "Good morning! Please listen to the dialogue and choose the correct answer." }
+        ],
+        ja: [
+            { id: "jf_alpha", label: "Cô giáo giọng Nhật chuẩn Tokyo", sample: "こんにちは。次の文を読んで、正しい答えを選んでください。" },
+            { id: "jm_kumo", label: "Thầy giáo giọng Nhật trầm rõ", sample: "はじめまして。わたしはベトナムから来ました。" }
+        ],
+        ko: [
+            { id: "kf_sarah", label: "Cô giáo giọng Hàn chuẩn Seoul", sample: "안녕하세요? 다음을 잘 듣고 알맞은 것을 고르십시오." },
+            { id: "km_kevin", label: "Thầy giáo giọng Hàn rõ chữ", sample: "반갑습니다. 오늘 한국어 발음을 연습해 봅시다." }
+        ],
+        vi: [
+            { id: "vi_female_north", label: "Cô giáo Tiếng Việt (Giọng Miền Bắc)", sample: "Các em hãy lắng nghe thật kỹ và khoanh tròn vào đáp án đúng nhé." },
+            { id: "vi_female_south", label: "Cô giáo Tiếng Việt (Giọng Miền Nam)", sample: "Chào các em, hôm nay cô trò mình cùng luyện đọc bài tập tiếng Việt nhé." },
+            { id: "vi_male_north", label: "Thầy giáo Tiếng Việt (Giọng Miền Bắc)", sample: "Đọc đoạn văn sau và trả lời các câu hỏi bên dưới." }
+        ],
+        zh: [
+            { id: "zf_xiaobei", label: "Cô giáo giọng Bắc Kinh chuẩn", sample: "你好！请听录音，选择正确的答案。" },
+            { id: "zm_yunjian", label: "Thầy giáo giọng Phổ thông chuẩn", sample: "千里之行，始于足下。我们一起学习汉语吧。" }
+        ]
+    };
+
+    const SPEED_PRESETS = [
+        { value: "0.88", label: "🐢 Chậm rãi — Tiểu học" },
+        { value: "0.96", label: "🙂 Tốc độ chuẩn — THCS / THPT / Luyện thi" }
+    ];
+
+    function normalizeLang(rawTag) {
+        const s = String(rawTag || "en").toLowerCase();
+        if (s.startsWith("ja") || s.includes("nhật") || s.includes("日本")) return "ja";
+        if (s.startsWith("ko") || s.includes("hàn") || s.includes("한국")) return "ko";
+        if (s.startsWith("vi") || s.includes("việt")) return "vi";
+        if (s.startsWith("zh") || s.startsWith("cmn") || s.includes("trung") || s.includes("中文")) return "zh";
+        return "en";
     }
+
+    if (typeof window === "undefined") {
+        root.PBTVoiceCore = { normalizeLang, VOICE_CATALOG };
+        return;
+    }
+
+    let currentLang = "en";
+    let currentGrade = 3;
+    let activeAudio = null;
+    let playToken = 0;
+    let stopBtn = null;
+    const urlMemoryCache = new Map();
+
+    const store = {
+        getVoice(lang) {
+            const lg = normalizeLang(lang || currentLang);
+            if (lg === "en") return "en_female_warm";
+            const saved = localStorage.getItem(`pbt_tts_voice_${lg}`);
+            const list = VOICE_CATALOG[lg] || VOICE_CATALOG.en;
+            return (saved && list.some(v => v.id === saved)) ? saved : list[0].id;
+        },
+        setVoice(lang, voiceId) {
+            localStorage.setItem(`pbt_tts_voice_${normalizeLang(lang || currentLang)}`, voiceId);
+        },
+        getSpeed(gradeOverride) {
+            const g = Number(gradeOverride || currentGrade || 3);
+            return g <= 5 ? 0.88 : 0.96;
+        },
+        setSpeed(val) {
+            localStorage.setItem("pbt_tts_playback_rate", String(val));
+        },
+        getPlaybackRate() {
+            const saved = parseFloat(localStorage.getItem("pbt_tts_playback_rate") || "1.0");
+            return (saved === 0.85 || saved === 1.0) ? saved : 1.0;
+        },
+        setPlaybackRate(val) {
+            const r = parseFloat(val);
+            const safe = (r === 0.85 || r === 1.0) ? r : 1.0;
+            localStorage.setItem("pbt_tts_playback_rate", safe.toFixed(2));
+            if (activeAudio) activeAudio.playbackRate = safe;
+        }
+    };
 
     function toast(msg) {
         let t = document.getElementById("vc-toast");
-        if (!t) { t = document.createElement("div"); t.id = "vc-toast"; t.className = "vc-toast no-print"; t.setAttribute("role", "status"); document.body.appendChild(t); }
-        t.textContent = msg; t.hidden = false;
-        clearTimeout(t._h); t._h = setTimeout(() => { t.hidden = true; }, 6000);
+        if (!t) {
+            t = document.createElement("div");
+            t.id = "vc-toast";
+            t.className = "vc-toast no-print d-print-none";
+            t.setAttribute("role", "status");
+            document.body.appendChild(t);
+        }
+        t.textContent = msg;
+        t.hidden = false;
+        clearTimeout(t._h);
+        t._h = setTimeout(() => { t.hidden = true; }, 4500);
     }
-    function setSpeaking(on) {
+
+    function setSpeakingState(on, statusLabel) {
         if (!stopBtn) {
             stopBtn = document.createElement("button");
-            stopBtn.type = "button"; stopBtn.className = "vc-stop no-print"; stopBtn.textContent = "⏹ Dừng đọc";
-            stopBtn.addEventListener("click", stop); document.body.appendChild(stopBtn);
+            stopBtn.type = "button";
+            stopBtn.className = "vc-stop no-print d-print-none";
+            stopBtn.textContent = "⏹ Dừng đọc";
+            stopBtn.addEventListener("click", stop);
+            document.body.appendChild(stopBtn);
         }
         stopBtn.hidden = !on;
-    }
-
-    function plan(text, gapAfter) {
-        const items = [];
-        segment(text, base).forEach(seg => {
-            if (seg.lang === "vi" && base !== "vi" && !store.readVi) return;
-            const voice = bestVoice(seg.lang);
-            if (voice === null) {
-                if (!warned.has(seg.lang)) { warned.add(seg.lang); toast(`Máy này chưa có giọng đọc ${LANG_NAME[seg.lang]}. Mở "🔊 Giọng đọc" để xem cách cài.`); }
-                if (seg.lang !== base) return;               // tiếng Việt đọc bằng giọng ngoại -> bỏ qua cho đỡ sai
-            }
-            // Câu dài đọc từng câu: tránh lỗi trình duyệt tự ngắt khi đọc quá ~15 giây
-            seg.text.split(/(?<=[.!?。！？])\s*/).filter(s => /[\p{L}\p{N}]/u.test(s)).forEach(sentence =>
-                items.push({ text: sentence, lang: LANG_TAG[seg.lang], voice, gap: 120 }));
+        document.querySelectorAll("[data-tts-preview-btn]").forEach(btn => {
+            btn.disabled = Boolean(on && statusLabel === "loading");
+            const lbl = btn.querySelector("[data-tts-preview-label]");
+            if (lbl) lbl.textContent = on ? (statusLabel === "loading" ? "Đang tạo giọng..." : "Đang phát...") : "Nghe thử giọng";
         });
-        if (items.length) items[items.length - 1].gap = gapAfter;
-        return items;
-    }
-    function play(t) {
-        if (t !== token) return;
-        const it = queue.shift();
-        if (!it) { setSpeaking(false); return; }
-        const u = new SpeechSynthesisUtterance(it.text);
-        u.lang = it.lang;
-        if (it.voice) u.voice = it.voice;
-        u.rate = RATES[store.rate] || 0.9;
-        u.onend = u.onerror = () => setTimeout(() => play(t), it.gap);
-        synth.speak(u);
-    }
-    function stop() { token++; queue = []; if (synth) synth.cancel(); setSpeaking(false); }
-    /** Đọc 1 đoạn hoặc cả danh sách (mỗi mục cách nhau gapMs). */
-    function speak(textOrList, gapMs = 700) {
-        if (!synth) { toast("Trình duyệt này không hỗ trợ đọc to. Hãy thử Chrome, Edge hoặc Safari."); return; }
-        stop();
-        const list = Array.isArray(textOrList) ? textOrList : [textOrList];
-        queue = list.flatMap(x => plan(x, gapMs));
-        if (!queue.length) return;
-        setSpeaking(true);
-        play(token);
     }
 
-    // ---------------------------------------------------------------- bảng cài đặt
-    const HELP = "Máy tính Windows: dùng trình duyệt Edge (có sẵn giọng đọc nhiều thứ tiếng), hoặc vào Cài đặt → Thời gian & ngôn ngữ → Giọng nói để thêm giọng. " +
-        "Điện thoại Android: Cài đặt → tìm \"Chuyển văn bản thành giọng nói\" → tải thêm dữ liệu giọng. iPhone: Cài đặt → Trợ năng → Nội dung được đọc → Giọng nói.";
+    function stop() {
+        playToken++;
+        if (activeAudio) {
+            try { activeAudio.pause(); activeAudio.currentTime = 0; } catch (e) { }
+            activeAudio = null;
+        }
+        if ("speechSynthesis" in window) {
+            try { window.speechSynthesis.cancel(); } catch (e) { }
+        }
+        setSpeakingState(false);
+    }
+
+    async function requestSynthesizedUrl(text, opts = {}) {
+        const lang = normalizeLang(opts.language || currentLang);
+        const voiceId = lang === "en" ? "en_female_warm" : (opts.voice_id || store.getVoice(lang));
+        const grade = Number(opts.grade || currentGrade || 3);
+        const speed = Number(opts.speed || store.getSpeed(grade));
+        const cacheKey = `${text.trim()}|${lang}|${voiceId}|${speed.toFixed(2)}|${grade}`;
+        if (urlMemoryCache.has(cacheKey)) return urlMemoryCache.get(cacheKey);
+        const resp = await fetch("/api/tts/generate", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ text: text.trim(), language: lang, voice_id: voiceId, grade, speed })
+        });
+        if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+        const data = await resp.json();
+        if (data && data.audio_url) {
+            urlMemoryCache.set(cacheKey, data.audio_url);
+            return data.audio_url;
+        }
+        throw new Error("Missing audio_url");
+    }
+
+    function playSingleAudioUrl(url, token) {
+        return new Promise((resolve, reject) => {
+            if (token !== playToken) { resolve(); return; }
+            const audio = new Audio(url);
+            audio.playbackRate = store.getPlaybackRate();
+            activeAudio = audio;
+            setSpeakingState(true, "playing");
+            audio.onended = () => { activeAudio = null; resolve(); };
+            audio.onerror = (err) => { activeAudio = null; reject(err); };
+            const p = audio.play();
+            if (p && typeof p.catch === "function") p.catch(reject);
+        });
+    }
+    async function speak(textOrList, gapMs = 550, opts = {}) {
+        const list = (Array.isArray(textOrList) ? textOrList : [textOrList])
+            .map(x => String(x || "").trim()).filter(Boolean);
+        if (!list.length) return;
+        stop();
+        const myToken = playToken;
+        setSpeakingState(true, "loading");
+        try {
+            for (let i = 0; i < list.length; i++) {
+                if (myToken !== playToken) break;
+                const url = await requestSynthesizedUrl(list[i], opts);
+                if (myToken !== playToken) break;
+                await playSingleAudioUrl(url, myToken);
+                if (i < list.length - 1 && myToken === playToken) {
+                    await new Promise(r => setTimeout(r, gapMs));
+                }
+            }
+        } catch (err) {
+            if ("speechSynthesis" in window && list.length) {
+                try {
+                    window.speechSynthesis.cancel();
+                    const u = new SpeechSynthesisUtterance(list.join(". "));
+                    u.lang = currentLang === "vi" ? "vi-VN" : (currentLang === "ja" ? "ja-JP" : (currentLang === "ko" ? "ko-KR" : (currentLang === "zh" ? "zh-CN" : "en-US")));
+                    u.rate = Number(opts.speed || store.getSpeed() || 0.92);
+                    window.speechSynthesis.speak(u);
+                } catch (_e) {
+                    toast("Không thể phát âm thanh từ máy chủ, vui lòng thử lại.");
+                }
+            } else {
+                toast("Không thể phát âm thanh từ máy chủ, vui lòng thử lại.");
+            }
+        } finally {
+            if (myToken === playToken) setSpeakingState(false);
+        }
+    }
+
+    function previewVoice(customLang, customVoiceId, customSpeed) {
+        const lg = normalizeLang(customLang || currentLang);
+        const vid = customVoiceId || store.getVoice(lg);
+        const spd = customSpeed || store.getSpeed();
+        const allVoices = Object.values(VOICE_CATALOG).flat();
+        const found = allVoices.find(v => v.id === vid) || (VOICE_CATALOG[lg] || VOICE_CATALOG.en)[0];
+        const sampleLang = vid.startsWith("vi_") ? "vi" : lg;
+        return speak(found.sample, 400, { language: sampleLang, voice_id: vid, speed: spd });
+    }
+
+    function syncSidebarVoiceControls() {
+        const selSpeed = document.getElementById("sel-tts-speed");
+        if (selSpeed) selSpeed.value = store.getPlaybackRate().toFixed(2);
+    }
+
     function mountSettings(el) {
         if (!el) return;
-        const langs = [base].concat(base !== "vi" ? ["vi"] : []);
-        const render = () => {
-            const rows = langs.map(l => {
-                const v = bestVoice(l);
-                const st = v === undefined ? "⏳ đang kiểm tra…" : v ? `✅ ${v.name}` : "⚠️ Máy chưa có giọng đọc này";
-                return `<li><b>${LANG_NAME[l]}</b> <span>${st}</span> <button type="button" class="vc-try" data-l="${l}">▶ Nghe thử</button></li>`;
-            }).join("");
-            el.innerHTML = `
-                <div class="vc-row"><span>Tốc độ:</span>${Object.keys(RATES).map(k =>
-                    `<button type="button" class="vc-rate${store.rate === k ? " is-on" : ""}" data-r="${k}">${{ slow: "🐢 Chậm", normal: "🙂 Vừa", fast: "🐇 Nhanh" }[k]}</button>`).join("")}</div>
-                ${base !== "vi" ? `<label class="vc-row"><input type="checkbox" class="vc-vi" ${store.readVi ? "checked" : ""}> Đọc cả phần nghĩa tiếng Việt</label>` : ""}
-                <ul class="vc-list">${rows}</ul>
-                <details class="vc-help"><summary>Không nghe được tiếng? Xem cách cài giọng đọc</summary><p>${HELP}</p></details>`;
-            el.querySelectorAll(".vc-rate").forEach(b => b.addEventListener("click", () => { store.rate = b.dataset.r; render(); }));
-            el.querySelector(".vc-vi")?.addEventListener("change", e => { store.readVi = e.target.checked; });
-            el.querySelectorAll(".vc-try").forEach(b => b.addEventListener("click", () => speak(SAMPLE[b.dataset.l])));
-        };
-        render();
-        if (synth) synth.addEventListener?.("voiceschanged", render);
-        setTimeout(render, 1500);
+        const curRate = store.getPlaybackRate().toFixed(2);
+        const ratePresets = [
+            { value: "1.00", label: "🙂 Chuẩn (1.0x)" },
+            { value: "0.85", label: "🐢 Chậm rãi (0.85x)" }
+        ];
+        el.innerHTML = `
+            <div class="vc-row">
+                <span class="small fw-bold me-1">🎧 Giọng đọc chuẩn bản xứ (đã tạo sẵn)</span>
+                <button type="button" class="vc-try" data-tts-preview-btn>▶ <span data-tts-preview-label>Nghe thử giọng</span></button>
+            </div>
+            <div class="vc-row mb-0">
+                <label class="small fw-bold me-1">Tốc độ phát:</label>
+                ${ratePresets.map(s => `<button type="button" class="vc-rate${curRate === s.value ? " is-on" : ""}" data-spd="${s.value}">${s.label}</button>`).join("")}
+            </div>`;
+        el.querySelectorAll(".vc-rate").forEach(btn => btn.addEventListener("click", () => {
+            store.setPlaybackRate(btn.dataset.spd);
+            syncSidebarVoiceControls();
+            mountSettings(el);
+        }));
+        el.querySelector("[data-tts-preview-btn]")?.addEventListener("click", () => {
+            previewVoice("en", "en_female_warm", store.getSpeed());
+        });
     }
 
     root.PBTVoice = {
-        init(baseTag) { base = String(baseTag || "en").slice(0, 2).toLowerCase(); if (!LANG_TAG[base]) base = "en"; synth && synth.getVoices(); },
-        speak, stop, segment, mountSettings, bestVoice,
+        init(baseTag, gradeVal) {
+            currentLang = normalizeLang(baseTag);
+            if (gradeVal !== undefined && gradeVal !== null && String(gradeVal).trim() !== "") {
+                const g = parseInt(String(gradeVal), 10);
+                if (!isNaN(g)) currentGrade = g;
+            }
+            if (!SUPPORTED_LANGS.includes(currentLang)) currentLang = "en";
+            syncSidebarVoiceControls();
+        },
+        speak, stop, previewVoice, mountSettings,
+        setVoice(vId) { store.setVoice(currentLang, vId); },
+        setSpeed(spd) { store.setPlaybackRate(spd); },
+        setPlaybackRate(r) { store.setPlaybackRate(r); },
+        getVoice() { return store.getVoice(currentLang); },
+        getSpeed() { return store.getSpeed(); },
+        syncSidebarVoiceControls
     };
+    root.speakWord = function (text) {
+        const lg = root.SPEECH_LANG || root.CURRENT_LANG || "en-US";
+        root.PBTVoice.init(lg, root.CURRENT_GRADE);
+        return root.PBTVoice.speak(text);
+    };
+    root.speakText = root.speakWord;
 })(typeof window !== "undefined" ? window : globalThis);

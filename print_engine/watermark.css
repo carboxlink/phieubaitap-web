@@ -1,0 +1,233 @@
+/* ==========================================================================
+   WATERMARK CSS — HÌNH CHÌM A4 THÔNG MINH & BẢNG ĐIỀU KHIỂN FREE / VIP
+   --------------------------------------------------------------------------
+   - 3 kiểu hiển thị: diagonal (chéo chuẩn), tiled (lưới chống sao chép),
+     footer_brand (dòng thương hiệu nhẹ cuối trang).
+   - Độ mờ điều khiển qua biến CSS --wm-opacity (mặc định 0.08, VIP 0.04..0.20)
+     đảm bảo in đen trắng / photocopy câu hỏi luôn sắc nét 100%.
+   ========================================================================== */
+
+/* --- 1. Kiểu Chéo giữa trang (diagonal — mặc định cho cả Free & VIP) --- */
+.a4-watermark-layer[data-wm-style="diagonal"] .wm-diagonal-wrap {
+    transform: rotate(-38deg);
+    text-align: center;
+    max-width: 92%;
+    padding: 0 12px;
+    pointer-events: none;
+    user-select: none;
+}
+
+.wm-diagonal-main {
+    font-family: 'Be Vietnam Pro', 'Plus Jakarta Sans', 'Lexend', sans-serif;
+    font-size: clamp(2.2rem, 5vw, 3.6rem);
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    line-height: 1.18;
+    color: rgba(15, 23, 42, var(--wm-opacity, 0.08)) !important;
+    word-break: break-word;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+}
+
+.wm-diagonal-sub {
+    display: block;
+    margin-top: 8px;
+    font-family: 'Be Vietnam Pro', 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.92rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: rgba(15, 23, 42, var(--wm-opacity, 0.08)) !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+}
+
+.wm-diagonal-vip-parallel {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 4px 14px;
+    border-radius: 999px;
+    border: 1.5px dashed rgba(180, 83, 9, calc(var(--wm-opacity, 0.08) * 2.1));
+    background: rgba(254, 243, 199, 0.22);
+    font-family: 'Be Vietnam Pro', 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    color: rgba(180, 83, 9, calc(var(--wm-opacity, 0.08) * 2.3)) !important;
+}
+
+/* --- 2. Kiểu Lưới lặp lại chống sao chép (tiled — Bảo mật cao cho VIP) --- */
+.a4-watermark-layer[data-wm-style="tiled"] .wm-tiled-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    width: 114%;
+    height: 108%;
+    place-items: center;
+    gap: 10px;
+    pointer-events: none;
+    user-select: none;
+}
+
+.wm-tile-item {
+    transform: rotate(-34deg);
+    font-family: 'Be Vietnam Pro', 'Plus Jakarta Sans', sans-serif;
+    font-size: 1.02rem;
+    font-weight: 800;
+    letter-spacing: 0.03em;
+    line-height: 1.24;
+    text-align: center;
+    max-width: 230px;
+    word-break: break-word;
+    color: rgba(15, 23, 42, var(--wm-opacity, 0.08)) !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+}
+
+/* --- 3. Kiểu Dòng thương hiệu cuối trang (footer_brand — tinh tế cho VIP) --- */
+.a4-watermark-layer[data-wm-style="footer_brand"] {
+    align-items: flex-end !important;
+    padding-bottom: 20mm !important;
+}
+
+.wm-footer-pill {
+    font-family: 'Be Vietnam Pro', 'Plus Jakarta Sans', sans-serif;
+    font-size: 1.04rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    text-align: center;
+    padding: 4px 18px;
+    border-radius: 999px;
+    border: 1.5px dashed rgba(15, 23, 42, var(--wm-opacity, 0.08));
+    color: rgba(15, 23, 42, var(--wm-opacity, 0.08)) !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+}
+
+/* --- Bảo toàn & tăng độ sắc nét Watermark khi bật chế độ Nét đậm Photo --- */
+body.eco-print-mode .a4-watermark-layer {
+    filter: grayscale(100%);
+}
+
+body.eco-print-mode .wm-diagonal-main,
+body.eco-print-mode .wm-diagonal-sub,
+body.eco-print-mode .wm-tile-item,
+body.eco-print-mode .wm-footer-pill {
+    color: rgba(15, 23, 42, calc(var(--wm-opacity, 0.08) * 1.5)) !important;
+}
+
+body.eco-print-mode .wm-footer-pill {
+    border-color: rgba(15, 23, 42, calc(var(--wm-opacity, 0.08) * 1.65)) !important;
+}
+
+/* --- UI Card Đóng dấu bản quyền & Nút chuyển thử nghiệm DEV_MOCK_AUTH --- */
+.wm-control-card {
+    border: 1.5px solid #e2e8f0;
+    border-radius: 12px;
+    background: #ffffff;
+}
+
+.wm-control-card.is-vip-card {
+    border-color: #f59e0b;
+    background: linear-gradient(180deg, #fffbeb 0%, #ffffff 38%);
+}
+
+.wm-locked-trigger {
+    position: relative;
+    cursor: pointer;
+    border-radius: 8px;
+    border: 1.5px dashed #cbd5e1;
+    background: #f8fafc;
+    padding: 9px 12px;
+    transition: all 0.15s ease;
+}
+
+.wm-locked-trigger:hover {
+    border-color: #f59e0b;
+    background: #fffbeb;
+}
+
+.dev-mock-vip-btn {
+    border-radius: 999px !important;
+    font-size: 0.78rem !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.01em;
+    white-space: nowrap;
+}
+
+/* --- 4. Khung So Sánh Song Song (PhieuBaiTap.net vs. Đặc Quyền VIP) --- */
+.wm-parallel-compare {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.wm-parallel-box {
+    min-width: 0;
+    overflow: hidden;
+    border-radius: 9px;
+    padding: 7px 9px;
+    font-size: 0.76rem;
+    line-height: 1.35;
+}
+
+.wm-parallel-free {
+    background: #f8fafc;
+    border: 1.5px solid #cbd5e1;
+    color: #334155;
+}
+
+.wm-parallel-vip {
+    background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+    border: 1.5px solid #f59e0b;
+    color: #78350f;
+}
+
+.wm-parallel-tag {
+    display: block;
+    font-size: 0.68rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    margin-bottom: 2px;
+}
+
+.wm-parallel-val {
+    display: block;
+    font-weight: 800;
+    font-size: 0.8rem;
+    color: #0f172a;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.wm-sample-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-top: 6px;
+}
+
+.wm-sample-chip {
+    border: 1px solid #cbd5e1;
+    background: #f8fafc;
+    color: #1e293b;
+    border-radius: 999px;
+    padding: 2px 8px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.14s ease;
+}
+
+.wm-sample-chip:hover,
+.wm-sample-chip.is-active {
+    border-color: #f59e0b;
+    background: #fef3c7;
+    color: #92400e;
+}
+
+

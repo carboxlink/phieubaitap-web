@@ -29,10 +29,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-import db_router  # noqa: E402  (nguồn sự thật duy nhất cho quy tắc Sách -> Shard)
-from db_router import SECTION_MAP, SHARDS, SCHEMA_VERSION, ShardSpec, resolve_shard  # noqa: E402
+from core import db_router  # noqa: E402  (nguồn sự thật duy nhất cho quy tắc Sách -> Shard)
+from core.db_router import SECTION_MAP, SHARDS, SCHEMA_VERSION, ShardSpec, resolve_shard  # noqa: E402
 
-from db_writer import SEARCH_FIELD as _SEARCH_FIELD, SHARD_SCHEMA, content_hash, difficulty_for, unit_order  # noqa: E402
+from core.db_writer import SEARCH_FIELD as _SEARCH_FIELD, SHARD_SCHEMA, content_hash, difficulty_for, unit_order  # noqa: E402
 
 DATA = ROOT / "data"
 POOL_FILE = DATA / "archive" / "question_pool_2026-11-12_snapshot.json"   # JSON cũ, chỉ dùng khi --from-json
@@ -197,7 +197,7 @@ def main() -> int:
         print(f"LỖI: không đọc được {pool_file}")
         return 1
     if owned:
-        import db_writer
+        from core import db_writer
         for sid in owned:
             print(f"  sao lưu trước khi dựng lại: {sid} -> {db_writer.backup_shard(SHARDS[sid]).name}")
     source_sig = hashlib.sha256(pool_file.read_bytes()).hexdigest()

@@ -1,0 +1,6398 @@
+{
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|1|Đề Kiểm Tra Cuối Học Kỳ I Toán Lớp 1 — Số trong phạm vi 10, phép cộng trừ & hình học cơ bản": {
+    "tracing_pool": [
+      {
+        "word": "Phép cộng (+)",
+        "phonetic": "",
+        "meaning_vi": "Gộp hai nhóm số lại với nhau",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Phép trừ (−)",
+        "phonetic": "",
+        "meaning_vi": "Bớt đi một phần từ tổng ban đầu",
+        "image_keyword": "math"
+      },
+      {
+        "word": "So sánh (> , < , =)",
+        "phonetic": "",
+        "meaning_vi": "Đọc từ trái sang phải",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Độ dài & Thời gian",
+        "phonetic": "",
+        "meaning_vi": "Xăng-ti-mét (cm), 1 tuần = 7 ngày",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "4 + 5 =",
+        "a": "9"
+      },
+      {
+        "q": "10 - 3 =",
+        "a": "7"
+      },
+      {
+        "q": "8 - 2 =",
+        "a": "6"
+      },
+      {
+        "q": "3 + 5 =",
+        "a": "8"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Số bé nhất trong các số 7, 2, 9, 4 là:",
+        "options": [
+          "2",
+          "4",
+          "7",
+          "9"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "So sánh: 2 < 4 < 7 < 9 nên số bé nhất là 2."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 5 + 4 - 2 bằng:",
+        "options": [
+          "7",
+          "6",
+          "8",
+          "5"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "5 + 4 = 9; 9 - 2 = 7."
+      },
+      {
+        "question_stem": "Số thích hợp điền vào chỗ chấm: 3 + ... = 9 là:",
+        "options": [
+          "6",
+          "5",
+          "7",
+          "4"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "3 + 6 = 9."
+      },
+      {
+        "question_stem": "Hình nào sau đây có 3 cạnh và 3 đỉnh?",
+        "options": [
+          "Hình tam giác",
+          "Hình tròn",
+          "Hình vuông",
+          "Hình chữ nhật"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hình tam giác có 3 cạnh, 3 đỉnh."
+      },
+      {
+        "question_stem": "Lan có 4 bông hoa, mẹ cho thêm 5 bông hoa. Lan có tất cả:",
+        "options": [
+          "9 bông hoa",
+          "8 bông hoa",
+          "7 bông hoa",
+          "10 bông hoa"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "4 + 5 = 9 bông hoa."
+      },
+      {
+        "question_stem": "So sánh: 6 + 3 ... 10 - 1. Dấu thích hợp là:",
+        "options": [
+          "=",
+          ">",
+          "<",
+          "+"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "6 + 3 = 9 và 10 - 1 = 9 nên điền dấu =."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Kết quả của 7 + 3 là _________.",
+        "correct_word": "10",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Kết quả của 9 - 4 là _________.",
+        "correct_word": "5",
+        "first_letter_hint": "5"
+      },
+      {
+        "sentence_with_blank": "Số liền sau số 8 là _________.",
+        "correct_word": "9",
+        "first_letter_hint": "9"
+      },
+      {
+        "sentence_with_blank": "Số liền trước số 6 là _________.",
+        "correct_word": "5",
+        "first_letter_hint": "5"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "9 / bằng / 4 / cộng / 5 / .",
+        "correct_sentence": "4 cộng 5 bằng 9."
+      },
+      {
+        "scrambled_text": "3 / bằng / 8 / trừ / 5 / .",
+        "correct_sentence": "8 trừ 5 bằng 3."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài toán có lời văn (Toán 1 — HKI)",
+        "passage_text": "Vườn nhà An có 5 cây cam và 4 cây chanh. Sáng nay bố trồng thêm 1 cây bưởi.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Vườn nhà An có tất cả bao nhiêu cây cam và chanh?",
+            "answer": "9 cây."
+          },
+          {
+            "id": 2,
+            "question": "Sau khi bố trồng thêm, vườn có tất cả bao nhiêu cây?",
+            "answer": "10 cây."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|1|Đề Kiểm Tra Cuối Học Kỳ II Toán Lớp 1 — Số trong phạm vi 100, cộng trừ không nhớ & xem giờ đúng": {
+    "tracing_pool": [
+      {
+        "word": "Phép cộng (+)",
+        "phonetic": "",
+        "meaning_vi": "Gộp hai nhóm số lại với nhau",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Phép trừ (−)",
+        "phonetic": "",
+        "meaning_vi": "Bớt đi một phần từ tổng ban đầu",
+        "image_keyword": "math"
+      },
+      {
+        "word": "So sánh (> , < , =)",
+        "phonetic": "",
+        "meaning_vi": "Đọc từ trái sang phải",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Độ dài & Thời gian",
+        "phonetic": "",
+        "meaning_vi": "Xăng-ti-mét (cm), 1 tuần = 7 ngày",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "24 + 13 =",
+        "a": "37"
+      },
+      {
+        "q": "68 - 25 =",
+        "a": "43"
+      },
+      {
+        "q": "50 + 30 =",
+        "a": "80"
+      },
+      {
+        "q": "99 - 44 =",
+        "a": "55"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Số gồm 4 chục và 7 đơn vị là:",
+        "options": [
+          "47",
+          "74",
+          "40",
+          "70"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "4 chục và 7 đơn vị viết là 47."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 32 + 25 là:",
+        "options": [
+          "57",
+          "58",
+          "67",
+          "47"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "32 + 25 = 57."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 86 - 34 là:",
+        "options": [
+          "52",
+          "42",
+          "54",
+          "62"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "86 - 34 = 52."
+      },
+      {
+        "question_stem": "Một tuần lễ có mấy ngày?",
+        "options": [
+          "7 ngày",
+          "5 ngày",
+          "6 ngày",
+          "8 ngày"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Một tuần có 7 ngày từ Thứ Hai đến Chủ Nhật."
+      },
+      {
+        "question_stem": "Đồng hồ có kim ngắn chỉ số 8, kim dài chỉ số 12 là mấy giờ?",
+        "options": [
+          "8 giờ đúng",
+          "12 giờ đúng",
+          "8 giờ rưỡi",
+          "7 giờ đúng"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Kim dài chỉ số 12 là giờ đúng: 8 giờ."
+      },
+      {
+        "question_stem": "Băng giấy dài 45 cm, cắt đi 15 cm còn lại:",
+        "options": [
+          "30 cm",
+          "35 cm",
+          "25 cm",
+          "60 cm"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "45 - 15 = 30 cm."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Số lớn nhất có hai chữ số là _________.",
+        "correct_word": "99",
+        "first_letter_hint": "9"
+      },
+      {
+        "sentence_with_blank": "Kết quả 41 + 26 là _________.",
+        "correct_word": "67",
+        "first_letter_hint": "6"
+      },
+      {
+        "sentence_with_blank": "Kết quả 75 - 23 là _________.",
+        "correct_word": "52",
+        "first_letter_hint": "5"
+      },
+      {
+        "sentence_with_blank": "1 tuần lễ có _________ ngày.",
+        "correct_word": "7",
+        "first_letter_hint": "7"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "7 / Một / có / tuần / ngày / .",
+        "correct_sentence": "Một tuần có 7 ngày."
+      },
+      {
+        "scrambled_text": "30 / bằng / 50 / trừ / 20 / .",
+        "correct_sentence": "50 trừ 20 bằng 30."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài toán có lời văn (Toán 1 — HKII)",
+        "passage_text": "Lớp 1A có 18 bạn nữ và 11 bạn nam. Hôm nay cả lớp đi tham quan vườn thú.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Lớp 1A có tất cả bao nhiêu học sinh?",
+            "answer": "29 học sinh."
+          },
+          {
+            "id": 2,
+            "question": "Số bạn nữ nhiều hơn số bạn nam bao nhiêu bạn?",
+            "answer": "7 bạn."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|2|Đề Kiểm Tra Cuối Học Kỳ I Toán Lớp 2 — Cộng trừ có nhớ trong phạm vi 100, lít, ki-lô-gam & ngày giờ": {
+    "tracing_pool": [
+      {
+        "word": "Cộng trừ có nhớ",
+        "phonetic": "",
+        "meaning_vi": "Đặt tính thẳng hàng đơn vị và hàng chục",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Bảng nhân chia 2 & 5",
+        "phonetic": "",
+        "meaning_vi": "Thuộc lòng để tính nhẩm nhanh",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Đơn vị đo",
+        "phonetic": "",
+        "meaning_vi": "1 m = 100 cm; 1 ngày = 24 giờ",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Tìm thành phần chưa biết",
+        "phonetic": "",
+        "meaning_vi": "Kiểm tra lại bằng phép tính ngược",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "46 + 29 =",
+        "a": "75"
+      },
+      {
+        "q": "71 - 28 =",
+        "a": "43"
+      },
+      {
+        "q": "18 + 37 =",
+        "a": "55"
+      },
+      {
+        "q": "90 - 45 =",
+        "a": "45"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Kết quả của phép tính 38 + 27 là:",
+        "options": [
+          "65",
+          "55",
+          "64",
+          "75"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "38 + 27 = 65."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 82 - 36 là:",
+        "options": [
+          "46",
+          "56",
+          "44",
+          "48"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "82 - 36 = 46."
+      },
+      {
+        "question_stem": "1 ngày có bao nhiêu giờ?",
+        "options": [
+          "24 giờ",
+          "12 giờ",
+          "60 giờ",
+          "30 giờ"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Một ngày đêm có 24 giờ."
+      },
+      {
+        "question_stem": "Bao gạo cân nặng 25 kg, bao đường nhẹ hơn bao gạo 8 kg. Bao đường nặng:",
+        "options": [
+          "17 kg",
+          "33 kg",
+          "18 kg",
+          "16 kg"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "25 - 8 = 17 kg."
+      },
+      {
+        "question_stem": "Can thứ nhất đựng 16 lít nước, can thứ hai đựng 19 lít. Cả hai can đựng:",
+        "options": [
+          "35 lít",
+          "34 lít",
+          "25 lít",
+          "36 lít"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "16 + 19 = 35 lít."
+      },
+      {
+        "question_stem": "Tìm x biết: x + 18 = 45. Giá trị của x là:",
+        "options": [
+          "27",
+          "63",
+          "37",
+          "23"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "x = 45 - 18 = 27."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "1 ngày có _________ giờ.",
+        "correct_word": "24",
+        "first_letter_hint": "2"
+      },
+      {
+        "sentence_with_blank": "Kết quả của 54 + 28 là _________.",
+        "correct_word": "82",
+        "first_letter_hint": "8"
+      },
+      {
+        "sentence_with_blank": "Kết quả của 63 - 19 là _________.",
+        "correct_word": "44",
+        "first_letter_hint": "4"
+      },
+      {
+        "sentence_with_blank": "2 giờ chiều còn gọi là _________ giờ.",
+        "correct_word": "14",
+        "first_letter_hint": "1"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "24 / Một / có / ngày / giờ / .",
+        "correct_sentence": "Một ngày có 24 giờ."
+      },
+      {
+        "scrambled_text": "65 / bằng / 38 / cộng / 27 / .",
+        "correct_sentence": "38 cộng 27 bằng 65."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài toán có lời văn (Toán 2 — HKI)",
+        "passage_text": "Cửa hàng buổi sáng bán được 28 lít dầu, buổi chiều bán nhiều hơn buổi sáng 14 lít dầu.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Buổi chiều cửa hàng bán được bao nhiêu lít dầu?",
+            "answer": "42 lít dầu."
+          },
+          {
+            "id": 2,
+            "question": "Cả hai buổi cửa hàng bán được bao nhiêu lít dầu?",
+            "answer": "70 lít dầu."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|2|Đề Kiểm Tra Cuối Học Kỳ II Toán Lớp 2 — Bảng nhân chia 2 & 5, số trong phạm vi 1000 & đo độ dài": {
+    "tracing_pool": [
+      {
+        "word": "Cộng trừ có nhớ",
+        "phonetic": "",
+        "meaning_vi": "Đặt tính thẳng hàng đơn vị và hàng chục",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Bảng nhân chia 2 & 5",
+        "phonetic": "",
+        "meaning_vi": "Thuộc lòng để tính nhẩm nhanh",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Đơn vị đo",
+        "phonetic": "",
+        "meaning_vi": "1 m = 100 cm; 1 ngày = 24 giờ",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Tìm thành phần chưa biết",
+        "phonetic": "",
+        "meaning_vi": "Kiểm tra lại bằng phép tính ngược",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "2 × 8 =",
+        "a": "16"
+      },
+      {
+        "q": "45 : 5 =",
+        "a": "9"
+      },
+      {
+        "q": "340 + 250 =",
+        "a": "590"
+      },
+      {
+        "q": "860 - 320 =",
+        "a": "540"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Kết quả của phép tính 5 × 7 là:",
+        "options": [
+          "35",
+          "30",
+          "40",
+          "25"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "5 × 7 = 35."
+      },
+      {
+        "question_stem": "Kết quả của phép chia 18 : 2 là:",
+        "options": [
+          "9",
+          "8",
+          "7",
+          "6"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "18 : 2 = 9."
+      },
+      {
+        "question_stem": "Số gồm 6 trăm, 3 chục và 5 đơn vị viết là:",
+        "options": [
+          "635",
+          "653",
+          "365",
+          "536"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Viết là 635."
+      },
+      {
+        "question_stem": "1 mét (m) bằng bao nhiêu xăng-ti-mét (cm)?",
+        "options": [
+          "100 cm",
+          "10 cm",
+          "1000 cm",
+          "50 cm"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "1 m = 100 cm."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 425 + 314 là:",
+        "options": [
+          "739",
+          "738",
+          "729",
+          "639"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "425 + 314 = 739."
+      },
+      {
+        "question_stem": "Có 30 cái kẹo chia đều vào 5 túi. Mỗi túi có:",
+        "options": [
+          "6 cái kẹo",
+          "5 cái kẹo",
+          "7 cái kẹo",
+          "8 cái kẹo"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "30 : 5 = 6 cái kẹo."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "1 m bằng _________ cm.",
+        "correct_word": "100",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "1 km bằng _________ m.",
+        "correct_word": "1000",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Kết quả 5 × 9 là _________.",
+        "correct_word": "45",
+        "first_letter_hint": "4"
+      },
+      {
+        "sentence_with_blank": "Kết quả 20 : 2 là _________.",
+        "correct_word": "10",
+        "first_letter_hint": "1"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "100 / 1 mét / bằng / xăng-ti-mét / .",
+        "correct_sentence": "1 mét bằng 100 xăng-ti-mét."
+      },
+      {
+        "scrambled_text": "6 / bằng / 30 / chia / 5 / .",
+        "correct_sentence": "30 chia 5 bằng 6."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài toán có lời văn (Toán 2 — HKII)",
+        "passage_text": "Cô giáo có 35 quyển vở chia đều làm phần thưởng cho 5 tổ học sinh xuất sắc.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Mỗi tổ nhận được bao nhiêu quyển vở?",
+            "answer": "7 quyển vở."
+          },
+          {
+            "id": 2,
+            "question": "Nếu có thêm 1 tổ nữa cùng nhận 7 quyển thì cần tất cả bao nhiêu quyển?",
+            "answer": "42 quyển vở."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|3|Đề Kiểm Tra Cuối Học Kỳ I Toán Lớp 3 — Nhân chia trong phạm vi 1000, biểu thức số & hình học": {
+    "tracing_pool": [
+      {
+        "word": "Thứ tự thực hiện phép tính",
+        "phonetic": "",
+        "meaning_vi": "Nhân chia trước, cộng trừ sau; trong ngoặc trước",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Chu vi hình vuông",
+        "phonetic": "",
+        "meaning_vi": "P = cạnh × 4",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Diện tích hình chữ nhật",
+        "phonetic": "",
+        "meaning_vi": "S = chiều dài × chiều rộng",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Đơn vị khối lượng",
+        "phonetic": "",
+        "meaning_vi": "1 kg = 1 000 g",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "125 × 4 =",
+        "a": "500"
+      },
+      {
+        "q": "369 : 3 =",
+        "a": "123"
+      },
+      {
+        "q": "(30 + 20) × 5 =",
+        "a": "250"
+      },
+      {
+        "q": "Chu vi hình vuông cạnh 9 cm",
+        "a": "36 cm"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Giá trị của biểu thức 120 + 40 × 3 là:",
+        "options": [
+          "240",
+          "480",
+          "160",
+          "360"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Nhân chia trước: 40 × 3 = 120; 120 + 120 = 240."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 214 × 4 là:",
+        "options": [
+          "856",
+          "846",
+          "854",
+          "866"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "214 × 4 = 856."
+      },
+      {
+        "question_stem": "Kết quả của phép chia 486 : 6 là:",
+        "options": [
+          "81",
+          "82",
+          "71",
+          "86"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "486 : 6 = 81."
+      },
+      {
+        "question_stem": "Chu vi hình vuông có cạnh 15 cm là:",
+        "options": [
+          "60 cm",
+          "30 cm",
+          "225 cm",
+          "45 cm"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chu vi hình vuông = 15 × 4 = 60 cm."
+      },
+      {
+        "question_stem": "1 kg bằng bao nhiêu gam (g)?",
+        "options": [
+          "1000 g",
+          "100 g",
+          "10 g",
+          "500 g"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "1 kg = 1000 g."
+      },
+      {
+        "question_stem": "Gấp 25 lên 4 lần rồi bớt đi 15 ta được:",
+        "options": [
+          "85",
+          "100",
+          "115",
+          "75"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "25 × 4 - 15 = 100 - 15 = 85."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "1 kg bằng _________ gam.",
+        "correct_word": "1000",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Giá trị của 150 × 2 là _________.",
+        "correct_word": "300",
+        "first_letter_hint": "3"
+      },
+      {
+        "sentence_with_blank": "Kết quả 648 : 8 là _________.",
+        "correct_word": "81",
+        "first_letter_hint": "8"
+      },
+      {
+        "sentence_with_blank": "Chu vi hình chữ nhật dài 12 cm, rộng 8 cm là _________ cm.",
+        "correct_word": "40",
+        "first_letter_hint": "4"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "cạnh / Chu vi / hình vuông / nhân 4 / bằng / .",
+        "correct_sentence": "Chu vi hình vuông bằng cạnh nhân 4."
+      },
+      {
+        "scrambled_text": "240 / bằng / 120 + 40 × 3 / .",
+        "correct_sentence": "120 + 40 × 3 bằng 240."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài toán có lời văn (Toán 3 — HKI)",
+        "passage_text": "Một mảnh vườn hình chữ nhật có chiều dài 24 m và chiều rộng bằng một nửa chiều dài.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Chiều rộng mảnh vườn là bao nhiêu mét?",
+            "answer": "12 m."
+          },
+          {
+            "id": 2,
+            "question": "Chu vi mảnh vườn hình chữ nhật đó là bao nhiêu mét?",
+            "answer": "72 m."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|3|Đề Kiểm Tra Cuối Học Kỳ II Toán Lớp 3 — Số đến 100 000, diện tích hình chữ nhật & bài toán rút về đơn vị": {
+    "tracing_pool": [
+      {
+        "word": "Thứ tự thực hiện phép tính",
+        "phonetic": "",
+        "meaning_vi": "Nhân chia trước, cộng trừ sau; trong ngoặc trước",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Chu vi hình vuông",
+        "phonetic": "",
+        "meaning_vi": "P = cạnh × 4",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Diện tích hình chữ nhật",
+        "phonetic": "",
+        "meaning_vi": "S = chiều dài × chiều rộng",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Đơn vị khối lượng",
+        "phonetic": "",
+        "meaning_vi": "1 kg = 1 000 g",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Diện tích hình vuông cạnh 8 cm",
+        "a": "64 cm²"
+      },
+      {
+        "q": "12 000 × 3 =",
+        "a": "36 000"
+      },
+      {
+        "q": "8 400 : 4 =",
+        "a": "2 100"
+      },
+      {
+        "q": "1 giờ 15 phút =",
+        "a": "75 phút"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Diện tích hình chữ nhật có chiều dài 14 cm, chiều rộng 6 cm là:",
+        "options": [
+          "84 cm²",
+          "40 cm²",
+          "20 cm²",
+          "74 cm²"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "S = 14 × 6 = 84 cm²."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 24 560 + 13 440 là:",
+        "options": [
+          "38 000",
+          "37 900",
+          "38 100",
+          "37 000"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "24 560 + 13 440 = 38 000."
+      },
+      {
+        "question_stem": "Mua 4 quyển vở hết 32 000 đồng. Mua 7 quyển vở như thế hết:",
+        "options": [
+          "56 000 đồng",
+          "48 000 đồng",
+          "64 000 đồng",
+          "52 000 đồng"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "1 quyển = 8 000đ; 7 quyển = 56 000đ."
+      },
+      {
+        "question_stem": "Diện tích hình vuông có cạnh 9 cm là:",
+        "options": [
+          "81 cm²",
+          "36 cm²",
+          "18 cm²",
+          "72 cm²"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "S = 9 × 9 = 81 cm²."
+      },
+      {
+        "question_stem": "Kết quả phép chia 4 824 : 4 là:",
+        "options": [
+          "1 206",
+          "1 260",
+          "1 026",
+          "1 216"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "4 824 : 4 = 1 206."
+      },
+      {
+        "question_stem": "Tháng 2 của năm nhuận có bao nhiêu ngày?",
+        "options": [
+          "29 ngày",
+          "28 ngày",
+          "30 ngày",
+          "31 ngày"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Năm nhuận tháng 2 có 29 ngày."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Diện tích hình chữ nhật dài 9 cm, rộng 5 cm là _________ cm².",
+        "correct_word": "45",
+        "first_letter_hint": "4"
+      },
+      {
+        "sentence_with_blank": "2 giờ bằng _________ phút.",
+        "correct_word": "120",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Kết quả 15 000 + 25 000 là _________.",
+        "correct_word": "40000",
+        "first_letter_hint": "4"
+      },
+      {
+        "sentence_with_blank": "Tháng 8 có _________ ngày.",
+        "correct_word": "31",
+        "first_letter_hint": "3"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "rộng / Diện tích / dài / nhân / bằng / .",
+        "correct_sentence": "Diện tích bằng dài nhân rộng."
+      },
+      {
+        "scrambled_text": "29 / Tháng 2 / năm nhuận / ngày / có / .",
+        "correct_sentence": "Tháng 2 năm nhuận có 29 ngày."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài toán có lời văn (Toán 3 — HKII)",
+        "passage_text": "Có 45 kg gạo đựng đều vào 9 bao. Cửa hàng đã bán đi 4 bao gạo đó.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Mỗi bao đựng bao nhiêu ki-lô-gam gạo?",
+            "answer": "5 kg."
+          },
+          {
+            "id": 2,
+            "question": "Cửa hàng còn lại bao nhiêu ki-lô-gam gạo?",
+            "answer": "25 kg."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|4|Đề Kiểm Tra Cuối Học Kỳ I Toán Lớp 4 — Số có nhiều chữ số, trung bình cộng, hai đường thẳng vuông góc & song song": {
+    "tracing_pool": [
+      {
+        "word": "Trung bình cộng",
+        "phonetic": "",
+        "meaning_vi": "Tổng các số chia cho số các số hạng",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Tìm hai số biết tổng – hiệu",
+        "phonetic": "",
+        "meaning_vi": "Số lớn = (Tổng + Hiệu) : 2",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Diện tích hình bình hành",
+        "phonetic": "",
+        "meaning_vi": "S = đáy × chiều cao (cùng đơn vị)",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Diện tích hình thoi",
+        "phonetic": "",
+        "meaning_vi": "S = (tích hai đường chéo) : 2",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "1 tấn =",
+        "a": "1 000 kg"
+      },
+      {
+        "q": "1 thế kỷ =",
+        "a": "100 năm"
+      },
+      {
+        "q": "Số đo góc vuông",
+        "a": "90°"
+      },
+      {
+        "q": "Trung bình cộng 10, 20, 30",
+        "a": "20"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Trung bình cộng của ba số 24, 36 và 45 là:",
+        "options": [
+          "35",
+          "34",
+          "36",
+          "40"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "(24 + 36 + 45) : 3 = 105 : 3 = 35."
+      },
+      {
+        "question_stem": "Năm 2026 thuộc thế kỷ thứ mấy?",
+        "options": [
+          "Thế kỷ XXI (21)",
+          "Thế kỷ XX (20)",
+          "Thế kỷ XXII (22)",
+          "Thế kỷ XIX (19)"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Từ 2001 đến 2100 là thế kỷ XXI."
+      },
+      {
+        "question_stem": "3 tấn 50 kg bằng bao nhiêu ki-lô-gam?",
+        "options": [
+          "3 050 kg",
+          "350 kg",
+          "3 500 kg",
+          "30 050 kg"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "3 tấn = 3 000 kg; + 50 kg = 3 050 kg."
+      },
+      {
+        "question_stem": "Tổng hai số là 60, hiệu hai số là 12. Số lớn là:",
+        "options": [
+          "36",
+          "24",
+          "48",
+          "30"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Số lớn = (60 + 12) : 2 = 36."
+      },
+      {
+        "question_stem": "Góc bẹt có số đo bằng bao nhiêu độ?",
+        "options": [
+          "180°",
+          "90°",
+          "60°",
+          "360°"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Góc vuông 90°, góc bẹt 180°."
+      },
+      {
+        "question_stem": "Giá trị của chữ số 7 trong số 4 725 108 là:",
+        "options": [
+          "700 000",
+          "70 000",
+          "7 000",
+          "7 000 000"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chữ số 7 ở hàng trăm nghìn."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Góc vuông có số đo bằng _________ độ.",
+        "correct_word": "90",
+        "first_letter_hint": "9"
+      },
+      {
+        "sentence_with_blank": "2 tạ 5 kg bằng _________ kg.",
+        "correct_word": "205",
+        "first_letter_hint": "2"
+      },
+      {
+        "sentence_with_blank": "Trung bình cộng của 18 và 26 là _________.",
+        "correct_word": "22",
+        "first_letter_hint": "2"
+      },
+      {
+        "sentence_with_blank": "1 phút bằng _________ giây.",
+        "correct_word": "60",
+        "first_letter_hint": "6"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "180 độ / Góc bẹt / bằng / số đo / có / .",
+        "correct_sentence": "Góc bẹt có số đo bằng 180 độ."
+      },
+      {
+        "scrambled_text": "1000 / 1 tấn / ki-lô-gam / bằng / .",
+        "correct_sentence": "1 tấn bằng 1000 ki-lô-gam."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài toán có lời văn (Toán 4 — HKI)",
+        "passage_text": "Hai lớp 4A và 4B trồng được tất cả 84 cây xanh. Lớp 4A trồng nhiều hơn lớp 4B là 12 cây.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Lớp 4A trồng được bao nhiêu cây xanh?",
+            "answer": "48 cây."
+          },
+          {
+            "id": 2,
+            "question": "Lớp 4B trồng được bao nhiêu cây xanh?",
+            "answer": "36 cây."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|4|Đề Kiểm Tra Cuối Học Kỳ II Toán Lớp 4 — Phân số, các phép tính với phân số & diện tích hình bình hành, hình thoi": {
+    "tracing_pool": [
+      {
+        "word": "Trung bình cộng",
+        "phonetic": "",
+        "meaning_vi": "Tổng các số chia cho số các số hạng",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Tìm hai số biết tổng – hiệu",
+        "phonetic": "",
+        "meaning_vi": "Số lớn = (Tổng + Hiệu) : 2",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Diện tích hình bình hành",
+        "phonetic": "",
+        "meaning_vi": "S = đáy × chiều cao (cùng đơn vị)",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Diện tích hình thoi",
+        "phonetic": "",
+        "meaning_vi": "S = (tích hai đường chéo) : 2",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Rút gọn 12/18",
+        "a": "2/3"
+      },
+      {
+        "q": "2/3 × 3/5 =",
+        "a": "2/5"
+      },
+      {
+        "q": "1 - 3/7 =",
+        "a": "4/7"
+      },
+      {
+        "q": "1 m² =",
+        "a": "10 000 cm²"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Phân số nào bằng phân số 3/4?",
+        "options": [
+          "9/12",
+          "6/10",
+          "12/15",
+          "8/12"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "3/4 = (3×3)/(4×3) = 9/12."
+      },
+      {
+        "question_stem": "Kết quả của phép cộng 2/5 + 3/10 là:",
+        "options": [
+          "7/10",
+          "5/15",
+          "5/10",
+          "1/2"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "2/5 + 3/10 = 4/10 + 3/10 = 7/10."
+      },
+      {
+        "question_stem": "3/5 của 45 kg là:",
+        "options": [
+          "27 kg",
+          "15 kg",
+          "30 kg",
+          "25 kg"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "45 × 3 : 5 = 27 kg."
+      },
+      {
+        "question_stem": "Diện tích hình bình hành có độ dài đáy 15 cm, chiều cao 8 cm là:",
+        "options": [
+          "120 cm²",
+          "60 cm²",
+          "46 cm²",
+          "23 cm²"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "S = a × h = 15 × 8 = 120 cm²."
+      },
+      {
+        "question_stem": "Diện tích hình thoi có hai đường chéo 12 cm và 10 cm là:",
+        "options": [
+          "60 cm²",
+          "120 cm²",
+          "22 cm²",
+          "44 cm²"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "S = (12 × 10) : 2 = 60 cm²."
+      },
+      {
+        "question_stem": "Kết quả của phép chia 3/4 : 1/2 là:",
+        "options": [
+          "3/2",
+          "3/8",
+          "2/3",
+          "4/3"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "3/4 × 2/1 = 6/4 = 3/2."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Phân số rút gọn của 15/25 là _________.",
+        "correct_word": "3/5",
+        "first_letter_hint": "3"
+      },
+      {
+        "sentence_with_blank": "2/3 của 30 là _________.",
+        "correct_word": "20",
+        "first_letter_hint": "2"
+      },
+      {
+        "sentence_with_blank": "1 dm² bằng _________ cm².",
+        "correct_word": "100",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Kết quả 5/6 - 1/2 là _________.",
+        "correct_word": "1/3",
+        "first_letter_hint": "1"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "nhân / hình bình hành / bằng / đáy / chiều cao / Diện tích / .",
+        "correct_sentence": "Diện tích hình bình hành bằng đáy nhân chiều cao."
+      },
+      {
+        "scrambled_text": "2/3 / Rút gọn / được / phân số 8/12 / .",
+        "correct_sentence": "Rút gọn phân số 8/12 được 2/3."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài toán có lời văn (Toán 4 — HKII)",
+        "passage_text": "Một mảnh đất hình chữ nhật có chiều dài 30 m, chiều rộng bằng 2/3 chiều dài. Người ta dùng 1/5 diện tích để làm lối đi.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Chiều rộng và diện tích mảnh đất là bao nhiêu?",
+            "answer": "Rộng 20 m; diện tích 600 m²."
+          },
+          {
+            "id": 2,
+            "question": "Diện tích phần đất làm lối đi là bao nhiêu mét vuông?",
+            "answer": "120 m²."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|5|Đề Kiểm Tra Cuối Học Kỳ I Toán Lớp 5 — Số thập phân, bốn phép tính số thập phân & diện tích tam giác, hình thang": {
+    "tracing_pool": [
+      {
+        "word": "Diện tích hình tam giác",
+        "phonetic": "",
+        "meaning_vi": "S = (đáy × chiều cao) : 2",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Diện tích hình thang",
+        "phonetic": "",
+        "meaning_vi": "S = (đáy lớn + đáy bé) × chiều cao : 2",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Hình tròn",
+        "phonetic": "",
+        "meaning_vi": "C = d × 3,14; S = r × r × 3,14",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Chuyển động đều",
+        "phonetic": "",
+        "meaning_vi": "v = s : t; s = v × t; t = s : v",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "0,5 × 100 =",
+        "a": "50"
+      },
+      {
+        "q": "3,6 : 0,1 =",
+        "a": "36"
+      },
+      {
+        "q": "1 ha =",
+        "a": "10 000 m²"
+      },
+      {
+        "q": "50% của 80",
+        "a": "40"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Số thập phân gồm 15 đơn vị, 4 phần mười và 8 phần trăm viết là:",
+        "options": [
+          "15,48",
+          "15,048",
+          "15,408",
+          "154,8"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Viết là 15,48."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 12,5 × 4 là:",
+        "options": [
+          "50",
+          "48",
+          "52",
+          "49,5"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "12,5 × 4 = 50."
+      },
+      {
+        "question_stem": "Diện tích hình tam giác có đáy 12 cm và chiều cao 7 cm là:",
+        "options": [
+          "42 cm²",
+          "84 cm²",
+          "19 cm²",
+          "38 cm²"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "S = (12 × 7) : 2 = 42 cm²."
+      },
+      {
+        "question_stem": "Tìm 25% của 160:",
+        "options": [
+          "40",
+          "25",
+          "35",
+          "45"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "160 × 25 : 100 = 40."
+      },
+      {
+        "question_stem": "Kết quả của phép chia 18,6 : 3 là:",
+        "options": [
+          "6,2",
+          "6,3",
+          "5,2",
+          "6,02"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "18,6 : 3 = 6,2."
+      },
+      {
+        "question_stem": "Diện tích hình thang có hai đáy 10 cm, 14 cm và chiều cao 6 cm là:",
+        "options": [
+          "72 cm²",
+          "144 cm²",
+          "84 cm²",
+          "60 cm²"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "S = (10 + 14) × 6 : 2 = 72 cm²."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "1 héc-ta (ha) bằng _________ m².",
+        "correct_word": "10000",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Kết quả 4,5 + 5,5 là _________.",
+        "correct_word": "10",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "20% của 150 là _________.",
+        "correct_word": "30",
+        "first_letter_hint": "3"
+      },
+      {
+        "sentence_with_blank": "Kết quả 7,2 : 0,9 là _________.",
+        "correct_word": "8",
+        "first_letter_hint": "8"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "chia 2 / đáy nhân chiều cao / bằng / Diện tích tam giác / .",
+        "correct_sentence": "Diện tích tam giác bằng đáy nhân chiều cao chia 2."
+      },
+      {
+        "scrambled_text": "10000 / 1 ha / mét vuông / bằng / .",
+        "correct_sentence": "1 ha bằng 10000 mét vuông."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài toán có lời văn (Toán 5 — HKI)",
+        "passage_text": "Một thửa ruộng hình thang có đáy lớn 40 m, đáy bé 24 m và chiều cao 25 m. Cứ 100 m² thu hoạch được 65 kg thóc.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Diện tích thửa ruộng hình thang là bao nhiêu m²?",
+            "answer": "800 m²."
+          },
+          {
+            "id": 2,
+            "question": "Cả thửa ruộng thu hoạch được bao nhiêu ki-lô-gam thóc?",
+            "answer": "520 kg thóc."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|5|Đề Kiểm Tra Cuối Học Kỳ II Toán Lớp 5 — Hình tròn, thể tích hình hộp chữ nhật, lập phương & toán chuyển động đều": {
+    "tracing_pool": [
+      {
+        "word": "Diện tích hình tam giác",
+        "phonetic": "",
+        "meaning_vi": "S = (đáy × chiều cao) : 2",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Diện tích hình thang",
+        "phonetic": "",
+        "meaning_vi": "S = (đáy lớn + đáy bé) × chiều cao : 2",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Hình tròn",
+        "phonetic": "",
+        "meaning_vi": "C = d × 3,14; S = r × r × 3,14",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Chuyển động đều",
+        "phonetic": "",
+        "meaning_vi": "v = s : t; s = v × t; t = s : v",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "v = s : t",
+        "a": "Công thức tính vận tốc"
+      },
+      {
+        "q": "s = v × t",
+        "a": "Công thức tính quãng đường"
+      },
+      {
+        "q": "1 dm³ =",
+        "a": "1 lít"
+      },
+      {
+        "q": "1 m³ =",
+        "a": "1 000 dm³"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Chu vi hình tròn có bán kính r = 5 cm là (lấy π = 3,14):",
+        "options": [
+          "31,4 cm",
+          "15,7 cm",
+          "78,5 cm",
+          "62,8 cm"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "C = 5 × 2 × 3,14 = 31,4 cm."
+      },
+      {
+        "question_stem": "Thể tích hình lập phương có cạnh 4 cm là:",
+        "options": [
+          "64 cm³",
+          "16 cm³",
+          "96 cm³",
+          "48 cm³"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "V = 4 × 4 × 4 = 64 cm³."
+      },
+      {
+        "question_stem": "Một ô tô đi quãng đường 150 km trong 2 giờ 30 phút. Vận tốc của ô tô là:",
+        "options": [
+          "60 km/giờ",
+          "50 km/giờ",
+          "75 km/giờ",
+          "65 km/giờ"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "2 giờ 30 phút = 2,5 giờ; v = 150 : 2,5 = 60 km/giờ."
+      },
+      {
+        "question_stem": "Thể tích hình hộp chữ nhật dài 8 cm, rộng 5 cm, cao 4 cm là:",
+        "options": [
+          "160 cm³",
+          "120 cm³",
+          "80 cm³",
+          "170 cm³"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "V = 8 × 5 × 4 = 160 cm³."
+      },
+      {
+        "question_stem": "Diện tích hình tròn có bán kính r = 3 cm là:",
+        "options": [
+          "28,26 cm²",
+          "18,84 cm²",
+          "9,42 cm²",
+          "28,62 cm²"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "S = 3 × 3 × 3,14 = 28,26 cm²."
+      },
+      {
+        "question_stem": "2,5 giờ bằng bao nhiêu phút?",
+        "options": [
+          "150 phút",
+          "125 phút",
+          "140 phút",
+          "130 phút"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "2,5 × 60 = 150 phút."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "1 dm³ bằng _________ lít.",
+        "correct_word": "1",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "1,5 giờ bằng _________ phút.",
+        "correct_word": "90",
+        "first_letter_hint": "9"
+      },
+      {
+        "sentence_with_blank": "Thể tích hình lập phương cạnh 5 cm là _________ cm³.",
+        "correct_word": "125",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Ô tô đi 45 km/h trong 2 giờ được _________ km.",
+        "correct_word": "90",
+        "first_letter_hint": "9"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "thời gian / Quãng đường / nhân / vận tốc / bằng / .",
+        "correct_sentence": "Quãng đường bằng vận tốc nhân thời gian."
+      },
+      {
+        "scrambled_text": "1 lít / 1 dm³ / bằng / .",
+        "correct_sentence": "1 dm³ bằng 1 lít."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài toán có lời văn (Toán 5 — HKII)",
+        "passage_text": "Lúc 7 giờ 30 phút, một xe máy đi từ A đến B cách nhau 108 km với vận tốc 36 km/giờ.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Xe máy đi từ A đến B hết bao nhiêu giờ?",
+            "answer": "3 giờ."
+          },
+          {
+            "id": 2,
+            "question": "Xe máy đến B lúc mấy giờ?",
+            "answer": "10 giờ 30 phút."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Việt Tiểu Học (Kết Nối Tri Thức)|1|Đề Kiểm Tra Cuối Học Kỳ I Tiếng Việt Lớp 1 — Đọc hiểu, vần cơ bản & chính tả": {
+    "tracing_pool": [
+      {
+        "word": "Quy tắc c / k",
+        "phonetic": "",
+        "meaning_vi": "k đứng trước e, ê, i; c đứng trước các âm còn lại",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Quy tắc g / gh",
+        "phonetic": "",
+        "meaning_vi": "gh đứng trước e, ê, i; g đứng trước a, o, ô, ơ, u, ư",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Quy tắc ng / ngh",
+        "phonetic": "",
+        "meaning_vi": "ngh đứng trước e, ê, i",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Viết câu đúng",
+        "phonetic": "",
+        "meaning_vi": "Đầu câu viết hoa, cuối câu có dấu chấm",
+        "image_keyword": "book"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "gà trống",
+        "a": "gáy sáng"
+      },
+      {
+        "q": "mèo con",
+        "a": "bắt chuột"
+      },
+      {
+        "q": "bút chì",
+        "a": "dùng để viết"
+      },
+      {
+        "q": "hoa cúc",
+        "a": "màu vàng tươi"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Từ nào dưới đây viết ĐÚNG chính tả?",
+        "options": [
+          "con mèo",
+          "con mèu",
+          "kon mèo",
+          "con meo"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Viết đúng là 'con mèo'."
+      },
+      {
+        "question_stem": "Trong câu 'Bé đi học', tiếng nào có âm đầu là 'h'?",
+        "options": [
+          "học",
+          "bé",
+          "đi",
+          "không có"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Tiếng 'học' có âm đầu h."
+      },
+      {
+        "question_stem": "Điền c hay k vào chỗ chấm: '...on ...iến'?",
+        "options": [
+          "con kiến",
+          "kon ciến",
+          "con ciến",
+          "kon kiến"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "k đứng trước i, e, ê; c đứng trước o, ô, ơ."
+      },
+      {
+        "question_stem": "Từ nào chỉ con vật?",
+        "options": [
+          "gà trống",
+          "cái bàn",
+          "quyển vở",
+          "hoa hồng"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Gà trống là con vật."
+      },
+      {
+        "question_stem": "Tiếng 'bàn' có thanh gì?",
+        "options": [
+          "Thanh huyền",
+          "Thanh sắc",
+          "Thanh hỏi",
+          "Thanh ngã"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Tiếng 'bàn' mang dấu huyền."
+      },
+      {
+        "question_stem": "Từ nào chỉ đồ dùng học tập?",
+        "options": [
+          "bút chì",
+          "quả cam",
+          "con cá",
+          "đám mây"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Bút chì là đồ dùng học tập."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Điền c hoặc k: Con _________ cá vàng.",
+        "correct_word": "cá",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "Điền ng hoặc ngh: Em bé _________ nhạc.",
+        "correct_word": "nghe",
+        "first_letter_hint": "n"
+      },
+      {
+        "sentence_with_blank": "Điền g hoặc gh: Cái _________ gỗ.",
+        "correct_word": "ghế",
+        "first_letter_hint": "g"
+      },
+      {
+        "sentence_with_blank": "Con mèo thích bắt _________.",
+        "correct_word": "chuột",
+        "first_letter_hint": "c"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "học / đi / Bé / vui vẻ / .",
+        "correct_sentence": "Bé đi học vui vẻ."
+      },
+      {
+        "scrambled_text": "hoa / Vườn / nở / nhà em / đẹp / .",
+        "correct_sentence": "Vườn hoa nhà em nở đẹp."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc hiểu văn bản (Tiếng Việt 1 — HKI)",
+        "passage_text": "Sáng sớm, ông mặt trời thức dậy tỏa nắng vàng ấm áp. Đàn chim sẻ ríu rít trên cành cây trước sân trường.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Vào sáng sớm, ông mặt trời tỏa nắng màu gì?",
+            "answer": "Nắng vàng ấm áp."
+          },
+          {
+            "id": 2,
+            "question": "Đàn chim sẻ làm gì trên cành cây?",
+            "answer": "Ríu rít hót trên cành cây."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Việt Tiểu Học (Kết Nối Tri Thức)|1|Đề Kiểm Tra Cuối Học Kỳ II Tiếng Việt Lớp 1 — Đọc hiểu đoạn văn ngắn, luật chính tả g/gh, ng/ngh & đặt câu": {
+    "tracing_pool": [
+      {
+        "word": "Quy tắc c / k",
+        "phonetic": "",
+        "meaning_vi": "k đứng trước e, ê, i; c đứng trước các âm còn lại",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Quy tắc g / gh",
+        "phonetic": "",
+        "meaning_vi": "gh đứng trước e, ê, i; g đứng trước a, o, ô, ơ, u, ư",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Quy tắc ng / ngh",
+        "phonetic": "",
+        "meaning_vi": "ngh đứng trước e, ê, i",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Viết câu đúng",
+        "phonetic": "",
+        "meaning_vi": "Đầu câu viết hoa, cuối câu có dấu chấm",
+        "image_keyword": "book"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "bác sĩ",
+        "a": "khám chữa bệnh"
+      },
+      {
+        "q": "cô giáo",
+        "a": "dạy học sinh"
+      },
+      {
+        "q": "chú công an",
+        "a": "giữ gìn trật tự"
+      },
+      {
+        "q": "bác nông dân",
+        "a": "trồng lúa"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Điền g hay gh vào chỗ chấm: 'cái ...ế gỗ'?",
+        "options": [
+          "ghế",
+          "gế",
+          "gếh",
+          "ghê"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "gh đứng trước e, ê, i."
+      },
+      {
+        "question_stem": "Từ nào chỉ hoạt động của học sinh?",
+        "options": [
+          "đọc sách",
+          "bảng đen",
+          "phấn trắng",
+          "ghế đá"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'Đọc sách' là từ chỉ hoạt động."
+      },
+      {
+        "question_stem": "Câu nào dưới đây có dấu chấm than (!) ở cuối?",
+        "options": [
+          "Ôi, bông hoa đẹp quá!",
+          "Em đi học lúc 7 giờ.",
+          "Bạn tên là gì?",
+          "Hôm nay trời mát."
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Câu bộc lộ cảm xúc dùng dấu chấm than."
+      },
+      {
+        "question_stem": "Trong câu 'Mẹ mua cho em chiếc cặp mới', từ chỉ đặc điểm là:",
+        "options": [
+          "mới",
+          "mẹ",
+          "mua",
+          "cặp"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'Mới' là từ chỉ đặc điểm."
+      },
+      {
+        "question_stem": "Từ nào viết ĐÚNG chính tả?",
+        "options": [
+          "nghiêng ngả",
+          "ngiêng ngả",
+          "nghiêng ngã",
+          "ngiêng ngã"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "ngh đứng trước i, e, ê."
+      },
+      {
+        "question_stem": "Bác nông dân làm công việc gì?",
+        "options": [
+          "Cày cấy, trồng lúa",
+          "Khám chữa bệnh",
+          "Lái máy bay",
+          "Dạy học"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Bác nông dân làm nghề nông."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Điền ng hoặc ngh: Củ _________ vàng.",
+        "correct_word": "nghệ",
+        "first_letter_hint": "n"
+      },
+      {
+        "sentence_with_blank": "Điền c hoặc k: Cái _________ kéo.",
+        "correct_word": "kéo",
+        "first_letter_hint": "k"
+      },
+      {
+        "sentence_with_blank": "Điền tr hoặc ch: Bầu _________ xanh.",
+        "correct_word": "trời",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "Em luôn _________ lời ông bà, cha mẹ.",
+        "correct_word": "vâng",
+        "first_letter_hint": "v"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "yêu / Em / gia đình / rất / của mình / .",
+        "correct_sentence": "Em rất yêu gia đình của mình."
+      },
+      {
+        "scrambled_text": "học / chăm chỉ / Lan / rất / .",
+        "correct_sentence": "Lan học rất chăm chỉ."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc hiểu văn bản (Tiếng Việt 1 — HKII)",
+        "passage_text": "Chủ nhật, Nam cùng bố ra vườn tưới rau và nhổ cỏ. Những luống rau cải xanh mơn mởn dưới ánh nắng mai.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Chủ nhật, Nam cùng bố làm việc gì?",
+            "answer": "Ra vườn tưới rau và nhổ cỏ."
+          },
+          {
+            "id": 2,
+            "question": "Những luống rau cải trông như thế nào?",
+            "answer": "Xanh mơn mởn dưới ánh nắng mai."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Việt Tiểu Học (Kết Nối Tri Thức)|2|Đề Kiểm Tra Cuối Học Kỳ I Tiếng Việt Lớp 2 — Từ chỉ sự vật, hoạt động, đặc điểm & câu giới thiệu (Ai là gì?)": {
+    "tracing_pool": [
+      {
+        "word": "Mẫu câu Ai là gì?",
+        "phonetic": "",
+        "meaning_vi": "Dùng để giới thiệu sự vật, con người",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Mẫu câu Ai làm gì?",
+        "phonetic": "",
+        "meaning_vi": "Nêu hoạt động của người hoặc vật",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Mẫu câu Ai thế nào?",
+        "phonetic": "",
+        "meaning_vi": "Nêu đặc điểm, tính chất của sự vật",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Dấu chấm hỏi (?)",
+        "phonetic": "",
+        "meaning_vi": "Đặt ở cuối câu dùng để hỏi",
+        "image_keyword": "book"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Ai là gì?",
+        "a": "Mẹ em là bác sĩ."
+      },
+      {
+        "q": "Ai làm gì?",
+        "a": "Các bạn đang đá bóng."
+      },
+      {
+        "q": "Ai thế nào?",
+        "a": "Mái tóc bà bạc trắng."
+      },
+      {
+        "q": "Từ chỉ đặc điểm",
+        "a": "xanh biếc, ngọt ngào"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Câu nào thuộc mẫu câu 'Ai là gì?'?",
+        "options": [
+          "Em là học sinh lớp 2.",
+          "Em đang viết bài.",
+          "Bông hoa rất thơm.",
+          "Trời hôm nay nắng to."
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Mẫu 'Ai là gì?' có từ 'là' để giới thiệu."
+      },
+      {
+        "question_stem": "Nhóm từ nào chỉ gồm các từ chỉ hoạt động?",
+        "options": [
+          "chạy, nhảy, đọc, viết",
+          "bàn, ghế, thước, bút",
+          "xanh, đỏ, cao, thấp",
+          "mẹ, bố, ông, bà"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chạy, nhảy, đọc, viết đều là hoạt động."
+      },
+      {
+        "question_stem": "Từ nào viết ĐÚNG chính tả?",
+        "options": [
+          "xinh xắn",
+          "sinh sắn",
+          "xinh sắn",
+          "sinh xắn"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Viết đúng là 'xinh xắn'."
+      },
+      {
+        "question_stem": "Dấu câu nào dùng để kết thúc câu hỏi?",
+        "options": [
+          "Dấu chấm hỏi (?)",
+          "Dấu chấm (.)",
+          "Dấu phẩy (,)",
+          "Dấu hai chấm (:)"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cuối câu hỏi dùng dấu chấm hỏi."
+      },
+      {
+        "question_stem": "Từ trái nghĩa với 'chăm chỉ' là:",
+        "options": [
+          "lười biếng",
+          "siêng năng",
+          "cần cù",
+          "nhanh nhẹn"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chăm chỉ trái nghĩa với lười biếng."
+      },
+      {
+        "question_stem": "Câu 'Đàn chim én đang bay lượn trên bầu trời' thuộc mẫu câu nào?",
+        "options": [
+          "Ai làm gì?",
+          "Ai là gì?",
+          "Ai thế nào?",
+          "Câu cảm"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Có cụm từ chỉ hoạt động 'đang bay lượn'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Điền s hoặc x: Ngôi _________ sáng trên bầu trời.",
+        "correct_word": "sao",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "Điền r, d hay gi: Tiếng trống trường _________ vang.",
+        "correct_word": "gióng",
+        "first_letter_hint": "g"
+      },
+      {
+        "sentence_with_blank": "Từ trái nghĩa với 'cao' là _________.",
+        "correct_word": "thấp",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "Cuối câu kể ta dùng dấu _________.",
+        "correct_word": "chấm",
+        "first_letter_hint": "c"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "là / lớp 2A / học sinh / Minh / .",
+        "correct_sentence": "Minh là học sinh lớp 2A."
+      },
+      {
+        "scrambled_text": "nở rộ / Hoa phượng / mùa hè / vào / .",
+        "correct_sentence": "Hoa phượng nở rộ vào mùa hè."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc hiểu văn bản (Tiếng Việt 2 — HKI)",
+        "passage_text": "Sân trường em có một cây bàng cổ thụ. Mùa hè, tán lá bàng xòe rộng như chiếc ô khổng lồ che mát cho chúng em vui chơi.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Tán lá bàng mùa hè được so sánh với hình ảnh nào?",
+            "answer": "Chiếc ô khổng lồ."
+          },
+          {
+            "id": 2,
+            "question": "Cây bàng mang lại lợi ích gì cho học sinh?",
+            "answer": "Che mát cho học sinh vui chơi."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Việt Tiểu Học (Kết Nối Tri Thức)|2|Đề Kiểm Tra Cuối Học Kỳ II Tiếng Việt Lớp 2 — Mở rộng vốn từ Thiên nhiên, dấu phẩy, câu nêu đặc điểm & cảm xúc": {
+    "tracing_pool": [
+      {
+        "word": "Mẫu câu Ai là gì?",
+        "phonetic": "",
+        "meaning_vi": "Dùng để giới thiệu sự vật, con người",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Mẫu câu Ai làm gì?",
+        "phonetic": "",
+        "meaning_vi": "Nêu hoạt động của người hoặc vật",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Mẫu câu Ai thế nào?",
+        "phonetic": "",
+        "meaning_vi": "Nêu đặc điểm, tính chất của sự vật",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Dấu chấm hỏi (?)",
+        "phonetic": "",
+        "meaning_vi": "Đặt ở cuối câu dùng để hỏi",
+        "image_keyword": "book"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Mùa xuân",
+        "a": "ấm áp, trăm hoa đua nở"
+      },
+      {
+        "q": "Mùa hạ",
+        "a": "nắng chói chang, tiếng ve kêu"
+      },
+      {
+        "q": "Mùa thu",
+        "a": "mát mẻ, tựu trường"
+      },
+      {
+        "q": "Mùa đông",
+        "a": "gió bấc, giá lạnh"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Câu nào dưới đây là câu nêu đặc điểm ('Ai thế nào?')?",
+        "options": [
+          "Cánh đồng lúa chín vàng óng.",
+          "Bác nông dân đang gặt lúa.",
+          "Đây là quê hương em.",
+          "Bạn có thích đọc sách không?"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'Chín vàng óng' nêu đặc điểm."
+      },
+      {
+        "question_stem": "Từ nào cùng nghĩa với 'dũng cảm'?",
+        "options": [
+          "gan dạ",
+          "nhút nhát",
+          "hiền lành",
+          "chậm chạp"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Dũng cảm đồng nghĩa với gan dạ."
+      },
+      {
+        "question_stem": "Trong câu 'Trên cành cây, chim sâu, chim sẻ và chào mào hót líu lo', dấu phẩy dùng để:",
+        "options": [
+          "Ngăn cách các bộ phận cùng chức vụ",
+          "Kết thúc câu",
+          "Báo hiệu lời nói trực tiếp",
+          "Đặt câu hỏi"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Dấu phẩy ngăn cách các sự vật liệt kê."
+      },
+      {
+        "question_stem": "Mùa nào trong năm có hoa đào, hoa mai nở rộ?",
+        "options": [
+          "Mùa xuân",
+          "Mùa hạ",
+          "Mùa thu",
+          "Mùa đông"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hoa đào, hoa mai nở vào mùa xuân."
+      },
+      {
+        "question_stem": "Từ nào viết ĐÚNG chính tả?",
+        "options": [
+          "trung thực",
+          "chung thực",
+          "trung thựt",
+          "chung thựt"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Viết đúng là 'trung thực'."
+      },
+      {
+        "question_stem": "Câu 'Hôm nay trời đẹp quá!' dùng để làm gì?",
+        "options": [
+          "Bộc lộ cảm xúc",
+          "Hỏi thông tin",
+          "Kể lại sự việc",
+          "Nhờ vả"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Câu cảm bộc lộ cảm xúc ngạc nhiên, vui thích."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Điền l hoặc n: Cánh đồng _________ chín vàng.",
+        "correct_word": "lúa",
+        "first_letter_hint": "l"
+      },
+      {
+        "sentence_with_blank": "Điền tr hoặc ch: Vầng _________ tròn vành vạnh.",
+        "correct_word": "trăng",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "Từ trái nghĩa với 'yếu ớt' là _________.",
+        "correct_word": "khỏe mạnh",
+        "first_letter_hint": "k"
+      },
+      {
+        "sentence_with_blank": "Bác Hồ là vị lãnh tụ kính _________ của dân tộc.",
+        "correct_word": "yêu",
+        "first_letter_hint": "y"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "mát mẻ / Mùa thu / trong xanh / trời / và / .",
+        "correct_sentence": "Mùa thu trời trong xanh và mát mẻ."
+      },
+      {
+        "scrambled_text": "rất / Em / đọc truyện / thích / cổ tích / .",
+        "correct_sentence": "Em rất thích đọc truyện cổ tích."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc hiểu văn bản (Tiếng Việt 2 — HKII)",
+        "passage_text": "Quê nội em nằm bên dòng sông êm đềm. Mỗi buổi chiều hè, lũ trẻ trong làng thường ra bãi cỏ ven sông thả diều.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Quê nội bạn nhỏ nằm ở đâu?",
+            "answer": "Bên dòng sông êm đềm."
+          },
+          {
+            "id": 2,
+            "question": "Buổi chiều hè, lũ trẻ trong làng thường làm gì?",
+            "answer": "Ra bãi cỏ ven sông thả diều."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Việt Tiểu Học (Kết Nối Tri Thức)|3|Đề Kiểm Tra Cuối Học Kỳ I Tiếng Việt Lớp 3 — Biện pháp so sánh, dấu hai chấm, câu khiến & đọc hiểu": {
+    "tracing_pool": [
+      {
+        "word": "Biện pháp so sánh",
+        "phonetic": "",
+        "meaning_vi": "Đối chiếu sự vật có nét tương đồng (như, tựa, là)",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Biện pháp nhân hóa",
+        "phonetic": "",
+        "meaning_vi": "Gọi, tả vật bằng từ ngữ vốn dành cho người",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Câu khiến",
+        "phonetic": "",
+        "meaning_vi": "Dùng để nêu yêu cầu, đề nghị (hãy, đừng, chớ, nhé)",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Dấu ngoặc kép",
+        "phonetic": "",
+        "meaning_vi": "Đánh dấu lời nói trực tiếp của nhân vật",
+        "image_keyword": "book"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "So sánh",
+        "a": "Mặt trời đỏ rực như hòn lửa."
+      },
+      {
+        "q": "Câu khiến",
+        "a": "Bạn cho mình mượn cây bút nhé!"
+      },
+      {
+        "q": "Câu cảm",
+        "a": "Cảnh biển buổi sáng đẹp tuyệt vời!"
+      },
+      {
+        "q": "Câu hỏi",
+        "a": "Cậu đã làm xong bài tập chưa?"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Câu nào có sử dụng biện pháp so sánh?",
+        "options": [
+          "Trăng tròn như chiếc đĩa bạc.",
+          "Hôm nay lớp em học Toán.",
+          "Mẹ đi chợ mua rau.",
+          "Con mèo nằm ngủ trên ghế."
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "So sánh trăng tròn với chiếc đĩa bạc qua từ 'như'."
+      },
+      {
+        "question_stem": "Từ chỉ đặc điểm trong câu 'Dòng suối trong vắt chảy róc rách qua khe đá' là:",
+        "options": [
+          "trong vắt",
+          "dòng suối",
+          "chảy",
+          "khe đá"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'Trong vắt' chỉ đặc điểm của nước suối."
+      },
+      {
+        "question_stem": "Câu nào dưới đây là câu khiến (câu cầu khiến)?",
+        "options": [
+          "Các em hãy giữ gìn vệ sinh lớp học nhé!",
+          "Lớp học rất sạch sẽ.",
+          "Ai trực nhật hôm nay?",
+          "Ôi, lớp mình đẹp quá!"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Có từ 'hãy... nhé!' để đề nghị."
+      },
+      {
+        "question_stem": "Dấu ngoặc kép trong đoạn văn thường dùng để làm gì?",
+        "options": [
+          "Đánh dấu lời nói trực tiếp của nhân vật",
+          "Kết thúc câu kể",
+          "Ngăn cách trạng ngữ",
+          "Thay dấu hỏi"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Dấu ngoặc kép trích dẫn lời nói trực tiếp."
+      },
+      {
+        "question_stem": "Từ nào viết ĐÚNG chính tả?",
+        "options": [
+          "rực rỡ",
+          "dực dỡ",
+          "rực dỡ",
+          "giực rỡ"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Viết đúng là 'rực rỡ'."
+      },
+      {
+        "question_stem": "Bộ phận trả lời cho câu hỏi 'Ở đâu?' trong câu 'Trên sân trường, các bạn đang nhảy dây' là:",
+        "options": [
+          "Trên sân trường",
+          "các bạn",
+          "đang nhảy dây",
+          "nhảy dây"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'Trên sân trường' chỉ địa điểm."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Từ so sánh phổ biến nhất là từ _________.",
+        "correct_word": "như",
+        "first_letter_hint": "n"
+      },
+      {
+        "sentence_with_blank": "Điền s hoặc x: Dòng _________ quê hương.",
+        "correct_word": "sông",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "Bộ phận chỉ thời gian trả lời câu hỏi _________.",
+        "correct_word": "khi nào",
+        "first_letter_hint": "k"
+      },
+      {
+        "sentence_with_blank": "Từ đồng nghĩa với 'siêng năng' là _________.",
+        "correct_word": "chăm chỉ",
+        "first_letter_hint": "c"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "như / Trăng rằm / chiếc gương / sáng / tròn / .",
+        "correct_sentence": "Trăng rằm tròn sáng như chiếc gương."
+      },
+      {
+        "scrambled_text": "giữ gìn / Hãy / xanh sạch đẹp / môi trường / .",
+        "correct_sentence": "Hãy giữ gìn môi trường xanh sạch đẹp."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc hiểu văn bản (Tiếng Việt 3 — HKI)",
+        "passage_text": "Sáng mùa thu, sương sớm còn đọng long lanh trên những ngọn cỏ như hàng nghìn viên ngọc nhỏ. Gió thu thổi nhè nhẹ làm lá vàng khẽ rơi.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Giọt sương sớm được so sánh với hình ảnh nào?",
+            "answer": "Hàng nghìn viên ngọc nhỏ."
+          },
+          {
+            "id": 2,
+            "question": "Gió thu thổi làm cảnh vật thay đổi ra sao?",
+            "answer": "Làm lá vàng khẽ rơi."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Việt Tiểu Học (Kết Nối Tri Thức)|3|Đề Kiểm Tra Cuối Học Kỳ II Tiếng Việt Lớp 3 — Biện pháp nhân hóa, dấu gạch ngang, mở rộng vốn từ Quê hương": {
+    "tracing_pool": [
+      {
+        "word": "Biện pháp so sánh",
+        "phonetic": "",
+        "meaning_vi": "Đối chiếu sự vật có nét tương đồng (như, tựa, là)",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Biện pháp nhân hóa",
+        "phonetic": "",
+        "meaning_vi": "Gọi, tả vật bằng từ ngữ vốn dành cho người",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Câu khiến",
+        "phonetic": "",
+        "meaning_vi": "Dùng để nêu yêu cầu, đề nghị (hãy, đừng, chớ, nhé)",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Dấu ngoặc kép",
+        "phonetic": "",
+        "meaning_vi": "Đánh dấu lời nói trực tiếp của nhân vật",
+        "image_keyword": "book"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Nhân hóa",
+        "a": "Ông mặt trời mỉm cười tỏa nắng."
+      },
+      {
+        "q": "Trả lời 'Khi nào?'",
+        "a": "Sáng sớm tinh mơ"
+      },
+      {
+        "q": "Trả lời 'Ở đâu?'",
+        "a": "Ngoài cánh đồng lúa"
+      },
+      {
+        "q": "Trả lời 'Vì sao?'",
+        "a": "Nhờ trời mưa thuận gió hòa"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Câu nào sử dụng biện pháp nhân hóa?",
+        "options": [
+          "Chị gió khẽ hát ru những tán lá ngủ say.",
+          "Gió thổi mạnh ngoài sân.",
+          "Lá cây có màu xanh.",
+          "Hôm nay trời có nắng."
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Gọi gió là 'chị' và tả gió 'hát ru' như người."
+      },
+      {
+        "question_stem": "Trong câu 'Vì chăm chỉ luyện tập, Minh đã giành giải Nhất', cụm từ 'Vì chăm chỉ luyện tập' trả lời câu hỏi nào?",
+        "options": [
+          "Vì sao?",
+          "Ở đâu?",
+          "Khi nào?",
+          "Bằng gì?"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chỉ nguyên nhân -> trả lời 'Vì sao?'."
+      },
+      {
+        "question_stem": "Từ nào đồng nghĩa với 'quê hương'?",
+        "options": [
+          "quê cha đất tổ",
+          "thành phố",
+          "trường học",
+          "bạn bè"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Quê cha đất tổ đồng nghĩa với quê hương."
+      },
+      {
+        "question_stem": "Dấu gạch ngang đầu dòng trong đoạn đối thoại dùng để:",
+        "options": [
+          "Đánh dấu lời nói trực tiếp của nhân vật",
+          "Nối hai từ",
+          "Thay dấu chấm",
+          "Tạo câu cảm"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Gạch ngang đầu dòng báo lời thoại."
+      },
+      {
+        "question_stem": "Thành ngữ nào nói về tinh thần đoàn kết?",
+        "options": [
+          "Một cây làm chẳng nên non",
+          "Nước đến chân mới nhảy",
+          "Có công mài sắt có ngày nên kim",
+          "Đi một ngày đàng học một sàng khôn"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'Một cây làm chẳng nên non, ba cây chụm lại nên hòn núi cao' nói về đoàn kết."
+      },
+      {
+        "question_stem": "Từ nào viết ĐÚNG chính tả?",
+        "options": [
+          "chăm chút",
+          "trăm chút",
+          "chăm trút",
+          "trăm trút"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Viết đúng là 'chăm chút'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Gọi con vật, đồ vật bằng từ gọi người là biện pháp _________.",
+        "correct_word": "nhân hóa",
+        "first_letter_hint": "n"
+      },
+      {
+        "sentence_with_blank": "Điền tr hoặc ch: Bầu trời _________ xanh.",
+        "correct_word": "trong",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "Thành ngữ: Có công mài sắt, có ngày nên _________.",
+        "correct_word": "kim",
+        "first_letter_hint": "k"
+      },
+      {
+        "sentence_with_blank": "Từ trái nghĩa với 'đoàn kết' là _________.",
+        "correct_word": "chia rẽ",
+        "first_letter_hint": "c"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "hát vang / Chú chim / trên cành / chào bình minh / .",
+        "correct_sentence": "Chú chim hát vang trên cành chào bình minh."
+      },
+      {
+        "scrambled_text": "yêu quý / Em / quê hương / vô cùng / mình / .",
+        "correct_sentence": "Em vô cùng yêu quý quê hương mình."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc hiểu văn bản (Tiếng Việt 3 — HKII)",
+        "passage_text": "Bác bàng già đứng lặng lẽ ở góc sân trường suốt bao mùa mưa nắng. Mỗi khi tiếng trống tan trường vang lên, bác lại vui vẻ vẫy những chiếc lá xanh chào tạm biệt lũ học trò.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Cây bàng được nhân hóa bằng những từ ngữ nào?",
+            "answer": "Bác bàng già, đứng lặng lẽ, vui vẻ vẫy tay chào."
+          },
+          {
+            "id": 2,
+            "question": "Tình cảm của cây bàng với học trò ra sao?",
+            "answer": "Rất gắn bó và yêu quý học trò."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Việt Tiểu Học (Kết Nối Tri Thức)|4|Đề Kiểm Tra Cuối Học Kỳ I Tiếng Việt Lớp 4 — Danh từ, Động từ, Tính từ & Nhân hóa": {
+    "tracing_pool": [
+      {
+        "word": "Danh từ – Động từ – Tính từ",
+        "phonetic": "",
+        "meaning_vi": "Chỉ sự vật – hoạt động – đặc điểm",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Chủ ngữ & Vị ngữ",
+        "phonetic": "",
+        "meaning_vi": "Hai thành phần chính của câu đơn",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Trạng ngữ",
+        "phonetic": "",
+        "meaning_vi": "Thành phần phụ chỉ thời gian, nơi chốn, nguyên nhân",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Dấu gạch ngang",
+        "phonetic": "",
+        "meaning_vi": "Đặt đầu dòng lời thoại hoặc giữa câu chú thích",
+        "image_keyword": "book"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Danh từ",
+        "a": "cây tre, bầu trời, hòa bình"
+      },
+      {
+        "q": "Động từ",
+        "a": "nghiên cứu, chạy bộ, mỉm cười"
+      },
+      {
+        "q": "Tính từ",
+        "a": "mênh mông, kiên cường, dịu ngọt"
+      },
+      {
+        "q": "Thành ngữ biết ơn",
+        "a": "Uống nước nhớ nguồn"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Nhóm từ nào sau đây chỉ gồm các DANH TỪ?",
+        "options": [
+          "bàn ghế, dòng sông, học sinh, niềm vui",
+          "chạy, nhảy, cười, nói",
+          "xanh biếc, cao lớn, dịu dàng",
+          "đẹp đẽ, rực rỡ, êm ái"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Danh từ chỉ sự vật, hiện tượng, khái niệm."
+      },
+      {
+        "question_stem": "Nhóm từ nào sau đây chỉ gồm các ĐỘNG TỪ?",
+        "options": [
+          "suy nghĩ, lắng nghe, chạy, viết",
+          "mặt trời, đám mây, cơn mưa",
+          "mềm mại, thơm ngát, vàng ươm",
+          "nhân hậu, trung thực, dũng cảm"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Động từ chỉ hoạt động, trạng thái."
+      },
+      {
+        "question_stem": "Nhóm từ nào sau đây chỉ gồm các TÍNH TỪ?",
+        "options": [
+          "trong trẻo, hùng vĩ, dịu dàng, ấm áp",
+          "quyển sách, cây bút, thước kẻ",
+          "bơi lội, leo núi, ca hát",
+          "người mẹ, cô giáo, bác sĩ"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Tính từ miêu tả đặc điểm, tính chất."
+      },
+      {
+        "question_stem": "Trong câu 'Tiếng suối chảy róc rách suốt đêm ngày', từ 'chảy' thuộc từ loại nào?",
+        "options": [
+          "Động từ",
+          "Danh từ",
+          "Tính từ",
+          "Đại từ"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'Chảy' chỉ hoạt động của dòng suối."
+      },
+      {
+        "question_stem": "Dấu gạch ngang đặt giữa câu dùng để làm gì?",
+        "options": [
+          "Đánh dấu phần chú thích, giải thích",
+          "Kết thúc đoạn văn",
+          "Đặt câu hỏi",
+          "Thay dấu chấm than"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Dấu gạch ngang giữa câu đánh dấu phần chú thích."
+      },
+      {
+        "question_stem": "Thành ngữ nào khuyên ta phải kiên trì, bền bỉ?",
+        "options": [
+          "Có công mài sắt, có ngày nên kim",
+          "Lá lành đùm lá rách",
+          "Uống nước nhớ nguồn",
+          "Ăn quả nhớ kẻ trồng cây"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Nói về sự kiên trì rèn luyện."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Từ chỉ sự vật (người, vật, hiện tượng) gọi là _________.",
+        "correct_word": "danh từ",
+        "first_letter_hint": "d"
+      },
+      {
+        "sentence_with_blank": "Từ chỉ hoạt động, trạng thái của sự vật gọi là _________.",
+        "correct_word": "động từ",
+        "first_letter_hint": "đ"
+      },
+      {
+        "sentence_with_blank": "Từ miêu tả đặc điểm, tính chất gọi là _________.",
+        "correct_word": "tính từ",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "Tục ngữ: Ăn quả nhớ kẻ _________ cây.",
+        "correct_word": "trồng",
+        "first_letter_hint": "t"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "rất / Mảnh đất / trù phú / quê em / tươi đẹp / và / .",
+        "correct_sentence": "Mảnh đất quê em rất trù phú và tươi đẹp."
+      },
+      {
+        "scrambled_text": "đang / Các bạn / hăng say / học nhóm / .",
+        "correct_sentence": "Các bạn đang hăng say học nhóm."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc hiểu văn bản (Tiếng Việt 4 — HKI)",
+        "passage_text": "Tre Việt Nam có dáng vóc thanh cao, giản dị và chí khí như người. Từ nghìn đời nay, lũy tre xanh đã che chở cho xóm làng bình yên và gắn bó thân thiết với người nông dân.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Tác giả tìm thấy những phẩm chất nào của cây tre?",
+            "answer": "Thanh cao, giản dị và có chí khí như người."
+          },
+          {
+            "id": 2,
+            "question": "Tìm 2 tính từ có trong đoạn văn trên.",
+            "answer": "Thanh cao, giản dị, bình yên, thân thiết."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Việt Tiểu Học (Kết Nối Tri Thức)|4|Đề Kiểm Tra Cuối Học Kỳ II Tiếng Việt Lớp 4 — Chủ ngữ – Vị ngữ, Trạng ngữ & Câu chủ đề đoạn văn": {
+    "tracing_pool": [
+      {
+        "word": "Danh từ – Động từ – Tính từ",
+        "phonetic": "",
+        "meaning_vi": "Chỉ sự vật – hoạt động – đặc điểm",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Chủ ngữ & Vị ngữ",
+        "phonetic": "",
+        "meaning_vi": "Hai thành phần chính của câu đơn",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Trạng ngữ",
+        "phonetic": "",
+        "meaning_vi": "Thành phần phụ chỉ thời gian, nơi chốn, nguyên nhân",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Dấu gạch ngang",
+        "phonetic": "",
+        "meaning_vi": "Đặt đầu dòng lời thoại hoặc giữa câu chú thích",
+        "image_keyword": "book"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Trạng ngữ chỉ thời gian",
+        "a": "Mỗi buổi sáng sớm,"
+      },
+      {
+        "q": "Trạng ngữ chỉ nơi chốn",
+        "a": "Dưới gốc đa đầu làng,"
+      },
+      {
+        "q": "Trạng ngữ chỉ nguyên nhân",
+        "a": "Vì trời mưa to,"
+      },
+      {
+        "q": "Trạng ngữ chỉ mục đích",
+        "a": "Để bảo vệ môi trường,"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Xác định CHỦ NGỮ trong câu: 'Những cánh diều sặc sỡ bay cao trên bầu trời.'",
+        "options": [
+          "Những cánh diều sặc sỡ",
+          "bay cao",
+          "trên bầu trời",
+          "sặc sỡ bay cao"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chủ ngữ trả lời câu hỏi 'Cái gì bay cao?'."
+      },
+      {
+        "question_stem": "Xác định TRẠNG NGỮ trong câu: 'Vào mùa xuân, trăm hoa đua nhau khoe sắc.'",
+        "options": [
+          "Vào mùa xuân",
+          "trăm hoa",
+          "đua nhau khoe sắc",
+          "khoe sắc"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'Vào mùa xuân' là trạng ngữ chỉ thời gian."
+      },
+      {
+        "question_stem": "Trạng ngữ trong câu 'Nhờ chăm chỉ học tập, Lan đạt danh hiệu học sinh giỏi' là trạng ngữ chỉ gì?",
+        "options": [
+          "Chỉ nguyên nhân",
+          "Chỉ thời gian",
+          "Chỉ nơi chốn",
+          "Chỉ phương tiện"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Có từ 'Nhờ...' chỉ nguyên nhân."
+      },
+      {
+        "question_stem": "Dấu ngoặc đơn trong văn bản thường dùng để làm gì?",
+        "options": [
+          "Đánh dấu phần chú thích bổ sung",
+          "Ngăn cách chủ ngữ và vị ngữ",
+          "Kết thúc câu cảm",
+          "Trích dẫn thơ"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Ngoặc đơn dùng cho phần chú thích."
+      },
+      {
+        "question_stem": "Vị ngữ trong câu 'Dòng sông Hồng cuồn cuộn phù sa' là:",
+        "options": [
+          "cuồn cuộn phù sa",
+          "Dòng sông Hồng",
+          "Dòng sông",
+          "phù sa"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Vị ngữ nêu đặc điểm/trạng thái của chủ ngữ."
+      },
+      {
+        "question_stem": "Tục ngữ nào ca ngợi tình thương yêu, đùm bọc lẫn nhau?",
+        "options": [
+          "Lá lành đùm lá rách",
+          "Đi một ngày đàng học một sàng khôn",
+          "Tốt gỗ hơn tốt nước sơn",
+          "Chớ thấy sóng cả mà ngã tay chèo"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Nói về tinh thần tương thân tương ái."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Thành phần chính nêu sự vật được nói đến trong câu là _________.",
+        "correct_word": "chủ ngữ",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "Thành phần phụ bổ sung thời gian, nơi chốn cho câu là _________.",
+        "correct_word": "trạng ngữ",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "Tục ngữ: Lá lành đùm lá _________.",
+        "correct_word": "rách",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "Tục ngữ: Tốt gỗ hơn tốt nước _________.",
+        "correct_word": "sơn",
+        "first_letter_hint": "s"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "mặt biển / Khi bình minh lên, / rực hồng / ánh nắng / .",
+        "correct_sentence": "Khi bình minh lên, mặt biển rực hồng ánh nắng."
+      },
+      {
+        "scrambled_text": "đã / Lớp 4A / hoàn thành / xuất sắc / nhiệm vụ / .",
+        "correct_sentence": "Lớp 4A đã hoàn thành xuất sắc nhiệm vụ."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc hiểu văn bản (Tiếng Việt 4 — HKII)",
+        "passage_text": "Mỗi buổi sáng, khi sương còn bảng lảng trên ngọn đồi, tiếng chim hót lại đánh thức cả bản làng vùng cao. Các em nhỏ ríu rít gọi nhau men theo con đường đất đỏ đến trường.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Tìm trạng ngữ chỉ thời gian ở câu thứ nhất.",
+            "answer": "Mỗi buổi sáng, khi sương còn bảng lảng trên ngọn đồi."
+          },
+          {
+            "id": 2,
+            "question": "Đoạn văn miêu tả khung cảnh ở đâu?",
+            "answer": "Ở một bản làng vùng cao vào buổi sáng."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Việt Tiểu Học (Kết Nối Tri Thức)|5|Đề Kiểm Tra Cuối Học Kỳ I Tiếng Việt Lớp 5 — Từ đồng nghĩa, Từ đa nghĩa, Đại từ & Kết từ": {
+    "tracing_pool": [
+      {
+        "word": "Từ đồng nghĩa & đa nghĩa",
+        "phonetic": "",
+        "meaning_vi": "Phân biệt nghĩa gốc và nghĩa chuyển",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Đại từ & Kết từ",
+        "phonetic": "",
+        "meaning_vi": "Thay thế danh từ và liên kết các vế câu",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Câu ghép",
+        "phonetic": "",
+        "meaning_vi": "Gồm hai hay nhiều vế câu có đủ Chủ ngữ – Vị ngữ",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Biện pháp điệp ngữ",
+        "phonetic": "",
+        "meaning_vi": "Lặp lại từ ngữ để nhấn mạnh cảm xúc, ý nghĩa",
+        "image_keyword": "book"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Từ đồng nghĩa",
+        "a": "hòa bình – thái bình"
+      },
+      {
+        "q": "Từ đa nghĩa",
+        "a": "chân người – chân bàn"
+      },
+      {
+        "q": "Đại từ",
+        "a": "tôi, cậu, họ, ấy, thế"
+      },
+      {
+        "q": "Kết từ",
+        "a": "và, nhưng, tuy, vì, nên"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Cặp từ nào sau đây là TỪ ĐỒNG NGHĨA?",
+        "options": [
+          "bao la – mênh mông",
+          "nóng – lạnh",
+          "nhanh – chậm",
+          "cao – thấp"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Bao la và mênh mông cùng chỉ không gian rộng lớn."
+      },
+      {
+        "question_stem": "Trong câu 'Đôi mắt bé sáng long lanh' và 'Quả na đã mở mắt', từ 'mắt' là:",
+        "options": [
+          "Từ đa nghĩa",
+          "Từ trái nghĩa",
+          "Đại từ",
+          "Kết từ"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'Mắt' (bộ phận cơ thể) là nghĩa gốc; 'mắt na' là nghĩa chuyển."
+      },
+      {
+        "question_stem": "Từ nào sau đây là ĐẠI TỪ xưng hô?",
+        "options": [
+          "chúng tôi",
+          "học sinh",
+          "chăm chỉ",
+          "tuy nhiên"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'Chúng tôi' là đại từ xưng hô."
+      },
+      {
+        "question_stem": "Từ 'vì... nên...' trong câu 'Vì trời mưa to nên đường rất trơn' là:",
+        "options": [
+          "Cặp kết từ biểu thị quan hệ nguyên nhân – kết quả",
+          "Cặp từ trái nghĩa",
+          "Cặp đại từ",
+          "Cặp tính từ"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Biểu thị nguyên nhân – kết quả."
+      },
+      {
+        "question_stem": "Từ đồng nghĩa với 'bảo vệ' là:",
+        "options": [
+          "gìn giữ",
+          "phá hủy",
+          "tấn công",
+          "bỏ mặc"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Gìn giữ đồng nghĩa với bảo vệ."
+      },
+      {
+        "question_stem": "Dấu gạch nối dùng để làm gì?",
+        "options": [
+          "Nối các tiếng trong từ mượn gồm nhiều tiếng (VD: ra-đi-ô)",
+          "Đánh dấu lời thoại",
+          "Kết thúc câu kể",
+          "Tách trạng ngữ"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Dấu gạch nối ngắn hơn gạch ngang, dùng trong từ phiên âm."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Từ có một nghĩa gốc và một hay nhiều nghĩa chuyển gọi là từ _________.",
+        "correct_word": "đa nghĩa",
+        "first_letter_hint": "đ"
+      },
+      {
+        "sentence_with_blank": "Từ 'chân núi' mang nghĩa _________ của từ 'chân'.",
+        "correct_word": "chuyển",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "Từ dùng để xưng hô hoặc thay thế danh từ gọi là _________.",
+        "correct_word": "đại từ",
+        "first_letter_hint": "đ"
+      },
+      {
+        "sentence_with_blank": "Cặp kết từ 'Tuy... nhưng...' biểu thị quan hệ _________.",
+        "correct_word": "tương phản",
+        "first_letter_hint": "t"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "nên / Vì / chăm chỉ / Lan / đạt kết quả cao / .",
+        "correct_sentence": "Vì chăm chỉ nên Lan đạt kết quả cao."
+      },
+      {
+        "scrambled_text": "là / Biển đảo / thiêng liêng / Tổ quốc / một phần / của / .",
+        "correct_sentence": "Biển đảo là một phần thiêng liêng của Tổ quốc."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc hiểu văn bản (Tiếng Việt 5 — HKI)",
+        "passage_text": "Rừng ngập mặn ven biển như bức tường xanh vững chắc chắn sóng, bảo vệ đê điều và xóm làng trước những cơn bão lớn. Ngoài ra, đây còn là ngôi nhà chung của vô số loài tôm, cá và chim di cư.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Rừng ngập mặn có hai vai trò quan trọng nào được nêu trong bài?",
+            "answer": "Chắn sóng bảo vệ đê điều/xóm làng và là nơi sinh sống của nhiều loài sinh vật."
+          },
+          {
+            "id": 2,
+            "question": "Tìm kết từ nối hai câu trong đoạn văn trên.",
+            "answer": "Ngoài ra."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Việt Tiểu Học (Kết Nối Tri Thức)|5|Đề Kiểm Tra Cuối Học Kỳ II Tiếng Việt Lớp 5 — Câu đơn – Câu ghép, Liên kết câu & Biện pháp điệp từ, điệp ngữ": {
+    "tracing_pool": [
+      {
+        "word": "Từ đồng nghĩa & đa nghĩa",
+        "phonetic": "",
+        "meaning_vi": "Phân biệt nghĩa gốc và nghĩa chuyển",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Đại từ & Kết từ",
+        "phonetic": "",
+        "meaning_vi": "Thay thế danh từ và liên kết các vế câu",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Câu ghép",
+        "phonetic": "",
+        "meaning_vi": "Gồm hai hay nhiều vế câu có đủ Chủ ngữ – Vị ngữ",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Biện pháp điệp ngữ",
+        "phonetic": "",
+        "meaning_vi": "Lặp lại từ ngữ để nhấn mạnh cảm xúc, ý nghĩa",
+        "image_keyword": "book"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Nguyên nhân – kết quả",
+        "a": "Vì... nên... / Do... nên..."
+      },
+      {
+        "q": "Điều kiện – kết quả",
+        "a": "Nếu... thì... / Hễ... thì..."
+      },
+      {
+        "q": "Tương phản",
+        "a": "Tuy... nhưng... / Mặc dù... nhưng..."
+      },
+      {
+        "q": "Tăng tiến",
+        "a": "Không những... mà còn..."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Câu nào dưới đây là CÂU GHÉP?",
+        "options": [
+          "Trời vừa hửng nắng, đàn bướm đã bay rập rờn ngoài vườn.",
+          "Đàn bướm bay rập rờn ngoài vườn hoa.",
+          "Những bông hoa hồng nở rực rỡ.",
+          "Buổi sáng mùa xuân thật ấm áp."
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Có 2 cụm C–V không bao chứa nhau: (Trời/vừa hửng nắng) và (đàn bướm/đã bay...)."
+      },
+      {
+        "question_stem": "Hai vế trong câu ghép 'Tuy nhà xa nhưng bạn Hùng luôn đi học đúng giờ' nối với nhau bằng:",
+        "options": [
+          "Cặp kết từ 'Tuy... nhưng...'",
+          "Dấu hai chấm",
+          "Dấu chấm hỏi",
+          "Biện pháp so sánh"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cặp kết từ tương phản Tuy... nhưng..."
+      },
+      {
+        "question_stem": "Biện pháp tu từ lặp lại từ ngữ để nhấn mạnh ý, tạo nhịp điệu gọi là:",
+        "options": [
+          "Điệp từ, điệp ngữ",
+          "So sánh",
+          "Nhân hóa",
+          "Ẩn dụ"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Lặp từ/cụm từ có chủ đích là điệp từ, điệp ngữ."
+      },
+      {
+        "question_stem": "Cách liên kết hai câu bằng việc thay thế từ ngữ ở câu sau cho từ ngữ ở câu trước gọi là:",
+        "options": [
+          "Liên kết bằng cách thay thế từ ngữ",
+          "Liên kết bằng dấu ngoặc",
+          "Lặp câu",
+          "Đảo ngữ"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Dùng đại từ hoặc từ đồng nghĩa để thay thế."
+      },
+      {
+        "question_stem": "Câu ghép 'Hễ trời nắng gắt thì mặt đường lại bốc hơi nóng' biểu thị quan hệ:",
+        "options": [
+          "Điều kiện – kết quả",
+          "Tương phản",
+          "Tăng tiến",
+          "Lựa chọn"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cặp kết từ 'Hễ... thì...' chỉ điều kiện – kết quả."
+      },
+      {
+        "question_stem": "Trong câu 'Không những Nam học giỏi Toán mà bạn ấy còn vẽ rất đẹp', cặp kết từ biểu thị quan hệ:",
+        "options": [
+          "Tăng tiến",
+          "Nguyên nhân – kết quả",
+          "Tương phản",
+          "Giả thiết"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'Không những... mà còn...' chỉ quan hệ tăng tiến."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Câu do nhiều vế câu ghép lại, mỗi vế có đủ chủ ngữ – vị ngữ gọi là _________.",
+        "correct_word": "câu ghép",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "Cặp kết từ 'Nếu... thì...' biểu thị quan hệ _________ – kết quả.",
+        "correct_word": "điều kiện",
+        "first_letter_hint": "đ"
+      },
+      {
+        "sentence_with_blank": "Lặp lại một từ ngữ nhiều lần để nhấn mạnh cảm xúc là phép _________.",
+        "correct_word": "điệp ngữ",
+        "first_letter_hint": "đ"
+      },
+      {
+        "sentence_with_blank": "Cặp kết từ 'Chẳng những... mà còn...' biểu thị quan hệ _________.",
+        "correct_word": "tăng tiến",
+        "first_letter_hint": "t"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "thì / Nếu / biết tiết kiệm / chúng ta / nguồn nước / sẽ sạch hơn / .",
+        "correct_sentence": "Nếu chúng ta biết tiết kiệm thì nguồn nước sẽ sạch hơn."
+      },
+      {
+        "scrambled_text": "nhưng / Tuy / trời lạnh / vẫn / các bạn / đi học sớm / .",
+        "correct_sentence": "Tuy trời lạnh nhưng các bạn vẫn đi học sớm."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc hiểu văn bản (Tiếng Việt 5 — HKII)",
+        "passage_text": "Tre giữ làng, giữ nước, giữ mái nhà tranh, giữ đồng lúa chín. Tre hi sinh để bảo vệ con người. Tre, anh hùng lao động! Tre, anh hùng chiến đấu!",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Đoạn văn sử dụng nổi bật biện pháp tu từ nào?",
+            "answer": "Biện pháp điệp từ ('Tre', 'giữ') và nhân hóa."
+          },
+          {
+            "id": 2,
+            "question": "Biện pháp ấy giúp nhấn mạnh điều gì về cây tre Việt Nam?",
+            "answer": "Nhấn mạnh vai trò to lớn và phẩm chất anh hùng, gắn bó của cây tre với dân tộc."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|3|Đề Kiểm Tra Cuối Học Kỳ I Tiếng Anh Lớp 3 — Greetings, Body, Hobbies, School & Colours": {
+    "tracing_pool": [
+      {
+        "word": "Hello, I am Mai.",
+        "phonetic": "",
+        "meaning_vi": "Hi Mai, I am Nam.",
+        "image_keyword": "book"
+      },
+      {
+        "word": "How old are you?",
+        "phonetic": "",
+        "meaning_vi": "I am eight years old.",
+        "image_keyword": "book"
+      },
+      {
+        "word": "What is your hobby?",
+        "phonetic": "",
+        "meaning_vi": "I like drawing.",
+        "image_keyword": "book"
+      },
+      {
+        "word": "What colour is it?",
+        "phonetic": "",
+        "meaning_vi": "It is blue.",
+        "image_keyword": "book"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Hello, I am Mai.",
+        "a": "Hi Mai, I am Nam."
+      },
+      {
+        "q": "How old are you?",
+        "a": "I am eight years old."
+      },
+      {
+        "q": "What is your hobby?",
+        "a": "I like drawing."
+      },
+      {
+        "q": "What colour is it?",
+        "a": "It is blue."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "How old ___ you? — I am eight years old.",
+        "options": [
+          "are",
+          "is",
+          "am",
+          "do"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'You' đi với 'are'."
+      },
+      {
+        "question_stem": "What is your hobby? — I like ___.",
+        "options": [
+          "singing",
+          "pen",
+          "ruler",
+          "desk"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Sau 'like' dùng V-ing: singing."
+      },
+      {
+        "question_stem": "Touch your ___! It is on your face.",
+        "options": [
+          "nose",
+          "school",
+          "book",
+          "chair"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Nose (mũi) ở trên khuôn mặt."
+      },
+      {
+        "question_stem": "Is this your school bag? — Yes, ___.",
+        "options": [
+          "it is",
+          "it isn't",
+          "I am",
+          "they are"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Trả lời khẳng định: Yes, it is."
+      },
+      {
+        "question_stem": "What colour is the ruler? — It is ___.",
+        "options": [
+          "yellow",
+          "nine",
+          "pencil",
+          "teacher"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Yellow là màu sắc."
+      },
+      {
+        "question_stem": "I have a pen ___ a notebook.",
+        "options": [
+          "and",
+          "is",
+          "are",
+          "am"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Dùng 'and' để nối hai danh từ."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Good _________, Miss Hoa!",
+        "correct_word": "morning",
+        "first_letter_hint": "m"
+      },
+      {
+        "sentence_with_blank": "Open your _________, please.",
+        "correct_word": "book",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "I like playing _________.",
+        "correct_word": "football",
+        "first_letter_hint": "f"
+      },
+      {
+        "sentence_with_blank": "This is my _________.",
+        "correct_word": "friend",
+        "first_letter_hint": "f"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "is / My / name / Linh / .",
+        "correct_sentence": "My name is Linh."
+      },
+      {
+        "scrambled_text": "like / I / swimming / .",
+        "correct_sentence": "I like swimming."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Reading Comprehension (Grade 3 — Term I)",
+        "passage_text": "Hello! My name is Minh. I am eight years old. I have a blue school bag and two red pens. At break time, I like playing football with my friends.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "How old is Minh?",
+            "answer": "He is eight years old."
+          },
+          {
+            "id": 2,
+            "question": "What does Minh like doing at break time?",
+            "answer": "He likes playing football with his friends."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|3|Đề Kiểm Tra Cuối Học Kỳ II Tiếng Anh Lớp 3 — Family, Jobs, Rooms, Toys & Animals": {
+    "tracing_pool": [
+      {
+        "word": "Where is the bed?",
+        "phonetic": "",
+        "meaning_vi": "It is in the bedroom.",
+        "image_keyword": "book"
+      },
+      {
+        "word": "What is he doing?",
+        "phonetic": "",
+        "meaning_vi": "He is cycling.",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Do you have a teddy bear?",
+        "phonetic": "",
+        "meaning_vi": "Yes, I do.",
+        "image_keyword": "book"
+      },
+      {
+        "word": "What is your father's job?",
+        "phonetic": "",
+        "meaning_vi": "He is a doctor.",
+        "image_keyword": "book"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Where is the bed?",
+        "a": "It is in the bedroom."
+      },
+      {
+        "q": "What is he doing?",
+        "a": "He is cycling."
+      },
+      {
+        "q": "Do you have a teddy bear?",
+        "a": "Yes, I do."
+      },
+      {
+        "q": "What is your father's job?",
+        "a": "He is a doctor."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "What is your mother's job? — She is a ___.",
+        "options": [
+          "teacher",
+          "kitchen",
+          "table",
+          "tiger"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Teacher là nghề nghiệp."
+      },
+      {
+        "question_stem": "Where is the lamp? — It is ___ the table.",
+        "options": [
+          "on",
+          "am",
+          "are",
+          "has"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "On the table = ở trên bàn."
+      },
+      {
+        "question_stem": "How many ___ do you have? — I have two cats.",
+        "options": [
+          "pets",
+          "pet",
+          "book",
+          "room"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Sau How many dùng danh từ số nhiều."
+      },
+      {
+        "question_stem": "What is she doing? — She is ___ a book.",
+        "options": [
+          "reading",
+          "read",
+          "reads",
+          "to read"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hiện tại tiếp diễn: is + V-ing."
+      },
+      {
+        "question_stem": "I can see two ___ at the zoo.",
+        "options": [
+          "elephants",
+          "kitchens",
+          "pencils",
+          "chairs"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Elephants là động vật ở sở thú."
+      },
+      {
+        "question_stem": "There ___ a living room and two bedrooms in my house.",
+        "options": [
+          "is",
+          "are",
+          "am",
+          "be"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Theo danh từ gần nhất 'a living room' dùng 'is'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "My father is a _________.",
+        "correct_word": "driver",
+        "first_letter_hint": "d"
+      },
+      {
+        "sentence_with_blank": "There is a _________ in the garden.",
+        "correct_word": "tree",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "She is _________ a picture.",
+        "correct_word": "drawing",
+        "first_letter_hint": "d"
+      },
+      {
+        "sentence_with_blank": "I have three _________.",
+        "correct_word": "birds",
+        "first_letter_hint": "b"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "is / in / The cat / the kitchen / .",
+        "correct_sentence": "The cat is in the kitchen."
+      },
+      {
+        "scrambled_text": "has / She / a / doll / .",
+        "correct_sentence": "She has a doll."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Reading Comprehension (Grade 3 — Term II)",
+        "passage_text": "This is my family. My father is a doctor and my mother is a nurse. We live in a small house with a nice garden. I have a cute dog and two goldfish.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What is the father's job?",
+            "answer": "He is a doctor."
+          },
+          {
+            "id": 2,
+            "question": "What pets does the writer have?",
+            "answer": "A cute dog and two goldfish."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|4|Đề Kiểm Tra Cuối Học Kỳ I Tiếng Anh Lớp 4 — Countries, Daily Routines, School Subjects & Sports Day": {
+    "tracing_pool": [
+      {
+        "word": "Where is she from?",
+        "phonetic": "",
+        "meaning_vi": "She is from Japan.",
+        "image_keyword": "book"
+      },
+      {
+        "word": "What day is it today?",
+        "phonetic": "",
+        "meaning_vi": "It is Wednesday.",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Can he swim?",
+        "phonetic": "",
+        "meaning_vi": "No, he can't.",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Why do you like English?",
+        "phonetic": "",
+        "meaning_vi": "Because I want to be a teacher.",
+        "image_keyword": "book"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Where is she from?",
+        "a": "She is from Japan."
+      },
+      {
+        "q": "What day is it today?",
+        "a": "It is Wednesday."
+      },
+      {
+        "q": "Can he swim?",
+        "a": "No, he can't."
+      },
+      {
+        "q": "Why do you like English?",
+        "a": "Because I want to be a teacher."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Where are you from? — I am from ___.",
+        "options": [
+          "Viet Nam",
+          "Vietnamese",
+          "Monday",
+          "July"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "From + tên quốc gia."
+      },
+      {
+        "question_stem": "What time do you get up? — I get up ___ six o'clock.",
+        "options": [
+          "at",
+          "in",
+          "on",
+          "to"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Trước giờ dùng giới từ 'at'."
+      },
+      {
+        "question_stem": "When is your birthday? — It is ___ May.",
+        "options": [
+          "in",
+          "at",
+          "on",
+          "under"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Trước tháng dùng 'in'."
+      },
+      {
+        "question_stem": "Can you ride a bike? — Yes, I ___.",
+        "options": [
+          "can",
+          "do",
+          "am",
+          "is"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hỏi Can trả lời can."
+      },
+      {
+        "question_stem": "What subjects do you have today? — I have ___ and English.",
+        "options": [
+          "Maths",
+          "Sunday",
+          "America",
+          "June"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Maths là môn học."
+      },
+      {
+        "question_stem": "Our Sports Day is ___ September.",
+        "options": [
+          "in",
+          "at",
+          "on",
+          "of"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Trước tháng dùng 'in'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "I go to school at seven _________.",
+        "correct_word": "o'clock",
+        "first_letter_hint": "o"
+      },
+      {
+        "sentence_with_blank": "My birthday is in _________.",
+        "correct_word": "October",
+        "first_letter_hint": "O"
+      },
+      {
+        "sentence_with_blank": "She can play the _________.",
+        "correct_word": "piano",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "We have Science on _________.",
+        "correct_word": "Tuesday",
+        "first_letter_hint": "T"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "from / is / Akiko / Japan / .",
+        "correct_sentence": "Akiko is from Japan."
+      },
+      {
+        "scrambled_text": "have / We / Maths / today / .",
+        "correct_sentence": "We have Maths today."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Reading Comprehension (Grade 4 — Term I)",
+        "passage_text": "My name is Hoa. I am from Viet Nam. I get up at 6:00 and go to school at 7:00. On Fridays, I have English, Maths, and Music. I love Music because I can sing well.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What time does Hoa go to school?",
+            "answer": "At 7:00."
+          },
+          {
+            "id": 2,
+            "question": "Why does Hoa love Music?",
+            "answer": "Because she can sing well."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|4|Đề Kiểm Tra Cuối Học Kỳ II Tiếng Anh Lớp 4 — Appearance, Weather, Shopping, Animals & Summer Holidays": {
+    "tracing_pool": [
+      {
+        "word": "What does she look like?",
+        "phonetic": "",
+        "meaning_vi": "She has long hair.",
+        "image_keyword": "book"
+      },
+      {
+        "word": "How much are the jeans?",
+        "phonetic": "",
+        "meaning_vi": "They are 200,000 dong.",
+        "image_keyword": "book"
+      },
+      {
+        "word": "What is the weather like?",
+        "phonetic": "",
+        "meaning_vi": "It is rainy and cool.",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Where are you going?",
+        "phonetic": "",
+        "meaning_vi": "I am going to the bookshop.",
+        "image_keyword": "book"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What does she look like?",
+        "a": "She has long hair."
+      },
+      {
+        "q": "How much are the jeans?",
+        "a": "They are 200,000 dong."
+      },
+      {
+        "q": "What is the weather like?",
+        "a": "It is rainy and cool."
+      },
+      {
+        "q": "Where are you going?",
+        "a": "I am going to the bookshop."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "What does your brother look like? — He is tall and ___.",
+        "options": [
+          "slim",
+          "sunny",
+          "bakery",
+          "shirt"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Slim tả ngoại hình."
+      },
+      {
+        "question_stem": "How much ___ this T-shirt? — It is 90,000 dong.",
+        "options": [
+          "is",
+          "are",
+          "am",
+          "do"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Danh từ số ít 'this T-shirt' dùng 'is'."
+      },
+      {
+        "question_stem": "What is the weather like in Ha Noi today? — It is ___.",
+        "options": [
+          "sunny",
+          "tiger",
+          "skirt",
+          "tall"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Sunny tả thời tiết."
+      },
+      {
+        "question_stem": "Why do you want to go to the bakery? — Because I want to buy some ___.",
+        "options": [
+          "bread",
+          "shoes",
+          "books",
+          "water"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Bakery bán bánh mì (bread)."
+      },
+      {
+        "question_stem": "I like peacocks because they dance ___.",
+        "options": [
+          "beautifully",
+          "loudly",
+          "scary",
+          "big"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Công múa đẹp: beautifully."
+      },
+      {
+        "question_stem": "What are you going to do this summer? — I am going to ___ Ha Long Bay.",
+        "options": [
+          "visit",
+          "visiting",
+          "visited",
+          "visits"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Be going to + V nguyên mẫu."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "My sister has _________ hair.",
+        "correct_word": "short",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "It is very _________ in summer.",
+        "correct_word": "hot",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "I want to buy a pair of _________.",
+        "correct_word": "shoes",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "Lions roar very _________.",
+        "correct_word": "loudly",
+        "first_letter_hint": "l"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "much / How / is / the jumper / ?",
+        "correct_sentence": "How much is the jumper?"
+      },
+      {
+        "scrambled_text": "is / It / windy / today / .",
+        "correct_sentence": "It is windy today."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Reading Comprehension (Grade 4 — Term II)",
+        "passage_text": "Last Sunday, Phong went to the zoo with his parents. The weather was cool and sunny. He saw lions, monkeys, and peacocks. He liked the monkeys best because they were very funny.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What was the weather like last Sunday?",
+            "answer": "It was cool and sunny."
+          },
+          {
+            "id": 2,
+            "question": "Why did Phong like the monkeys best?",
+            "answer": "Because they were very funny."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|5|Đề Kiểm Tra Cuối Học Kỳ I Tiếng Anh Lớp 5 — Addresses, Past Trips, Future Jobs & School Activities": {
+    "tracing_pool": [
+      {
+        "word": "Where do you live?",
+        "phonetic": "",
+        "meaning_vi": "I live in a flat on the fifth floor.",
+        "image_keyword": "book"
+      },
+      {
+        "word": "What did you do at the party?",
+        "phonetic": "",
+        "meaning_vi": "We sang and danced happily.",
+        "image_keyword": "book"
+      },
+      {
+        "word": "What would you like to be?",
+        "phonetic": "",
+        "meaning_vi": "I would like to be a writer.",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Where is the library?",
+        "phonetic": "",
+        "meaning_vi": "It is on the second floor.",
+        "image_keyword": "book"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Where do you live?",
+        "a": "I live in a flat on the fifth floor."
+      },
+      {
+        "q": "What did you do at the party?",
+        "a": "We sang and danced happily."
+      },
+      {
+        "q": "What would you like to be?",
+        "a": "I would like to be a writer."
+      },
+      {
+        "q": "Where is the library?",
+        "a": "It is on the second floor."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Where were you last weekend? — I ___ at the seaside.",
+        "options": [
+          "was",
+          "were",
+          "am",
+          "is"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Quá khứ đơn với 'I' dùng 'was'."
+      },
+      {
+        "question_stem": "What would you like to be in the future? — I'd like to be a ___.",
+        "options": [
+          "pilot",
+          "island",
+          "village",
+          "tower"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Pilot là nghề nghiệp."
+      },
+      {
+        "question_stem": "How did you get to Phu Quoc Island? — I went ___ plane.",
+        "options": [
+          "by",
+          "on",
+          "in",
+          "at"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Phương tiện giao thông dùng 'by + noun'."
+      },
+      {
+        "question_stem": "She ___ a lot of photos at Ba Na Hills yesterday.",
+        "options": [
+          "took",
+          "take",
+          "takes",
+          "taking"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Yesterday -> quá khứ đơn 'took'."
+      },
+      {
+        "question_stem": "What is your hometown like? — It is quiet and ___.",
+        "options": [
+          "peaceful",
+          "wrote",
+          "played",
+          "driver"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Peaceful là tính từ tả nơi chốn."
+      },
+      {
+        "question_stem": "He enjoys ___ comic books in his free time.",
+        "options": [
+          "reading",
+          "read",
+          "to read",
+          "reads"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Enjoy + V-ing."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "I went to Da Nang by _________.",
+        "correct_word": "train",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "She would like to be a _________.",
+        "correct_word": "doctor",
+        "first_letter_hint": "d"
+      },
+      {
+        "sentence_with_blank": "They _________ hide-and-seek yesterday.",
+        "correct_word": "played",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "Our classroom is on the third _________.",
+        "correct_word": "floor",
+        "first_letter_hint": "f"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "did / Where / go / you / last summer / ?",
+        "correct_sentence": "Where did you go last summer?"
+      },
+      {
+        "scrambled_text": "like / I'd / to be / a firefighter / .",
+        "correct_sentence": "I'd like to be a firefighter."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Reading Comprehension (Grade 5 — Term I)",
+        "passage_text": "Last summer, Mai and her family went to Nha Trang by train. They stayed in a hotel near the beach. Mai swam in the sea, built sandcastles, and ate delicious seafood.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "How did Mai's family go to Nha Trang?",
+            "answer": "By train."
+          },
+          {
+            "id": 2,
+            "question": "What did Mai do at the beach?",
+            "answer": "She swam in the sea, built sandcastles, and ate seafood."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|5|Đề Kiểm Tra Cuối Học Kỳ II Tiếng Anh Lớp 5 — Health, Seasons, Directions, Folk Tales & Nature": {
+    "tracing_pool": [
+      {
+        "word": "What's the matter with him?",
+        "phonetic": "",
+        "meaning_vi": "He has a sore throat.",
+        "image_keyword": "book"
+      },
+      {
+        "word": "How far is it from here?",
+        "phonetic": "",
+        "meaning_vi": "It is about two kilometres.",
+        "image_keyword": "book"
+      },
+      {
+        "word": "What's winter like in your country?",
+        "phonetic": "",
+        "meaning_vi": "It is very cold and windy.",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Which place would you like to visit?",
+        "phonetic": "",
+        "meaning_vi": "I'd like to visit Hoi An Ancient Town.",
+        "image_keyword": "book"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "What's the matter with him?",
+        "a": "He has a sore throat."
+      },
+      {
+        "q": "How far is it from here?",
+        "a": "It is about two kilometres."
+      },
+      {
+        "q": "What's winter like in your country?",
+        "a": "It is very cold and windy."
+      },
+      {
+        "q": "Which place would you like to visit?",
+        "a": "I'd like to visit Hoi An Ancient Town."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "What is the matter with you? — I have a ___.",
+        "options": [
+          "toothache",
+          "museum",
+          "winter",
+          "bridge"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Toothache là bệnh đau răng."
+      },
+      {
+        "question_stem": "You shouldn't eat too many sweets. You ___ brush your teeth twice a day.",
+        "options": [
+          "should",
+          "shouldn't",
+          "aren't",
+          "didn't"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Lời khuyên tích cực dùng 'should'."
+      },
+      {
+        "question_stem": "How can I get to the post office? — Turn left ___ the corner.",
+        "options": [
+          "at",
+          "in",
+          "of",
+          "by"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Turn left at the corner."
+      },
+      {
+        "question_stem": "Which season is colder, winter or summer? — Winter is ___.",
+        "options": [
+          "colder",
+          "cold",
+          "coldest",
+          "more cold"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "So sánh hơn của tính từ ngắn: colder."
+      },
+      {
+        "question_stem": "What do you think of the character An Tiem? — He is very ___.",
+        "options": [
+          "hard-working",
+          "headache",
+          "weather",
+          "autumn"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hard-working tả tính cách nhân vật."
+      },
+      {
+        "question_stem": "I think I will ___ Ha Long Bay next month.",
+        "options": [
+          "explore",
+          "exploring",
+          "explored",
+          "explores"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Sau 'will' dùng V nguyên mẫu."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "You should go to the _________ if you have a toothache.",
+        "correct_word": "dentist",
+        "first_letter_hint": "d"
+      },
+      {
+        "sentence_with_blank": "Go straight ahead and turn _________.",
+        "correct_word": "right",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "There are four _________ in a year.",
+        "correct_word": "seasons",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "The fox was very _________.",
+        "correct_word": "clever",
+        "first_letter_hint": "c"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "should / You / drink / warm water / .",
+        "correct_sentence": "You should drink warm water."
+      },
+      {
+        "scrambled_text": "is / Hoi An / more peaceful / than / Ha Noi / .",
+        "correct_sentence": "Hoi An is more peaceful than Ha Noi."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Reading Comprehension (Grade 5 — Term II)",
+        "passage_text": "There are four seasons in northern Viet Nam: spring, summer, autumn, and winter. Autumn is Minh's favourite season because the weather is cool and the sky is clear.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "How many seasons are there in northern Viet Nam?",
+            "answer": "Four seasons."
+          },
+          {
+            "id": 2,
+            "question": "Why is autumn Minh's favourite season?",
+            "answer": "Because the weather is cool and the sky is clear."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|6|Đề Kiểm Tra Cuối Học Kỳ II Tiếng Anh Lớp 6 — Television, Sports, Cities of the World, Houses & Greener World": {
+    "tracing_pool": [
+      {
+        "word": "Reduce",
+        "phonetic": "",
+        "meaning_vi": "Use less plastic and electricity",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Reuse",
+        "phonetic": "",
+        "meaning_vi": "Use glass bottles again",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Recycle",
+        "phonetic": "",
+        "meaning_vi": "Turn old paper into new notebooks",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Smart robot",
+        "phonetic": "",
+        "meaning_vi": "Helps clean the house automatically",
+        "image_keyword": "book"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Reduce",
+        "a": "Use less plastic and electricity"
+      },
+      {
+        "q": "Reuse",
+        "a": "Use glass bottles again"
+      },
+      {
+        "q": "Recycle",
+        "a": "Turn old paper into new notebooks"
+      },
+      {
+        "q": "Smart robot",
+        "a": "Helps clean the house automatically"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "If we plant more trees, the air ___ fresher.",
+        "options": [
+          "will be",
+          "is",
+          "was",
+          "would be"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Câu điều kiện loại 1: If + hiện tại đơn, S + will + V."
+      },
+      {
+        "question_stem": "This is ___ most interesting film I have ever seen.",
+        "options": [
+          "the",
+          "a",
+          "an",
+          "Ø"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "So sánh nhất dùng 'the most + adj'."
+      },
+      {
+        "question_stem": "We ___ a lot of rubbish on the beach last Sunday.",
+        "options": [
+          "collected",
+          "collect",
+          "collecting",
+          "will collect"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Last Sunday -> quá khứ đơn."
+      },
+      {
+        "question_stem": "Robots might ___ us do the housework in the future.",
+        "options": [
+          "help",
+          "helps",
+          "helped",
+          "helping"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Might + V nguyên mẫu."
+      },
+      {
+        "question_stem": "Reuse means using things ___.",
+        "options": [
+          "again",
+          "less",
+          "never",
+          "away"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Reuse = tái sử dụng (dùng lại)."
+      },
+      {
+        "question_stem": "London is famous ___ Big Ben and the River Thames.",
+        "options": [
+          "for",
+          "at",
+          "in",
+          "on"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Be famous for = nổi tiếng về."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "We should _________ plastic bags to protect the Earth.",
+        "correct_word": "reduce",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "If you _________ water, you will save money.",
+        "correct_word": "save",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "My future house will be powered by _________ energy.",
+        "correct_word": "solar",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "She won the gold _________ in swimming.",
+        "correct_word": "medal",
+        "first_letter_hint": "m"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "more / If / we / recycle, / we / will help / the Earth / .",
+        "correct_sentence": "If we recycle more, we will help the Earth."
+      },
+      {
+        "scrambled_text": "might / Robots / cook / meals / in the future / .",
+        "correct_sentence": "Robots might cook meals in the future."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Reading Comprehension (Grade 6 — Term II)",
+        "passage_text": "In the future, many families will live in eco-friendly smart homes. These houses will use solar panels on the roof to produce clean electricity and robots to help with daily chores.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What energy will eco-friendly smart homes use?",
+            "answer": "Solar energy from solar panels on the roof."
+          },
+          {
+            "id": 2,
+            "question": "What will robots do in future homes?",
+            "answer": "They will help with daily chores."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|7|Đề Kiểm Tra Cuối Học Kỳ II Tiếng Anh Lớp 7 — Traffic, Films, Festivals, Energy Sources & Future Transport": {
+    "tracing_pool": [
+      {
+        "word": "Although it rained,",
+        "phonetic": "",
+        "meaning_vi": "they still enjoyed the festival.",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Turn off the lights",
+        "phonetic": "",
+        "meaning_vi": "when you leave the room.",
+        "image_keyword": "book"
+      },
+      {
+        "word": "How far is it?",
+        "phonetic": "",
+        "meaning_vi": "It is about five kilometres.",
+        "image_keyword": "book"
+      },
+      {
+        "word": "What type of film is it?",
+        "phonetic": "",
+        "meaning_vi": "It is a hilarious comedy.",
+        "image_keyword": "book"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Although it rained,",
+        "a": "they still enjoyed the festival."
+      },
+      {
+        "q": "Turn off the lights",
+        "a": "when you leave the room."
+      },
+      {
+        "q": "How far is it?",
+        "a": "It is about five kilometres."
+      },
+      {
+        "q": "What type of film is it?",
+        "a": "It is a hilarious comedy."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "___ the film had a simple plot, the acting was fantastic.",
+        "options": [
+          "Although",
+          "However",
+          "Because",
+          "So"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Although + mệnh đề chỉ sự nhượng bộ."
+      },
+      {
+        "question_stem": "You ___ wear a helmet when riding a motorbike.",
+        "options": [
+          "must",
+          "shouldn't",
+          "needn't",
+          "mightn't"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Quy định giao thông bắt buộc: must."
+      },
+      {
+        "question_stem": "Solar energy is a ___ source of energy.",
+        "options": [
+          "renewable",
+          "non-renewable",
+          "limited",
+          "polluting"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Năng lượng mặt trời là năng lượng tái tạo."
+      },
+      {
+        "question_stem": "How ___ is it from your house to school? — About 3 km.",
+        "options": [
+          "far",
+          "long",
+          "much",
+          "many"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hỏi khoảng cách: How far."
+      },
+      {
+        "question_stem": "Look! They ___ a new wind turbine on the hill.",
+        "options": [
+          "are building",
+          "build",
+          "built",
+          "will build"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Look! -> Hiện tại tiếp diễn."
+      },
+      {
+        "question_stem": "That electric car is ___, not ours.",
+        "options": [
+          "theirs",
+          "their",
+          "them",
+          "they"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Đại từ sở hữu 'theirs' đứng độc lập."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Pedestrians must cross the street at the zebra _________.",
+        "correct_word": "crossing",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "Wind and solar power are _________ energy sources.",
+        "correct_word": "renewable",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "Driverless cars will make travelling _________.",
+        "correct_word": "safer",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "The Mid-Autumn _________ is celebrated in autumn.",
+        "correct_word": "Festival",
+        "first_letter_hint": "F"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "is / It / 2 km / from my house / to the library / .",
+        "correct_sentence": "It is 2 km from my house to the library."
+      },
+      {
+        "scrambled_text": "Although / was / the test / hard, / he / passed / .",
+        "correct_sentence": "Although the test was hard, he passed."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Reading Comprehension (Grade 7 — Term II)",
+        "passage_text": "Renewable energy sources like wind and solar power are becoming more popular worldwide. Unlike coal and oil, they do not run out and cause far less air pollution.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Name two renewable energy sources mentioned in the text.",
+            "answer": "Wind power and solar power."
+          },
+          {
+            "id": 2,
+            "question": "Why are they better than coal and oil?",
+            "answer": "They do not run out and cause far less air pollution."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|8|Đề Kiểm Tra Cuối Học Kỳ I Tiếng Anh Lớp 8 — Leisure Time, Life in the Countryside, Teenagers & Ethnic Groups": {
+    "tracing_pool": [
+      {
+        "word": "be fond of",
+        "phonetic": "",
+        "meaning_vi": "like doing something very much",
+        "image_keyword": "book"
+      },
+      {
+        "word": "stilt house",
+        "phonetic": "",
+        "meaning_vi": "traditional wooden house raised on posts",
+        "image_keyword": "book"
+      },
+      {
+        "word": "harvest time",
+        "phonetic": "",
+        "meaning_vi": "period when crops are gathered",
+        "image_keyword": "book"
+      },
+      {
+        "word": "peer pressure",
+        "phonetic": "",
+        "meaning_vi": "stress from trying to fit in with friends",
+        "image_keyword": "book"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "be fond of",
+        "a": "like doing something very much"
+      },
+      {
+        "q": "stilt house",
+        "a": "traditional wooden house raised on posts"
+      },
+      {
+        "q": "harvest time",
+        "a": "period when crops are gathered"
+      },
+      {
+        "q": "peer pressure",
+        "a": "stress from trying to fit in with friends"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "She is keen ___ making DIY crafts at weekends.",
+        "options": [
+          "on",
+          "in",
+          "at",
+          "with"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Be keen on + V-ing."
+      },
+      {
+        "question_stem": "People in the countryside live ___ than those in big cities.",
+        "options": [
+          "more peacefully",
+          "peacefully",
+          "most peacefully",
+          "peaceful"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "So sánh hơn của trạng từ dài: more + adv."
+      },
+      {
+        "question_stem": "___ do the Tay people live? — Mostly in northern Viet Nam.",
+        "options": [
+          "Where",
+          "When",
+          "Who",
+          "Which"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hỏi địa điểm dùng 'Where'."
+      },
+      {
+        "question_stem": "I wanted to join the chess club; ___, I didn't have enough time.",
+        "options": [
+          "however",
+          "therefore",
+          "and",
+          "so"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chỉ ý đối lập giữa dấu ; và , dùng 'however'."
+      },
+      {
+        "question_stem": "Vietnamese people have a tradition of ___ their ancestors.",
+        "options": [
+          "worshipping",
+          "worship",
+          "worshipped",
+          "to worship"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Sau giới từ 'of' dùng V-ing."
+      },
+      {
+        "question_stem": "There are ___ ethnic groups in Viet Nam.",
+        "options": [
+          "54",
+          "45",
+          "64",
+          "34"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Việt Nam có 54 dân tộc anh em."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Teenagers should balance study and _________ activities.",
+        "correct_word": "leisure",
+        "first_letter_hint": "l"
+      },
+      {
+        "sentence_with_blank": "Farmers work very hard during _________ time.",
+        "correct_word": "harvest",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "Many ethnic minorities live in _________ houses.",
+        "correct_word": "stilt",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "He prefers cycling _________ watching TV.",
+        "correct_word": "to",
+        "first_letter_hint": "t"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "drives / My uncle / carefully / more / than / my father / .",
+        "correct_sentence": "My uncle drives more carefully than my father."
+      },
+      {
+        "scrambled_text": "enjoy / I / hanging out / with / my friends / .",
+        "correct_sentence": "I enjoy hanging out with my friends."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Reading Comprehension (Grade 8 — Term I)",
+        "passage_text": "Life in the countryside is slower and quieter than city life. Villagers are very hospitable and often help one another during harvest time. Children enjoy flying kites and herding buffaloes in the open fields.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "How are the villagers described in the passage?",
+            "answer": "They are very hospitable and often help one another."
+          },
+          {
+            "id": 2,
+            "question": "What do countryside children enjoy doing?",
+            "answer": "Flying kites and herding buffaloes in the open fields."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|9|Đề Kiểm Tra Cuối Học Kỳ I Tiếng Anh Lớp 9 — Local Community, City Life, Healthy Living & Remembering the Past": {
+    "tracing_pool": [
+      {
+        "word": "cut down on",
+        "phonetic": "",
+        "meaning_vi": "reduce the amount of something",
+        "image_keyword": "book"
+      },
+      {
+        "word": "pass down",
+        "phonetic": "",
+        "meaning_vi": "hand on traditions to younger generations",
+        "image_keyword": "book"
+      },
+      {
+        "word": "carry out",
+        "phonetic": "",
+        "meaning_vi": "conduct a survey or project",
+        "image_keyword": "book"
+      },
+      {
+        "word": "get around",
+        "phonetic": "",
+        "meaning_vi": "travel from place to place in a city",
+        "image_keyword": "book"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "cut down on",
+        "a": "reduce the amount of something"
+      },
+      {
+        "q": "pass down",
+        "a": "hand on traditions to younger generations"
+      },
+      {
+        "q": "carry out",
+        "a": "conduct a survey or project"
+      },
+      {
+        "q": "get around",
+        "a": "travel from place to place in a city"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "The more crowded the city becomes, ___ the traffic gets.",
+        "options": [
+          "the worse",
+          "worse",
+          "the worst",
+          "bad"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "So sánh kép: The + comparative..., the + comparative..."
+      },
+      {
+        "question_stem": "I don't know where ___ traditional pottery in this village.",
+        "options": [
+          "to buy",
+          "buy",
+          "buying",
+          "bought"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Wh-word + to V."
+      },
+      {
+        "question_stem": "She wishes she ___ more time to visit historical monuments.",
+        "options": [
+          "had",
+          "has",
+          "will have",
+          "have"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Câu ước ở hiện tại: S + wish + S + V2/ed."
+      },
+      {
+        "question_stem": "While we ___ around the ancient town, it started to rain.",
+        "options": [
+          "were walking",
+          "walked",
+          "walk",
+          "are walking"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hành động đang diễn ra trong quá khứ: was/were + V-ing."
+      },
+      {
+        "question_stem": "You should cut ___ on sugary drinks to stay healthy.",
+        "options": [
+          "down",
+          "up",
+          "off",
+          "out"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cut down on = cắt giảm."
+      },
+      {
+        "question_stem": "They have preserved this craft village ___ over 300 years.",
+        "options": [
+          "for",
+          "since",
+          "in",
+          "at"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "For + khoảng thời gian trong hiện tại hoàn thành."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Artisans pass _________ their skills to the next generation.",
+        "correct_word": "down",
+        "first_letter_hint": "d"
+      },
+      {
+        "sentence_with_blank": "If you want to stay healthy, you should get enough _________.",
+        "correct_word": "sleep",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "We have lived in this neighbourhood _________ 2015.",
+        "correct_word": "since",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "I wish I _________ speak English fluently.",
+        "correct_word": "could",
+        "first_letter_hint": "c"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "the / The / busier / street is, / noisier / it gets / .",
+        "correct_sentence": "The busier the street is, the noisier it gets."
+      },
+      {
+        "scrambled_text": "wondered / She / how / to make / conical hats / .",
+        "correct_sentence": "She wondered how to make conical hats."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Reading Comprehension (Grade 9 — Term I)",
+        "passage_text": "Bat Trang is one of the oldest ceramic craft villages in Viet Nam. Skilled artisans have passed down traditional pottery techniques from generation to generation while adapting designs for modern life.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What is Bat Trang famous for?",
+            "answer": "Being one of the oldest ceramic craft villages in Viet Nam."
+          },
+          {
+            "id": 2,
+            "question": "How have artisans kept the village thriving?",
+            "answer": "By passing down traditional techniques and adapting designs for modern life."
+          }
+        ]
+      }
+    ]
+  },
+  "Global Success|9|Đề Kiểm Tra Cuối Học Kỳ II Tiếng Anh Lớp 9 — Natural Wonders, Tourism, World Englishes, Planet Earth & Career Choices": {
+    "tracing_pool": [
+      {
+        "word": "biodiversity",
+        "phonetic": "",
+        "meaning_vi": "variety of plant and animal life in an ecosystem",
+        "image_keyword": "book"
+      },
+      {
+        "word": "ecotourism",
+        "phonetic": "",
+        "meaning_vi": "responsible travel to natural areas",
+        "image_keyword": "book"
+      },
+      {
+        "word": "bilingual",
+        "phonetic": "",
+        "meaning_vi": "able to speak two languages fluently",
+        "image_keyword": "book"
+      },
+      {
+        "word": "vocational training",
+        "phonetic": "",
+        "meaning_vi": "practical education for a specific career",
+        "image_keyword": "book"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "biodiversity",
+        "a": "variety of plant and animal life in an ecosystem"
+      },
+      {
+        "q": "ecotourism",
+        "a": "responsible travel to natural areas"
+      },
+      {
+        "q": "bilingual",
+        "a": "able to speak two languages fluently"
+      },
+      {
+        "q": "vocational training",
+        "a": "practical education for a specific career"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Ha Long Bay, ___ is a UNESCO World Heritage Site, attracts millions of tourists.",
+        "options": [
+          "which",
+          "who",
+          "whose",
+          "where"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Mệnh đề quan hệ không xác định chỉ vật dùng 'which'."
+      },
+      {
+        "question_stem": "She asked me if I ___ been to Phong Nha Cave before.",
+        "options": [
+          "had",
+          "have",
+          "was",
+          "did"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Câu tường thuật lùi thì: have been -> had been."
+      },
+      {
+        "question_stem": "The tour guide ___ showed us around Hue was very knowledgeable.",
+        "options": [
+          "who",
+          "which",
+          "whom",
+          "whose"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chỉ người làm chủ ngữ dùng 'who'."
+      },
+      {
+        "question_stem": "My teacher advised me ___ a career that matches my strengths.",
+        "options": [
+          "to choose",
+          "choose",
+          "choosing",
+          "chose"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Advise sb + to V."
+      },
+      {
+        "question_stem": "English is spoken as an official language in many countries, ___ it is a global lingua franca.",
+        "options": [
+          "so",
+          "although",
+          "because",
+          "unless"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chỉ kết quả dùng 'so'."
+      },
+      {
+        "question_stem": "Protecting biodiversity is essential ___ human survival.",
+        "options": [
+          "for",
+          "at",
+          "by",
+          "on"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Essential for = thiết yếu cho."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Tourism helps promote local _________ and heritage.",
+        "correct_word": "culture",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "The student _________ won the scholarship is my classmate.",
+        "correct_word": "who",
+        "first_letter_hint": "w"
+      },
+      {
+        "sentence_with_blank": "He asked me where the nearest bus stop _________.",
+        "correct_word": "was",
+        "first_letter_hint": "w"
+      },
+      {
+        "sentence_with_blank": "We must protect endangered _________ from extinction.",
+        "correct_word": "species",
+        "first_letter_hint": "s"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "which / Da Lat, / is known as / the City of Flowers, / has cool weather / .",
+        "correct_sentence": "Da Lat, which is known as the City of Flowers, has cool weather."
+      },
+      {
+        "scrambled_text": "asked / He / me / if / I liked / ecotourism / .",
+        "correct_sentence": "He asked me if I liked ecotourism."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Reading Comprehension (Grade 9 — Term II)",
+        "passage_text": "Ecotourism encourages travellers to appreciate nature while supporting local communities. By choosing sustainable tours, visitors help conserve wildlife habitats and reduce plastic waste.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What does ecotourism encourage travellers to do?",
+            "answer": "Appreciate nature while supporting local communities."
+          },
+          {
+            "id": 2,
+            "question": "How do sustainable tours benefit the environment?",
+            "answer": "They help conserve wildlife habitats and reduce plastic waste."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán THCS & Ôn Thi Vào Lớp 10 (Lớp 6 – Lớp 9)|6|Đề Kiểm Tra Cuối Học Kỳ I Toán Lớp 6 — Số tự nhiên, Số nguyên & Hình học trực quan": {
+    "tracing_pool": [
+      {
+        "word": "Chú ý 1",
+        "phonetic": "",
+        "meaning_vi": "17 chỉ chia hết cho 1 và 17.",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Chú ý 2",
+        "phonetic": "",
+        "meaning_vi": "18 = 2×3², 24 = 2³×3 => ƯCLN = 6.",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Chú ý 3",
+        "phonetic": "",
+        "meaning_vi": "(-12) + 7 = -5.",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Chú ý 4",
+        "phonetic": "",
+        "meaning_vi": "8 × 9 = 72.",
+        "image_keyword": "science"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "ƯCLN(12, 18)",
+        "a": "6"
+      },
+      {
+        "q": "BCNN(4, 6)",
+        "a": "12"
+      },
+      {
+        "q": "(-8) × (-3)",
+        "a": "24"
+      },
+      {
+        "q": "3⁴",
+        "a": "81"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Số nào sau đây là số nguyên tố?",
+        "options": [
+          "17",
+          "15",
+          "21",
+          "27"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "17 chỉ chia hết cho 1 và 17."
+      },
+      {
+        "question_stem": "Ước chung lớn nhất của 18 và 24 là:",
+        "options": [
+          "6",
+          "3",
+          "12",
+          "2"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "18 = 2×3², 24 = 2³×3 => ƯCLN = 6."
+      },
+      {
+        "question_stem": "Kết quả của phép tính (-12) + 7 là:",
+        "options": [
+          "-5",
+          "5",
+          "-19",
+          "19"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "(-12) + 7 = -5."
+      },
+      {
+        "question_stem": "Giá trị của 2³ × 3² bằng:",
+        "options": [
+          "72",
+          "36",
+          "54",
+          "18"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "8 × 9 = 72."
+      },
+      {
+        "question_stem": "Số nào chia hết cho cả 2, 3 và 5?",
+        "options": [
+          "120",
+          "125",
+          "130",
+          "135"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "120 tận cùng 0 và 1+2+0=3 chia hết cho 3."
+      },
+      {
+        "question_stem": "Chu vi hình lục giác đều có cạnh 5 cm là:",
+        "options": [
+          "30 cm",
+          "25 cm",
+          "20 cm",
+          "35 cm"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "6 × 5 = 30 cm."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Số đối của -15 là _________.",
+        "correct_word": "15",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Kết quả (-20) + 20 là _________.",
+        "correct_word": "0",
+        "first_letter_hint": "0"
+      },
+      {
+        "sentence_with_blank": "Số nguyên tố chẵn duy nhất là _________.",
+        "correct_word": "2",
+        "first_letter_hint": "2"
+      },
+      {
+        "sentence_with_blank": "Kết quả 5² - 10 là _________.",
+        "correct_word": "15",
+        "first_letter_hint": "1"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "chẵn / 2 / là / duy nhất / số nguyên tố / .",
+        "correct_sentence": "2 là số nguyên tố chẵn duy nhất."
+      },
+      {
+        "scrambled_text": "0 / Tổng / hai số đối nhau / bằng / .",
+        "correct_sentence": "Tổng hai số đối nhau bằng 0."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập vận dụng (Lớp 6 — HK I)",
+        "passage_text": "Khối 6 của một trường THCS có 48 học sinh nam và 36 học sinh nữ được chia đều thành các tổ sao cho số nam và số nữ ở mỗi tổ bằng nhau.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Có thể chia được nhiều nhất bao nhiêu tổ?",
+            "answer": "12 tổ (vì ƯCLN(48, 36) = 12)."
+          },
+          {
+            "id": 2,
+            "question": "Khi đó mỗi tổ có bao nhiêu nam và bao nhiêu nữ?",
+            "answer": "4 nam và 3 nữ."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán THCS & Ôn Thi Vào Lớp 10 (Lớp 6 – Lớp 9)|7|Đề Kiểm Tra Cuối Học Kỳ I Toán Lớp 7 — Số hữu tỉ, Số thực & Tam giác bằng nhau": {
+    "tracing_pool": [
+      {
+        "word": "Chú ý 1",
+        "phonetic": "",
+        "meaning_vi": "√49 = 7 (số không âm).",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Chú ý 2",
+        "phonetic": "",
+        "meaning_vi": "(-1/2)³ = -1/8.",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Chú ý 3",
+        "phonetic": "",
+        "meaning_vi": "Định lí tổng 3 góc trong tam giác = 180°.",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Chú ý 4",
+        "phonetic": "",
+        "meaning_vi": "|-3,5| = 3,5.",
+        "image_keyword": "science"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "√64",
+        "a": "8"
+      },
+      {
+        "q": "| -7 |",
+        "a": "7"
+      },
+      {
+        "q": "2⁵ : 2²",
+        "a": "8"
+      },
+      {
+        "q": "Tổng 3 góc tam giác",
+        "a": "180°"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Căn bậc hai số học của 49 là:",
+        "options": [
+          "7",
+          "-7",
+          "49",
+          "14"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "√49 = 7 (số không âm)."
+      },
+      {
+        "question_stem": "Kết quả của phép tính (-1/2)³ là:",
+        "options": [
+          "-1/8",
+          "1/8",
+          "-1/6",
+          "-3/2"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "(-1/2)³ = -1/8."
+      },
+      {
+        "question_stem": "Tổng ba góc trong của một tam giác luôn bằng:",
+        "options": [
+          "180°",
+          "90°",
+          "360°",
+          "120°"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Định lí tổng 3 góc trong tam giác = 180°."
+      },
+      {
+        "question_stem": "Giá trị tuyệt đối |-3,5| bằng:",
+        "options": [
+          "3,5",
+          "-3,5",
+          "0",
+          "7"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "|-3,5| = 3,5."
+      },
+      {
+        "question_stem": "Số nào sau đây là số vô tỉ?",
+        "options": [
+          "√2",
+          "0,5",
+          "-3/4",
+          "√9"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "√2 là số thập phân vô hạn không tuần hoàn."
+      },
+      {
+        "question_stem": "Hai góc đối đỉnh thì luôn:",
+        "options": [
+          "Bằng nhau",
+          "Bù nhau",
+          "Phụ nhau",
+          "Kề nhau"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hai góc đối đỉnh luôn bằng nhau."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Căn bậc hai số học của 81 là _________.",
+        "correct_word": "9",
+        "first_letter_hint": "9"
+      },
+      {
+        "sentence_with_blank": "Hai đường thẳng cùng vuông góc với đường thẳng thứ ba thì _________ với nhau.",
+        "correct_word": "song song",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "Giá trị của 3⁰ là _________.",
+        "correct_word": "1",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Nếu góc A = 50° và góc B = 60° thì góc C bằng _________ độ.",
+        "correct_word": "70",
+        "first_letter_hint": "7"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "bằng nhau / Hai góc / luôn / đối đỉnh / .",
+        "correct_sentence": "Hai góc đối đỉnh luôn bằng nhau."
+      },
+      {
+        "scrambled_text": "180 độ / bằng / Tổng ba góc / tam giác / của một / .",
+        "correct_sentence": "Tổng ba góc của một tam giác bằng 180 độ."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập vận dụng (Lớp 7 — HK I)",
+        "passage_text": "Cho tam giác ABC có góc A = 70°, góc B = 50°. Tia phân giác của góc C cắt cạnh AB tại D.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Tính số đo góc C của tam giác ABC.",
+            "answer": "60° (vì 180° - 70° - 50° = 60°)."
+          },
+          {
+            "id": 2,
+            "question": "Tính số đo góc ACD.",
+            "answer": "30° (vì CD là tia phân giác góc C)."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán THCS & Ôn Thi Vào Lớp 10 (Lớp 6 – Lớp 9)|8|Đề Kiểm Tra Cuối Học Kỳ I Toán Lớp 8 — Đa thức, Hằng đẳng thức & Tứ giác": {
+    "tracing_pool": [
+      {
+        "word": "Chú ý 1",
+        "phonetic": "",
+        "meaning_vi": "(a+b)² = a² + 2ab + b².",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Chú ý 2",
+        "phonetic": "",
+        "meaning_vi": "a² - b² = (a-b)(a+b).",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Chú ý 3",
+        "phonetic": "",
+        "meaning_vi": "Tổng 4 góc tứ giác bằng 360°.",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Chú ý 4",
+        "phonetic": "",
+        "meaning_vi": "Dấu hiệu nhận biết hình chữ nhật.",
+        "image_keyword": "science"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "(a + b)²",
+        "a": "a² + 2ab + b²"
+      },
+      {
+        "q": "a² - b²",
+        "a": "(a - b)(a + b)"
+      },
+      {
+        "q": "Tổng 4 góc tứ giác",
+        "a": "360°"
+      },
+      {
+        "q": "Hình thoi có 1 góc vuông",
+        "a": "Hình vuông"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Khai triển hằng đẳng thức (x + 3)² ta được:",
+        "options": [
+          "x² + 6x + 9",
+          "x² + 9",
+          "x² + 3x + 9",
+          "x² - 6x + 9"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "(a+b)² = a² + 2ab + b²."
+      },
+      {
+        "question_stem": "Phân tích đa thức x² - 25 thành nhân tử ta được:",
+        "options": [
+          "(x - 5)(x + 5)",
+          "(x - 5)²",
+          "(x + 5)²",
+          "x(x - 25)"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "a² - b² = (a-b)(a+b)."
+      },
+      {
+        "question_stem": "Tổng số đo bốn góc của một tứ giác là:",
+        "options": [
+          "360°",
+          "180°",
+          "270°",
+          "540°"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Tổng 4 góc tứ giác bằng 360°."
+      },
+      {
+        "question_stem": "Hình bình hành có một góc vuông là hình gì?",
+        "options": [
+          "Hình chữ nhật",
+          "Hình thoi",
+          "Hình thang cân",
+          "Hình tam giác"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Dấu hiệu nhận biết hình chữ nhật."
+      },
+      {
+        "question_stem": "Kết quả phép chia 12x³y² : 4xy là:",
+        "options": [
+          "3x²y",
+          "3xy",
+          "8x²y",
+          "3x³y"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "12:4 = 3; x³:x = x²; y²:y = y."
+      },
+      {
+        "question_stem": "Đường trung bình của tam giác có độ dài bằng:",
+        "options": [
+          "Nửa cạnh thứ ba",
+          "Cạnh thứ ba",
+          "Gấp đôi cạnh thứ ba",
+          "1/3 cạnh thứ ba"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Tính chất đường trung bình tam giác."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Khai triển (x - 2)² = x² - _________ + 4.",
+        "correct_word": "4x",
+        "first_letter_hint": "4"
+      },
+      {
+        "sentence_with_blank": "Phân tích x² - 9 = (x - 3)(x + _________).",
+        "correct_word": "3",
+        "first_letter_hint": "3"
+      },
+      {
+        "sentence_with_blank": "Hình chữ nhật có hai đường chéo _________ và cắt nhau tại trung điểm.",
+        "correct_word": "bằng nhau",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "Bậc của đơn thức 5x²y³ là _________.",
+        "correct_word": "5",
+        "first_letter_hint": "5"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "360 độ / Tổng / của một tứ giác / bốn góc / bằng / .",
+        "correct_sentence": "Tổng bốn góc của một tứ giác bằng 360 độ."
+      },
+      {
+        "scrambled_text": "song song / Đường trung bình / cạnh thứ ba / và bằng nửa / .",
+        "correct_sentence": "Đường trung bình song song và bằng nửa cạnh thứ ba."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập vận dụng (Lớp 8 — HK I)",
+        "passage_text": "Cho tam giác ABC có M, N lần lượt là trung điểm của AB và AC. Biết độ dài cạnh BC = 14 cm.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Đoạn thẳng MN được gọi là gì của tam giác ABC?",
+            "answer": "Đường trung bình của tam giác ABC."
+          },
+          {
+            "id": 2,
+            "question": "Tính độ dài đoạn thẳng MN.",
+            "answer": "MN = 7 cm (bằng 1/2 BC)."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán THCS & Ôn Thi Vào Lớp 10 (Lớp 6 – Lớp 9)|9|Đề Kiểm Tra Cuối Học Kỳ I Toán Lớp 9 — Hệ phương trình, Căn bậc hai & Hệ thức lượng": {
+    "tracing_pool": [
+      {
+        "word": "Chú ý 1",
+        "phonetic": "",
+        "meaning_vi": "Biểu thức dưới dấu căn không âm: x - 3 ≥ 0.",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Chú ý 2",
+        "phonetic": "",
+        "meaning_vi": "2x = 6 => x = 3, y = 2.",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Chú ý 3",
+        "phonetic": "",
+        "meaning_vi": "sin α = đối / huyền.",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Chú ý 4",
+        "phonetic": "",
+        "meaning_vi": "2√3 + 3√3 = 5√3.",
+        "image_keyword": "science"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "sin α",
+        "a": "cạnh đối / cạnh huyền"
+      },
+      {
+        "q": "cos α",
+        "a": "cạnh kề / cạnh huyền"
+      },
+      {
+        "q": "tan α",
+        "a": "cạnh đối / cạnh kề"
+      },
+      {
+        "q": "sin²α + cos²α",
+        "a": "1"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Điều kiện xác định của biểu thức √(x - 3) là:",
+        "options": [
+          "x ≥ 3",
+          "x > 3",
+          "x ≤ 3",
+          "x ≠ 3"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Biểu thức dưới dấu căn không âm: x - 3 ≥ 0."
+      },
+      {
+        "question_stem": "Nghiệm của hệ phương trình {x + y = 5; x - y = 1} là:",
+        "options": [
+          "(3; 2)",
+          "(2; 3)",
+          "(4; 1)",
+          "(1; 4)"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "2x = 6 => x = 3, y = 2."
+      },
+      {
+        "question_stem": "Trong tam giác vuông, tỉ số giữa cạnh đối và cạnh huyền của góc nhọn α là:",
+        "options": [
+          "sin α",
+          "cos α",
+          "tan α",
+          "cot α"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "sin α = đối / huyền."
+      },
+      {
+        "question_stem": "Giá trị của biểu thức √12 + √27 bằng:",
+        "options": [
+          "5√3",
+          "√39",
+          "6√3",
+          "4√3"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "2√3 + 3√3 = 5√3."
+      },
+      {
+        "question_stem": "Giá trị của sin 30° bằng:",
+        "options": [
+          "1/2",
+          "√3/2",
+          "√2/2",
+          "1"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "sin 30° = 0,5 = 1/2."
+      },
+      {
+        "question_stem": "Đường thẳng đi qua một điểm của đường tròn và vuông góc với bán kính tại điểm đó là:",
+        "options": [
+          "Tiếp tuyến của đường tròn",
+          "Cát tuyến",
+          "Đường kính",
+          "Dây cung"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Dấu hiệu nhận biết tiếp tuyến."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Giá trị của tan 45° bằng _________.",
+        "correct_word": "1",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Với mọi góc nhọn α, sin²α + cos²α = _________.",
+        "correct_word": "1",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Rút gọn √50 ta được _________√2.",
+        "correct_word": "5",
+        "first_letter_hint": "5"
+      },
+      {
+        "sentence_with_blank": "Điều kiện xác định của √(2x - 4) là x ≥ _________.",
+        "correct_word": "2",
+        "first_letter_hint": "2"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "bằng 1 / sin²α + cos²α / luôn / Với mọi góc nhọn α, / .",
+        "correct_sentence": "Với mọi góc nhọn α, sin²α + cos²α luôn bằng 1."
+      },
+      {
+        "scrambled_text": "vuông góc / Tiếp tuyến / bán kính / tại tiếp điểm / với / .",
+        "correct_sentence": "Tiếp tuyến vuông góc với bán kính tại tiếp điểm."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập vận dụng (Lớp 9 — HK I)",
+        "passage_text": "Một chiếc thang dài 5 m dựa vào tường tạo với mặt đất một góc 60° (xem tường vuông góc mặt đất).",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Khoảng cách từ chân thang đến chân tường là bao nhiêu mét?",
+            "answer": "2,5 m (vì 5 × cos 60° = 2,5 m)."
+          },
+          {
+            "id": 2,
+            "question": "Chiều cao đầu thang chạm tường là bao nhiêu mét (làm tròn 1 chữ số)?",
+            "answer": "Khoảng 4,3 m (vì 5 × sin 60° ≈ 4,33 m)."
+          }
+        ]
+      }
+    ]
+  },
+  "Khoa Học Tự Nhiên THCS GDPT 2018 (Lớp 6 – Lớp 9)|6|Đề Kiểm Tra Cuối Học Kỳ I KHTN Lớp 6 — Phép đo, Chất, Hỗn hợp & Tế bào": {
+    "tracing_pool": [
+      {
+        "word": "Chú ý 1",
+        "phonetic": "",
+        "meaning_vi": "Hệ SI dùng kilôgam (kg) đo khối lượng.",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Chú ý 2",
+        "phonetic": "",
+        "meaning_vi": "Muối tan hoàn toàn trong nước tạo dung dịch.",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Chú ý 3",
+        "phonetic": "",
+        "meaning_vi": "Muối không bay hơi nên dùng cô cạn.",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Chú ý 4",
+        "phonetic": "",
+        "meaning_vi": "Lục lạp giúp thực vật quang hợp.",
+        "image_keyword": "science"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Tách cát khỏi nước",
+        "a": "Phương pháp lọc"
+      },
+      {
+        "q": "Tách dầu ăn nổi trên nước",
+        "a": "Phương pháp chiết"
+      },
+      {
+        "q": "Tách muối khỏi nước muối",
+        "a": "Phương pháp cô cạn"
+      },
+      {
+        "q": "Đo thể tích chất lỏng",
+        "a": "Bình chia độ"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Đơn vị đo khối lượng chuẩn trong hệ SI là:",
+        "options": [
+          "Kilôgam (kg)",
+          "Mét (m)",
+          "Giây (s)",
+          "Độ C (°C)"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hệ SI dùng kilôgam (kg) đo khối lượng."
+      },
+      {
+        "question_stem": "Nước muối pha loãng là ví dụ của:",
+        "options": [
+          "Dung dịch (hỗn hợp đồng nhất)",
+          "Huyền phù",
+          "Nhũ tương",
+          "Chất tinh khiết"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Muối tan hoàn toàn trong nước tạo dung dịch."
+      },
+      {
+        "question_stem": "Phương pháp thích hợp nhất để tách muối ăn ra khỏi nước biển là:",
+        "options": [
+          "Cô cạn (bay hơi)",
+          "Lọc",
+          "Chiết",
+          "Dùng nam châm"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Muối không bay hơi nên dùng cô cạn."
+      },
+      {
+        "question_stem": "Bào quan chứa chất diệp lục chỉ có ở tế bào thực vật là:",
+        "options": [
+          "Lục lạp",
+          "Nhân tế bào",
+          "Màng tế bào",
+          "Tế bào chất"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Lục lạp giúp thực vật quang hợp."
+      },
+      {
+        "question_stem": "Khí nào chiếm khoảng 21% thể tích không khí và cần cho sự hô hấp?",
+        "options": [
+          "Oxygen (O2)",
+          "Nitrogen (N2)",
+          "Carbon dioxide (CO2)",
+          "Helium (He)"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "O2 chiếm ~21% không khí."
+      },
+      {
+        "question_stem": "Vật nào sau đây là vật sống?",
+        "options": [
+          "Cây bàng",
+          "Hòn đá",
+          "Cái bàn gỗ",
+          "Chiếc xe đạp"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cây bàng có trao đổi chất, lớn lên và sinh sản."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Đơn vị đo nhiệt độ thông dụng ở Việt Nam là độ _________.",
+        "correct_word": "C",
+        "first_letter_hint": "C"
+      },
+      {
+        "sentence_with_blank": "Mọi cơ thể sống đều được cấu tạo từ _________.",
+        "correct_word": "tế bào",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "Thành phần chiếm 78% không khí là khí _________.",
+        "correct_word": "Nitrogen",
+        "first_letter_hint": "N"
+      },
+      {
+        "sentence_with_blank": "Quá trình lỏng chuyển thành rắn gọi là sự _________.",
+        "correct_word": "đông đặc",
+        "first_letter_hint": "đ"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "đồng nhất / Dung dịch / hỗn hợp / là / một / .",
+        "correct_sentence": "Dung dịch là một hỗn hợp đồng nhất."
+      },
+      {
+        "scrambled_text": "tế bào / Cơ thể sống / từ / cấu tạo / được / .",
+        "correct_sentence": "Cơ thể sống được cấu tạo từ tế bào."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập vận dụng (Lớp 6 — HK I)",
+        "passage_text": "Người làm muối dẫn nước biển vào các ruộng muối phơi dưới ánh nắng mặt trời. Nước biển bay hơi dần để lại các tinh thể muối trắng.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Nghề làm muối ứng dụng hiện tượng chuyển thể nào của nước?",
+            "answer": "Sự bay hơi."
+          },
+          {
+            "id": 2,
+            "question": "Phương pháp tách chất được sử dụng ở đây là gì?",
+            "answer": "Phương pháp cô cạn (làm bay hơi dung môi)."
+          }
+        ]
+      }
+    ]
+  },
+  "Khoa Học Tự Nhiên THCS GDPT 2018 (Lớp 6 – Lớp 9)|7|Đề Kiểm Tra Cuối Học Kỳ I KHTN Lớp 7 — Nguyên tử, Phân tử, Tốc độ & Âm thanh": {
+    "tracing_pool": [
+      {
+        "word": "Chú ý 1",
+        "phonetic": "",
+        "meaning_vi": "Hạt nhân gồm proton (+) và neutron (không mang điện).",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Chú ý 2",
+        "phonetic": "",
+        "meaning_vi": "12 + 16 × 2 = 44 amu.",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Chú ý 3",
+        "phonetic": "",
+        "meaning_vi": "v = s / t = 100 / 10 = 10 m/s.",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Chú ý 4",
+        "phonetic": "",
+        "meaning_vi": "Tần số càng lớn âm càng bổng (cao).",
+        "image_keyword": "science"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Proton (+)",
+        "a": "Nằm trong hạt nhân, mang điện dương"
+      },
+      {
+        "q": "Electron (-)",
+        "a": "Chuyển động ở vỏ, mang điện âm"
+      },
+      {
+        "q": "Tần số (Hz)",
+        "a": "Quyết định độ cao của âm"
+      },
+      {
+        "q": "Biên độ dao động",
+        "a": "Quyết định độ to của âm"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Hạt nhân nguyên tử được cấu tạo từ hai loại hạt nào?",
+        "options": [
+          "Proton và Neutron",
+          "Proton và Electron",
+          "Neutron và Electron",
+          "Chỉ có Electron"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hạt nhân gồm proton (+) và neutron (không mang điện)."
+      },
+      {
+        "question_stem": "Khối lượng phân tử của khí Carbon dioxide (CO₂, cho C = 12, O = 16) là:",
+        "options": [
+          "44 amu",
+          "28 amu",
+          "32 amu",
+          "40 amu"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "12 + 16 × 2 = 44 amu."
+      },
+      {
+        "question_stem": "Một vận động viên chạy 100 m trong 10 giây. Tốc độ trung bình là:",
+        "options": [
+          "10 m/s",
+          "100 m/s",
+          "1 m/s",
+          "20 m/s"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "v = s / t = 100 / 10 = 10 m/s."
+      },
+      {
+        "question_stem": "Độ cao của âm thanh phụ thuộc vào đại lượng nào của dao động?",
+        "options": [
+          "Tần số dao động",
+          "Biên độ dao động",
+          "Vận tốc gió",
+          "Màu sắc vật"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Tần số càng lớn âm càng bổng (cao)."
+      },
+      {
+        "question_stem": "Sóng âm truyền NHANH NHẤT trong môi trường nào?",
+        "options": [
+          "Chất rắn",
+          "Chất lỏng",
+          "Chất khí",
+          "Chân không"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "v_rắn > v_lỏng > v_khí."
+      },
+      {
+        "question_stem": "Hóa trị của nguyên tố Hydrogen (H) theo quy ước luôn bằng:",
+        "options": [
+          "I",
+          "II",
+          "III",
+          "IV"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "H luôn có hóa trị I, O có hóa trị II."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Đơn vị đo tần số của sóng âm là _________ (Hz).",
+        "correct_word": "Hertz",
+        "first_letter_hint": "H"
+      },
+      {
+        "sentence_with_blank": "Đổi 72 km/h sang m/s ta được _________ m/s.",
+        "correct_word": "20",
+        "first_letter_hint": "2"
+      },
+      {
+        "sentence_with_blank": "Trong bảng tuần hoàn, các nguyên tố sắp xếp theo chiều tăng điện tích _________.",
+        "correct_word": "hạt nhân",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "Kí hiệu hóa học của nguyên tố Đồng (Copper) là _________.",
+        "correct_word": "Cu",
+        "first_letter_hint": "C"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "nhanh nhất / Sóng âm / chất rắn / truyền / trong / .",
+        "correct_sentence": "Sóng âm truyền nhanh nhất trong chất rắn."
+      },
+      {
+        "scrambled_text": "tần số / Độ cao / phụ thuộc / của âm / vào / .",
+        "correct_sentence": "Độ cao của âm phụ thuộc vào tần số."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập vận dụng (Lớp 7 — HK I)",
+        "passage_text": "Khi đi xe trên đường cao tốc, xe ô tô giữ tốc độ đều 72 km/h trong 1,5 giờ. Bảng báo tốc độ giúp tài xế giữ khoảng cách an toàn.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Quãng đường ô tô đi được trong 1,5 giờ là bao nhiêu km?",
+            "answer": "108 km (72 × 1,5)."
+          },
+          {
+            "id": 2,
+            "question": "Tốc độ 72 km/h tương đương bao nhiêu m/s?",
+            "answer": "20 m/s (72 : 3,6)."
+          }
+        ]
+      }
+    ]
+  },
+  "Khoa Học Tự Nhiên THCS GDPT 2018 (Lớp 6 – Lớp 9)|8|Đề Kiểm Tra Cuối Học Kỳ I KHTN Lớp 8 — Phản ứng hóa học, Mol, Acid–Base & Áp suất": {
+    "tracing_pool": [
+      {
+        "word": "Chú ý 1",
+        "phonetic": "",
+        "meaning_vi": "Có tạo ra chất mới là biến đổi hóa học.",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Chú ý 2",
+        "phonetic": "",
+        "meaning_vi": "n = m / M = 36 / 18 = 2 mol.",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Chú ý 3",
+        "phonetic": "",
+        "meaning_vi": "Base làm quỳ tím hóa xanh.",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Chú ý 4",
+        "phonetic": "",
+        "meaning_vi": "Áp suất p = áp lực F / diện tích S.",
+        "image_keyword": "science"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Quỳ tím hóa đỏ",
+        "a": "Dung dịch Acid (pH < 7)"
+      },
+      {
+        "q": "Quỳ tím hóa xanh",
+        "a": "Dung dịch Base (pH > 7)"
+      },
+      {
+        "q": "FA = d × V",
+        "a": "Lực đẩy Archimedes"
+      },
+      {
+        "q": "n = m / M",
+        "a": "Công thức tính số mol"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Biến đổi nào sau đây là biến đổi HÓA HỌC?",
+        "options": [
+          "Đốt cháy thanh gỗ thành than và khí CO₂",
+          "Nước đá tan thành nước lỏng",
+          "Cắt tờ giấy thành nhiều mảnh",
+          "Hòa tan đường vào nước"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Có tạo ra chất mới là biến đổi hóa học."
+      },
+      {
+        "question_stem": "Số mol có trong 36 gam nước (H₂O, M = 18 g/mol) là:",
+        "options": [
+          "2 mol",
+          "1 mol",
+          "0,5 mol",
+          "3 mol"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "n = m / M = 36 / 18 = 2 mol."
+      },
+      {
+        "question_stem": "Dung dịch làm giấy quỳ tím chuyển sang màu XANH là:",
+        "options": [
+          "Dung dịch NaOH (Base)",
+          "Dung dịch HCl (Acid)",
+          "Nước cất (Trung tính)",
+          "Giấm ăn (Acid)"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Base làm quỳ tím hóa xanh."
+      },
+      {
+        "question_stem": "Công thức tính áp suất tác dụng lên bề mặt bị ép là:",
+        "options": [
+          "p = F / S",
+          "p = F × S",
+          "p = m / V",
+          "p = d × V"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Áp suất p = áp lực F / diện tích S."
+      },
+      {
+        "question_stem": "Vật sẽ NỔI lên trên mặt chất lỏng khi lực đẩy Archimedes F_A như thế nào so với trọng lượng P?",
+        "options": [
+          "F_A > P",
+          "F_A < P",
+          "F_A = 0",
+          "P > 2F_A"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Khi F_A > P, vật nổi lên mặt thoáng."
+      },
+      {
+        "question_stem": "Đơn vị đo khối lượng riêng chuẩn trong hệ SI là:",
+        "options": [
+          "kg/m³",
+          "N/m²",
+          "g/mol",
+          "Joule (J)"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "D = m / V có đơn vị kg/m³."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Ở 25 °C và 1 bar, 1 mol khí chiếm thể tích _________ lít.",
+        "correct_word": "24,79",
+        "first_letter_hint": "2"
+      },
+      {
+        "sentence_with_blank": "Phản ứng giữa Acid và Base gọi là phản ứng _________.",
+        "correct_word": "trung hòa",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "Đơn vị đo áp suất là _________ (Pa).",
+        "correct_word": "Pascal",
+        "first_letter_hint": "P"
+      },
+      {
+        "sentence_with_blank": "Công thức tính khối lượng riêng là D = m / _________.",
+        "correct_word": "V",
+        "first_letter_hint": "V"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "làm / Base / quỳ tím / hóa xanh / .",
+        "correct_sentence": "Base làm quỳ tím hóa xanh."
+      },
+      {
+        "scrambled_text": "tổng khối lượng / luôn bằng / chất sản phẩm / chất tham gia / .",
+        "correct_sentence": "Tổng khối lượng chất tham gia luôn bằng chất sản phẩm."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập vận dụng (Lớp 8 — HK I)",
+        "passage_text": "Một viên gạch có trọng lượng 20 N đặt lên mặt bàn nằm ngang với diện tích tiếp xúc là 0,02 m².",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Tính áp suất của viên gạch tác dụng lên mặt bàn.",
+            "answer": "1 000 Pa (p = 20 / 0,02 = 1 000 Pa)."
+          },
+          {
+            "id": 2,
+            "question": "Nếu dựng đứng viên gạch làm giảm diện tích tiếp xúc thì áp suất thay đổi ra sao?",
+            "answer": "Áp suất sẽ tăng lên."
+          }
+        ]
+      }
+    ]
+  },
+  "Khoa Học Tự Nhiên THCS GDPT 2018 (Lớp 6 – Lớp 9)|9|Đề Kiểm Tra Cuối Học Kỳ I KHTN Lớp 9 — Quang học, Điện học (Định luật Ohm) & Kim loại": {
+    "tracing_pool": [
+      {
+        "word": "Chú ý 1",
+        "phonetic": "",
+        "meaning_vi": "Định luật Ohm: I = U / R.",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Chú ý 2",
+        "phonetic": "",
+        "meaning_vi": "I = 12 / 6 = 2 A.",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Chú ý 3",
+        "phonetic": "",
+        "meaning_vi": "Mắc nối tiếp: R = R₁ + R₂ = 10 Ω.",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Chú ý 4",
+        "phonetic": "",
+        "meaning_vi": "Thấu kính hội tụ rìa mỏng, giữa dày.",
+        "image_keyword": "science"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "I = U / R",
+        "a": "Định luật Ohm"
+      },
+      {
+        "q": "P = U × I",
+        "a": "Công suất điện (W)"
+      },
+      {
+        "q": "R_nt = R₁ + R₂",
+        "a": "Mạch mắc nối tiếp"
+      },
+      {
+        "q": "Ag > Cu > Al > Fe",
+        "a": "Khả năng dẫn điện của kim loại"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Hệ thức của Định luật Ohm cho đoạn mạch có điện trở R là:",
+        "options": [
+          "I = U / R",
+          "I = U × R",
+          "U = I / R",
+          "R = U × I"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Định luật Ohm: I = U / R."
+      },
+      {
+        "question_stem": "Đặt hiệu điện thế U = 12 V vào hai đầu điện trở R = 6 Ω. Cường độ dòng điện là:",
+        "options": [
+          "2 A",
+          "72 A",
+          "0,5 A",
+          "6 A"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "I = 12 / 6 = 2 A."
+      },
+      {
+        "question_stem": "Hai điện trở R₁ = 4 Ω và R₂ = 6 Ω mắc NỐI TIẾP có điện trở tương đương là:",
+        "options": [
+          "10 Ω",
+          "2,4 Ω",
+          "24 Ω",
+          "2 Ω"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Mắc nối tiếp: R = R₁ + R₂ = 10 Ω."
+      },
+      {
+        "question_stem": "Thấu kính có phần rìa mỏng hơn phần giữa là:",
+        "options": [
+          "Thấu kính hội tụ",
+          "Thấu kính phân kì",
+          "Gương phẳng",
+          "Lăng kính"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Thấu kính hội tụ rìa mỏng, giữa dày."
+      },
+      {
+        "question_stem": "Kim loại nào sau đây dẫn điện TỐT NHẤT?",
+        "options": [
+          "Bạc (Ag)",
+          "Sắt (Fe)",
+          "Chì (Pb)",
+          "Kẽm (Zn)"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Thứ tự dẫn điện: Ag > Cu > Au > Al > Fe."
+      },
+      {
+        "question_stem": "Đơn vị đo công suất điện là:",
+        "options": [
+          "Oát (W)",
+          "Vôn (V)",
+          "Ampe (A)",
+          "Ôm (Ω)"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Công suất P = U × I đo bằng Oát (W)."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Đơn vị đo điện trở là _________ (Ω).",
+        "correct_word": "Ôm",
+        "first_letter_hint": "Ô"
+      },
+      {
+        "sentence_with_blank": "Công thức tính công suất điện là P = U × _________.",
+        "correct_word": "I",
+        "first_letter_hint": "I"
+      },
+      {
+        "sentence_with_blank": "Ánh sáng trắng đi qua lăng kính bị tách thành dải màu từ đỏ đến _________.",
+        "correct_word": "tím",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "Kim loại duy nhất ở thể lỏng ở nhiệt độ thường là _________ (Hg).",
+        "correct_word": "thủy ngân",
+        "first_letter_hint": "t"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "tỉ lệ thuận / Cường độ dòng điện / với / hiệu điện thế / .",
+        "correct_sentence": "Cường độ dòng điện tỉ lệ thuận với hiệu điện thế."
+      },
+      {
+        "scrambled_text": "dẫn điện / Bạc / tốt nhất / là kim loại / .",
+        "correct_sentence": "Bạc là kim loại dẫn điện tốt nhất."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập vận dụng (Lớp 9 — HK I)",
+        "passage_text": "Một bóng đèn có ghi 12 V – 6 W được mắc vào nguồn điện có hiệu điện thế đúng 12 V và thắp sáng liên tục trong 2 giờ.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Tính cường độ dòng điện định mức chạy qua bóng đèn.",
+            "answer": "0,5 A (I = P / U = 6 / 12 = 0,5 A)."
+          },
+          {
+            "id": 2,
+            "question": "Tính điện trở của bóng đèn khi sáng bình thường.",
+            "answer": "24 Ω (R = U / I = 12 / 0,5 = 24 Ω)."
+          }
+        ]
+      }
+    ]
+  }
+}

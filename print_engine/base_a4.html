@@ -1,29 +1,90 @@
+{% from "macros/ad_slots.html" import render_ad_slot with context -%}
+{% from "partials/seo_geo_blocks.html" import render_geo_summary_box, render_geo_topic_cluster -%}
+{% from "partials/teacher_toolbar.html" import render_teacher_assistant_toolbar, render_bottom_paper_dock, render_coffee_sponsor_card -%}
+{% set active_user = current_user if current_user is defined else user -%}
+{% set is_student_mode = True if (student_mode is defined and student_mode) else False -%}
+{% set is_vip_clean = True if (effective_is_vip is defined and effective_is_vip) else (True if (active_user and
+(active_user.is_vip or active_user.is_admin)) else False) -%}
+{% set wm_init_enabled = wm_enabled if wm_enabled is defined else True -%}
+{% set wm_init_text = wm_text if wm_text is defined else 'PhieuBaiTap.net' -%}
+{% set wm_init_subtext = wm_subtext if wm_subtext is defined else ('' if is_vip_clean else 'Hệ thống tạo phiếu bài tập
+tự động chuẩn A4') -%}
+{% set wm_init_opacity = wm_opacity if wm_opacity is defined else 0.08 -%}
+{% set wm_init_style = wm_style if wm_style is defined else 'diagonal' -%}
+{% set clean_next_url = ('/?wid=' ~ short_id ~ '&style=' ~ (style | default('standard'))) if
+request.query_params.get('wid') else '/' -%}
+{% macro render_ssr_watermark() -%}
+<div class="a4-watermark-layer{{ ' is-wm-off' if (is_vip_clean and not wm_init_enabled) else '' }}"
+    data-wm-style="{{ wm_init_style }}" style="--wm-opacity: {{ wm_init_opacity }};" aria-hidden="true"
+    contenteditable="false">
+    {%- if not (is_vip_clean and not wm_init_enabled) -%}
+    {%- if wm_init_style == 'tiled' -%}
+    <div class="wm-tiled-grid">{% for _ in range(15) %}<span class="wm-tile-item">{{ wm_init_text }}</span>{% endfor %}
+    </div>
+    {%- elif wm_init_style == 'footer_brand' -%}
+    <div class="wm-footer-pill">{{ wm_init_text }}</div>
+    {%- else -%}
+    <div class="wm-diagonal-wrap">
+        <div class="wm-diagonal-main">{{ wm_init_text }}</div>
+        {%- if wm_init_subtext %}<span class="wm-diagonal-sub">{{ wm_init_subtext }}</span>{% endif -%}
+    </div>
+    {%- endif -%}
+    {%- endif -%}
+</div>
+{%- endmacro -%}
 <!DOCTYPE html>
 <html lang="vi">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-    <title>{{ worksheet.worksheet_title }} | {{ brand_display }}</title>
-    <!-- ===== CDN: paper-css (khung giấy A4 chuẩn Cognito/paper-css) ===== -->
+    <title>{{ seo_title | default(worksheet.worksheet_title ~ ' | ' ~ brand_display) }}</title>
+    {{ seo_meta | default('') | safe }}
+    {{ schema_json | default('') | safe }}
+
+    <!-- ===== BƯỚC 1: GOOGLE FONTS (Plus Jakarta Sans cho UI + Lexend & Noto Sans đa ngữ cho tờ giấy A4) ===== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Lexend:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- ===== CDN: Tabler UI CSS & Tabler Icons ===== -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/core@1.0.0-beta20/dist/css/tabler.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+
+    <!-- ===== CDN: Paper-CSS (Chuẩn hóa khổ giấy A4 vật lý 210mm x 297mm) ===== -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/paper-css/0.4.1/paper.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/core@1.7.4/dist/css/tabler.min.css">
-    <!-- ===== CDN: Tabler UI (@tabler/core) - CSS Variables + Component chuẩn ===== -->
-    
-    <!-- ===== CSS riêng của dự án (luôn nạp SAU Tabler để không bị ghi đè) ===== -->
+
+    <!-- ===== CSS NỘI BỘ DỰ ÁN (Luôn nạp SAU CDN để kiểm soát cô lập vùng in A4) ===== -->
     <link rel="stylesheet" href="/print_engine/print_core.css">
+    <link rel="stylesheet" href="/print_engine/print_widgets.css">
+    <link rel="stylesheet" href="/print_engine/app_shell.css">
     <link rel="stylesheet" href="/print_engine/exam_layout.css">
     <link rel="stylesheet" href="/print_engine/ads.css">
+    <link rel="stylesheet" href="/print_engine/watermark.css">
+    <link rel="stylesheet" href="/print_engine/seo_geo.css">
     <link rel="stylesheet" href="/print_engine/wizard.css">
     <link rel="stylesheet" href="/print_engine/voice.css">
     <link rel="stylesheet" href="/print_engine/history_nav.css">
+    <link rel="stylesheet" href="/print_engine/teacher_assistant.css">
+    <link rel="stylesheet" href="/print_engine/pre_primary_fun.css">
+    <link rel="stylesheet" href="/print_engine/math_practice_pack.css">
+    <link rel="stylesheet" href="/print_engine/math_review_pack.css">
     <link rel="stylesheet" href="/print_engine/responsive.css">
+    {% include "partials/security_head.html" %}
     {{ ad_head | default('') }}
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
-    <!-- ===== CDN: Lucide Icons (nhúng trực tiếp + gọi lucide.createIcons()) ===== -->
+
+    <!-- ===== SCRIPTS THƯ VIỆN & ALPINE.JS / TABLER JS ===== -->
     <script src="https://unpkg.com/lucide@latest"></script>
-    <!-- Thư viện html2pdf.js chính chuẩn giúp tải trực tiếp file PDF A4 trên cả Điện thoại & Máy tính -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script src="/static/js/ad_manager.js"></script>
+    {% if is_student_mode %}
+    <script defer src="/static/js/student-practice.js"></script>
+    {% endif %}
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/@tabler/core@1.0.0-beta20/dist/js/tabler.min.js"></script>
+
     <style>
         .btn-speak-inline {
             border: 1px solid #cbd5e1;
@@ -49,554 +110,890 @@
     </style>
 </head>
 
-<body class="A4">
-    <!-- KHU VỰC ĐIỀU KHIỂN TRỰC QUAN 3 BƯỚC DÀNH CHO GIÁO VIÊN (TỰ ẨN KHI IN CTRL + P) -->
-    <div class="no-print-toolbar">
-        <div class="teacher-control-wrapper">
+<body
+    class="A4 hide-answer-key{{ ' is-vip-user' if is_vip_clean else '' }}{{ ' wm-disabled' if (is_vip_clean and not wm_init_enabled) else '' }}"
+    x-data="worksheetWorkspace()" @resize.window="isDesktop = window.innerWidth >= 768"
+    :class="{ 'hide-answer-key': !showAnswers, 'show-inline-answers': inlineAnswers, 'hide-writing-lines': !writingLines, 'wm-disabled': {{ 'true' if is_vip_clean else 'false' }} && !watermarkEnabled, 'mobile-reflow-mode': mobileReflowMode && !isDesktop }">
 
-            <!-- THANH TRÊN CÙNG: THƯƠNG HIỆU & TÀI KHOẢN GIÁO VIÊN -->
-            <div class="top-brand-bar">
-                <div class="brand-logo-title">
-                    <span>🖨️ {{ brand_display | upper }}</span>
-                    <span class="brand-subtitle">— Hệ thống tạo Phiếu Bài Tập & Đề Thi chuẩn A4 (Chọn bài ➔ Tạo đề ➔ Bấm
-                        In / Tải PDF)</span>
-                </div>
+    <!-- =========================================================================
+         TOP HEADER / NAVBAR (TABLER SAAS HEADER — TỰ ẨN KHI IN CTRL + P)
+         ========================================================================= -->
+    <header class="navbar navbar-expand-md navbar-light edtech-navbar d-print-none no-print">
+        <div class="container-fluid px-1 px-md-2 d-flex flex-wrap align-items-center justify-content-between gap-2">
 
-                <div class="toolbar-group" style="font-size:13px;">
-                    <button type="button" id="btn-open-wizard" class="btn-tool pw-launch"
-                        title="Hỏi từng bước để chọn bài thật nhanh">🧭 Chọn bài nhanh</button>
-                    {% if user %}
-                    <span style="background:#1e293b; padding:7px 12px; border-radius:8px; border:1px solid #475569;">
-                        👤 <b>{{ user.email }}</b> &nbsp;|&nbsp; Xu AI: <b style="color:#4ade80;">{{ user.credits }}</b>
-                        {% if user.is_vip %}<b style="color:#facc15;">(👑 VIP)</b>{% endif %}
+            <!-- Cụm Logo thương hiệu & Nút Chọn bài nhanh (Wizard) -->
+            <div class="d-flex align-items-center gap-2 flex-wrap">
+                <a href="/" class="edtech-brand">
+                    <span class="edtech-brand-badge"><i class="ti ti-printer"></i></span>
+                    <span>
+                        <span class="d-block lh-sm">{{ brand_display | upper }}</span>
+                        <small class="edtech-brand-sub text-secondary fw-semibold d-none d-xl-block"
+                            style="font-size: 0.74rem;">Hệ thống tạo Phiếu Bài Tập &amp; Đề Thi chuẩn A4</small>
                     </span>
-                    <a href="/my-worksheets" class="btn-tool" style="background:#0284c7;">📂 Kho đề đã lưu</a>
-                    <a href="/pricing" class="btn-tool" style="background:#eab308; color:#111;">💎 Nâng VIP</a>
-                    <a href="/logout"
-                        style="color:#cbd5e1; text-decoration:none; font-weight:600; margin-left:6px;">Thoát</a>
-                    {% else %}
-                    <a href="/login" class="btn-tool" style="background:#ef4444; padding:8px 14px;">
-                        🔐 Đăng nhập Gmail
-                    </a>
-                    {% endif %}
-                </div>
+                </a>
+
+                <button type="button" id="btn-open-wizard"
+                    class="btn btn-outline-primary btn-sm fw-bold rounded-pill px-3"
+                    title="Hỏi từng bước để chọn bài thật nhanh">
+                    <i class="ti ti-compass me-1"></i>Chọn bài nhanh
+                </button>
+
+                <a href="/danh-muc"
+                    class="btn btn-outline-secondary btn-sm fw-bold rounded-pill px-3 d-none d-md-inline-flex"
+                    title="Duyệt toàn bộ Kho Phiếu Bài Tập & Đề Thi chuẩn A4">
+                    <i class="ti ti-books me-1"></i>Kho học liệu
+                </a>
+
             </div>
 
-            <!-- FORM CHỌN BÀI & TẠO ĐỀ -->
-            <form id="form-generate" action="/generate" method="post" style="margin:0;">
+            <!-- Cụm Công cụ nhanh (Alpine.js Micro-interactions) & Tài khoản -->
+            <div class="edtech-navbar-tools">
 
-                <!-- KHUNG BƯỚC 1: CHỌN MÔN -> BỘ SÁCH -> LỚP/TRÌNH ĐỘ -> BÀI HỌC -> MẪU PHIẾU -->
-                <div class="step-card" id="step-card-1">
-                    <!-- Header có nút thu gọn (Flowbite Collapse) - chỉ hữu ích trên mobile -->
-                    <button type="button" class="step-header step-header-toggle" aria-expanded="true"
-                        aria-controls="step-body-1" onclick="toggleStepCard('step-card-1', this)">
-                        <span class="step-badge">BƯỚC 1</span>
-                        <span class="step-header-text">CHỌN CHƯƠNG TRÌNH HỌC &amp; MẪU ĐỀ THI</span>
-                        <i data-lucide="chevron-down" class="step-chevron" aria-hidden="true"></i>
+                {% if not is_student_mode %}
+                <!-- 1. Công tắc Bật/Tắt Tờ Đáp Án + Xem nhanh trên đề -->
+                <div class="edtech-pill-box" title="Bật/tắt trang Đáp án phía dưới đề bài">
+                    <label class="form-check form-switch m-0 d-inline-flex align-items-center gap-2"
+                        style="cursor: pointer;">
+                        <input class="form-check-input m-0" type="checkbox" x-model="showAnswers"
+                            @change="onToggleAnswers()">
+                        <span>Đáp án</span>
+                    </label>
+                    <button type="button" class="edtech-font-btn" :class="{ 'is-on': inlineAnswers }"
+                        @click="inlineAnswers = !inlineAnswers"
+                        title="Hiện/ẩn nhãn đáp án đúng trực tiếp ngay trên tờ đề (không in ra giấy)">
+                        <i class="ti ti-eye-check"></i>
                     </button>
+                </div>
+                {% endif %}
 
-                    <div class="step-body" id="step-body-1">
-                        <div class="selectors-grid">
-                            <div class="field-group">
-                                <label class="field-label" for="sel-lang">
-                                    <i data-lucide="languages" class="field-icon" aria-hidden="true"></i>
-                                    <span>1. Chọn Môn học</span>
-                                </label>
-                                <select id="sel-lang" class="field-select" onchange="onLanguageChange(false)"></select>
-                            </div>
+                <!-- 2. Tùy chỉnh cỡ chữ Tờ Giấy A4 theo từng bước 5% -->
+                <div class="edtech-pill-box" role="group" aria-label="Cỡ chữ phiếu bài tập">
+                    <button type="button" class="edtech-font-btn" @click="adjustSheetFont(-5)"
+                        :disabled="fontScale <= 80" aria-label="Giảm cỡ chữ" title="Giảm cỡ chữ 5%">
+                        A−
+                    </button>
+                    <span class="text-secondary" style="min-width: 42px; text-align: center;"
+                        aria-live="polite" x-text="fontScale + '%'">100%</span>
+                    <button type="button" class="edtech-font-btn" @click="adjustSheetFont(5)"
+                        :disabled="fontScale >= 150" aria-label="Tăng cỡ chữ" title="Tăng cỡ chữ 5%">
+                        A+
+                    </button>
+                    <button type="button" class="edtech-font-btn" @click="setSheetFont(100)"
+                        :disabled="fontScale === 100" aria-label="Đặt lại cỡ chữ" title="Đặt lại cỡ chữ 100%">
+                        ↺
+                    </button>
+                </div>
 
-                            <div class="field-group">
-                                <label class="field-label" for="sel-book">
-                                    <i data-lucide="book-open" class="field-icon" aria-hidden="true"></i>
-                                    <span>2. Chọn Bộ sách / Giáo trình</span>
-                                </label>
-                                <select id="sel-book" name="book" class="field-select"
-                                    onchange="onBookOrGradeChange(false)">
-                                    <option value="Global Success">Global Success</option>
-                                </select>
-                            </div>
+                <button type="button" id="btn-app-update"
+                    class="btn btn-outline-success btn-sm btn-pill fw-bold px-3 d-none d-xl-inline-flex"
+                    title="Kiểm tra phiên bản mới tại PhieuBaiTap.net">
+                    <i class="ti ti-refresh me-1"></i><span id="app-version-label">Phiên bản 1.1.0</span>
+                </button>
 
-                            <div class="field-group">
-                                <label id="label-grade" class="field-label" for="sel-grade">
-                                    <i data-lucide="graduation-cap" class="field-icon" aria-hidden="true"></i>
-                                    <span>3. Chọn Khối lớp</span>
-                                </label>
-                                <select id="sel-grade" name="grade" class="field-select"
-                                    onchange="onBookOrGradeChange(false)">
-                                    <option value="3">Lớp 3</option>
-                                </select>
-                            </div>
+                <!-- 3. Thu phóng khung xem trước trên màn hình Desktop -->
+                <div class="edtech-pill-box d-none d-lg-inline-flex" title="Thu phóng tờ giấy xem trước">
+                    <button type="button" class="edtech-font-btn px-2" @click="adjustZoom(-10)"
+                        aria-label="Thu nhỏ">-</button>
+                    <span class="text-secondary" style="min-width: 40px; text-align: center;"
+                        x-text="zoomLevel + '%'">100%</span>
+                    <button type="button" class="edtech-font-btn px-2" @click="adjustZoom(10)"
+                        aria-label="Phóng to">+</button>
+                </div>
 
-                            <div class="field-group">
-                                <label class="field-label" for="sel-unit">
-                                    <i data-lucide="layers" class="field-icon" aria-hidden="true"></i>
-                                    <span>4. Chọn Bài học (Unit / Tuần)</span>
-                                </label>
-                                <select id="sel-unit" name="unit_name" class="field-select">
-                                    <option value="Unit 4: Our Bodies">Unit 4: Our Bodies</option>
-                                </select>
-                            </div>
+                <!-- 4. Nút chính: In Phiếu / Xuất PDF -->
+                <button type="button" id="btn-navbar-print" class="btn btn-primary btn-pill fw-bold shadow-sm px-3"
+                    onclick="triggerSmartPrint(Boolean(window.__IS_VIP_USER))">
+                    <i class="ti ti-printer me-1"></i>
+                    <span>In Phiếu / Xuất PDF</span>
+                </button>
 
-                            <div class="field-group">
-                                <label class="field-label highlight" for="sel-style">
-                                    <i data-lucide="file-text" class="field-icon" aria-hidden="true"></i>
-                                    <span>5. Chọn Mẫu phiếu / Đề thi</span>
-                                </label>
-                                <select id="sel-style" name="style" class="field-select style-highlight">
-                                    <option value="standard">Phiếu Bài Tập Chuẩn (6 Phần)</option>
-                                </select>
-                            </div>
+                <a href="/my-worksheets" class="btn btn-outline-secondary btn-sm btn-pill fw-bold px-3"
+                    title="Kho đề đã lưu trên máy này">
+                    <i class="ti ti-folder me-1"></i>Tủ đề trên máy
+                </a>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- =========================================================================
+         SPLIT-SCREEN WORKSPACE: SIDEBAR TRÁI (32%) + BÀN GIẤY A4 PHẢI (68%)
+         ========================================================================= -->
+    <div class="edtech-split-shell">
+
+        <!-- CỘT TRÁI: BẢNG ĐIỀU KHIỂN CHỌN ĐỀ (SIDEBAR CONTROLS — ẨN KHI IN) -->
+        <aside class="edtech-sidebar no-print d-print-none" x-show="isDesktop || mobileFilterOpen"
+            x-transition.opacity.duration.150ms>
+
+            <!-- Thanh đóng nhanh bộ lọc trên Mobile -->
+            <div class="d-flex d-md-none justify-content-between align-items-center mb-2 px-1">
+                <strong class="text-dark"><i class="ti ti-adjustments-horizontal text-primary me-1"></i>Bảng điều khiển
+                    chọn đề</strong>
+                <button type="button" class="btn btn-sm btn-outline-secondary fw-bold"
+                    @click="mobileFilterOpen = false">
+                    <i class="ti ti-x me-1"></i>Xem tờ đề
+                </button>
+            </div>
+
+            <form id="form-generate" action="/generate" method="post" class="m-0" @submit="isGenerating = true">
+
+                <!-- CARD BƯỚC 1: CHỌN CHƯƠNG TRÌNH HỌC, MẪU ĐỀ & TẠO ĐỀ NGAY -->
+                <div class="card" id="step-card-1">
+                    <div class="card-body" id="step-body-1">
+                        <div class="edtech-step-head">
+                            <span class="badge bg-blue text-white">BƯỚC 1</span>
+                            <span>Chọn chương trình &amp; Tạo đề</span>
                         </div>
+
+                        <div class="mb-2">
+                            <label class="form-label" for="sel-lang">
+                                <i class="ti ti-book-2 text-primary"></i>
+                                <span id="label-lang">1. Chọn Môn học</span>
+                            </label>
+                            <div id="subject-pill-bar" class="subject-pill-grid" role="group" aria-label="Chọn môn học"></div>
+                            <select id="sel-lang" class="form-select d-none" onchange="onLanguageChange(false)"></select>
+                        </div>
+
+                        <div class="mb-2">
+                            <label class="form-label" for="sel-book">
+                                <i class="ti ti-books text-primary"></i>
+                                <span id="label-book">2. Chương trình / Bộ sách</span>
+                            </label>
+                            <select id="sel-book" name="book" class="form-select" onchange="onBookOrGradeChange(false)">
+                                <option value="Global Success">Global Success</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-2">
+                            <label class="form-label" for="sel-grade">
+                                <i class="ti ti-school text-primary"></i>
+                                <span id="label-grade">3. Chọn Khối lớp / Cấp độ</span>
+                            </label>
+                            <select id="sel-grade" name="grade" class="form-select"
+                                onchange="onBookOrGradeChange(false)">
+                                <option value="3">Lớp 3</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-2">
+                            <label class="form-label" for="sel-unit">
+                                <i class="ti ti-list-details text-primary"></i>
+                                <span id="label-unit">4. Chọn Bài học (Unit)</span>
+                            </label>
+                            <select id="sel-unit" name="unit_name" class="form-select" onchange="syncStep2State()">
+                                <option value="Unit 4: Our Bodies">Unit 4: Our Bodies</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label text-primary" for="sel-style">
+                                <i class="ti ti-file-certificate text-primary"></i>
+                                <span id="label-style">5. Chọn Mẫu phiếu / Đề kiểm tra</span>
+                            </label>
+                            <select id="sel-style" name="style" class="form-select style-highlight">
+                                <option value="standard">📄 Phiếu Bài Tập Chuẩn (6 Phần)</option>
+                                <option value="math_review">📝 Đề Ôn Tập Toán Tranh Nét &amp; Sơ Đồ Mũi Tên (1 Trang A4)</option>
+                            </select>
+                        </div>
+
+                        <div id="pending-selection-notice"
+                            class="alert alert-warning py-1 px-2 mb-2 small fw-semibold d-none" role="status">
+                            <i class="ti ti-info-circle me-1"></i>Đã đổi mục chọn — bấm nút dưới để tạo đề mới!
+                        </div>
+
+                        <button type="submit" name="mode" value="library"
+                            class="btn btn-success btn-lg w-100 fw-bold shadow-sm">
+                            <i class="ti ti-sparkles me-1" x-show="!isGenerating"></i>
+                            <span class="spinner-border spinner-border-sm me-2" x-cloak x-show="isGenerating"
+                                role="status" aria-hidden="true"></span>
+                            <span id="btn-generate-label" x-show="!isGenerating">TẠO ĐỀ MỚI NGAY</span>
+                            <span id="btn-generating-label" x-cloak x-show="isGenerating">ĐANG KHỞI TẠO ĐỀ...</span>
+                        </button>
+
+                        <button type="button" id="btn-prev-worksheet"
+                            class="btn btn-outline-secondary w-100 mt-2 fw-bold">
+                            <i class="ti ti-arrow-back-up me-1"></i>
+                            <span>Quay lại đề trước</span>
+                        </button>
+
                     </div>
                 </div>
 
-                <!-- HÀNG DƯỚI: CHIA 2 KHUNG RÕ RÀNG (BƯỚC 2: TẠO ĐỀ & BƯỚC 3: TRỘN ĐỀ + IN ẤN) -->
-                <div class="actions-row">
-
-                    <!-- KHUNG BƯỚC 2: BẤM NÚT TẠO ĐỀ -->
-                    <div class="step-card" style="display:flex; flex-direction:column; justify-content:space-between;">
-                        <div>
-                            <div class="step-header">
-                                <span class="step-badge step-2">BƯỚC 2</span>
-                                <span class="step-header-text">TẠO ĐỀ MỚI HOẶC XEM LẠI ĐỀ TRƯỚC</span>
-                            </div>
-
-                            <div class="toolbar-group" style="margin-top:6px;">
-                                <button type="submit" name="mode" value="library" class="btn-tool btn-generate-main">
-                                    <i data-lucide="shuffle" aria-hidden="true"></i>
-                                    <span>TẠO ĐỀ MỚI</span>
-                                </button>
-                                <!-- Mở lại đề đã tạo ngay trước đó (history_nav.js, lưu trên máy) -->
-                                <button type="button" id="btn-prev-worksheet" class="btn-tool btn-prev-worksheet">
-                                    <i data-lucide="undo-2" aria-hidden="true"></i>
-                                    <span>QUAY LẠI ĐỀ TRƯỚC</span>
-                                </button>
-                            </div>
+                <!-- CARD BƯỚC 2: TÙY CHỈNH TRÌNH BÀY, GIỌNG ĐỌC AI & ĐÓNG DẤU BẢN QUYỀN -->
+                <div class="card">
+                    <div class="card-body">
+                        <div class="edtech-step-head">
+                            <span class="badge bg-green text-white">BƯỚC 2</span>
+                            <span id="step2-title">Tùy chỉnh tờ đề{% if current_lang == "🇬🇧 Tiếng Anh" %} &amp; Giọng đọc{% else %} &amp; Bản in{% endif %}</span>
                         </div>
 
-                        <!-- Tùy chọn nâng cao bằng AI: TẠM ẨN theo yêu cầu (giữ nguyên markup để bật lại: bỏ hidden) -->
-                        <details hidden
-                            style="display:none; margin-top:12px; background:#0f172a; padding:8px 12px; border-radius:8px; border:1px solid #334155;">
-                            <summary
-                                style="cursor:pointer; font-size:13px; font-weight:700; color:#facc15; user-select:none;">
-                                <i data-lucide="sparkles" class="summary-icon" aria-hidden="true"></i>
-                                Nâng cao: Tạo đề theo yêu cầu riêng bằng AI
-                            </summary>
-                            <div style="display:flex; gap:8px; margin-top:8px; align-items:center; flex-wrap:wrap;">
-                                <input type="text" name="custom_prompt" placeholder="Nhập yêu cầu riêng cho AI..."
-                                    style="flex:1; min-width:160px; padding:8px 10px; border-radius:6px; border:1px solid #64748b; font-size:13px; color:#0f172a;">
-                                <button type="submit" name="mode" value="ai_pro" class="btn-tool"
-                                    style="background:#f59e0b; color:#111; font-weight:800; padding:8px 14px;">
-                                    <i data-lucide="wand-2" aria-hidden="true"></i>
-                                    <span>Tạo Đề AI</span>
-                                </button>
-                            </div>
-                        </details>
-                    </div>
-
-                    <!-- KHUNG BƯỚC 3: TRỘN MÃ ĐỀ A/B/C & IN RA GIẤY A4 / TẢI PDF -->
-                    <div class="step-card" style="display:flex; flex-direction:column; justify-content:space-between;">
-                        <div>
-                            <div class="step-header">
-                                <span class="step-badge step-3">BƯỚC 3</span>
-                                <span class="step-header-text">TRỘN MÃ ĐỀ A/B/C &amp; IN RA GIẤY A4 / TẢI PDF</span>
-                            </div>
-
-                            <div class="code-and-print-row"
-                                style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px;">
-                                <!-- Cụm nút trộn mã đề A / B / C -->
-                                <div class="toolbar-group code-buttons-group" style="gap:6px;">
-                                    <button id="btn-code-A" type="button" class="btn-tool"
-                                        onclick="handleCodeSwitch('A')"
-                                        style="background:#2563eb; color:#fff; font-weight:800; border:2px solid #93c5fd;">
-                                        <i data-lucide="file-check" aria-hidden="true"></i>
-                                        <span>Mã A (Gốc)</span>
-                                    </button>
-                                    <button id="btn-code-B" type="button" class="btn-tool"
-                                        onclick="handleCodeSwitch('B')" style="background:#334155; color:#fff;">
-                                        <i data-lucide="shuffle" aria-hidden="true"></i>
-                                        <span>Mã B</span>
-                                    </button>
-                                    <button id="btn-code-C" type="button" class="btn-tool"
-                                        onclick="handleCodeSwitch('C')" style="background:#334155; color:#fff;">
-                                        <i data-lucide="shuffle" aria-hidden="true"></i>
-                                        <span>Mã C</span>
-                                    </button>
-                                </div>
-
-                                <!-- Cụm nút Nghe thử QR, Tải PDF & Nút In A4 -->
-                                <div class="toolbar-group print-buttons-group" style="gap:8px;">
-                                    <a href="/q/{{ short_id }}" target="_blank" class="btn-tool"
-                                        style="background:#6366f1; padding:10px 12px;">
-                                        <i data-lucide="volume-2" aria-hidden="true"></i>
-                                        <span>Nghe QR</span>
-                                    </a>
-                                    <button id="btn-download-pdf" type="button" class="btn-tool btn-pdf"
-                                        onclick="exportWorksheetPDF()">
-                                        <i data-lucide="download" aria-hidden="true"></i>
-                                        <span>Tải PDF</span>
-                                    </button>
-                                    <button type="button" class="btn-tool btn-print" onclick="triggerNativePrint()">
-                                        <i data-lucide="printer" aria-hidden="true"></i>
-                                        <span>IN GIẤY A4</span>
-                                    </button>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Hàng tùy chỉnh hiển thị trước khi in -->
-                        <div class="options-bar">
-                            <div class="toolbar-group" style="gap:6px;">
-                                <label class="checkbox-label">
-                                    <input id="chk-wordbank" type="checkbox" checked
-                                        onchange="toggleWordBank(this.checked)">
-                                    Hiện từ gợi ý
-                                </label>
-                                <label class="checkbox-label">
-                                    <input type="checkbox" onchange="toggleFirstLetterHint(this.checked)">
-                                    Gợi ý chữ đầu
-                                </label>
-                                <label class="checkbox-label">
-                                    <input type="checkbox" checked
-                                        onchange="toggleAnswerKey(this.checked); setTimeout(scaleA4ForMobile, 50);">
-                                    Kèm tờ Đáp án
-                                </label>
-                                <label class="checkbox-label">
-                                    <input type="checkbox" onchange="toggleEcoPrint(this.checked)">
-                                    Nét đậm (Photocopy)
-                                </label>
-                            </div>
-                            <span style="color:#38bdf8; font-size:12px; font-weight:600;">
-                                💡 <i>Chạm trực tiếp vào chữ trên giấy để sửa nội dung</i>
-                            </span>
-                        </div>
-
-                        <!-- ===== CHỌN KIỂU DÀN TRANG A4 KHI ĐỀ QUÁ DÀI =====
-                             [Dồn lại] = auto-fit cỡ chữ để NHÉT VỪA 1 trang (giữ Footer QR)
-                             [Dãn ra]  = giữ cỡ chữ gốc, cho phép tràn sang trang 2 -->
-                        <div class="fit-mode-bar no-print" role="group"
-                            aria-label="Kiểu dàn trang khi đề quá dài">
-                            <span class="fit-mode-label">
-                                <i data-lucide="scaling" class="fit-mode-icon" aria-hidden="true"></i>
-                                <span>Dàn trang A4:</span>
+                        <!-- Chế độ dàn trang A4 (Đề 1 trang / Đề nhiều trang) -->
+                        <div class="fit-mode-bar no-print mt-0 pt-0 border-0" role="group" aria-label="Kiểu dàn trang A4">
+                            <span class="small fw-bold text-secondary">
+                                <i class="ti ti-aspect-ratio text-primary me-1"></i>Kiểu dàn trang A4:
                             </span>
                             <div class="fit-mode-buttons">
                                 <button type="button" id="btn-fit-compact" class="btn-fit-mode is-active"
                                     aria-pressed="true" onclick="setFitMode('compact')"
-                                    title="Tự thu nhỏ cỡ chữ để vừa đúng 1 trang A4 (giữ Footer QR)">
-                                    <i data-lucide="minimize-2" aria-hidden="true"></i>
-                                    <span>Dồn lại (1 trang)</span>
+                                    title="Ưu tiên dồn gọn vừa khít đúng 01 trang A4 cho đề ngắn / 15 phút">
+                                    <i class="ti ti-arrows-minimize"></i>
+                                    <span>Đề 1 trang</span>
                                 </button>
-                                <button type="button" id="btn-fit-relaxed" class="btn-fit-mode"
-                                    aria-pressed="false" onclick="setFitMode('relaxed')"
-                                    title="Giữ cỡ chữ gốc, chấp nhận nội dung tràn sang trang 2">
-                                    <i data-lucide="maximize-2" aria-hidden="true"></i>
-                                    <span>Dãn ra (tràn trang)</span>
+                                <button type="button" id="btn-fit-relaxed" class="btn-fit-mode" aria-pressed="false"
+                                    onclick="setFitMode('relaxed')"
+                                    title="Giữ cỡ chữ chuẩn 100%, tự ngắt sang Trang 2, 3, 4... không mất câu">
+                                    <i class="ti ti-files"></i>
+                                    <span>Nhiều trang</span>
                                 </button>
                             </div>
                             <span id="fit-mode-status" class="fit-mode-status" aria-live="polite"></span>
                         </div>
 
-                        <!-- Giọng đọc: tốc độ, đọc kèm nghĩa tiếng Việt, kiểm tra máy đã có giọng chưa -->
-                        <details class="vc-panel no-print" id="voice-panel"
-                            ontoggle="if (this.open && window.PBTVoice) { PBTVoice.init(SPEECH_LANG); PBTVoice.mountSettings(document.getElementById('voice-settings')); }">
-                            <summary>🔊 Giọng đọc</summary>
-                            <div id="voice-settings" class="vc-box"></div>
-                        </details>
-                    </div>
-
-                </div>
-            </form>
-
-        </div>
-    </div>
-
-    <!-- =========================================================================
-         FLOWBITE PATTERN: STICKY BOTTOM BAR (CHỈ HIỆN TRÊN ĐIỆN THOẠI < 768px)
-         Ẩn hoàn toàn trên Desktop và khi in (@media print).
-         ========================================================================= -->
-    <nav class="mobile-bottom-bar no-print" aria-label="Tác vụ nhanh trên điện thoại">
-        <button type="button" class="mbb-btn mbb-primary" onclick="mobileScrollToStep1()">
-            <i data-lucide="shuffle" aria-hidden="true"></i>
-            <span>Đổi bài / Tạo đề</span>
-        </button>
-        <button type="button" class="mbb-btn mbb-print" onclick="triggerNativePrint()">
-            <i data-lucide="printer" aria-hidden="true"></i>
-            <span>In / Xuất PDF</span>
-        </button>
-    </nav>
-
-    <!-- QUẢNG CÁO TRÊN TỜ GIẤY (mọi màn hình): cách khu nút bấm >= 18px để tránh nhấp nhầm -->
-    <div class="adx-wrap">{{ ad_slot('home_top', 'banner') if ad_slot is defined else '' }}</div>
-
-    <!-- KHUNG LÀM VIỆC CHÍNH: TỰ ĐỘNG CO GIÃN VỪA MỌI MÀN HÌNH ĐIỆN THOẠI & MÁY TÍNH -->
-    <div class="workspace-with-ads">
-
-        {% if not user or not user.is_vip %}
-        <!-- QUẢNG CÁO CỘT TRÁI 160x600 (chỉ màn hình >= 1220px) -->
-        <aside class="ad-banner-slot no-print-ad">{{ ad_slot('side', 'side') if ad_slot is defined else '' }}</aside>
-        {% endif %}
-
-        <!-- CỘT GIỮA: KHUNG VIEWPORT TỰ ĐỘNG SCALE TỜ GIẤY A4 TRÊN ĐIỆN THOẠI -->
-        <div id="a4-scale-viewport">
-            <div id="a4-sheets-wrapper">
-                <!-- TRANG 1: ĐỀ BÀI -->
-                <section class="sheet padding-10mm">
-                    <!-- .a4-body: thân tờ giấy, là vùng duy nhất bị thu nhỏ khi [Dồn lại] -->
-                    <div class="a4-body">
-                        <header class="ws-header">
-                            <div>
-                                <div class="ws-teacher-brand" id="ws-brand-line" contenteditable="true">{{ custom_header
-                                    or
-                                    "TRƯỜNG TIỂU HỌC ............................ - TỔ TIẾNG ANH" }}</div>
-                                <div class="ws-title" contenteditable="true">{{ worksheet.worksheet_title }}</div>
-                                <div id="ws-meta-line" style="font-size: 12px; font-weight: 600;"
-                                    contenteditable="true">Bộ sách: {{
-                                    worksheet.book_series }} - Khối {{ worksheet.grade }} | {{ worksheet.unit_topic }}
-                                </div>
-                                <div class="ws-student-info" id="ws-student-line" contenteditable="true">Full name:
-                                    ........................................................... Class: .................
-                                    Score: ......... / 10</div>
+                        <!-- Tùy chỉnh hiển thị trước khi in -->
+                        <div class="row g-2 mt-2 pt-2 border-top">
+                            {% if current_lang == "🇬🇧 Tiếng Anh" %}
+                            <div class="col-6">
+                                <label class="form-check form-switch m-0">
+                                    <input id="chk-wordbank" class="form-check-input" type="checkbox" checked
+                                        onchange="toggleWordBank(this.checked)">
+                                    <span class="form-check-label small fw-bold">Từ gợi ý</span>
+                                </label>
                             </div>
-                            <div class="ws-code-badge" id="exam-code-label">MÃ ĐỀ: A</div>
-                        </header>
-
-                        {% if worksheet.tracing_section %}
-                        <div class="ws-section" data-sec="tracing">
-                            <div class="ws-section-title section-title" contenteditable="true">Part 1. Trace the words
-                                and
-                                read aloud (Tô chữ và đọc to từ vựng)</div>
-                            <div class="ex-trace-grid">
-                                {% for item in worksheet.tracing_section %}
-                                <div class="ex-trace-item trace-row" data-img="{{ item.image_keyword }}"
-                                    contenteditable="true">
-                                    <div>
-                                        <span class="visual-badge" style="font-size:16px; margin-right:4px;"></span>
-                                        <strong class="trace-word-sample">{{ item.word }}</strong>
-                                        <span style="font-size:11px; color:#555;">
-                                            <span class="trace-phonetic">{{ item.phonetic }}</span>
-                                            <span class="trace-meaning-wrap">(<span class="trace-meaning">{{ item.meaning_vi }}</span>)</span>
-                                        </span>
-                                        <button type="button" class="btn-speak-inline" contenteditable="false"
-                                            data-text="{{ item.word }}" onclick="speakWord(this.dataset.text)"
-                                            title="Nghe phát âm">🔊</button>
-                                    </div>
-                                    <div class="ex-trace-word-dots">{{ item.word }} &nbsp; {{ item.word }}</div>
-                                </div>
-                                {% endfor %}
+                            <div class="col-6">
+                                <label class="form-check form-switch m-0">
+                                    <input class="form-check-input" type="checkbox"
+                                        onchange="toggleFirstLetterHint(this.checked)">
+                                    <span class="form-check-label small fw-bold">Gợi ý chữ đầu</span>
+                                </label>
+                            </div>
+                            {% endif %}
+                            <div class="col-6">
+                                <label class="form-check form-switch m-0">
+                                    <input class="form-check-input" type="checkbox" x-model="showAnswers"
+                                        @change="onToggleAnswers()">
+                                    <span class="form-check-label small fw-bold">Tờ Đáp án</span>
+                                </label>
                             </div>
                         </div>
+
+                        <!-- Thanh chọn Giọng đọc phát âm & Tốc độ nghe (chỉ đề Tiếng Anh) -->
+                        {% if current_lang == "🇬🇧 Tiếng Anh" %}
+                        {% include "partials/tts_voice_bar.html" %}
                         {% endif %}
+                    </div>
+                </div>
 
-                        <div class="ws-section" data-sec="matching">
-                            <div class="ws-section-title section-title" contenteditable="true">Part 2. Match column A
-                                with
-                                column B (Nối cột A với cột B)</div>
-                            <table class="ex-match-table" contenteditable="true">
-                                {% for pair in worksheet.matching_section %}
-                                <tr data-ans="{{ pair.correct_match_letter }}" data-choice="ABCD">
-                                    <td style="width: 45%;">
-                                        <strong class="q-num">{{ pair.id }}.</strong> {{ pair.left_column_word }}
-                                        <button type="button" class="btn-speak-inline" contenteditable="false"
-                                            data-text="{{ pair.left_column_word }}"
-                                            onclick="speakWord(this.dataset.text)" title="Nghe câu hỏi">🔊</button>
-                                    </td>
-                                    <td style="width: 10%; text-align: center;" class="q-num-mirror">{{ pair.id }} - .....</td>
-                                    <td style="width: 45%;">{{ pair.right_column_match }}</td>
-                                </tr>
-                                {% endfor %}
-                            </table>
+                <!-- BẢNG ĐIỀU KHIỂN ĐÓNG DẤU BẢN QUYỀN (WATERMARK FREE / VIP) -->
+                {% include "partials/watermark_controls.html" %}
+
+                <!-- CARD BƯỚC 3: TRỘN MÃ ĐỀ 101–104 & XUẤT BẢN GIẤY A4 -->
+                <div class="card mb-0">
+                    <div class="card-body">
+                        <div class="edtech-step-head">
+                            <span class="badge bg-azure text-white">BƯỚC 3</span>
+                            <span>Trộn mã đề &amp; Xuất bản A4</span>
                         </div>
 
-                        <div class="ws-section" data-sec="mcq">
-                            <div class="ws-section-title section-title" contenteditable="true">Part 3. Circle the
-                                correct
-                                answer A, B, C or D (Khoanh tròn đáp án đúng)</div>
-                            <div class="ex-mcq-list" id="mcq-container">
-                                {% set letters = ['A', 'B', 'C', 'D'] %}
-                                {% for q in worksheet.mcq_section %}
-                                <div class="ex-mcq-item mcq-item" data-orig-id="{{ q.id }}" data-choice="ABCD"
-                                    data-ans="{{ letters[q.correct_option_index] }}" contenteditable="true">
-                                    <div class="mcq-stem"><strong class="q-num"><b>{{ q.id }}.</b> </strong><span>{{
-                                            q.question_stem }}</span></div>
-                                    <div class="ex-mcq-options mcq-options">
-                                        {% for opt in q.options %}
-                                        <div><span><strong>{{ letters[loop.index0] }}.</strong> {{ opt }}</span></div>
+                        <!-- Cụm nút trộn mã đề chuẩn Việt Nam 101 / 102 / 103 / 104 -->
+                        <div class="d-grid gap-1 mb-2" style="grid-template-columns: repeat(4, 1fr);">
+                            <template x-for="c in ['101', '102', '103', '104']" :key="'sb-' + c">
+                                <button type="button" class="btn btn-sm fw-bold"
+                                    :class="examCode === c ? 'btn-primary' : 'btn-outline-secondary'"
+                                    @click="selectExamCode(c)">
+                                    <span x-text="'Mã ' + c"></span>
+                                </button>
+                            </template>
+                        </div>
+
+                        <!-- Cụm nút Nghe phát âm (chỉ Tiếng Anh), Tải PDF & Nút In A4 -->
+                        <div class="edtech-print-grid" {% if current_lang != "🇬🇧 Tiếng Anh" %}style="grid-template-columns: 1fr 1.15fr;"{% endif %}>
+                            {% if current_lang == "🇬🇧 Tiếng Anh" %}
+                            <a href="/q/{{ short_id }}" target="_blank" class="btn btn-outline-primary fw-bold px-2"
+                                title="Mở trang nghe phát âm">
+                                <i class="ti ti-headphones me-1"></i>Nghe phát âm
+                            </a>
+                            {% endif %}
+                            <button id="btn-download-pdf" type="button" class="btn btn-danger fw-bold"
+                                onclick="triggerSmartExportPDF({{ 'true' if is_vip_clean else 'false' }})">
+                                <i class="ti ti-download me-1"></i>Tải PDF
+                            </button>
+                            <button type="button" id="btn-sidebar-print" class="btn btn-primary fw-bold btn-main-print"
+                                onclick="triggerSmartPrint(Boolean(window.__IS_VIP_USER))">
+                                <i class="ti ti-printer me-1"></i>IN GIẤY A4
+                            </button>
+                        </div>
+
+                        <div class="text-secondary small mt-2 fw-semibold">
+                            <i class="ti ti-pencil text-primary me-1"></i>
+                            <i>Chạm trực tiếp vào chữ trên tờ giấy để sửa nội dung</i>
+                        </div>
+                    </div>
+                </div>
+
+            </form>
+        </aside>
+
+        <!-- CỘT PHẢI: BÀN LÀM VIỆC & KHUNG GIẤY A4 LIVE PREVIEW (PAPER-CSS CANVAS) -->
+        <main class="edtech-canvas-area">
+
+            <!-- KHỐI TÓM TẮT HỌC LIỆU & BREADCRUMBS CHO GOOGLEBOT / AI AGENTS (TỰ ẨN 100% KHI IN) -->
+            {{ render_geo_summary_box(worksheet, seo_info | default({})) }}
+
+            {% if is_student_mode %}
+            <!-- THANH LÀM BÀI TRỰC TUYẾN CHO HỌC SINH (ZERO ANSWER LEAKAGE — ẨN KHI IN) -->
+            <div class="w-100 px-2 pt-2 d-print-none no-print">
+                <div class="card border-primary shadow-sm">
+                    <div class="card-body py-2 px-3 d-flex flex-wrap align-items-center justify-content-between gap-2">
+                        <div class="d-flex align-items-center gap-2 flex-wrap">
+                            <span class="badge bg-blue text-white fw-bold px-2 py-1"><i
+                                    class="ti ti-school me-1"></i>CHẾ ĐỘ HỌC SINH LÀM BÀI</span>
+                            <span id="student-score-summary" class="badge bg-blue-lt text-blue fw-bold px-3 py-2">Điền /
+                                chọn đáp án trên tờ bài tập rồi bấm Nộp bài</span>
+                        </div>
+                        <div class="d-flex align-items-center gap-2">
+                            <button type="button" id="btn-check-student-answers"
+                                class="btn btn-success btn-sm fw-bold px-3"
+                                onclick="window.PBTStudentPractice && PBTStudentPractice.submit('{{ short_id }}', false)">
+                                <i class="ti ti-circle-check me-1"></i>Nộp bài &amp; Chấm điểm
+                            </button>
+                            <a href="/?wid={{ short_id }}&style={{ style | default('standard') }}"
+                                class="btn btn-outline-secondary btn-sm fw-bold">
+                                <i class="ti ti-chalkboard me-1"></i>Chế độ Giáo viên
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            {% else %}
+            <!-- THANH CÔNG CỤ TRỢ LÝ GIÁO VIÊN THÔNG MINH (TRỘN 101-104, SỬA TRỰC TIẾP, TỦ ĐỀ — ẨN KHI IN) -->
+            {{ render_teacher_assistant_toolbar(short_id, style | default('standard')) }}
+            {% endif %}
+
+            <!-- Thanh chuyển đổi Bố cục Điện thoại (Không theo khổ A4) vs Xem trước khổ A4 trên màn hình nhỏ -->
+            <div class="w-100 px-2 pt-2 d-md-none d-print-none no-print">
+                <div class="d-flex align-items-center justify-content-between gap-2 p-2 rounded-3 bg-white border shadow-sm">
+                    <span class="small fw-extrabold text-primary">
+                        <i class="ti ti-device-mobile me-1"></i>Chế độ hiển thị:
+                    </span>
+                    <div class="btn-group btn-group-sm" role="group">
+                        <button type="button" id="btn-mob-reflow-on" class="btn fw-bold"
+                                :class="mobileReflowMode ? 'btn-primary' : 'btn-outline-secondary'"
+                                @click="mobileReflowMode = true; setTimeout(scaleA4ForMobile, 40)">
+                            📱 Theo Điện thoại
+                        </button>
+                        <button type="button" id="btn-mob-reflow-off" class="btn fw-bold"
+                                :class="!mobileReflowMode ? 'btn-primary' : 'btn-outline-secondary'"
+                                @click="mobileReflowMode = false; setTimeout(scaleA4ForMobile, 40)">
+                            📄 Khổ giấy A4
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="workspace-with-ads">
+
+                <!-- KHUNG VIEWPORT TỰ ĐỘNG SCALE TỜ GIẤY A4 TRÊN MỌI MÀN HÌNH -->
+                <div id="a4-scale-viewport">
+                    <div id="a4-sheets-wrapper" class="A4">
+
+                        <!-- =========================================================
+                             TRANG 1: ĐỀ BÀI CHUẨN A4 (CÔ LẬP HOÀN TOÀN VỚI TABLER)
+                             ========================================================= -->
+                        <section class="sheet padding-10mm"
+                            :class="fontScale > 100 ? 'text-sheet-lg' : (fontScale < 100 ? 'text-sheet-sm' : 'text-sheet-normal')"
+                            :style="'--sheet-font-scale: ' + (fontScale / 100)">
+                            {{ render_ssr_watermark() }}
+                            <div class="a4-body">
+                                <header class="ws-header">
+                                    <div>
+                                        {% set active_user = current_user if current_user is defined else user %}
+                                        <div class="ws-teacher-brand" id="ws-brand-line" contenteditable="true"
+                                            data-dept="{{ active_user.department_name or '' if active_user else '' }}"
+                                            data-school="{{ active_user.school_name or '' if active_user else '' }}"
+                                            data-default-class="{{ active_user.default_class or '' if active_user else '' }}">
+                                            {{
+                                            custom_header or "TRƯỜNG TIỂU HỌC ............................ - TỔ TIẾNG
+                                            ANH"
+                                            }}</div>
+                                        <div class="ws-title" contenteditable="true">{{ worksheet.worksheet_title }}
+                                        </div>
+                                        <div id="ws-meta-line" style="font-size: 12px; font-weight: 600;"
+                                            contenteditable="true">Bộ sách: {{ worksheet.book_series }} - Khối {{
+                                            worksheet.grade }} | {{ worksheet.unit_topic }}</div>
+                                        <div class="ws-student-info" id="ws-student-line" contenteditable="true">Full
+                                            name: ........................................ Class: {{
+                                            active_user.default_class if (active_user and active_user.default_class)
+                                            else "............" }} Score: ...... / 10 | Remarks: .....................
+                                        </div>
+                                    </div>
+                                    <div class="ws-code-badge" id="exam-code-label">MÃ ĐỀ: 101</div>
+                                </header>
+
+                                {% if worksheet.tracing_section %}
+                                {% set is_concept_box = (worksheet.grade | int >= 6) or ('Toán' in worksheet.book_series) or ('Khoa Học Tự Nhiên' in worksheet.book_series) %}
+                                <div class="ws-section" data-sec="tracing">
+                                    <div class="ws-section-title section-title" contenteditable="true">Part 1. Trace the
+                                        words and read aloud (Tô chữ và đọc to từ vựng)</div>
+                                    <div class="ex-trace-grid">
+                                        {% for item in worksheet.tracing_section %}
+                                        <div class="ex-trace-item trace-row" data-img="{{ item.image_keyword }}"
+                                            {% if is_concept_box %}style="background:#f8fafc; background-image:none; border:1px solid #cbd5e1; border-radius:6px; padding:7px 10px; min-height:auto; display:block;"{% endif %}
+                                            contenteditable="true">
+                                            <div style="line-height:1.45;">
+                                                {% if not is_concept_box %}
+                                                <span class="visual-badge"
+                                                    style="font-size:16px; margin-right:4px;"></span>
+                                                {% endif %}
+                                                <strong class="trace-word-sample">{{ item.word }}</strong>
+                                                <span style="font-size:11.5px; color:#475569;">
+                                                    <span class="trace-phonetic">{{ item.phonetic }}</span>
+                                                    <span class="trace-meaning-wrap">— <span class="trace-meaning">{{
+                                                            item.meaning_vi }}</span></span>
+                                                </span>
+                                                {% if current_lang == "🇬🇧 Tiếng Anh" %}
+                                                <button type="button" class="btn-speak-inline" contenteditable="false"
+                                                    data-text="{{ item.word }}" onclick="speakWord(this.dataset.text)"
+                                                    title="Nghe phát âm">🔊</button>
+                                                {% endif %}
+                                            </div>
+                                            {% if not is_concept_box %}
+                                            <div class="ex-trace-word-dots">{{ item.word }} &nbsp; {{ item.word }}</div>
+                                            {% endif %}
+                                        </div>
                                         {% endfor %}
                                     </div>
                                 </div>
-                                {% endfor %}
-                            </div>
-                        </div>
+                                {% endif %}
 
-                        <div class="ws-section" data-sec="fill">
-                            <div class="ws-section-title section-title" contenteditable="true">Part 4. Fill in the
-                                blanks
-                                using the words in the box (Điền từ vào chỗ trống)</div>
-                            <div class="ex-fill-wordbank" id="wordbank-box" contenteditable="true">
-                                <span id="wordbank-label">Word Bank:</span>
-                                {% for w in worksheet.fill_blank_section.word_bank %}
-                                <span style="margin: 0 8px;">{{ w }}</span>{% if not loop.last %}|{% endif %}
-                                {% endfor %}
-                            </div>
-                            <div class="ex-fill-grid" id="fill-container">
-                                {% for item in worksheet.fill_blank_section.questions %}
-                                <div data-orig-id="{{ item.id }}" data-ans="{{ item.correct_word }}"
-                                    contenteditable="true">
-                                    <strong class="q-num">{{ item.id }}. </strong>
-                                    <span>{{ item.sentence_with_blank }}</span>
-                                    <span class="first-letter-hint">(Gợi ý: {{ item.first_letter_hint }}...)</span>
+                                <div class="ws-section" data-sec="matching">
+                                    <div class="ws-section-title section-title"
+                                        contenteditable="{{ 'false' if is_student_mode else 'true' }}">Part 2. Match
+                                        column A with column B (Nối cột A với cột B)</div>
+                                    <table class="ex-match-table"
+                                        contenteditable="{{ 'false' if is_student_mode else 'true' }}">
+                                        {% for pair in worksheet.matching_section %}
+                                        <tr data-q-item="1" data-choice="ABCD" {% if not is_student_mode %}
+                                            data-ans="{{ pair.correct_match_letter }}" {% endif %}>
+                                            <td style="width: 45%;">
+                                                <strong class="q-num">{{ pair.id }}.</strong> {{ pair.left_column_word
+                                                }}
+                                                {% if current_lang == "🇬🇧 Tiếng Anh" %}
+                                                <button type="button" class="btn-speak-inline" contenteditable="false"
+                                                    data-text="{{ pair.left_column_word }}"
+                                                    onclick="speakWord(this.dataset.text)"
+                                                    title="Nghe câu hỏi">🔊</button>
+                                                {% endif %}
+                                            </td>
+                                            <td style="width: 14%; text-align: center;"
+                                                class="{{ '' if is_student_mode else 'q-num-mirror' }}">
+                                                {% if is_student_mode %}
+                                                <input type="text" maxlength="1" class="student-ans-input text-center"
+                                                    style="min-width:52px;width:52px;" data-q-sec="matching"
+                                                    data-q-id="{{ pair.id }}" placeholder="A-D">
+                                                {% else %}
+                                                {{ pair.id }} - .....
+                                                {% endif %}
+                                            </td>
+                                            <td style="width: 41%;">{{ pair.right_column_match }}</td>
+                                        </tr>
+                                        {% endfor %}
+                                    </table>
                                 </div>
-                                {% endfor %}
-                            </div>
-                        </div>
 
-                        <div class="ws-section" data-sec="scramble">
-                            <div class="ws-section-title section-title" contenteditable="true">Part 5. Reorder the words
-                                to
-                                make correct sentences (Sắp xếp từ thành câu đúng)</div>
-                            <div id="scramble-container">
-                                {% for item in worksheet.scramble_section %}
-                                <div class="ex-scram-item" data-orig-id="{{ item.id }}"
-                                    data-ans="{{ item.correct_sentence }}" contenteditable="true">
-                                    <strong class="q-num">{{ item.id }}. </strong> {{ item.scrambled_text }}
-                                    <div style="border-bottom: 1px dotted #666; height: 16px; margin-top: 2px;">&#10132;
+                                <div class="ws-section" data-sec="mcq">
+                                    <div class="ws-section-title section-title"
+                                        contenteditable="{{ 'false' if is_student_mode else 'true' }}">Part 3. Circle
+                                        the correct answer A, B, C or D (Khoanh tròn đáp án đúng)</div>
+                                    <div class="ex-mcq-list" id="mcq-container">
+                                        {% set letters = ['A', 'B', 'C', 'D'] %}
+                                        {% for q in worksheet.mcq_section %}
+                                        <div class="ex-mcq-item mcq-item question-block" data-orig-id="{{ q.id }}"
+                                            data-q-item="1" data-choice="ABCD" {% if is_student_mode %}data-q-sec="mcq"
+                                            data-q-id="{{ q.id }}" contenteditable="false" {% else
+                                            %}data-ans="{{ letters[q.correct_option_index] }}" contenteditable="true" {%
+                                            endif %}>
+                                            <div class="mcq-stem"><strong class="q-num"><b>{{ q.id }}.</b>
+                                                </strong><span>{{ q.question_stem }}</span></div>
+                                            <div class="ex-mcq-options mcq-options">
+                                                {% for opt in q.options %}
+                                                {% if is_student_mode %}
+                                                <div class="student-mcq-opt"
+                                                    data-opt-letter="{{ letters[loop.index0] }}"
+                                                    onclick="window.PBTStudentPractice && PBTStudentPractice.pickMcq(this)">
+                                                    <span><strong>{{ letters[loop.index0] }}.</strong> {{ opt }}</span>
+                                                </div>
+                                                {% else %}
+                                                <div><span><strong>{{ letters[loop.index0] }}.</strong> {{ opt }}</span>
+                                                </div>
+                                                {% endif %}
+                                                {% endfor %}
+                                            </div>
+                                        </div>
+                                        {% endfor %}
                                     </div>
                                 </div>
-                                {% endfor %}
-                            </div>
-                        </div>
 
-                        {% if worksheet.reading_section %}
-                        <div class="ws-section" data-sec="reading">
-                            <div class="ws-section-title section-title" contenteditable="true">
-                                <span class="read-title-text">Part 6. {{ worksheet.reading_section.passage_title }} (Đọc
-                                    và
-                                    trả lời câu hỏi)</span>
-                                <button type="button" class="btn-speak-inline" contenteditable="false"
-                                    data-text="{{ worksheet.reading_section.passage_text }}"
-                                    onclick="speakWord(this.dataset.text)" title="Nghe bài đọc">🔊 Nghe bài</button>
+                                <div class="ws-section" data-sec="fill">
+                                    <div class="ws-section-title section-title"
+                                        contenteditable="{{ 'false' if is_student_mode else 'true' }}">Part 4. Fill in
+                                        the blanks using the words in the box (Điền từ vào chỗ trống)</div>
+                                    <div class="ex-fill-wordbank" id="wordbank-box"
+                                        contenteditable="{{ 'false' if is_student_mode else 'true' }}">
+                                        <span id="wordbank-label">Word Bank:</span>
+                                        {% for w in worksheet.fill_blank_section.word_bank %}
+                                        <span style="margin: 0 8px;">{{ w }}</span>{% if not loop.last %}|{% endif %}
+                                        {% endfor %}
+                                    </div>
+                                    <div class="ex-fill-grid" id="fill-container">
+                                        {% for item in worksheet.fill_blank_section.questions %}
+                                        <div class="question-block" data-orig-id="{{ item.id }}" data-q-item="1" {% if
+                                            not is_student_mode %}data-ans="{{ item.correct_word }}"
+                                            contenteditable="true" {% else %}contenteditable="false" {% endif %}>
+                                            <strong class="q-num">{{ item.id }}. </strong>
+                                            <span>{{ item.sentence_with_blank }}</span>
+                                            {% if is_student_mode %}
+                                            <input type="text" class="student-ans-input ms-1" data-q-sec="fill"
+                                                data-q-id="{{ item.id }}" placeholder="Điền từ...">
+                                            {% else %}
+                                            <span class="first-letter-hint">(Gợi ý: {{ item.first_letter_hint
+                                                }}...)</span>
+                                            {% endif %}
+                                        </div>
+                                        {% endfor %}
+                                    </div>
+                                </div>
+
+                                <div class="ws-section" data-sec="scramble">
+                                    <div class="ws-section-title section-title"
+                                        contenteditable="{{ 'false' if is_student_mode else 'true' }}">Part 5. Reorder
+                                        the words to make correct sentences (Sắp xếp từ thành câu đúng)</div>
+                                    <div id="scramble-container">
+                                        {% for item in worksheet.scramble_section %}
+                                        <div class="ex-scram-item question-block" data-orig-id="{{ item.id }}"
+                                            data-q-item="1" {% if not is_student_mode
+                                            %}data-ans="{{ item.correct_sentence }}" contenteditable="true" {% else
+                                            %}contenteditable="false" {% endif %}>
+                                            <strong class="q-num">{{ item.id }}. </strong> {{ item.scrambled_text }}
+                                            {% if is_student_mode %}
+                                            <div class="mt-1">
+                                                <input type="text" class="student-ans-input w-100" data-q-sec="scramble"
+                                                    data-q-id="{{ item.id }}" placeholder="Gõ lại câu hoàn chỉnh...">
+                                            </div>
+                                            {% else %}
+                                            <div style="border-bottom: 1px dotted #666; height: 16px; margin-top: 2px;">
+                                                &#10132;</div>
+                                            {% endif %}
+                                        </div>
+                                        {% endfor %}
+                                    </div>
+                                </div>
+
+                                {% if worksheet.reading_section %}
+                                <div class="ws-section" data-sec="reading">
+                                    <div class="ws-section-title section-title"
+                                        contenteditable="{{ 'false' if is_student_mode else 'true' }}">
+                                        <span class="read-title-text">Part 6. {{ worksheet.reading_section.passage_title
+                                            }} (Đọc và trả lời câu hỏi)</span>
+                                        {% if current_lang == "🇬🇧 Tiếng Anh" %}
+                                        <button type="button" class="btn-speak-inline" contenteditable="false"
+                                            data-text="{{ worksheet.reading_section.passage_text }}"
+                                            data-tts-preload="priority"
+                                            onclick="speakWord(this.dataset.text)" title="Nghe bài đọc">🔊 Nghe
+                                            bài</button>
+                                        {% endif %}
+                                    </div>
+                                    <div class="ex-read-passage passage-content"
+                                        contenteditable="{{ 'false' if is_student_mode else 'true' }}">{{
+                                        worksheet.reading_section.passage_text }}</div>
+                                    {% for rq in worksheet.reading_section.questions %}
+                                    <div class="ex-read-box question-block" data-q-item="1" {% if not is_student_mode
+                                        %}contenteditable="true" data-ans="{{ rq.answer }}" {% else
+                                        %}contenteditable="false" {% endif %}>
+                                        <strong><span class="q-num">{{ rq.id }}. </span>{{ rq.question }}</strong>
+                                        {% if current_lang == "🇬🇧 Tiếng Anh" %}
+                                        <button type="button" class="btn-speak-inline" contenteditable="false"
+                                            data-text="{{ rq.question }}" onclick="speakWord(this.dataset.text)"
+                                            title="Nghe câu hỏi">🔊</button>
+                                        {% endif %} &#10132;
+                                        {% if is_student_mode %}
+                                        <input type="text" class="student-ans-input w-75 mt-1" data-q-sec="reading"
+                                            data-q-id="{{ rq.id }}" placeholder="Nhập câu trả lời...">
+                                        {% else %}
+                                        ............................................................................................................
+                                        {% endif %}
+                                    </div>
+                                    {% endfor %}
+                                </div>
+                                {% endif %}
                             </div>
-                            <div class="ex-read-passage" contenteditable="true">{{
-                                worksheet.reading_section.passage_text }}
+
+                            <footer class="a4-footer-bar">
+                                <div contenteditable="true" style="line-height: 1.35;">
+                                    {% if custom_footer %}
+                                    <strong class="a4-custom-footer">🏫 {{ custom_footer }}</strong>
+                                    {% else %}
+                                    <span class="a4-free-watermark"><strong>Miễn phí trọn đời</strong> · Không thu phí · Không tài khoản</span>
+                                    {% endif %}
+                                </div>
+                                <div class="footer-site-box">
+                                    <a class="footer-site-url" href="https://phieubaitap.net">phieubaitap.net</a>
+                                </div>
+                            </footer>
+                        </section>
+
+                        {% if not is_student_mode %}
+                        <!-- =========================================================
+                             TRANG 2: ANSWER KEY (ĐÁP ÁN & HƯỚNG DẪN CHẤM BÀI)
+                             ========================================================= -->
+                        <section class="sheet padding-10mm" id="answer-key-sheet"
+                            :class="fontScale > 100 ? 'text-sheet-lg' : (fontScale < 100 ? 'text-sheet-sm' : 'text-sheet-normal')"
+                            :style="'--sheet-font-scale: ' + (fontScale / 100)">
+                            {{ render_ssr_watermark() }}
+                            <div class="a4-body">
+                                <header class="ws-header">
+                                    <div>
+                                        <div class="ws-title" id="ak-main-title">ANSWER KEY (ĐÁP ÁN &amp; HƯỚNG DẪN CHẤM
+                                            BÀI)</div>
+                                        <div id="ak-meta-line" style="font-size: 12px;">Đề: {{ worksheet.worksheet_title
+                                            }} ({{ worksheet.book_series }} - Lớp {{ worksheet.grade }})</div>
+                                    </div>
+                                    <div class="ws-code-badge" id="ak-code-label">MÃ ĐỀ: 101</div>
+                                </header>
+                                <div class="ws-section">
+                                    <div class="ws-section-title section-title" id="ak-sec2-title">Part 2 - Matching
+                                    </div>
+                                    <p style="font-size: 13px;">{% for pair in worksheet.matching_section %}<strong>{{
+                                            pair.id }} - {{ pair.correct_match_letter }}</strong>
+                                        &nbsp;&nbsp;|&nbsp;&nbsp;{% endfor %}</p>
+                                </div>
+                                <div class="ws-section">
+                                    <div class="ws-section-title section-title" id="ak-sec3-title">Part 3 - Multiple
+                                        Choice</div>
+                                    <p id="ak-mcq-list" style="font-size: 13px; font-weight: 700;">{% set letters =
+                                        ['A', 'B', 'C', 'D'] %}{% for q in worksheet.mcq_section %}{{ q.id }}: {{
+                                        letters[q.correct_option_index] }} &nbsp;|&nbsp;{% endfor %}</p>
+                                    <ul style="font-size: 12px; color: #374151;">{% for q in worksheet.mcq_section %}<li
+                                            data-explain-id="{{ q.id }}" data-explain="{{ q.explanation_vi }}">
+                                            <strong>Câu gốc {{ q.id }}:</strong> {{ q.explanation_vi }}
+                                        </li>{% endfor %}</ul>
+                                </div>
+                                <div class="ws-section">
+                                    <div class="ws-section-title section-title" id="ak-sec4-title">Part 4 - Fill in the
+                                        Blanks</div>
+                                    <p id="ak-fill-list" style="font-size: 13px; font-weight: 700;">{% for item in
+                                        worksheet.fill_blank_section.questions %}{{ item.id }}: {{ item.correct_word }}
+                                        &nbsp;|&nbsp;{% endfor %}</p>
+                                </div>
+                                <div class="ws-section">
+                                    <div class="ws-section-title section-title" id="ak-sec5-title">Part 5 - Word
+                                        Scramble</div>
+                                    <p id="ak-scramble-list" style="font-size: 13px; font-weight: 700;">{% for item in
+                                        worksheet.scramble_section %}{{ item.id }}: {{ item.correct_sentence }}
+                                        &nbsp;|&nbsp;{% endfor %}</p>
+                                </div>
+                                {% if worksheet.reading_section %}
+                                <div class="ws-section">
+                                    <div class="ws-section-title section-title" id="ak-sec6-title">Part 6 - Reading
+                                        Comprehension</div>
+                                    <ul style="font-size: 12.5px; color: #1e293b;">
+                                        {% for rq in worksheet.reading_section.questions %}
+                                        <li><strong>Câu {{ rq.id }}:</strong> {{ rq.answer }}</li>
+                                        {% endfor %}
+                                    </ul>
+                                </div>
+                                {% endif %}
                             </div>
-                            {% for rq in worksheet.reading_section.questions %}
-                            <div class="ex-read-box" contenteditable="true" data-ans="{{ rq.answer }}">
-                                <strong><span class="q-num">{{ rq.id }}. </span>{{ rq.question }}</strong>
-                                <button type="button" class="btn-speak-inline" contenteditable="false"
-                                    data-text="{{ rq.question }}" onclick="speakWord(this.dataset.text)"
-                                    title="Nghe câu hỏi">🔊</button> &#10132;
-                                ............................................................................................................
-                            </div>
-                            {% endfor %}
-                        </div>
+                            <footer class="a4-footer-bar">
+                                <div style="line-height: 1.35;">
+                                    {% if custom_footer %}
+                                    <strong class="a4-custom-footer">🏫 {{ custom_footer }}</strong>
+                                    {% else %}
+                                    <span class="a4-free-watermark"><strong>Miễn phí trọn đời</strong> · www.{{ brand_display }}</span>
+                                    {% endif %}
+                                </div>
+                                <div class="footer-site-box">
+                                    <a class="footer-site-url" href="https://phieubaitap.net">phieubaitap.net</a>
+                                </div>
+                            </footer>
+                        </section>
                         {% endif %}
-                    </div>
 
-                    <footer class="a4-footer-bar">
-                        <div contenteditable="true">
-                            {% if custom_footer %}
-                            <strong>🏫 {{ custom_footer }}</strong>
-                            {% else %}
-                            🌐 Tạo phiếu bài tập tự động chuẩn SGK tại: <strong>www.{{ brand_display }}</strong>
-                            {% endif %}
-                        </div>
-                        <div class="footer-qr-box">
-                            <div style="text-align: right; line-height: 1.3;">
-                                <strong>📱 Quét QR nghe phát âm & Xem đáp án</strong><br>
-                                <span>Hoặc mở: <b>www.{{ brand_display }}/q/{{ short_id }}</b></span>
-                            </div>
-                            <div id="worksheet-qr-code"></div>
-                        </div>
-                    </footer>
-                </section>
-
-                <!-- TRANG 2: ANSWER KEY -->
-                <section class="sheet padding-10mm" id="answer-key-sheet">
-                    <div class="a4-body">
-                        <header class="ws-header">
-                            <div>
-                                <div class="ws-title" id="ak-main-title">ANSWER KEY (ĐÁP ÁN & HƯỚNG DẪN CHẤM BÀI)</div>
-                                <div id="ak-meta-line" style="font-size: 12px;">Đề: {{ worksheet.worksheet_title }} ({{
-                                    worksheet.book_series
-                                    }} - Lớp {{ worksheet.grade }})</div>
-                            </div>
-                            <div class="ws-code-badge" id="ak-code-label">MÃ ĐỀ: A</div>
-                        </header>
-                        <div class="ws-section">
-                            <div class="ws-section-title section-title" id="ak-sec2-title">Part 2 - Matching</div>
-                            <p style="font-size: 13px;">{% for pair in worksheet.matching_section %}<strong>{{ pair.id
-                                    }} -
-                                    {{ pair.correct_match_letter }}</strong> &nbsp;&nbsp;|&nbsp;&nbsp;{% endfor %}</p>
-                        </div>
-                        <div class="ws-section">
-                            <div class="ws-section-title section-title" id="ak-sec3-title">Part 3 - Multiple Choice
-                            </div>
-                            <p id="ak-mcq-list" style="font-size: 13px; font-weight: 700;">{% set letters = ['A', 'B',
-                                'C',
-                                'D'] %}{% for q in worksheet.mcq_section %}{{ q.id }}: {{
-                                letters[q.correct_option_index] }}
-                                &nbsp;|&nbsp;{% endfor %}</p>
-                            <ul style="font-size: 12px; color: #374151;">{% for q in worksheet.mcq_section %}<li
-                                    data-explain-id="{{ q.id }}" data-explain="{{ q.explanation_vi }}">
-                                    <strong>Câu
-                                        gốc {{ q.id }}:</strong> {{ q.explanation_vi }}
-                                </li>{% endfor %}</ul>
-                        </div>
-                        <div class="ws-section">
-                            <div class="ws-section-title section-title" id="ak-sec4-title">Part 4 - Fill in the Blanks
-                            </div>
-                            <p id="ak-fill-list" style="font-size: 13px; font-weight: 700;">{% for item in
-                                worksheet.fill_blank_section.questions %}{{ item.id }}: {{ item.correct_word }}
-                                &nbsp;|&nbsp;{% endfor %}</p>
-                        </div>
-                        <div class="ws-section">
-                            <div class="ws-section-title section-title" id="ak-sec5-title">Part 5 - Word Scramble</div>
-                            <p id="ak-scramble-list" style="font-size: 13px; font-weight: 700;">{% for item in
-                                worksheet.scramble_section %}{{ item.id }}: {{ item.correct_sentence }} &nbsp;|&nbsp;{%
-                                endfor %}</p>
-                        </div>
-                        {% if worksheet.reading_section %}
-                        <div class="ws-section">
-                            <div class="ws-section-title section-title" id="ak-sec6-title">Part 6 - Reading
-                                Comprehension
-                            </div>
-                            <ul style="font-size: 12.5px; color: #1e293b;">
-                                {% for rq in worksheet.reading_section.questions %}
-                                <li><strong>Câu {{ rq.id }}:</strong> {{ rq.answer }}</li>
-                                {% endfor %}
-                            </ul>
-                        </div>
-                        {% endif %}
                     </div>
-                    <footer class="a4-footer-bar">
-                        <div>Bảng đáp án tự động dành cho Giáo viên & Phụ huynh — <strong>www.{{ brand_display
-                                }}</strong>
-                        </div>
-                    </footer>
-                </section>
+                </div>
+
             </div>
-        </div>
 
-        {% if not user or not user.is_vip %}
-        <!-- QUẢNG CÁO CỘT PHẢI 160x600 (chỉ màn hình >= 1220px) -->
-        <aside class="ad-banner-slot no-print-ad">{{ ad_slot('side', 'side') if ad_slot is defined else '' }}</aside>
-        {% endif %}
+            {% if not is_student_mode %}
+            {{ render_bottom_paper_dock(is_vip_clean, current_lang == "🇬🇧 Tiếng Anh") }}
+            {% endif %}
+
+            <!-- Quảng cáo cuối bàn làm việc (hiển thị cho mọi người, tự ẩn khi in) -->
+            <div class="w-100 px-2 pb-3 d-print-none no-print">
+                {{ render_ad_slot('in_feed', 794, 96, active_user) }}
+            </div>
+
+            <!-- TOPIC CLUSTER: LIÊN KẾT NỘI BỘ CÁC PHIẾU BÀI TẬP CÙNG CHUYÊN ĐỀ (TỰ ẨN 100% KHI IN) -->
+            {{ render_geo_topic_cluster(worksheet, seo_info | default({}), related_worksheets | default([])) }}
+
+        </main>
 
     </div>
 
-    <!-- QUẢNG CÁO SAU TỜ ĐÁP ÁN (mọi màn hình) -->
-    <div class="adx-wrap adx-after">{{ ad_slot('home_bottom', 'banner') if ad_slot is defined else '' }}</div>
+    <!-- =========================================================================
+         STICKY BOTTOM ACTION BAR (CHỈ HIỆN TRÊN ĐIỆN THOẠI < 768px — ẨN KHI IN)
+         ========================================================================= -->
+    <nav class="mobile-bottom-bar no-print d-print-none" aria-label="Tác vụ nhanh trên điện thoại">
+        <button type="button" class="mbb-btn mbb-filter" @click="toggleMobileFilter()">
+            <i class="ti ti-adjustments-horizontal" aria-hidden="true"></i>
+            <span x-text="mobileFilterOpen ? 'Đóng lọc' : 'Chọn đề'">Chọn đề</span>
+        </button>
+        <button type="button" class="mbb-btn mbb-primary" onclick="submitGenerateFromMobile()">
+            <i class="ti ti-sparkles" aria-hidden="true"></i>
+            <span>Tạo Đề</span>
+        </button>
+        <button type="button" class="mbb-btn mbb-print"
+            onclick="triggerSmartPrint(Boolean(window.__IS_VIP_USER))">
+            <i class="ti ti-printer" aria-hidden="true"></i>
+            <span>In Phiếu</span>
+        </button>
+    </nav>
 
-    <!-- Dữ liệu JSON tách riêng để VS Code / Antigravity không báo lỗi cú pháp JS -->
+    <!-- =========================================================================
+         LỜI NHẮN TÀI TRỢ VÀ DONATE TÙY TÂM TRƯỚC KHI IN / XUẤT PDF
+         ========================================================================= -->
+    <div class="modal modal-blur fade d-print-none no-print" id="modal-print-interstitial" tabindex="-1" role="dialog"
+        aria-labelledby="modal-print-title" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document" style="max-width: 540px;">
+            <div class="modal-content shadow-lg border-0">
+                <div class="modal-status bg-primary"></div>
+                <div class="modal-header py-3">
+                    <h5 class="modal-title fw-extrabold d-flex align-items-center gap-2" id="modal-print-title">
+                        <i class="ti ti-heart text-danger" aria-hidden="true"></i>
+                        <span id="modal-print-title-text">PhieuBaiTap.net miễn phí trọn đời</span>
+                    </h5>
+                    <button type="button" class="btn-close" aria-label="Đóng" onclick="cancelSmartPrint()"></button>
+                </div>
+                <div class="modal-body py-3">
+                    <p class="mb-2">
+                        Phần mềm luôn miễn phí, không cần tài khoản hay thanh toán. Nếu thấy hữu ích, thầy cô có thể
+                        <a href="/donate" target="_blank" rel="noopener">ủng hộ tùy tâm</a>; không ủng hộ cũng cứ dùng bình thường.
+                    </p>
+                    <div class="small mb-2">
+                        Trang web chính thức:
+                        <a href="https://phieubaitap.net" target="_blank" rel="noopener noreferrer">phieubaitap.net</a>
+                    </div>
+                    <div class="small text-secondary mb-2">
+                        <i class="ti ti-info-circle me-1"></i>Quảng cáo và lời nhắn này chỉ hiển thị trên màn hình, không xuất hiện trên giấy.
+                    </div>
+                    {{ render_ad_slot('print_modal', 460, 175, active_user) }}
+                </div>
+                <div class="modal-footer bg-light py-2 d-flex flex-column gap-1">
+                    <button type="button" class="btn btn-primary fw-bold w-100"
+                        onclick="proceedFreeOutputNow()">
+                        <i class="ti ti-printer me-1"></i>Tiếp tục in / xuất PDF
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    {% if not is_vip_clean %}
+    <!-- =========================================================================
+         MODAL GIỚI THIỆU MỞ KHÓA WATERMARK VIP (LỊCH SỰ, RÕ RÀNG, ẨN KHI IN)
+         ========================================================================= -->
+    <div class="modal modal-blur fade d-print-none no-print" id="modal-vip-watermark" tabindex="-1" role="dialog"
+        aria-labelledby="modal-vip-wm-title" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document" style="max-width: 540px;">
+            <div class="modal-content shadow-lg border-0">
+                <div class="modal-status bg-warning"></div>
+                <div class="modal-header py-3">
+                    <h5 class="modal-title fw-bold d-flex align-items-center gap-2" id="modal-vip-wm-title">
+                        <i class="ti ti-crown text-warning fs-2"></i>
+                        <span>Mở khóa Đóng dấu Bản quyền (Watermark VIP)</span>
+                    </h5>
+                    <button type="button" class="btn-close" aria-label="Đóng"
+                        onclick="closeVipWatermarkModal()"></button>
+                </div>
+                <div class="modal-body py-3">
+                    <div class="alert alert-warning bg-amber-lt border-0 text-dark fw-semibold mb-3"
+                        style="font-size: 0.92rem; line-height: 1.5;">
+                        Nâng cấp tài khoản VIP để tắt hình chìm <strong>PhieuBaiTap.net</strong> hoặc đổi thành
+                        <strong>Tên Trường / Tên Giáo Viên / Trung tâm</strong> của riêng thầy cô!
+                    </div>
+
+                    <!-- SO SÁNH TRỰC QUAN SONG SONG: BẢN MIỄN PHÍ VS. BẢN GIÁO VIÊN VIP -->
+                    <div class="wm-parallel-compare mb-3">
+                        <div class="wm-parallel-box wm-parallel-free p-2">
+                            <span class="wm-parallel-tag text-secondary"><i class="ti ti-lock me-1"></i>Bản Miễn Phí
+                                (Hiện tại)</span>
+                            <div class="fw-extrabold text-dark my-1" style="font-size: 0.88rem;">PhieuBaiTap.net</div>
+                            <div class="text-secondary" style="font-size: 0.75rem;">
+                                • In chéo mờ tên web trên giấy A4<br>
+                                • Chân trang gắn link PhieuBaiTap.net
+                            </div>
+                        </div>
+                        <div class="wm-parallel-box wm-parallel-vip p-2">
+                            <span class="wm-parallel-tag"><i class="ti ti-crown me-1"></i>Bản Giáo Viên VIP</span>
+                            <div class="fw-extrabold text-dark my-1" style="font-size: 0.88rem;"
+                                x-text="!watermarkEnabled ? '✨ Tắt Sạch 100% Logo' : ((watermarkText && watermarkText.toLowerCase() !== 'phieubaitap.net') ? watermarkText : 'Trường THCS Nguyễn Du - Cô Lan')">
+                                Trường THCS Nguyễn Du - Cô Lan
+                            </div>
+                            <div style="font-size: 0.75rem;">
+                                • Ẩn hoàn toàn tên web PhieuBaiTap.net<br>
+                                • In dấu riêng (Chéo / Lưới 15 ô / Chân trang) hoặc Tắt sạch 100%
+                            </div>
+                        </div>
+                    </div>
+
+                    <ul class="list-unstyled m-0 small fw-semibold text-secondary d-grid gap-2">
+                        <li><i class="ti ti-circle-check text-success me-1"></i><strong>Tắt hoàn toàn 100%</strong> hình
+                            chìm để có tờ đề thi chính thức sạch tinh tươm.</li>
+                        <li><i class="ti ti-circle-check text-success me-1"></i><strong>Đóng dấu thương hiệu
+                                riêng</strong> (VD: <i>Trường THCS Đà Lạt - Cô Lan</i>) lên mọi trang A4 &amp; file PDF.
+                        </li>
+                        <li><i class="ti ti-circle-check text-success me-1"></i><strong>3 kiểu chuyên nghiệp &amp; chỉnh
+                                độ mờ 4%–20%:</strong> Chéo giữa trang, Lưới 15 ô chống sao chép tài liệu, hoặc Chân
+                            trang.</li>
+                        <li><i class="ti ti-circle-check text-success me-1"></i><strong>Không quảng cáo</strong>, in
+                            thẳng 0 giây không chờ đếm ngược.</li>
+                    </ul>
+                </div>
+                <div class="modal-footer bg-light py-2 d-flex flex-wrap gap-2">
+                    <a href="/pricing" class="btn btn-warning text-dark fw-bold flex-fill shadow-sm">
+                        <i class="ti ti-crown me-1"></i>Xem gói Giáo viên VIP
+                    </a>
+                    {% if dev_mock_auth_enabled %}
+                    <form action="/auth/dev-toggle-vip" method="post" class="m-0">
+                        <input type="hidden" name="target" value="vip">
+                        <input type="hidden" name="next_url" value="{{ clean_next_url }}">
+                        <button type="submit" class="btn btn-outline-dark fw-bold">
+                            <i class="ti ti-arrows-exchange me-1"></i>Thử VIP ngay (Dev)
+                        </button>
+                    </form>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+    </div>
+    {% endif %}
+
+
+    <!-- Dữ liệu JSON ngữ cảnh & Cấu hình Watermark từ Server -->
+    <script id="json-watermark-config"
+        type="application/json">{{ wm_config_json | default('{"isVip":false,"enabled":true,"text":"PhieuBaiTap.net","subtext":"Hệ thống tạo phiếu bài tập tự động chuẩn A4","opacity":0.08,"style":"diagonal"}') | safe }}</script>
+    <script>
+        (function () {
+            const vipFlag = document.body.classList.contains("is-vip-user");
+            Object.defineProperty(window, "__IS_VIP_USER", { value: vipFlag, writable: false, configurable: false });
+            try {
+                window.__WM_CONFIG = JSON.parse(document.getElementById("json-watermark-config")?.textContent || "{}");
+            } catch (e) {
+                window.__WM_CONFIG = { isVip: vipFlag, enabled: true, text: "PhieuBaiTap.net", opacity: 0.08, style: "diagonal" };
+            }
+        })();
+    </script>
     <script id="json-lang-tree" type="application/json">{{ lang_tree_json | default('{}') | safe }}</script>
     <script id="json-pool-keys" type="application/json">{{ pool_keys_json | default('[]') | safe }}</script>
-    <!--
-        Giá trị của đề đang mở cũng phải đi qua JSON + |tojson để giữ ĐÚNG nguyên văn.
-        Nếu nhúng thẳng vào chuỗi JS thì Jinja sẽ escape dấu nháy đơn thành &#39;,
-        khiến tên Unit như "Unit 2: What's this?" không khớp lại được với danh sách
-        option -> dropdown bị nhảy về option đầu tiên sau mỗi lần tạo đề.
-    -->
     <script id="json-current-context" type="application/json">{{ {
         "lang": current_lang,
         "speech_lang": speech_lang,
@@ -609,84 +1006,259 @@
         "title": worksheet.worksheet_title
     } | tojson | safe }}</script>
 
+    <!-- Các module JS nội bộ của hệ thống -->
     <script src="/print_engine/client_tools.js"></script>
-    <!-- Dàn đề chuẩn: cấu trúc từng kỳ thi -> biến đổi dạng bài -> đánh số/chia điểm/header -> tờ đáp án khớp đề -->
     <script src="/print_engine/exam_blueprints.js"></script>
+    <script src="/print_engine/exam_paginator.js"></script>
     <script src="/print_engine/exam_format.js"></script>
     <script src="/print_engine/exam_transform.js"></script>
     <script src="/print_engine/exam_styles.js"></script>
+    <script src="/print_engine/pre_primary_fun.js"></script>
+    <script src="/print_engine/math_practice_pack.js"></script>
+    <script src="/print_engine/math_review_pack.js"></script>
     <script src="/print_engine/exam_paper_lang.js"></script>
     <script src="/print_engine/exam_answer_key.js"></script>
-    <!-- Bảng hướng dẫn chọn bài từng bước (mở tự động lần đầu vào trang) -->
+    <script src="/print_engine/teacher_assistant.js"></script>
+    <script src="/print_engine/batch_exam_pack.js"></script>
     <script src="/print_engine/wizard.js"></script>
     <script src="/print_engine/history_nav.js"></script>
-    <!-- Đọc to đa ngôn ngữ: tách câu theo thứ tiếng, mỗi đoạn đọc đúng giọng -->
     <script src="/print_engine/voice.js"></script>
+    <script src="/print_engine/voice_export.js"></script>
+    <script src="/print_engine/voice_prefetch.js"></script>
+
     <script>
-        const QR_TEXT = (JSON.parse(document.getElementById("json-current-context")?.textContent || "{}")).qr_text || "";
-        new QRCode(document.getElementById("worksheet-qr-code"), {
-            text: QR_TEXT,
-            width: 56,
-            height: 56,
-            colorDark: "#000000",
-            colorLight: "#ffffff",
-            correctLevel: QRCode.CorrectLevel.L
-        });
-    </script>
-    <script>
+        // =========================================================================
+        // BƯỚC 4: TRẠNG THÁI GIAO DIỆN ALPINE.JS (MICRO-INTERACTIONS TỨC THỜI)
+        // =========================================================================
+        window.__userZoom = 1;
+
+        function worksheetWorkspace() {
+            return {
+                showAnswers: false,
+                inlineAnswers: false,
+                writingLines: true,
+                fontScale: (() => {
+                    const saved = Number(localStorage.getItem("pbt_sheet_font_scale"));
+                    if (Number.isFinite(saved) && saved >= 80 && saved <= 150) {
+                        return Math.min(150, Math.max(80, Math.round(saved / 5) * 5));
+                    }
+                    const legacy = localStorage.getItem("pbt_sheet_font");
+                    return legacy === "compact" ? 90 : (legacy === "large" ? 115 : 100);
+                })(),
+                zoomLevel: 100,
+                isDesktop: window.innerWidth >= 768,
+                mobileReflowMode: true,
+                mobileFilterOpen: false,
+                isGenerating: false,
+                watermarkEnabled: Boolean((window.__WM_CONFIG || {}).enabled !== false),
+                watermarkText: String((window.__WM_CONFIG || {}).text || "PhieuBaiTap.net"),
+                watermarkStyle: String((window.__WM_CONFIG || {}).style || "diagonal"),
+                watermarkOpacity: Number((window.__WM_CONFIG || {}).opacity || 0.08),
+                wmSaving: false,
+                wmSavedMsg: "",
+                examCode: "101",
+                liveEditMode: false,
+                cabinetSaving: false,
+                cabinetMsg: "",
+                cabinetActionUrl: "",
+                cabinetActionLabel: "",
+
+                selectExamCode(code) {
+                    if (typeof shuffleExamVariant === "function") {
+                        this.examCode = shuffleExamVariant(code);
+                    }
+                },
+
+                shuffleNextCode() {
+                    if (typeof cycleNextExamVariant === "function") {
+                        this.examCode = cycleNextExamVariant(this.examCode);
+                    }
+                },
+
+                toggleLiveEdit() {
+                    this.liveEditMode = !this.liveEditMode;
+                    if (typeof setLivePaperEditable === "function") {
+                        setLivePaperEditable(this.liveEditMode);
+                    }
+                },
+
+                async saveToCabinet() {
+                    if (typeof saveCurrentToTeacherCabinet !== "function") return;
+                    this.cabinetSaving = true;
+                    this.cabinetMsg = "";
+                    this.cabinetActionUrl = "";
+                    try {
+                        const res = await saveCurrentToTeacherCabinet(this.examCode, "");
+                        if (res.ok) {
+                            this.cabinetMsg = "✓ " + (res.message || "Đã lưu đề vào Tủ Đề Của Tôi!");
+                            this.cabinetActionUrl = "/my-worksheets";
+                            this.cabinetActionLabel = "Mở Tủ Đề (" + (res.total_saved || 1) + ")";
+                        } else if (res.need_vip) {
+                            this.cabinetMsg = res.detail || "Tủ Đề miễn phí đã đầy 5 đề.";
+                            this.cabinetActionUrl = res.upgrade_url || "/pricing";
+                            this.cabinetActionLabel = "Mở khóa Tủ Đề VIP";
+                        } else {
+                            this.cabinetMsg = res.detail || "Không thể lưu đề lúc này.";
+                        }
+                    } catch (e) {
+                        this.cabinetMsg = "Lỗi kết nối khi lưu vào Tủ Đề.";
+                    } finally {
+                        this.cabinetSaving = false;
+                    }
+                },
+
+                onWatermarkChange() {
+                    if (typeof syncAllWatermarks === "function") {
+                        syncAllWatermarks({
+                            enabled: Boolean(this.watermarkEnabled),
+                            text: this.watermarkText,
+                            style: this.watermarkStyle,
+                            opacity: Number(this.watermarkOpacity)
+                        });
+                    }
+                },
+
+                previewVipWatermark(sampleText, sampleStyle, sampleOpacity) {
+                    this.watermarkEnabled = true;
+                    if (sampleText) this.watermarkText = sampleText;
+                    if (sampleStyle) this.watermarkStyle = sampleStyle;
+                    if (sampleOpacity) this.watermarkOpacity = sampleOpacity;
+                    this.onWatermarkChange();
+                },
+
+                previewVipWatermarkOff() {
+                    this.watermarkEnabled = false;
+                    this.onWatermarkChange();
+                },
+
+                async saveWatermarkDefaults() {
+                    if (!window.__IS_VIP_USER) {
+                        if (typeof openVipWatermarkModal === "function") openVipWatermarkModal();
+                        return;
+                    }
+                    this.wmSaving = true;
+                    this.wmSavedMsg = "";
+                    try {
+                        const res = await fetch("/api/watermark/settings", {
+                            method: "POST",
+                            headers: { "Content-Type": "application/json" },
+                            body: JSON.stringify({
+                                watermark_enabled: Boolean(this.watermarkEnabled),
+                                watermark_text: this.watermarkText,
+                                watermark_opacity: Number(this.watermarkOpacity),
+                                watermark_style: this.watermarkStyle
+                            })
+                        });
+                        const data = await res.json();
+                        if (res.ok && data.ok && data.settings) {
+                            this.watermarkEnabled = Boolean(data.settings.watermark_enabled);
+                            this.watermarkText = data.settings.watermark_text;
+                            this.watermarkOpacity = Number(data.settings.watermark_opacity);
+                            this.watermarkStyle = data.settings.watermark_style;
+                            this.onWatermarkChange();
+                            this.wmSavedMsg = "✓ " + (data.message || "Đã lưu làm mặc định!");
+                            setTimeout(() => { this.wmSavedMsg = ""; }, 3500);
+                        } else {
+                            this.wmSavedMsg = data.detail || "Không thể lưu cấu hình lúc này.";
+                        }
+                    } catch (e) {
+                        this.wmSavedMsg = "Lỗi kết nối khi lưu cấu hình.";
+                    } finally {
+                        this.wmSaving = false;
+                    }
+                },
+
+                onToggleAnswers() {
+                    toggleAnswerKey(this.showAnswers);
+                    setTimeout(scaleA4ForMobile, 50);
+                },
+
+                adjustSheetFont(delta) {
+                    this.setSheetFont(this.fontScale + delta);
+                },
+
+                setSheetFont(size) {
+                    const next = Math.min(150, Math.max(80, Math.round(Number(size) / 5) * 5));
+                    if (!Number.isFinite(next) || next === this.fontScale) return;
+                    this.fontScale = next;
+                    document.querySelectorAll("#a4-sheets-wrapper > .sheet").forEach(sheet => {
+                        sheet.style.setProperty("--sheet-font-scale", String(next / 100));
+                    });
+                    try {
+                        localStorage.setItem("pbt_sheet_font_scale", String(next));
+                        localStorage.setItem("pbt_sheet_font", next < 100 ? "compact" : (next > 100 ? "large" : "normal"));
+                    } catch (e) { }
+                    setFitMode("relaxed");
+                },
+
+                adjustZoom(delta) {
+                    this.zoomLevel = Math.min(150, Math.max(70, this.zoomLevel + delta));
+                    window.__userZoom = this.zoomLevel / 100;
+                    scaleA4ForMobile();
+                },
+
+                toggleMobileFilter() {
+                    this.mobileFilterOpen = !this.mobileFilterOpen;
+                    if (this.mobileFilterOpen) {
+                        setTimeout(() => {
+                            document.querySelector(".edtech-sidebar")?.scrollIntoView({ behavior: "smooth", block: "start" });
+                        }, 40);
+                    }
+                    setTimeout(scaleA4ForMobile, 80);
+                }
+            };
+        }
+
+        function submitGenerateFromMobile() {
+            const form = document.getElementById("form-generate");
+            if (!form) return;
+            if (typeof form.requestSubmit === "function") {
+                form.requestSubmit();
+            } else {
+                form.submit();
+            }
+        }
+
+        // =========================================================================
+        // NGỮ CẢNH ĐỀ HIỆN TẠI & THU PHÓNG TỜ GIẤY A4 TRONG BỐ CỤC SPLIT-SCREEN
+        // =========================================================================
         const LANG_TREE = JSON.parse(document.getElementById("json-lang-tree")?.textContent || "{}");
         const POOL_KEYS = new Set(JSON.parse(document.getElementById("json-pool-keys")?.textContent || "[]"));
 
-        // Ngữ cảnh đề đang mở: đọc từ JSON để giữ nguyên văn (không bị HTML-escape
-        // dấu nháy đơn trong tên Unit như "What's this?").
+        function normalizeLegacyBookName(rawBook, rawGrade) {
+            const b = String(rawBook || "").trim();
+            if (b === "Luyện Thi TOEIC & TOEFL (Chuẩn ETS)") {
+                return parseInt(String(rawGrade || "3"), 10) >= 3
+                    ? "Luyện Thi TOEIC (Chuẩn ETS)"
+                    : "Luyện Thi TOEFL Primary & Junior (ETS)";
+            }
+            return b;
+        }
+
         const CTX = JSON.parse(document.getElementById("json-current-context")?.textContent || "{}");
         const CURRENT_LANG = CTX.lang || "🇬🇧 Tiếng Anh";
         const SPEECH_LANG = CTX.speech_lang || "en-US";
-        const CURRENT_BOOK = CTX.book || "";
         const CURRENT_GRADE = String(CTX.grade ?? "");
+        const CURRENT_BOOK = normalizeLegacyBookName(CTX.book || "", CURRENT_GRADE);
         const CURRENT_UNIT = CTX.unit || "";
         const CURRENT_STYLE = CTX.style || "standard";
         const SHORT_ID = CTX.short_id || "";
         const CURRENT_TITLE = CTX.title || "";
 
-        // =========================================================================
-        // CƠ CHẾ TỰ ĐỘNG THU PHÓNG TỜ GIẤY A4 VỪA KHÍT MÀN HÌNH ĐIỆN THOẠI & LAPTOP
-        // =========================================================================
-        function fitA4SheetToScreen() {
-            const viewport = document.getElementById("a4-scale-viewport");
-            const wrapper = document.getElementById("a4-sheets-wrapper");
-            if (!viewport || !wrapper) return;
-
-            wrapper.style.transform = "none";
-            viewport.style.height = "auto";
-
-            const availableWidth = Math.min(window.innerWidth - 16, viewport.clientWidth || window.innerWidth - 16);
-            const a4PixelWidth = wrapper.offsetWidth || 794;
-
-            if (availableWidth < a4PixelWidth) {
-                const scale = availableWidth / a4PixelWidth;
-                wrapper.style.transform = `scale(${scale})`;
-                viewport.style.height = `${Math.ceil(wrapper.offsetHeight * scale)}px`;
-            }
-        }
-
-        // =========================================================================
-        // PAPER-CSS + JS SCALE: TỰ THU PHÓNG TỜ A4 (210mm x 297mm) TRÊN MOBILE
-        // ---------------------------------------------------------------------
-        // - Giữ nguyên kích thước giấy thật của paper-css để bố cục không bao giờ vỡ.
-        // - Dưới 820px: thu phóng theo tỷ lệ (window.innerWidth - 24) / 794.
-        // - Bù khoảng trắng dư bằng margin-bottom ÂM để cuộn không bị hụt.
-        // - Ở @media print CSS đã reset transform/margin về mặc định.
-        // =========================================================================
-        const A4_PIXEL_WIDTH = 794;   // 210mm @ 96dpi
+        const A4_PIXEL_WIDTH = 794; // 210mm @ 96dpi
         let __a4ResizeTimer = null;
+
+        function fitA4SheetToScreen() {
+            scaleA4ForMobile();
+        }
 
         function scaleA4ForMobile() {
             const viewport = document.getElementById("a4-scale-viewport");
             const wrapper = document.getElementById("a4-sheets-wrapper");
+            const canvasArea = document.querySelector(".edtech-canvas-area");
             if (!viewport || !wrapper) return;
 
-            // Luôn đo ở kích thước GỐC 1:1 trước khi tính tỷ lệ thu phóng màn hình
+            // Đo ở kích thước chuẩn 1:1 trước khi tính tỷ lệ thu phóng màn hình
             wrapper.style.transform = "none";
             wrapper.style.marginBottom = "0px";
             viewport.style.width = "";
@@ -694,16 +1266,34 @@
             viewport.style.height = "auto";
 
             const screenWidth = document.documentElement.clientWidth || window.innerWidth;
-            const paperWidth = wrapper.offsetWidth || A4_PIXEL_WIDTH;
-            let scale = 1;
+            if (screenWidth < 768 && document.body.classList.contains("mobile-reflow-mode") && !document.body.classList.contains("is-printing-now") && !document.body.classList.contains("is-exporting-pdf")) {
+                return;
+            }
+            const canvasWidth = canvasArea ? canvasArea.clientWidth : screenWidth;
+            const visibleAds = Array.from(document.querySelectorAll(".ad-banner-slot"))
+                .filter(a => getComputedStyle(a).display !== "none");
+            const adSpace = visibleAds.reduce((s, a) => s + a.offsetWidth, 0) + (visibleAds.length ? 48 : 0);
 
-            if (screenWidth < paperWidth + 20) {
-                scale = Math.max(0.32, (screenWidth - 16) / paperWidth);
-            } else if (screenWidth >= 1680) {
-                const visibleAds = Array.from(document.querySelectorAll(".ad-banner-slot"))
-                    .filter(a => getComputedStyle(a).display !== "none");
-                const adSpace = visibleAds.reduce((s, a) => s + a.offsetWidth, 0) + (visibleAds.length ? 96 : 64);
-                scale = Math.min(1.95, Math.max(1, +(((screenWidth - adSpace) / (paperWidth * 1.72))).toFixed(3)));
+            const horizontalPad = screenWidth < 768 ? 14 : 28;
+            const availWidth = Math.max(280, canvasWidth - adSpace - horizontalPad);
+            const paperWidth = wrapper.offsetWidth || A4_PIXEL_WIDTH;
+
+            let baseScale = 1;
+            if (availWidth < paperWidth) {
+                baseScale = Math.max(0.32, availWidth / paperWidth);
+            } else if (screenWidth >= 1800) {
+                baseScale = Math.min(1.85, Math.max(1, +((availWidth / (paperWidth * 1.38)).toFixed(3))));
+            }
+
+            const userZoom = window.__userZoom || 1;
+            let scale = +(baseScale * userZoom).toFixed(4);
+
+            // Chống tràn ngang trên màn hình nhỏ hoặc khi khung bên phải hẹp hơn tờ giấy
+            const maxSafeScale = availWidth / paperWidth;
+            if (screenWidth < 992 && userZoom === 1) {
+                scale = Math.min(scale, maxSafeScale);
+            } else if (scale * paperWidth > canvasWidth - 10) {
+                scale = Math.max(0.32, (canvasWidth - 12) / paperWidth);
             }
 
             if (!(scale > 0) || Math.abs(scale - 1) <= 0.005) return;
@@ -736,9 +1326,6 @@
             }
         }
 
-        // =========================================================================
-        // FLOWBITE PATTERN: COLLAPSE / ACCORDION cho khung chọn bài (Bước 1)
-        // =========================================================================
         function toggleStepCard(cardId, triggerEl) {
             const card = document.getElementById(cardId);
             if (!card) return;
@@ -747,39 +1334,58 @@
             setTimeout(scaleA4ForMobile, 220);
         }
 
-        // Nút đáy mobile: mở khung chọn bài + cuộn lên
         function mobileScrollToStep1() {
-            const card = document.getElementById("step-card-1");
-            if (card && card.classList.contains("is-collapsed")) {
-                card.classList.remove("is-collapsed");
-                const btn = card.querySelector(".step-header-toggle");
-                if (btn) btn.setAttribute("aria-expanded", "true");
+            if (window.Alpine && typeof Alpine.$data === "function") {
+                try { Alpine.$data(document.body).mobileFilterOpen = true; } catch (e) { }
             }
-            const top = document.querySelector(".no-print-toolbar") || card;
-            if (top) top.scrollIntoView({ behavior: "smooth", block: "start" });
+            const sidebar = document.querySelector(".edtech-sidebar");
+            if (sidebar) {
+                sidebar.classList.remove("is-mobile-hidden");
+                setTimeout(() => sidebar.scrollIntoView({ behavior: "smooth", block: "start" }), 50);
+            }
         }
 
-        // =========================================================================
-        // LUCIDE ICONS: vẽ lại icon sau mỗi lần DOM thay đổi
-        // =========================================================================
         function renderLucideIcons() {
             if (typeof lucide !== "undefined" && typeof lucide.createIcons === "function") {
-                try { lucide.createIcons(); } catch (e) { /* icon lỗi không được làm vỡ trang */ }
+                try { lucide.createIcons(); } catch (e) { }
             }
         }
 
         function triggerNativePrint() {
-            resetA4ScaleForPrint();
+            document.body.classList.add("is-printing-now");
+            if (window.PBTGuard && typeof window.PBTGuard.authorizePrint === "function") {
+                window.PBTGuard.authorizePrint();
+            }
+            if (typeof ensureFreeWatermarkIntegrity === "function") ensureFreeWatermarkIntegrity(true);
+            if (typeof resetA4ScaleForPrint === "function") resetA4ScaleForPrint();
             setTimeout(() => {
+                if (window.PBTGuard && typeof window.PBTGuard.authorizePrint === "function") {
+                    window.PBTGuard.authorizePrint();
+                }
+                if (typeof ensureFreeWatermarkIntegrity === "function") ensureFreeWatermarkIntegrity(true);
                 window.print();
             }, 50);
         }
 
-        // Tải trực tiếp file PDF chuẩn A4 bằng thư viện html2pdf.js (Tiện lợi trên Điện thoại & Máy tính)
-        function exportWorksheetPDF() {
+        if (typeof window.triggerSmartPrint !== "function") {
+            window.triggerSmartPrint = function () { triggerNativePrint(); };
+        }
+
+        // Xuất trực tiếp file PDF chuẩn A4 (khớp lề 10mm với @page; thu hồi VIP trên bản Free)
+        function exportWorksheetPDF(skipGate) {
+            if (!window.__IS_VIP_USER && !skipGate && typeof window.triggerSmartExportPDF === "function") {
+                window.triggerSmartExportPDF(false);
+                return;
+            }
+            document.body.classList.add("is-exporting-pdf");
+            if (window.PBTGuard && typeof window.PBTGuard.authorizePrint === "function") {
+                window.PBTGuard.authorizePrint();
+            }
+            if (typeof ensureFreeWatermarkIntegrity === "function") ensureFreeWatermarkIntegrity(true);
             const btn = document.getElementById("btn-download-pdf");
             const wrapper = document.getElementById("a4-sheets-wrapper");
             if (!wrapper || typeof html2pdf === "undefined") {
+                document.body.classList.remove("is-exporting-pdf");
                 triggerNativePrint();
                 return;
             }
@@ -790,12 +1396,12 @@
                 btn.disabled = true;
             }
 
+            applyFitMode();
             resetA4ScaleForPrint();
 
             const safeUnit = (CURRENT_UNIT || "Worksheet").replace(/[^a-zA-Z0-9_\u00C0-\u1EF9\s-]/g, "").trim().replace(/\s+/g, "_");
             const opt = {
-                // Khớp đúng @page { margin: 8mm 10mm } để file tải về giống hệt bản in
-                margin: [8, 10, 8, 10],
+                margin: [10, 10, 10, 10],
                 filename: `PhieuBaiTap_${safeUnit}.pdf`,
                 image: { type: 'jpeg', quality: 0.98 },
                 html2canvas: { scale: 2, useCORS: true, logging: false },
@@ -803,30 +1409,33 @@
                 pagebreak: { mode: ['css', 'legacy'] }
             };
 
+            const restoreScreenAfterPdf = () => {
+                document.body.classList.remove("is-exporting-pdf", "is-printing-now");
+                if (window.PBTGuard && typeof window.PBTGuard.revokePrint === "function") {
+                    window.PBTGuard.revokePrint();
+                }
+                if (typeof syncAllWatermarks === "function") syncAllWatermarks();
+                if (btn) {
+                    btn.innerHTML = origText;
+                    btn.disabled = false;
+                }
+                applyFitMode();
+            };
+
             html2pdf().set(opt).from(wrapper).save().then(() => {
-                if (btn) {
-                    btn.innerHTML = origText;
-                    btn.disabled = false;
-                }
-                applyFitMode();
+                restoreScreenAfterPdf();
             }).catch(() => {
-                if (btn) {
-                    btn.innerHTML = origText;
-                    btn.disabled = false;
-                }
-                applyFitMode();
+                restoreScreenAfterPdf();
                 triggerNativePrint();
             });
         }
 
-        // Thu phóng tờ A4: dùng scaleA4ForMobile làm nguồn duy nhất để
-        // không bị hai hàm cùng ghi transform gây giật/nhảy.
         window.addEventListener("resize", () => {
             clearTimeout(__a4ResizeTimer);
             __a4ResizeTimer = setTimeout(scaleA4ForMobile, 120);
         });
         window.addEventListener("beforeprint", () => {
-            // Đảm bảo tỷ lệ auto-fit đã áp xong trước khi trình duyệt chụp trang
+            if (typeof ensureFreeWatermarkIntegrity === "function") ensureFreeWatermarkIntegrity();
             applyFitMode();
             resetA4ScaleForPrint();
         });
@@ -837,11 +1446,31 @@
         window.addEventListener("DOMContentLoaded", () => {
             renderLucideIcons();
             applyFitMode();
-            // Font/QRCode có thể nạp chậm -> fit lại sau khi nạp
             setTimeout(applyFitMode, 400);
             setTimeout(applyFitMode, 1200);
+
+            const updateButton = document.getElementById("btn-app-update");
+            const versionLabel = document.getElementById("app-version-label");
+            if (updateButton) {
+                updateButton.addEventListener("click", async () => {
+                    updateButton.disabled = true;
+                    versionLabel.textContent = "Đang kiểm tra...";
+                    try {
+                        const response = await fetch("/api/app-version");
+                        const data = await response.json();
+                        if (data.ok) {
+                            versionLabel.textContent = `Phiên bản ${data.version}`;
+                            window.open(data.download_url, "_blank", "noopener");
+                        }
+                    } catch (_) {
+                        versionLabel.textContent = "Mở phieubaitap.net";
+                        window.open("https://phieubaitap.net", "_blank", "noopener");
+                    } finally {
+                        updateButton.disabled = false;
+                    }
+                });
+            }
         });
-        // Ảnh/font nạp xong có thể đổi chiều cao tờ giấy -> đo lại
         window.addEventListener("load", () => {
             renderLucideIcons();
             applyFitMode();
@@ -849,19 +1478,12 @@
         });
 
         // =========================================================================
-        // AUTO-FIT A4: ĐỒNG BỘ CHIỀU CAO WEB PREVIEW ↔ BẢN IN
-        // -------------------------------------------------------------------------
-        // VẤN ĐỀ: đề dài (TOEIC 800+) cao hơn vùng in 281mm -> Part 6 + Footer QR
-        // bị đẩy sang trang 2 (PDF lẻ 3 trang). Hai chế độ cho người dùng chọn:
-        //   compact = thu nhỏ cỡ chữ vừa đúng 1 trang (GIỮ Footer QR)
-        //   relaxed = giữ cỡ chữ gốc, cho phép tràn trang 2
+        // AUTO-FIT & MULTI-PAGE A4 ENGINE: ĐỀ 1 TRANG VS ĐỀ NHIỀU TRANG CHUẨN BỘ GD&ĐT
         // =========================================================================
-        const FIT_SCALE_MIN = 0.62;   // sàn: nhỏ hơn nữa thì không đọc được
-        const FIT_SCALE_STEP = 0.01;
+        const FIT_SCALE_MIN = 0.76;
         let CURRENT_FIT_MODE = localStorage.getItem("a4_fit_mode") || "compact";
 
         function getFitTargets() {
-            // Mọi tờ giấy A4 trên trang (đề bài + đáp án)
             return Array.from(document.querySelectorAll(".sheet > .a4-body"));
         }
 
@@ -869,81 +1491,77 @@
             getFitTargets().forEach(el => el.style.removeProperty("--fit-scale"));
         }
 
-        function fitSingleBody(bodyEl) {
-            const sheet = bodyEl.parentElement;
-            if (!sheet) return { scale: 1, overflow: 0 };
-            // Đo bằng toạ độ HIỂN THỊ (getBoundingClientRect đã tính cả zoom lẫn transform mobile):
-            // nội dung phải kết thúc TRÊN mép footer QR. Trước đây so với chiều cao cả tờ giấy
-            // (chưa trừ footer) nên câu cuối / dòng "THE END" có thể đè lên footer.
-            const footer = sheet.querySelector(":scope > .a4-footer-bar");
-            const contentBottom = () => Math.max(bodyEl.getBoundingClientRect().top,
-                ...Array.from(bodyEl.children).map(c => c.getBoundingClientRect().bottom));
-            const limit = () => (footer ? footer.getBoundingClientRect().top : sheet.getBoundingClientRect().bottom) - 4;
-
-            bodyEl.style.setProperty("--fit-scale", "1");
-            if (contentBottom() <= limit()) {
-                bodyEl.style.removeProperty("--fit-scale");
-                return { scale: 1, overflow: 0 };
-            }
-            let scale = 1;
-            while (scale > FIT_SCALE_MIN) {
-                scale = Math.round((scale - FIT_SCALE_STEP) * 1000) / 1000;
-                bodyEl.style.setProperty("--fit-scale", String(scale));
-                if (contentBottom() <= limit()) break;
-            }
-            return { scale, overflow: Math.max(0, Math.round(contentBottom() - limit())) };
-        }
-
         function applyFitMode() {
-            const bodies = getFitTargets();
-            if (!bodies.length) return;
-
-            // Đo auto-fit ở kích thước giấy 1:1 (trước khi scale màn hình 4K/Mobile)
+            if (!window.__examInitialized) return;
             resetA4ScaleForPrint();
+            if (typeof unpaginateExamSheets === "function") unpaginateExamSheets();
 
-            document.body.classList.toggle("fit-compact", CURRENT_FIT_MODE === "compact");
-            document.body.classList.toggle("fit-relaxed", CURRENT_FIT_MODE === "relaxed");
+            const mainSheet = document.querySelector(".sheet:not(#answer-key-sheet):not(.a4-cont-sheet):not(.ak-cont-sheet)");
+            const akSheet = document.getElementById("answer-key-sheet");
+            if (!mainSheet) return;
 
-            // Đồng bộ trạng thái 2 nút
             const bCompact = document.getElementById("btn-fit-compact");
             const bRelaxed = document.getElementById("btn-fit-relaxed");
-            if (bCompact && bRelaxed) {
-                const compactOn = CURRENT_FIT_MODE === "compact";
-                bCompact.classList.toggle("is-active", compactOn);
-                bRelaxed.classList.toggle("is-active", !compactOn);
-                bCompact.setAttribute("aria-pressed", compactOn ? "true" : "false");
-                bRelaxed.setAttribute("aria-pressed", compactOn ? "false" : "true");
+            const statusEl = document.getElementById("fit-mode-status");
+            const rawFontScale = parseFloat(getComputedStyle(mainSheet).getPropertyValue("--sheet-font-scale"));
+            const userFontPercent = Math.round((Number.isFinite(rawFontScale) ? rawFontScale : 1) * 100);
+
+            let usedMultiPage = (CURRENT_FIT_MODE === "relaxed");
+            let examFit = { fits: false, scale: 1, overflow: 0 };
+
+            if (!usedMultiPage && typeof fitSheetSinglePage === "function") {
+                const isSinglePageExam = (CURRENT_STYLE === "exam_15m");
+                examFit = fitSheetSinglePage(mainSheet, isSinglePageExam ? 0.64 : FIT_SCALE_MIN);
+                if (!examFit.fits) {
+                    // Quy tắc chống cắt trang (Anti-Truncation): đề quá dài (25–40 câu)
+                    // tự động chuyển sang ngắt nhiều trang ở cỡ chữ gốc 100%, không cắt mất câu.
+                    usedMultiPage = true;
+                }
             }
 
-            const statusEl = document.getElementById("fit-mode-status");
-            if (CURRENT_FIT_MODE === "relaxed") {
+            document.body.classList.toggle("fit-compact", !usedMultiPage);
+            document.body.classList.toggle("fit-relaxed", usedMultiPage);
+
+            if (bCompact && bRelaxed) {
+                bCompact.classList.toggle("is-active", !usedMultiPage);
+                bRelaxed.classList.toggle("is-active", usedMultiPage);
+                bCompact.setAttribute("aria-pressed", !usedMultiPage ? "true" : "false");
+                bRelaxed.setAttribute("aria-pressed", usedMultiPage ? "true" : "false");
+            }
+
+            if (usedMultiPage) {
                 resetFitScale();
+                if (typeof paginateSingleGroup === "function") {
+                    paginateSingleGroup(mainSheet, false);
+                    paginateSingleGroup(akSheet, true);
+                }
+                const nPages = (typeof stampExamPageNumbers === "function") ? stampExamPageNumbers() : 1;
                 if (statusEl) {
-                    statusEl.textContent = "Cỡ chữ gốc — đề dài sẽ tràn sang trang 2";
-                    statusEl.className = "fit-mode-status";
+                    statusEl.textContent = nPages > 1
+                        ? `Đề ${nPages} trang chuẩn A4 (cỡ chữ ${userFontPercent}% · không mất câu)`
+                        : `Vừa khít 01 trang A4 (cỡ chữ ${userFontPercent}%)`;
+                    statusEl.className = "fit-mode-status is-ok";
                 }
                 scaleA4ForMobile();
                 return;
             }
 
-            // compact: thu nhỏ từng tờ
-            let worst = 1;
-            bodies.forEach(b => {
-                const r = fitSingleBody(b);
-                if (r.scale < worst) worst = r.scale;
-            });
+            if (akSheet && typeof fitSheetSinglePage === "function") {
+                const akFit = fitSheetSinglePage(akSheet, 0.72);
+                if (!akFit.fits && typeof paginateSingleGroup === "function") {
+                    paginateSingleGroup(akSheet, true);
+                }
+            }
+            if (typeof stampExamPageNumbers === "function") stampExamPageNumbers();
 
             if (statusEl) {
-                if (worst >= 1) {
-                    statusEl.textContent = "Vừa 1 trang ở cỡ chữ gốc";
-                    statusEl.className = "fit-mode-status is-ok";
-                } else if (worst <= FIT_SCALE_MIN + 0.001) {
-                    statusEl.textContent = "Đề rất dài — đã thu nhỏ tối đa, nên chọn [Dãn ra]";
-                    statusEl.className = "fit-mode-status is-warn";
+                if (examFit.scale >= 1) {
+                    statusEl.textContent = `Đề 01 trang chuẩn A4 (cỡ chữ ${userFontPercent}%)`;
                 } else {
-                    statusEl.textContent = "Đã dồn vừa 1 trang (cỡ " + Math.round(worst * 100) + "%)";
-                    statusEl.className = "fit-mode-status is-ok";
+                    const effectiveFontPercent = Math.round(userFontPercent * examFit.scale);
+                    statusEl.textContent = `Đã dồn gọn vừa khít 01 trang A4 (cỡ hiệu dụng ${effectiveFontPercent}%)`;
                 }
+                statusEl.className = "fit-mode-status is-ok";
             }
             scaleA4ForMobile();
         }
@@ -954,7 +1572,6 @@
             applyFitMode();
         }
 
-        // Ảnh/font/QRCode nạp xong có thể đổi chiều cao -> fit lại
         let __fitTimer = null;
         function scheduleFit(delay) {
             clearTimeout(__fitTimer);
@@ -962,35 +1579,25 @@
         }
 
         function speakWord(text) {
-            // Văn bản trộn nhiều thứ tiếng -> voice.js tách đoạn, mỗi đoạn đọc bằng đúng giọng
             if (window.PBTVoice) {
-                PBTVoice.init(SPEECH_LANG);
+                PBTVoice.init(SPEECH_LANG, CURRENT_GRADE);
                 PBTVoice.speak(text);
                 return;
             }
-            if (!('speechSynthesis' in window) || !text) return;
-            window.speechSynthesis.cancel();
-            const u = new SpeechSynthesisUtterance(text);
-            u.lang = SPEECH_LANG;
-            u.rate = 0.85;
-            window.speechSynthesis.speak(u);
         }
 
         function handleCodeSwitch(codeLetter) {
-            if (typeof switchExamCode === "function") {
-                switchExamCode(codeLetter);
+            if (typeof shuffleExamVariant === "function") {
+                const mapped = shuffleExamVariant(codeLetter);
+                try {
+                    if (window.Alpine && typeof Alpine.$data === "function") {
+                        Alpine.$data(document.body).examCode = mapped;
+                    }
+                } catch (e) { }
+                return;
             }
-            // Trộn mã đề làm đổi thứ tự câu -> đánh số lại + dựng lại đáp án cho khớp
+            if (typeof switchExamCode === "function") switchExamCode(codeLetter);
             if (typeof finalizeExamLayout === "function") finalizeExamLayout(CURRENT_STYLE);
-            ["A", "B", "C"].forEach(c => {
-                const btn = document.getElementById("btn-code-" + c);
-                if (btn) {
-                    const isActive = (c === codeLetter);
-                    btn.style.background = isActive ? "#2563eb" : "#334155";
-                    btn.style.fontWeight = isActive ? "800" : "600";
-                    btn.style.border = isActive ? "2px solid #93c5fd" : "none";
-                }
-            });
             setTimeout(scaleA4ForMobile, 50);
         }
 
@@ -1001,43 +1608,88 @@
             "Global Success",
             "i-Learn Smart Start",
             "Family and Friends",
-            "Luyện Thi TOEIC & TOEFL (Chuẩn ETS)"
+            "Luyện Thi TOEFL Primary & Junior (ETS)",
+            "Luyện Thi TOEIC (Chuẩn ETS)"
+        ];
+
+        const VIETNAMESE_BOOK_PRIORITY = [
+            "Hành Trang Tiền Tiểu Học (Chuẩn Bị Vào Lớp 1)",
+            "Tiếng Việt Tiểu Học (Kết Nối Tri Thức)",
+            "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)",
+            "Toán THCS & Ôn Thi Vào Lớp 10 (Lớp 6 – Lớp 9)",
+            "Toán THPT & Thi Tốt Nghiệp THPT (Lớp 10 – Lớp 12)"
         ];
 
         function sortBooksForLanguage(langVal, bookKeys) {
-            if (!langVal.includes("Tiếng Anh")) return bookKeys;
+            const isViLbl = /Tiếng Việt|Toán|KHTN|Khoa Học|Tiền Tiểu/i.test(String(langVal || ""));
+            const list = langVal.includes("Tiếng Anh")
+                ? ENGLISH_BOOK_PRIORITY
+                : (isViLbl ? VIETNAMESE_BOOK_PRIORITY : null);
+            if (!list) return bookKeys;
             return [...bookKeys].sort((a, b) => {
-                let idxA = ENGLISH_BOOK_PRIORITY.findIndex(p => a.toLowerCase().includes(p.toLowerCase()));
-                let idxB = ENGLISH_BOOK_PRIORITY.findIndex(p => b.toLowerCase().includes(p.toLowerCase()));
+                let idxA = list.findIndex(p => a.toLowerCase() === p.toLowerCase() || a.toLowerCase().includes(p.toLowerCase()));
+                let idxB = list.findIndex(p => b.toLowerCase() === p.toLowerCase() || b.toLowerCase().includes(p.toLowerCase()));
                 if (idxA === -1) idxA = 50;
                 if (idxB === -1) idxB = 50;
-                if (a.includes("TOEIC") || a.includes("ETS")) idxA = 99;
-                if (b.includes("TOEIC") || b.includes("ETS")) idxB = 99;
                 return idxA - idxB;
             });
         }
 
-        // Kiểm tra bộ sách có phải là sách Luyện thi chứng chỉ (không chia Lớp Tiểu học)
         function isCertificationBook(bookName) {
             const b = (bookName || "").toUpperCase();
-            return b.includes("TOEIC") || b.includes("TOEFL") || b.includes("ETS") ||
+            return b.includes("TOEIC") || b.includes("TOEFL") || b.includes("IELTS") ||
+                b.includes("CAMBRIDGE") || b.includes("ETS") ||
                 b.includes("HSK") || b.includes("MINNA") || b.includes("TOPIK");
         }
 
-        // Chuẩn hóa tên hiển thị Lớp / Cấp trình độ theo từng bộ sách
         function formatGradeLabel(bookName, gradeVal) {
             const g = String(gradeVal).trim();
             const book = (bookName || "").trim();
 
-            if (book.includes("TOEIC") || book.includes("TOEFL") || book.includes("ETS")) {
-                const etsMap = {
-                    "1": "Step 1: TOEFL Primary",
-                    "2": "Step 2: TOEFL Junior",
-                    "3": "Cấp 3: TOEIC 450+",
-                    "4": "Cấp 4: TOEIC 650+",
-                    "5": "Cấp 5: TOEIC 800+"
+            if (book.includes("TOEIC") && !book.includes("TOEFL")) {
+                const toeicMap = {
+                    "3": "Mục tiêu TOEIC 450+ (Nền tảng)",
+                    "4": "Mục tiêu TOEIC 650+ (Trung cao cấp)",
+                    "5": "Mục tiêu TOEIC 800+ (Chuyên sâu)"
                 };
-                return etsMap[g] || `Cấp độ ${g}`;
+                return toeicMap[g] || `Mục tiêu TOEIC (${g})`;
+            }
+
+            if (book.includes("TOEFL")) {
+                const toeflMap = {
+                    "1": "TOEFL Primary (Tiểu học — Lớp 3–5)",
+                    "2": "TOEFL Junior (THCS — Lớp 6–9)",
+                    "3": "Mục tiêu TOEIC 450+ (Nền tảng)",
+                    "4": "Mục tiêu TOEIC 650+ (Trung cao cấp)",
+                    "5": "Mục tiêu TOEIC 800+ (Chuyên sâu)"
+                };
+                return toeflMap[g] || `Cấp độ ${g}`;
+            }
+
+            if (book.includes("IELTS")) {
+                const ieltsMap = {
+                    "11": "Mục tiêu IELTS Band 6.0–6.5+ (Academic)",
+                    "12": "Mục tiêu IELTS Band 7.0–8.0+ (Academic)"
+                };
+                return ieltsMap[g] || `Mục tiêu IELTS (${g})`;
+            }
+
+            if (book.includes("Cambridge")) {
+                const cambMap = {
+                    "2": "Cấp độ Pre-A1 Starters",
+                    "4": "Cấp độ A1 Movers",
+                    "5": "Cấp độ A2 Flyers & KET"
+                };
+                return cambMap[g] || `Cấp độ Cambridge (${g})`;
+            }
+
+            if (book.includes("Ngữ pháp")) {
+                return "Tổng hợp Ngữ pháp Trọng tâm";
+            }
+
+            if (book === "Global Success") {
+                if (g === "9") return "Lớp 9 (Ôn thi vào Lớp 10)";
+                if (g === "12") return "Lớp 12 (Ôn thi TN THPT)";
             }
 
             if (book.includes("Minna")) {
@@ -1046,6 +1698,7 @@
             }
 
             if (book.includes("HSK")) {
+                if (g === "1") return "Trình độ HSK 1–2 (Sơ cấp)";
                 return `Trình độ HSK ${g}`;
             }
 
@@ -1054,63 +1707,134 @@
                 return `Trình độ TOPIK ${g}`;
             }
 
-            // Mặc định cho các bộ sách Tiểu học Tiếng Anh & Tiếng Việt
+            if (g === "0" || book.includes("Tiền Tiểu Học")) {
+                return "Tiền Tiểu Học (5–6 Tuổi — Chuẩn bị vào Lớp 1)";
+            }
+
+            if (book.includes("Toán")) {
+                if (g === "5") return "Lớp 5 (Ôn thi vào Lớp 6 Chất lượng cao)";
+                if (g === "9") return "Lớp 9 (Ôn thi vào Lớp 10 Môn Toán)";
+                if (g === "12") return "Lớp 12 (Ôn thi TN THPT Môn Toán)";
+                return `Lớp ${g}`;
+            }
+
             return `Lớp ${g}`;
         }
 
-        // Đồng bộ tiêu đề trên Tờ giấy A4 (Trang 1) & Tờ đáp án (Trang 2) đúng bản chất Lớp hoặc Chứng chỉ
+        function formatUnitDisplayLabel(bookName, unitName) {
+            const b = String(bookName || "");
+            let u = String(unitName || "").trim();
+            if (b.includes("TOEIC") && !b.includes("TOEFL")) {
+                u = u.replace(/^TOEIC\s*\d+\+\s*/i, "");
+                u = u.replace(/^(?:Unit|Step|Test)\s*(\d+)\s*:\s*/i, (_, n) => `Bộ đề số ${String(n).padStart(2, "0")} — `);
+                u = u.replace(/\(Part\s*1\s*&\s*2\)/i, "(Full Test L&R)");
+                return u;
+            }
+            if (b.includes("TOEFL")) {
+                u = u.replace(/^TOEFL\s+(?:Primary|Junior)\s+/i, "");
+                u = u.replace(/^(?:Unit|Step|Test)\s*(\d+)\s*:\s*/i, (_, n) => `Bộ đề số ${String(n).padStart(2, "0")} — `);
+                return u;
+            }
+            if (b.includes("IELTS")) {
+                u = u.replace(/^IELTS\s+(?:Academic|General)\s+/i, "");
+                u = u.replace(/^(?:Unit|Step|Test)\s*(\d+)\s*:\s*/i, (_, n) => `Bộ đề số ${String(n).padStart(2, "0")} — `);
+                return u;
+            }
+            if (b.includes("Cambridge")) {
+                u = u.replace(/^Cambridge\s+[^:]+:\s*/i, "Bộ đề thi — ");
+                return u;
+            }
+            return u;
+        }
+
+        function naturalUnitRank(u) {
+            const s = String(u || "").trim();
+            const m = s.match(/(?:unit|step|bài|tuần|lesson|chuyên đề|bộ đề(?:\s+số)?)\s*(\d+)/i);
+            if (m) return [0, parseInt(m[1], 10)];
+            const mLead = s.match(/^(\d+)\b/);
+            if (mLead) return [0, parseInt(mLead[1], 10)];
+            return [1, 9999];
+        }
+
+        function sortUnitsNaturally(units) {
+            return [...(units || [])].sort((a, b) => {
+                const [ga, na] = naturalUnitRank(a);
+                const [gb, nb] = naturalUnitRank(b);
+                if (ga !== gb) return ga - gb;
+                if (na !== nb) return na - nb;
+                return String(a).localeCompare(String(b), "vi");
+            });
+        }
+
         function syncPaperHeaderWithGrade() {
             const levelLabel = formatGradeLabel(CURRENT_BOOK, CURRENT_GRADE);
+            const unitLabel = formatUnitDisplayLabel(CURRENT_BOOK, CURRENT_UNIT);
             const wsMeta = document.getElementById("ws-meta-line");
             const akMeta = document.getElementById("ak-meta-line");
             const brandLine = document.getElementById("ws-brand-line");
+            const wsTitle = document.querySelector(".ws-title");
+
+            if (wsTitle && isCertificationBook(CURRENT_BOOK)) {
+                wsTitle.innerText = wsTitle.innerText
+                    .replace(/\b(?:UNIT|STEP)\s*(\d+)\s*:/gi, (_, n) => `BỘ ĐỀ SỐ ${String(n).padStart(2, "0")}:`)
+                    .replace(/\(PART\s*1\s*&\s*2\)/gi, "(FULL TEST L&R)");
+            }
 
             if (wsMeta) {
-                const prefix = isCertificationBook(CURRENT_BOOK) ? "Chương trình" : "Bộ sách";
-                wsMeta.innerText = `${prefix}: ${CURRENT_BOOK} — ${levelLabel} | ${CURRENT_UNIT}`;
+                const prefix = isCertificationBook(CURRENT_BOOK) ? "Kỳ thi" : "Bộ sách";
+                wsMeta.innerText = `${prefix}: ${CURRENT_BOOK} — ${levelLabel} | ${unitLabel}`;
             }
             if (akMeta) {
-                akMeta.innerText = `Đề: ${CTX.title || ""} (${CURRENT_BOOK} — ${levelLabel})`;
+                const cleanTitle = (CTX.title || "")
+                    .replace(/\b(?:UNIT|STEP)\s*(\d+)\s*:/gi, (_, n) => `BỘ ĐỀ SỐ ${String(n).padStart(2, "0")}:`);
+                akMeta.innerText = `Đề: ${cleanTitle} (${CURRENT_BOOK} — ${levelLabel})`;
             }
             if (brandLine && isCertificationBook(CURRENT_BOOK) && brandLine.innerText.includes("TRƯỜNG TIỂU HỌC")) {
-                if (parseInt(CURRENT_GRADE, 10) >= 3 || CURRENT_BOOK.includes("Minna") || CURRENT_BOOK.includes("HSK") || CURRENT_BOOK.includes("TOPIK")) {
-                    brandLine.innerText = "TRUNG TÂM NGOẠI NGỮ & LUYỆN THI QUỐC TẾ ............................";
-                }
+                brandLine.innerText = "TRUNG TÂM NGOẠI NGỮ & LUYỆN THI QUỐC TẾ ............................";
             }
         }
 
         const EXAM_STYLES_BY_LANG = {
             "🇬🇧 Tiếng Anh": [
                 { value: "standard", label: "📄 Phiếu Bài Tập Chuẩn (6 Phần)" },
-                { value: "exam_term", label: "📋 Đề Kiểm Tra Định Kỳ (Chuẩn Bộ GD&ĐT — Thang 10)" },
-                { value: "exam_ioe", label: "🏆 Đề Luyện Thi IOE (Chuẩn 200 Câu · 30' · 2.000đ)" },
-                { value: "exam_cambridge", label: "🎓 Đề Quốc Tế Cambridge YLE (Starters/Movers/Flyers — 5 Khiên)" },
-                { value: "vocab_games", label: "🧩 Đề Trò Chơi Từ Vựng (Word Search + Xáo Chữ)" },
-                { value: "visual", label: "🖼️ Đề Trực Quan Hình Ảnh (Cho Bé Lớp 1-2)" },
-                { value: "exam_thpt", label: "🏫 Đề Thi TN THPT (Trắc Nghiệm A–D · 50 Phút · Thang 10)" },
-                { value: "exam_toefl", label: "🦅 Đề Thi TOEFL Primary (A–C) / Junior (A–D) Chuẩn ETS" },
-                { value: "exam_toeic", label: "💼 Đề Thi TOEIC L&R Chuẩn ETS (200 Câu · 120' · 990 Điểm)" }
+                { value: "exam_15m", label: "⏱️ Đề Kiểm Tra 15 Phút (1 Trang)" },
+                { value: "exam_term", label: "📋 Đề Kiểm Tra Định Kỳ (Thang 10)" },
+                { value: "exam_lop10", label: "🎯 Đề Tuyển Sinh Vào Lớp 10 (40 Câu)" },
+                { value: "exam_thpt", label: "🏫 Đề Thi TN THPT 2025 (40 Câu)" },
+                { value: "exam_ioe", label: "🏆 Đề Luyện Thi IOE (40 Câu · 400đ)" },
+                { value: "exam_cambridge", label: "🎓 Đề Cambridge YLE (5 Khiên)" },
+                { value: "vocab_games", label: "🧩 Trò Chơi Từ Vựng (Word Search)" },
+                { value: "visual", label: "🖼️ Phiếu Trực Quan Hình Ảnh (Lớp 1–2)" },
+                { value: "exam_toefl", label: "🦅 Đề Thi TOEFL Primary / Junior" },
+                { value: "exam_toeic", label: "💼 Đề Thi TOEIC L&R (50 Câu ETS)" }
             ],
             "🇨🇳 Tiếng Trung": [
                 { value: "standard", label: "📄 Phiếu Bài Tập Hán Ngữ Chuẩn" },
-                { value: "exam_hsk12", label: "🏮 Đề Thi HSK 1–2 Chuẩn CTI (Trắc Nghiệm Có Pinyin · 200đ)" },
-                { value: "exam_hsk34", label: "🐉 Đề Thi HSK 3–4 Chuẩn CTI (Đọc & Viết Hán Tự · 300đ)" },
-                { value: "zh_tianzi", label: "✍️ Phiếu Tập Viết Chữ Hán Ô Điền Tự (田) & Pinyin" }
+                { value: "exam_hsk12", label: "🏮 Đề Thi HSK 1–2 (20 Câu Pinyin)" },
+                { value: "exam_hsk34", label: "🐉 Đề Thi HSK 3–4 (40 Câu Hán Tự)" },
+                { value: "zh_tianzi", label: "✍️ Tập Viết Chữ Hán Ô Điền Tự (田)" }
             ],
             "🇯🇵 Tiếng Nhật": [
-                { value: "standard", label: "📄 Phiếu Bài Tập Minna no Nihongo Chuẩn" },
-                { value: "exam_jlpt", label: "🌸 Đề Thi JLPT N5–N4 (100% Trắc Nghiệm 1–4 & Câu ★ · 180đ)" },
-                { value: "exam_jft", label: "🗾 Đề Thi JFT-Basic A2 (Tokutei · Trắc Nghiệm 1–4 · 250đ)" }
+                { value: "standard", label: "📄 Phiếu Bài Tập Minna no Nihongo" },
+                { value: "exam_jlpt", label: "🌸 Đề Thi JLPT N5–N4 (35 Câu & ★)" },
+                { value: "exam_jft", label: "🗾 Đề Thi JFT-Basic A2 (36 Câu)" }
             ],
             "🇰🇷 Tiếng Hàn": [
-                { value: "standard", label: "📄 Phiếu Bài Tập Tiếng Hàn Tổng Hợp Chuẩn" },
-                { value: "exam_topik", label: "🌺 Đề Thi TOPIK I (100% Trắc Nghiệm ①–④ · 100' · 200đ)" },
-                { value: "exam_epstopik", label: "👷 Đề Thi EPS-TOPIK (Nhìn Hình & Đọc Chọn ①–④ · 50' · 200đ)" }
+                { value: "standard", label: "📄 Phiếu Bài Tập Tiếng Hàn Chuẩn" },
+                { value: "exam_topik", label: "🌺 Đề Thi TOPIK I (40 Câu ①–④)" },
+                { value: "exam_epstopik", label: "👷 Đề Thi EPS-TOPIK (40 Câu · 200đ)" }
+            ],
+            "📖 Tiếng Việt": [
+                { value: "standard", label: "📄 Phiếu Bài Tập Tiếng Việt Tuần" },
+                { value: "exam_15m", label: "⏱️ Đề Kiểm Tra 15 Phút (1 Trang)" },
+                { value: "exam_term", label: "📋 Đề Kiểm Tra Định Kỳ (Chuẩn TT 27)" },
+                { value: "exam_trangnguyen", label: "📜 Đề Thi Trạng Nguyên (30 Câu)" }
             ],
             "🇻🇳 Tiếng Việt": [
-                { value: "standard", label: "📄 Phiếu Bài Tập Tiếng Việt Hàng Tuần" },
-                { value: "exam_trangnguyen", label: "📜 Đề Thi Trạng Nguyên Tiếng Việt (30 Câu · 30' · 300đ)" },
-                { value: "exam_term", label: "📋 Đề Kiểm Tra Định Kỳ Tiếng Việt (Chuẩn TT 27 — Thang 10)" }
+                { value: "standard", label: "📄 Phiếu Bài Tập Tiếng Việt Tuần" },
+                { value: "exam_15m", label: "⏱️ Đề Kiểm Tra 15 Phút (1 Trang)" },
+                { value: "exam_term", label: "📋 Đề Kiểm Tra Định Kỳ (Chuẩn TT 27)" },
+                { value: "exam_trangnguyen", label: "📜 Đề Thi Trạng Nguyên (30 Câu)" }
             ]
         };
 
@@ -1153,7 +1877,8 @@
             "toothache": "🦷", "top": "🪀", "tortoise": "🐢", "touch": "👆", "tourguide": "🚩", "tower": "🗼", "town": "🏘️", "train": "🚂", "trash": "🗑️", "trashcan": "🗑️", "travel": "🧳", "tree": "🌳", "triangle": "🔺", "trolley": "🚋", "trousers": "👖", "truck": "🚚", "tshirt": "👕", "tuesday": "📅", "tugofwar": "🪢", "turn": "🔄",
             "turtle": "🐢", "tv": "📺", "tvshow": "📺", "twelve": "1️⃣2️⃣", "twenty": "2️⃣0️⃣", "twice": "2️⃣", "two": "2️⃣", "uncle": "👨", "under": "⬇️", "uniform": "👔", "upstairs": "⬆️", "use": "🛠️", "useful": "👍", "usually": "🔄", "van": "🚐", "vegetables": "🥦", "vietnam": "🇻🇳", "vietnamese": "🇻🇳", "village": "🏡", "violin": "🎻",
             "volleyball": "🏐", "waiter": "🤵", "wakeup": "⏰", "walk": "🚶", "walking": "🚶", "want": "🤲", "warm": "🌤️", "warmwater": "☕", "washing": "🧼", "watching": "👀", "water": "💧", "waterfall": "🏞️", "waterpark": "🛝", "waterski": "🎿", "wednesday": "📅", "well": "👍", "what": "❓", "white": "⬜", "wide": "↔️", "window": "🪟",
-            "windsurf": "🏄", "windy": "💨", "winter": "⛄", "work": "💼", "worker": "👷", "worried": "😟", "writer": "✍️", "writing": "✍️", "yam": "🍠", "yard": "🏡", "years": "🎂", "yellow": "🟨", "yes": "✅", "yoga": "🧘", "yogurt": "🍨", "young": "👶", "yoyo": "🪀", "zebra": "🦓", "zebu": "🐂", "zoo": "🦁"
+            "windsurf": "🏄", "windy": "💨", "winter": "⛄", "work": "💼", "worker": "👷", "worried": "😟", "writer": "✍️", "writing": "✍️", "yam": "🍠", "yard": "🏡", "years": "🎂", "yellow": "🟨", "yes": "✅", "yoga": "🧘", "yogurt": "🍨", "young": "👶", "yoyo": "🪀", "zebra": "🦓", "zebu": "🐂", "zoo": "🦁",
+            "invoice": "🧾", "receipt": "🧾", "refund": "💳", "warranty": "🛡️", "shipment": "📦", "warehouse": "🏭", "defective": "⚠️", "apologize": "🙇", "launch": "🚀", "competitor": "🏢", "competitors": "🏢", "survey": "📋", "inventory": "📦", "consumer": "🛍️", "distribute": "🚚", "contract": "📄", "schedule": "📅", "meeting": "🤝", "conference": "🎙️", "budget": "💰"
         };
 
         function getVisualEmoji(keyword, word) {
@@ -1161,9 +1886,12 @@
             if (kw && ICON_MAP[kw]) return ICON_MAP[kw];
             const w = (word || "").trim().toLowerCase();
             if (w && ICON_MAP[w]) return ICON_MAP[w];
-            const combined = kw + " " + w;
+            const tokens = (kw + " " + w).split(/[^a-z0-9]+/).filter(Boolean);
+            for (const tok of tokens) {
+                if (ICON_MAP[tok]) return ICON_MAP[tok];
+            }
             for (const [key, emo] of Object.entries(ICON_MAP)) {
-                if (combined.includes(key)) return emo;
+                if (key.length >= 4 && (kw.includes(key) || w.includes(key))) return emo;
             }
             return "🖼️";
         }
@@ -1245,30 +1973,233 @@
             return { grid, cleanWords };
         }
 
-        // Danh sách Mẫu đề hợp với Ngôn ngữ + Bộ sách + Lớp (hàm thuần: dùng chung cho
-        // thanh công cụ và bảng hướng dẫn chọn bài wizard.js -> hai nơi luôn khớp nhau)
         function filterStylesFor(langLabel, bookVal, gradeVal) {
-            let styles = [...(EXAM_STYLES_BY_LANG[langLabel] || EXAM_STYLES_BY_LANG["🇬🇧 Tiếng Anh"])];
-            const grade = parseInt(gradeVal || "3", 10);
-            const book = bookVal || "";
-            if (langLabel.includes("Tiếng Anh")) {
-                const isETS = book.includes("ETS") || book.includes("TOEIC") || book.includes("TOEFL");
-                if (isETS) {
-                    // Cấp 3-5 là TOEIC -> chỉ mẫu TOEIC, Phiếu chuẩn, Từ vựng; Step 1-2 (TOEFL) ẩn TOEIC & mẫu bé lớp 1-2
-                    styles = grade >= 3
-                        ? styles.filter(st => ["exam_toeic", "standard", "vocab_games"].includes(st.value))
-                        : styles.filter(st => !["exam_toeic", "visual"].includes(st.value));
-                } else {
-                    styles = styles.filter(st => st.value !== "exam_toeic");
-                    if (grade <= 2) styles = styles.filter(st => st.value !== "exam_thpt");
-                    if (grade >= 4) styles = styles.filter(st => st.value !== "visual");
+            const grade = parseInt(gradeVal ?? "3", 10);
+            const book = String(bookVal || "");
+            if (/Tiếng Việt|Toán|KHTN|Khoa Học|Tiền Tiểu/i.test(String(langLabel || ""))) {
+                if (grade === 0 || book.includes("Tiền Tiểu Học")) {
+                    return [
+                        { value: "pre_primary_fun", label: "🎨 Phiếu Tô Màu & Kéo Bút Chì Nối Hình (5–6 Tuổi)" },
+                        { value: "standard", label: "📄 Phiếu Hành Trang Vào Lớp 1 (6 Phần)" },
+                        { value: "visual", label: "🖼️ Phiếu Học Bằng Hình Trực Quan (5–6 Tuổi)" },
+                        { value: "vocab_games", label: "🧩 Trò Chơi Chữ Cái & Số Đếm" },
+                        { value: "exam_15m", label: "⏱️ Bài Khảo Sát Vào Lớp 1 (1 Trang A4)" }
+                    ];
                 }
+                if (book.includes("Toán")) {
+                    if (grade <= 5) {
+                        return [
+                            { value: "standard", label: "📄 Phiếu Bài Tập Toán Theo Chuyên Đề (6 Phần)" },
+                            { value: "math_vertical", label: "🧮 Phiếu Đặt Tính Rồi Tính (Tự Sinh Số Mới)" },
+                            { value: "math_clock", label: "🕒 Phiếu Xem Đồng Hồ Kim & Thời Gian (SVG)" },
+                            { value: "math_review", label: "📝 Đề Ôn Tập Toán Tranh Nét & Sơ Đồ Mũi Tên (1 Trang A4)" },
+                            { value: "exam_15m", label: "⏱️ Đề Kiểm Tra Toán 15 Phút (1 Trang)" },
+                            { value: "exam_term", label: "📋 Đề Kiểm Tra Định Kỳ Môn Toán (Chuẩn TT 27)" },
+                            { value: "exam_trangnguyen", label: "🏆 Đề Thi Violympic & Trạng Nguyên Toán (30 Câu)" }
+                        ];
+                    }
+                    if (grade <= 8) {
+                        return [
+                            { value: "exam_term", label: "📋 Đề Kiểm Tra Định Kỳ Môn Toán THCS" },
+                            { value: "exam_15m", label: "⏱️ Đề Kiểm Tra Toán 15 Phút (1 Trang)" },
+                            { value: "standard", label: "📄 Phiếu Bài Tập Chuyên Đề Toán THCS" }
+                        ];
+                    }
+                    if (grade === 9) {
+                        return [
+                            { value: "exam_lop10", label: "🎯 Đề Thi Tuyển Sinh Vào Lớp 10 Môn Toán (40 Câu)" },
+                            { value: "exam_term", label: "📋 Đề Kiểm Tra Định Kỳ Môn Toán Lớp 9" },
+                            { value: "exam_15m", label: "⏱️ Đề Kiểm Tra Toán 15 Phút (1 Trang)" },
+                            { value: "standard", label: "📄 Phiếu Ôn Tập Chuyên Đề Toán Lớp 9" }
+                        ];
+                    }
+                    return [
+                        { value: "exam_thpt", label: "🏫 Đề Thi TN THPT Môn Toán 2025 (40 Câu)" },
+                        { value: "exam_term", label: "📋 Đề Kiểm Tra Định Kỳ Môn Toán THPT" },
+                        { value: "exam_15m", label: "⏱️ Đề Kiểm Tra Toán 15 Phút (1 Trang)" },
+                        { value: "standard", label: "📄 Phiếu Ôn Tập Chuyên Đề Toán THPT" }
+                    ];
+                }
+                if (book.includes("Khoa Học Tự Nhiên")) {
+                    return [
+                        { value: "standard", label: "📄 Phiếu Bài Tập KHTN Theo Chủ Đề (6 Phần)" },
+                        { value: "exam_15m", label: "⏱️ Đề Kiểm Tra KHTN 15 Phút (1 Trang)" },
+                        { value: "exam_term", label: "📋 Đề Kiểm Tra Định Kỳ KHTN (Chuẩn CV 7991)" }
+                    ];
+                }
+                return [...(EXAM_STYLES_BY_LANG[langLabel] || [])];
             }
-            return styles;
+            if (!langLabel.includes("Tiếng Anh")) {
+                return [...(EXAM_STYLES_BY_LANG[langLabel] || EXAM_STYLES_BY_LANG["🇬🇧 Tiếng Anh"])];
+            }
+
+            if (book.includes("TOEIC") && !book.includes("TOEFL")) {
+                return [
+                    { value: "exam_toeic", label: "💼 Đề Thi TOEIC L&R (50 Câu ETS)" },
+                    { value: "standard", label: "📄 Phiếu Ôn Từ Vựng & Ngữ Pháp TOEIC" }
+                ];
+            }
+
+            if (book.includes("TOEFL")) {
+                return grade >= 2
+                    ? [
+                        { value: "exam_toefl", label: "🦅 Đề Thi TOEFL Junior (42 Câu A–D)" },
+                        { value: "standard", label: "📄 Phiếu Ôn Ngữ Pháp TOEFL Junior" }
+                    ]
+                    : [
+                        { value: "exam_toefl", label: "🦅 Đề Thi TOEFL Primary (36 Câu A–C)" },
+                        { value: "standard", label: "📄 Phiếu Ôn Từ Vựng TOEFL Primary" }
+                    ];
+            }
+
+            if (book.includes("IELTS")) {
+                return [
+                    { value: "exam_thpt", label: "🎓 Đề Thi Đọc & Từ Vựng Học Thuật IELTS (40 Câu)" },
+                    { value: "standard", label: "📄 Phiếu Ôn Từ Vựng & Reading IELTS Academic" }
+                ];
+            }
+
+            if (book.includes("Cambridge")) {
+                const cambLabel = grade <= 2
+                    ? "🎓 Đề Thi Cambridge Starters (25 Câu · 5 Khiên)"
+                    : (grade <= 4 ? "🎓 Đề Thi Cambridge Movers (35 Câu · 5 Khiên)" : "🎓 Đề Thi Cambridge Flyers & KET (44 Câu)");
+                return [
+                    { value: "exam_cambridge", label: cambLabel },
+                    { value: "standard", label: "📄 Phiếu Ôn Từ Vựng & Mẫu Câu Cambridge" }
+                ];
+            }
+
+            if (grade <= 2) {
+                return [
+                    { value: "standard", label: "📄 Phiếu Bài Tập Chuẩn (6 Phần)" },
+                    { value: "visual", label: "🖼️ Phiếu Trực Quan Hình Ảnh (Lớp 1–2)" },
+                    { value: "vocab_games", label: "🧩 Trò Chơi Từ Vựng (Word Search)" },
+                    { value: "exam_15m", label: "⏱️ Đề Kiểm Tra 15 Phút (1 Trang)" },
+                    { value: "exam_term", label: "📋 Đề Kiểm Tra Định Kỳ (Chuẩn TT 27)" },
+                    { value: "exam_cambridge", label: "🎓 Đề Cambridge Starters (25 Câu)" }
+                ];
+            }
+
+            if (grade <= 5) {
+                const cambLabel = grade <= 4
+                    ? "🎓 Đề Cambridge Movers (35 Câu)"
+                    : "🎓 Đề Cambridge Flyers (44 Câu)";
+                return [
+                    { value: "standard", label: "📄 Phiếu Bài Tập Chuẩn (6 Phần)" },
+                    { value: "exam_15m", label: "⏱️ Đề Kiểm Tra 15 Phút (1 Trang)" },
+                    { value: "exam_term", label: "📋 Đề Kiểm Tra Định Kỳ (Chuẩn TT 27)" },
+                    { value: "exam_ioe", label: "🏆 Đề Luyện Thi IOE (40 Câu · 400đ)" },
+                    { value: "exam_cambridge", label: cambLabel },
+                    { value: "exam_toefl", label: "🦅 Đề Thi TOEFL Primary (36 Câu)" },
+                    { value: "vocab_games", label: "🧩 Trò Chơi Từ Vựng (Word Search)" }
+                ];
+            }
+
+            if (grade <= 8) {
+                return [
+                    { value: "exam_term", label: "📋 Đề Kiểm Tra Định Kỳ (CV 7991)" },
+                    { value: "exam_15m", label: "⏱️ Đề Kiểm Tra 15 Phút (1 Trang)" },
+                    { value: "standard", label: "📄 Phiếu Ôn Tập Bài Học (6 Phần)" },
+                    { value: "exam_ioe", label: "🏆 Đề Luyện Thi IOE THCS (40 Câu)" },
+                    { value: "exam_toefl", label: "🦅 Đề Thi TOEFL Junior (42 Câu)" }
+                ];
+            }
+
+            if (grade === 9) {
+                return [
+                    { value: "exam_lop10", label: "🎯 Đề Tuyển Sinh Vào Lớp 10 (40 Câu)" },
+                    { value: "exam_term", label: "📋 Đề Kiểm Tra Định Kỳ (CV 7991)" },
+                    { value: "exam_15m", label: "⏱️ Đề Kiểm Tra 15 Phút (1 Trang)" },
+                    { value: "exam_toefl", label: "🦅 Đề Thi TOEFL Junior (42 Câu)" },
+                    { value: "standard", label: "📄 Phiếu Ôn Tập Tổng Hợp Lớp 9" }
+                ];
+            }
+
+            return [
+                { value: "exam_thpt", label: "🏫 Đề Thi TN THPT 2025 (40 Câu)" },
+                { value: "exam_term", label: "📋 Đề Kiểm Tra Định Kỳ (CV 7991)" },
+                { value: "exam_15m", label: "⏱️ Đề Kiểm Tra 15 Phút (1 Trang)" },
+                { value: "exam_toeic", label: "💼 Đề Thi TOEIC L&R (50 Câu ETS)" },
+                { value: "standard", label: "📄 Phiếu Ôn Tập Chuyên Đề Lớp 12" }
+            ];
         }
 
-        // Lọc danh sách Mẫu đề (#sel-style) khớp với Bộ sách & Cấp độ/Lớp đang chọn
-        function updateStyleDropdownForLanguage(langLabel, isInit = false) {
+        function syncDynamicFieldLabels(langVal, bookVal, gradeVal) {
+            const b = String(bookVal || "");
+            const g = parseInt(gradeVal || "3", 10);
+            const bookLbl = document.getElementById("label-book");
+            const gradeLbl = document.getElementById("label-grade");
+            const unitLbl = document.getElementById("label-unit");
+            const styleLbl = document.getElementById("label-style");
+
+            if (bookLbl) {
+                if (b.includes("TOEIC") || b.includes("TOEFL") || b.includes("IELTS") || b.includes("IOE") || b.includes("Cambridge")) bookLbl.innerText = "2. Chương trình / Chứng chỉ";
+                else if (isCertificationBook(b)) bookLbl.innerText = "2. Giáo trình / Chứng chỉ";
+                else bookLbl.innerText = "2. Chương trình / Bộ sách";
+            }
+            if (gradeLbl) {
+                if (b.includes("TOEIC") && !b.includes("TOEFL")) gradeLbl.innerText = "3. Mục tiêu điểm TOEIC";
+                else if (b.includes("TOEFL")) gradeLbl.innerText = "3. Cấp độ bài thi TOEFL";
+                else if (b.includes("IELTS")) gradeLbl.innerText = "3. Mục tiêu Band điểm IELTS";
+                else if (b.includes("Cambridge")) gradeLbl.innerText = "3. Cấp độ Cambridge YLE";
+                else if (b.includes("Ngữ pháp")) gradeLbl.innerText = "3. Phân cấp Ngữ pháp";
+                else if (b.includes("Tiền Tiểu Học")) gradeLbl.innerText = "3. Độ tuổi / Cấp học";
+                else if (b.includes("HSK")) gradeLbl.innerText = "3. Cấp độ HSK";
+                else if (b.includes("Minna")) gradeLbl.innerText = "3. Trình độ JLPT";
+                else if (b.includes("TOPIK")) gradeLbl.innerText = "3. Trình độ TOPIK";
+                else gradeLbl.innerText = "3. Chọn Khối lớp";
+            }
+            if (unitLbl) {
+                if (b.includes("TOEIC") && !b.includes("TOEFL")) unitLbl.innerText = "4. Chọn Bộ đề thi TOEIC";
+                else if (b.includes("TOEFL")) unitLbl.innerText = "4. Chọn Bộ đề thi TOEFL";
+                else if (b.includes("IELTS")) unitLbl.innerText = "4. Chọn Bộ đề thi IELTS";
+                else if (b.includes("Cambridge")) unitLbl.innerText = "4. Chọn Bộ đề thi Cambridge";
+                else if (b.includes("Ngữ pháp")) unitLbl.innerText = "4. Chọn Chuyên đề Ngữ pháp";
+                else if (b.includes("Tiền Tiểu Học")) unitLbl.innerText = "4. Chọn Chuyên đề Tiền Tiểu Học";
+                else if (b.includes("Toán")) unitLbl.innerText = "4. Chọn Chuyên đề Toán học";
+                else if (/Tiếng Việt|Toán|KHTN|Khoa Học|Tiền Tiểu/i.test(String(langVal || ""))) unitLbl.innerText = "4. Chọn Tuần học / Chuyên đề";
+                else if (isCertificationBook(b) || b.includes("IOE")) unitLbl.innerText = "4. Chọn Đề thi / Chủ đề";
+                else if (b === "Global Success" && (g === 9 || g >= 12)) unitLbl.innerText = "4. Chọn Chuyên đề / Đề ôn luyện";
+                else unitLbl.innerText = "4. Chọn Bài học (Unit)";
+            }
+            if (styleLbl) {
+                styleLbl.innerText = (b.includes("TOEIC") || b.includes("TOEFL") || b.includes("IELTS") || b.includes("Cambridge"))
+                    ? "5. Chọn Cấu trúc đề thi"
+                    : "5. Chọn Mẫu phiếu / Đề kiểm tra";
+            }
+        }
+
+        function syncStep2State() {
+            const book = document.getElementById("sel-book")?.value || "";
+            const grade = document.getElementById("sel-grade")?.value || "";
+            const unit = document.getElementById("sel-unit")?.value || "";
+            const style = document.getElementById("sel-style")?.value || "standard";
+            const isExam = style.startsWith("exam_");
+            const hasPending = Boolean(
+                book && unit &&
+                (book !== CURRENT_BOOK || String(grade) !== String(CURRENT_GRADE) || unit !== CURRENT_UNIT)
+            );
+
+            const btnLabel = document.getElementById("btn-generate-label");
+            const btnGenBusy = document.getElementById("btn-generating-label");
+            const noticeEl = document.getElementById("pending-selection-notice");
+
+            if (btnLabel) {
+                if (hasPending) {
+                    btnLabel.innerText = isExam ? "ÁP DỤNG & TẠO ĐỀ THI MỚI" : "ÁP DỤNG & TẠO PHIẾU MỚI";
+                } else {
+                    btnLabel.innerText = isExam ? "TẠO ĐỀ THI MỚI NGAY" : "TẠO PHIẾU MỚI NGAY";
+                }
+            }
+            if (btnGenBusy) {
+                btnGenBusy.innerText = isExam ? "ĐANG TẠO ĐỀ THI MỚI..." : "ĐANG TẠO PHIẾU BÀI TẬP...";
+            }
+            if (noticeEl) {
+                noticeEl.classList.toggle("d-none", !hasPending);
+            }
+        }
+
+        function updateStyleDropdownForLanguage(langLabel, isInit = false, forcePrimaryStyle = false) {
             const styleSel = document.getElementById("sel-style");
             const bookSel = document.getElementById("sel-book");
             const gradeSel = document.getElementById("sel-grade");
@@ -1277,21 +2208,55 @@
             const currentBookVal = isInit ? CURRENT_BOOK : (bookSel?.value || "");
             const currentGradeVal = isInit ? CURRENT_GRADE : (gradeSel?.value || "3");
             const styles = filterStylesFor(langLabel, currentBookVal, currentGradeVal);
+            const allowedTpl = new Set(styles.map(st => st.value));
+            const tplPills = document.querySelectorAll(".ta-tpl-pill[data-tpl]");
+            tplPills.forEach(p => { p.hidden = !allowedTpl.has(p.dataset.tpl); });
+            const tplBar = document.querySelector(".ta-quick-templates");
+            if (tplBar) tplBar.hidden = !Array.from(tplPills).some(p => !p.hidden);
 
-            const prevVal = isInit ? CURRENT_STYLE : styleSel.value;
+            let prevVal = isInit ? CURRENT_STYLE : styleSel.value;
+            if (!isInit && forcePrimaryStyle && styles.length > 0) {
+                prevVal = styles[0].value;
+            }
             styleSel.innerHTML = "";
             let foundPrev = false;
-            styles.forEach(st => {
+            const wsStyles = styles.filter(st => !st.value.startsWith("exam_"));
+            const exStyles = styles.filter(st => st.value.startsWith("exam_"));
+            const useGroups = wsStyles.length > 0 && exStyles.length > 0;
+            const appendStyleOpt = (parent, st) => {
                 const opt = new Option(st.label, st.value);
                 if (st.value === prevVal) {
                     opt.selected = true;
                     foundPrev = true;
                 }
-                styleSel.add(opt);
-            });
+                parent.appendChild(opt);
+            };
+            if (useGroups) {
+                const grpWs = document.createElement("optgroup");
+                grpWs.label = "📄 Phiếu Bài Tập Trên Lớp";
+                wsStyles.forEach(st => appendStyleOpt(grpWs, st));
+                const grpEx = document.createElement("optgroup");
+                grpEx.label = "📋 Đề Kiểm Tra & Kỳ Thi Chuẩn";
+                exStyles.forEach(st => appendStyleOpt(grpEx, st));
+                if (styles[0] && styles[0].value.startsWith("exam_")) {
+                    styleSel.appendChild(grpEx);
+                    styleSel.appendChild(grpWs);
+                } else {
+                    styleSel.appendChild(grpWs);
+                    styleSel.appendChild(grpEx);
+                }
+            } else {
+                styles.forEach(st => appendStyleOpt(styleSel, st));
+            }
             if (!foundPrev && styleSel.options.length > 0) {
                 styleSel.options[0].selected = true;
             }
+            syncStep2State();
+        }
+
+        function _styleQuotaGroup(s) {
+            if (s && s.startsWith("exam_")) return s;
+            return "q_std";
         }
 
         function initCurriculumSelectors() {
@@ -1302,34 +2267,55 @@
                     const b = document.getElementById("sel-book")?.value;
                     const g = document.getElementById("sel-grade")?.value;
                     const u = document.getElementById("sel-unit")?.value;
-                    if (b !== CURRENT_BOOK || String(g) !== String(CURRENT_GRADE) || u !== CURRENT_UNIT) {
+                    const nextStyle = styleSel.value;
+                    if (!SHORT_ID || SHORT_ID === "8f2a9" || b !== CURRENT_BOOK || String(g) !== String(CURRENT_GRADE) || u !== CURRENT_UNIT || _styleQuotaGroup(nextStyle) !== _styleQuotaGroup(CURRENT_STYLE)) {
                         document.getElementById("form-generate")?.submit();
                     } else {
-                        window.location.href = "/?wid=" + SHORT_ID + "&style=" + styleSel.value;
+                        window.location.href = "/?wid=" + SHORT_ID + "&style=" + nextStyle;
                     }
                 });
             }
             if (langSel && Object.keys(LANG_TREE).length > 0) {
+                const pillBar = document.getElementById("subject-pill-bar");
                 langSel.innerHTML = "";
+                if (pillBar) pillBar.innerHTML = "";
                 Object.keys(LANG_TREE).forEach(l => {
                     const opt = new Option(l, l);
                     if (l === CURRENT_LANG) opt.selected = true;
                     langSel.add(opt);
+                    if (pillBar) {
+                        const btn = document.createElement("button");
+                        btn.type = "button";
+                        btn.className = "subject-pill-btn" + (l === CURRENT_LANG ? " is-active" : "");
+                        btn.dataset.subjectKey = l;
+                        btn.textContent = l;
+                        btn.onclick = () => {
+                            langSel.value = l;
+                            onLanguageChange(false);
+                        };
+                        pillBar.appendChild(btn);
+                    }
                 });
                 onLanguageChange(true);
             }
             syncPaperHeaderWithGrade();
-            if (window.innerWidth <= 768) {
-                const card1 = document.getElementById("step-card-1");
-                const btn1 = card1?.querySelector(".step-header-toggle");
-                if (card1 && !card1.classList.contains("is-collapsed")) {
-                    card1.classList.add("is-collapsed");
-                    if (btn1) btn1.setAttribute("aria-expanded", "false");
+            const isStudentView = Boolean((window.__PBT_SECURITY_CONFIG__ || {}).student_mode);
+            if (isStudentView) {
+                const sheet = document.querySelector(".sheet:not(#answer-key-sheet)");
+                const isVi = CURRENT_LANG.includes("Tiếng Việt") || /tiếng việt|tiền tiểu học|hành trang|toán|khoa học tự nhiên|khtn/i.test(CURRENT_BOOK);
+                if (sheet && isVi && typeof localizeVietnameseHeaders === "function") {
+                    localizeVietnameseHeaders(sheet);
+                } else if (sheet && typeof applyExamPaperLanguage === "function") {
+                    applyExamPaperLanguage("standard", null, isVi, 0);
                 }
+            } else {
+                applyWorksheetStyle(CURRENT_STYLE);
             }
-            applyWorksheetStyle(CURRENT_STYLE);
-            // Đánh số / chia điểm / header chuẩn / tờ đáp án khớp đề (exam_format.js)
-            if (typeof finalizeExamLayout === "function") finalizeExamLayout(CURRENT_STYLE);
+            window.__examInitialized = true;
+            if (!isStudentView && typeof finalizeExamLayout === "function") finalizeExamLayout(CURRENT_STYLE);
+            if (window.PBTGuard && typeof window.PBTGuard.refreshWatermark === "function") {
+                window.PBTGuard.refreshWatermark();
+            }
             setTimeout(scaleA4ForMobile, 60);
             setTimeout(renderLucideIcons, 80);
         }
@@ -1338,15 +2324,40 @@
             const langSel = document.getElementById("sel-lang");
             const bookSel = document.getElementById("sel-book");
             const langVal = langSel.value;
+            document.querySelectorAll("#subject-pill-bar .subject-pill-btn").forEach(btn => {
+                btn.classList.toggle("is-active", btn.dataset.subjectKey === langVal);
+            });
             const booksObj = LANG_TREE[langVal] || {};
 
             bookSel.innerHTML = "";
             const sortedBooks = sortBooksForLanguage(langVal, Object.keys(booksObj));
-            sortedBooks.forEach(b => {
-                const opt = new Option(b, b);
-                if (isInit && b === CURRENT_BOOK) opt.selected = true;
-                bookSel.add(opt);
-            });
+            const isExamOrCertBook = b => /IOE|Cambridge|TOEFL|TOEIC|HSK|JLPT|JFT|TOPIK|EPS/i.test(b);
+            const sgkBooks = sortedBooks.filter(b => !isExamOrCertBook(b));
+            const certBooks = sortedBooks.filter(b => isExamOrCertBook(b));
+            if (sgkBooks.length > 0 && certBooks.length > 0) {
+                const grpSgk = document.createElement("optgroup");
+                grpSgk.label = "📚 Sách Giáo Khoa & Giáo Trình Chính Khóa";
+                sgkBooks.forEach(b => {
+                    const opt = new Option(b, b);
+                    if (isInit && b === CURRENT_BOOK) opt.selected = true;
+                    grpSgk.appendChild(opt);
+                });
+                const grpCert = document.createElement("optgroup");
+                grpCert.label = "🏆 Luyện Thi & Chứng Chỉ Quốc Tế";
+                certBooks.forEach(b => {
+                    const opt = new Option(b, b);
+                    if (isInit && b === CURRENT_BOOK) opt.selected = true;
+                    grpCert.appendChild(opt);
+                });
+                bookSel.appendChild(grpSgk);
+                bookSel.appendChild(grpCert);
+            } else {
+                sortedBooks.forEach(b => {
+                    const opt = new Option(b, b);
+                    if (isInit && b === CURRENT_BOOK) opt.selected = true;
+                    bookSel.add(opt);
+                });
+            }
             onBookOrGradeChange(isInit);
         }
 
@@ -1355,55 +2366,142 @@
             const bookSel = document.getElementById("sel-book");
             const gradeSel = document.getElementById("sel-grade");
             const unitSel = document.getElementById("sel-unit");
-            const gradeLabelEl = document.getElementById("label-grade");
 
             const b = bookSel.value;
             const gradesObj = (LANG_TREE[langSel.value] || {})[b] || {};
 
-            // Tự động đổi nhãn Ô số 3 đúng bản chất: "Khối lớp" hoặc "Cấp độ / Chứng chỉ"
-            if (gradeLabelEl) {
-                gradeLabelEl.innerText = isCertificationBook(b)
-                    ? "3. Cấp độ / Chứng chỉ"
-                    : "3. Chọn Khối lớp";
-            }
-
-            // GIỮ LỰA CHỌN: khi khởi tạo trang (sau mỗi lần bấm Tạo đề/Bước 2) lấy lại
-            // đúng Lớp và Unit mà người dùng đã chọn thay vì nhảy về mặc định.
             const prevGrade = isInit ? String(CURRENT_GRADE) : String(gradeSel.value);
             const prevUnit = isInit ? CURRENT_UNIT : unitSel.value;
+            const sortedGrades = Object.keys(gradesObj).sort((x, y) => parseInt(x, 10) - parseInt(y, 10));
+            const bookChanged = !isInit && onBookOrGradeChange._lastBook !== undefined && onBookOrGradeChange._lastBook !== b;
+            onBookOrGradeChange._lastBook = isInit ? CURRENT_BOOK : b;
+
+            let targetGrade = prevGrade;
+            if (!gradesObj[targetGrade] && sortedGrades.length > 0) {
+                targetGrade = sortedGrades[0];
+            }
 
             gradeSel.innerHTML = "";
-            Object.keys(gradesObj).sort((x, y) => parseInt(x) - parseInt(y)).forEach(g => {
+            sortedGrades.forEach(g => {
                 const displayLabel = formatGradeLabel(b, g);
                 const opt = new Option(displayLabel, g);
-                if (String(g) === prevGrade) opt.selected = true;
+                if (String(g) === String(targetGrade)) opt.selected = true;
                 gradeSel.add(opt);
             });
 
-            // Cập nhật lại danh sách Mẫu đề (#sel-style) sau khi đã có bộ sách và cấp lớp mới
-            updateStyleDropdownForLanguage(langSel.value, isInit);
-
             const g = gradeSel.value;
-            const unitsList = gradesObj[g] || [];
+            const gradeChanged = !isInit && onBookOrGradeChange._lastGrade !== undefined && onBookOrGradeChange._lastGrade !== String(g);
+            onBookOrGradeChange._lastGrade = isInit ? String(CURRENT_GRADE) : String(g);
+
+            syncDynamicFieldLabels(langSel.value, b, g);
+            if (window.PBTVoice && typeof window.PBTVoice.init === "function") {
+                window.PBTVoice.init(langSel.value, g);
+                if (isInit) {
+                    const priorityAudio = document.querySelector('[data-tts-preload="priority"]');
+                    if (priorityAudio) window.PBTVoicePrefetch.prepare(priorityAudio.dataset.text, {
+                        language: langSel.value,
+                        grade: g
+                    });
+                }
+            }
+
+            const isSpecialExamCurriculum = (
+                b.includes("TOEIC") ||
+                b.includes("TOEFL") ||
+                (b === "Global Success" && (String(g) === "9" || parseInt(g, 10) >= 12))
+            );
+            const shouldForcePrimary = !isInit && isSpecialExamCurriculum && (bookChanged || gradeChanged);
+            updateStyleDropdownForLanguage(langSel.value, isInit, shouldForcePrimary);
+
+            const unitsList = sortUnitsNaturally(gradesObj[g] || []);
             unitSel.innerHTML = "";
             let unitRestored = false;
             unitsList.forEach(u => {
-                const key = `${b}|${g}|${u}`;
-                const label = POOL_KEYS.has(key) ? `⭐ ${u}` : u;
+                const label = formatUnitDisplayLabel(b, u);
                 const opt = new Option(label, u);
-                // So khớp CHÍNH XÁC (không dùng includes: "Unit 1" sẽ khớp nhầm "Unit 10")
-                if (!unitRestored && prevUnit && u === prevUnit) {
+                if (!unitRestored && prevUnit && (u === prevUnit || String(prevUnit).replace(/\s*\([^()]*\)\s*$/, "") === u)) {
                     opt.selected = true;
                     unitRestored = true;
                 }
                 unitSel.add(opt);
             });
-            // Nếu Unit cũ không còn trong bộ sách/lớp mới thì giữ option đầu tiên
-            // (trình duyệt tự chọn option 1) — đây là trường hợp duy nhất được phép đổi.
+            syncStep2State();
         }
 
         window.addEventListener("DOMContentLoaded", initCurriculumSelectors);
     </script>
+
+    {% if ads_enabled and not is_student_mode %}
+    {% set sticky_ad = (smart_ads.get('in_feed') or smart_ads.get('header_banner') or {}) if smart_ads is defined else {} %}
+    {% set rail_ad = (smart_ads.get('sidebar_right') or sticky_ad) if smart_ads is defined else {} %}
+    {% set rail_ad_2 = (smart_ads.get('print_modal') or smart_ads.get('header_banner') or {}) if smart_ads is defined else {} %}
+
+    <!-- CỘT GHIM CỐ ĐỊNH BÊN PHẢI (MÀN HÌNH >= 1280px): QR DONATE + 2 QUẢNG CÁO TÀI TRỢ -->
+    <aside id="sticky-right-rail" class="sticky-right-rail no-print d-print-none no-print-ad" aria-label="Ủng hộ và tài trợ cố định">
+        <div class="sticky-rail-card sticky-rail-donate text-center">
+            <div class="badge bg-amber-lt text-amber fw-bold mb-1">☕ ỦNG HỘ DUY TRÌ MIỄN PHÍ</div>
+            <div class="fw-extrabold text-dark mb-1" style="font-size:0.84rem;">Mời dự án ly cà phê</div>
+            <a href="/donate" title="Mở mã QR kích thước lớn">
+                <img src="/static/img/donate-qr.jpg" alt="VietQR TPBank ủng hộ dự án" class="sticky-rail-qr d-block mx-auto mb-1" loading="lazy">
+            </a>
+            <div class="small text-secondary fw-semibold mb-1" style="font-size:0.73rem;">TPBank · <b>10003334345</b></div>
+            <div class="d-flex gap-1 justify-content-center">
+                <button type="button" class="btn btn-sm btn-warning text-dark fw-bold py-1 px-2"
+                        onclick="navigator.clipboard?.writeText('10003334345'); this.textContent='✓ Đã copy';">
+                    Copy STK
+                </button>
+                <a href="/donate" class="btn btn-sm btn-outline-secondary fw-bold py-1 px-2">Phóng to QR</a>
+            </div>
+        </div>
+        {% for rad in (rail_ads | default([])) %}
+        <div class="sticky-rail-card">
+            <div class="mb-1">
+                <span class="badge {{ 'bg-blue-lt text-blue' if rad.get('audience') == 'adult' else 'bg-teal-lt text-teal' }} fw-bold" style="font-size:0.68rem;">
+                    {{ 'Ưu đãi tài chính & gia đình' if rad.get('audience') == 'adult' else 'Quảng cáo tài trợ' }}
+                </span>
+            </div>
+            <div class="fw-bold text-dark lh-sm mb-1" style="font-size:0.84rem;">{{ rad.get('title') }}</div>
+            <div class="text-secondary mb-2" style="font-size:0.75rem; line-height:1.35;">{{ rad.get('description', '') }}</div>
+            <a href="{{ rad.get('click_url', '/donate') }}" target="_blank" rel="sponsored nofollow noopener"
+               class="btn btn-sm {{ 'btn-primary' if rad.get('audience') == 'adult' else 'btn-success' }} fw-bold w-100">
+                <i class="ti ti-external-link me-1"></i>{{ rad.get('cta_text', 'Xem ngay') }}
+            </a>
+        </div>
+        {% endfor %}
+    </aside>
+
+    <!-- THANH GHIM CỐ ĐỊNH Ở ĐÁY MÀN HÌNH (MỌI THIẾT BỊ) -->
+    <aside id="sticky-promo-bar" class="sticky-promo-bar no-print d-print-none no-print-ad" aria-label="Tài trợ và ủng hộ dự án">
+        <div class="sticky-promo-left">
+            <span class="badge bg-teal text-white fw-bold sticky-promo-badge flex-shrink-0">Tài trợ</span>
+            <span class="sticky-promo-title" title="{{ sticky_ad.get('title', '') }}">
+                {{ sticky_ad.get('title', '☕ Ủng hộ PhieuBaiTap.net duy trì kho đề miễn phí') }}
+            </span>
+        </div>
+        <div class="sticky-promo-actions">
+            {% if sticky_ad.get('click_url') and sticky_ad.get('click_url') != '/donate' %}
+            <a href="{{ sticky_ad.get('click_url') }}" target="_blank" rel="sponsored nofollow noopener"
+               class="btn btn-sm btn-success fw-bold px-3 shadow-sm">
+                <i class="ti ti-external-link me-1"></i>{{ sticky_ad.get('cta_text', 'Xem ngay') }}
+            </a>
+            {% endif %}
+            {% if rail_ad.get('click_url') and rail_ad.get('click_url') != '/donate' and rail_ad.get('click_url') != sticky_ad.get('click_url') %}
+            <a href="{{ rail_ad.get('click_url') }}" target="_blank" rel="sponsored nofollow noopener"
+               class="btn btn-sm btn-outline-primary fw-bold sticky-promo-extra">
+                {{ rail_ad.get('cta_text', 'Ưu đãi khác') }}
+            </a>
+            {% endif %}
+            <a href="/donate" class="btn btn-sm btn-warning text-dark fw-extrabold px-3 shadow-sm">
+                ☕ Quét QR Ủng hộ
+            </a>
+            <button type="button" class="btn btn-sm btn-ghost-secondary px-1" title="Thu gọn thanh này"
+                    aria-label="Đóng thanh tài trợ"
+                    onclick="document.getElementById('sticky-promo-bar')?.classList.add('is-dismissed')">
+                <i class="ti ti-x"></i>
+            </button>
+        </div>
+    </aside>
+    {% endif %}
 </body>
 
 </html>

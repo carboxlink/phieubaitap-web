@@ -1,0 +1,142 @@
+{# ============================================================================
+   ON-PAGE GEO & TOPIC CLUSTER MACROS (100% .no-print / .d-print-none)
+   - Hoàn toàn nằm ngoài `#a4-sheets-wrapper` & `.sheet` -> 0px ảnh hưởng bản in A4.
+   ============================================================================ #}
+
+{% macro render_geo_summary_box(worksheet, seo_info) -%}
+{% if seo_info %}
+<div class="geo-top-wrap no-print d-print-none" x-data="{ openSummary: true }">
+    <nav aria-label="Breadcrumb" class="geo-breadcrumbs no-print d-print-none">
+        <ol class="breadcrumb fw-semibold">
+            <li class="breadcrumb-item"><a href="/" class="text-decoration-none">Trang chủ</a></li>
+            <li class="breadcrumb-item"><a href="/danh-muc" class="text-decoration-none">Kho học liệu A4</a></li>
+            <li class="breadcrumb-item">
+                <a href="/danh-muc/{{ seo_info.shard_slug | default('sgk_global_success') }}" class="text-decoration-none">{{ worksheet.book_series }}</a>
+            </li>
+            <li class="breadcrumb-item active text-truncate" style="max-width: 260px;" aria-current="page">
+                Khối {{ worksheet.grade }} · {{ worksheet.unit_topic }}
+            </li>
+        </ol>
+    </nav>
+
+    <section aria-label="Tóm tắt học liệu" class="card card-sm geo-summary-box no-print d-print-none m-0">
+        <div class="card-body py-2 px-3">
+            <div class="d-flex flex-wrap align-items-center justify-content-between gap-2">
+                <div class="d-flex align-items-center gap-2 min-w-0" style="flex: 1 1 320px;">
+                    <span class="badge bg-blue-lt text-blue fw-bold flex-shrink-0">
+                        <i class="ti ti-sparkles me-1"></i>Tóm tắt học liệu
+                    </span>
+                    <h1 class="m-0 fw-extrabold text-dark" style="font-size: 0.92rem; line-height: 1.35;">
+                        {{ worksheet.worksheet_title }} — {{ worksheet.book_series }} Lớp {{ worksheet.grade }}
+                    </h1>
+                </div>
+
+                <div class="d-flex align-items-center gap-1 flex-shrink-0">
+                    <a href="{{ seo_info.md_path | default('/worksheet/8f2a9.md') }}" target="_blank"
+                       rel="alternate" type="text/markdown"
+                       class="d-none"
+                       title="Mở bản nội dung sạch định dạng Markdown dành cho AI Agents">
+                        Xem bản Markdown cho AI (.md)
+                    </a>
+                    <button type="button" class="btn btn-ghost-secondary btn-sm py-1 px-2 fw-bold"
+                        style="font-size: 0.76rem;" @click="openSummary = !openSummary"
+                        :aria-expanded="openSummary.toString()">
+                        <span x-text="openSummary ? 'Thu gọn' : 'Chi tiết'">Chi tiết</span>
+                        <i class="ti ms-1" :class="openSummary ? 'ti-chevron-up' : 'ti-chevron-down'"></i>
+                    </button>
+                </div>
+            </div>
+
+            {# Luôn có trong DOM để Googlebot & LLM Crawlers đọc trọn vẹn cấu trúc ngữ nghĩa #}
+            <div class="geo-summary-grid" x-show="openSummary" x-transition.opacity.duration.150ms>
+                <div class="geo-metric-pill">
+                    <span>Cấp độ / Khung tham chiếu</span>
+                    <strong>{{ seo_info.educational_level }}</strong>
+                </div>
+                <div class="geo-metric-pill">
+                    <span>Quy mô &amp; Thời lượng</span>
+                    <strong id="geo-metric-scale">{{ seo_info.question_count }} câu · {{ seo_info.recommended_minutes }} phút</strong>
+                </div>
+                <div class="geo-metric-pill">
+                    <span>Ngôn ngữ &amp; Định dạng</span>
+                    <strong>{{ seo_info.lang_name }} · Khổ A4</strong>
+                </div>
+                <div class="geo-metric-pill">
+                    <span>Kỹ năng trọng tâm</span>
+                    <strong>{{ (seo_info.skills | default([])) | join(', ') }}</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+{% endif %}
+{%- endmacro %}
+
+
+{% macro render_geo_topic_cluster(worksheet, seo_info, related_worksheets) -%}
+{% if related_worksheets %}
+<section aria-label="Phiếu bài tập cùng chuyên đề" class="geo-topic-cluster no-print d-print-none">
+    <div class="geo-cluster-card">
+        <div class="d-flex flex-wrap align-items-center justify-content-between gap-2">
+            <div>
+                <h2 class="h4 fw-extrabold text-dark m-0">
+                    <i class="ti ti-sitemap text-primary me-1"></i>Học liệu &amp; Phiếu bài tập cùng chuyên đề ({{ worksheet.book_series }})
+                </h2>
+                <p class="text-secondary small m-0">
+                    Gợi ý các bài học liền kề chuẩn chương trình để thầy cô và phụ huynh in trọn bộ ôn tập A4.
+                </p>
+            </div>
+            <a href="/danh-muc/{{ seo_info.shard_slug | default('sgk_global_success') }}" class="btn btn-outline-primary btn-sm fw-bold">
+                <i class="ti ti-folders me-1"></i>Xem toàn bộ danh mục
+            </a>
+        </div>
+
+        <div class="geo-related-grid">
+            {% for rel in related_worksheets %}
+            <article class="geo-related-item">
+                <div>
+                    <div class="d-flex justify-content-between align-items-center gap-1 mb-1">
+                        <span class="badge bg-blue-lt text-blue fw-bold" style="font-size: 0.7rem;">{{ rel.book_series }} · Khối {{ rel.level }}</span>
+                        <span class="text-secondary fw-semibold" style="font-size: 0.72rem;">{{ rel.question_count }} câu</span>
+                    </div>
+                    <a href="{{ rel.url }}" class="fw-bold text-dark text-decoration-none d-block mb-1" style="font-size: 0.86rem; line-height: 1.35;">
+                        {{ rel.unit_name }}
+                    </a>
+                    <div class="text-secondary" style="font-size: 0.74rem;">{{ rel.educational_level }}</div>
+                </div>
+                <div class="d-flex align-items-center justify-content-between mt-2 pt-2 border-top">
+                    <a href="{{ rel.url }}" class="small fw-bold text-primary text-decoration-none">
+                        <i class="ti ti-printer me-1"></i>Mở bản in A4
+                    </a>
+                    <a href="{{ rel.md_url }}" target="_blank" class="d-none" title="Bản Markdown cho AI">
+                        .md
+                    </a>
+                </div>
+            </article>
+            {% endfor %}
+        </div>
+
+        <footer class="geo-seo-footer no-print d-print-none flex-column align-items-stretch gap-2">
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
+                <span><strong>PhieuBaiTap.net</strong> — Phần mềm tạo &amp; in phiếu A4 miễn phí trọn đời. Ai yêu cầu phí mua phần mềm này đều là lừa đảo.</span>
+                <div class="d-flex flex-wrap gap-3 fw-semibold">
+                    <a href="/danh-muc" class="text-primary text-decoration-none">Kho học liệu miễn phí</a>
+                    <a href="/donate" class="text-secondary text-decoration-none">Donate tùy tâm · Không bắt buộc</a>
+                    <a href="/bao-mat" class="text-secondary text-decoration-none">Quyền riêng tư</a>
+                    <a href="/phap-ly#ban-quyen" class="text-secondary text-decoration-none">Nguồn bài tập &amp; tên SGK</a>
+                </div>
+            </div>
+            <div class="small text-secondary border-top pt-2" style="font-size: 0.75rem; line-height: 1.5;">
+                <div class="geo-site-address mb-2">
+                    <i class="ti ti-world" aria-hidden="true"></i>
+                    <strong>Trang web chính thức &amp; cập nhật:</strong>
+                    <a href="https://phieubaitap.net" target="_blank" rel="noopener noreferrer">https://phieubaitap.net</a>
+                </div>
+                <div><strong>Miễn phí trọn đời:</strong> Tạo đề, trộn đề, xem đáp án, nghe phát âm và xuất/in A4 đều không yêu cầu tài khoản hay thanh toán. Nếu bạn thấy phần mềm hữu ích, hãy donate tự nguyện; nếu không, cứ dùng miễn phí. Đề đã tạo được lưu trên máy/trình duyệt của người dùng.</div>
+                <div><strong>Nguồn học liệu:</strong> Câu hỏi được biên soạn và tổ chức theo từng chủ đề; tên SGK chỉ dùng để chỉ phạm vi học tập tương ứng chương trình GDPT 2018.</div>
+            </div>
+        </footer>
+    </div>
+</section>
+{% endif %}
+{%- endmacro %}

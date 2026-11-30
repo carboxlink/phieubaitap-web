@@ -1,0 +1,212 @@
+{
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|1|Phiếu Cuối Tuần: Phép cộng, phép trừ có nhớ phạm vi 100 & Xem đồng hồ": {
+    "tracing_pool": [
+      {"word": "1 chục = 10 đơn vị", "phonetic": "[Cấu tạo số]", "meaning_vi": "số tròn chục", "image_keyword": "book"},
+      {"word": "cm (xăng-ti-mét)", "phonetic": "[Đo độ dài]", "meaning_vi": "đơn vị đo độ dài lớp 1", "image_keyword": "ruler"},
+      {"word": "7 giờ đúng", "phonetic": "[Xem đồng hồ]", "meaning_vi": "kim ngắn chỉ 7, kim dài chỉ 12", "image_keyword": "clock"},
+      {"word": "Cộng / Trừ", "phonetic": "[Phép tính]", "meaning_vi": "thêm vào và bớt đi", "image_keyword": "pencil"}
+    ],
+    "matching_pool": [
+      {"q": "25 + 14 =", "a": "39"},
+      {"q": "68 - 23 =", "a": "45"},
+      {"q": "50 + 30 =", "a": "80"},
+      {"q": "Số gồm 4 chục và 7 đơn vị là", "a": "47"},
+      {"q": "1 tuần lễ có mấy ngày?", "a": "7 ngày"}
+    ],
+    "mcq_pool": [
+      {"question_stem": "Kết quả của phép tính 34 + 25 là bao nhiêu?", "options": ["59", "58", "69", "49"], "correct_option_index": 0, "explanation_vi": "4 + 5 = 9; 3 + 2 = 5 nên 34 + 25 = 59."},
+      {"question_stem": "Kết quả của phép tính 87 - 32 là bao nhiêu?", "options": ["55", "54", "65", "45"], "correct_option_index": 0, "explanation_vi": "7 - 2 = 5; 8 - 3 = 5 nên 87 - 32 = 55."},
+      {"question_stem": "Số liền sau của số 79 là số nào?", "options": ["80", "78", "81", "70"], "correct_option_index": 0, "explanation_vi": "Số liền sau của 79 là 79 + 1 = 80."},
+      {"question_stem": "Trong các số 45, 72, 29, 64, số lớn nhất là số nào?", "options": ["72", "64", "45", "29"], "correct_option_index": 0, "explanation_vi": "So sánh hàng chục: 7 > 6 > 4 > 2 nên 72 lớn nhất."},
+      {"question_stem": "Lan có 15 nhãn vở, mẹ cho thêm 12 nhãn vở. Hỏi Lan có tất cả bao nhiêu nhãn vở?", "options": ["27 nhãn vở", "26 nhãn vở", "3 nhãn vở", "28 nhãn vở"], "correct_option_index": 0, "explanation_vi": "15 + 12 = 27 nhãn vở."}
+    ],
+    "fill_pool": [
+      {"sentence_with_blank": "40 + 50 = _________.", "correct_word": "90", "first_letter_hint": "9"},
+      {"sentence_with_blank": "Số liền trước của 50 là _________.", "correct_word": "49", "first_letter_hint": "4"},
+      {"sentence_with_blank": "12 cm + 15 cm = _________ cm.", "correct_word": "27", "first_letter_hint": "2"},
+      {"sentence_with_blank": "Số lớn nhất có hai chữ số là _________.", "correct_word": "99", "first_letter_hint": "9"}
+    ],
+    "scramble_pool": [
+      {"scrambled_text": "18 / 25 / 42 / 67 / (từ bé đến lớn)", "correct_sentence": "18, 25, 42, 67"},
+      {"scrambled_text": "90 / 75 / 54 / 31 / (từ lớn đến bé)", "correct_sentence": "90, 75, 54, 31"}
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Toán có lời văn — Vườn cây nhà Minh",
+        "passage_text": "Trong vườn nhà Minh có 24 cây cam và 15 cây bưởi. Cuối tuần, bố Minh trồng thêm 10 cây chanh nữa.",
+        "questions": [
+          {"id": 1, "question": "Ban đầu vườn nhà Minh có tất cả bao nhiêu cây cam và cây bưởi?", "answer": "24 + 15 = 39 cây."},
+          {"id": 2, "question": "Sau khi trồng thêm cây chanh, cả vườn có bao nhiêu cây?", "answer": "39 + 10 = 49 cây."}
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|3|Phiếu Cuối Tuần: Bảng nhân chia 6–9, Tính giá trị biểu thức & Chu vi hình chữ nhật": {
+    "tracing_pool": [
+      {"word": "P = (a + b) × 2", "phonetic": "[Chu vi HCN]", "meaning_vi": "chiều dài cộng chiều rộng nhân 2", "image_keyword": "ruler"},
+      {"word": "P = a × 4", "phonetic": "[Chu vi hình vuông]", "meaning_vi": "độ dài 1 cạnh nhân 4", "image_keyword": "ruler"},
+      {"word": "1 kg = 1000 g", "phonetic": "[Khối lượng]", "meaning_vi": "đổi đơn vị kilôgam sang gam", "image_keyword": "scale"},
+      {"word": "Nhân chia trước", "phonetic": "[Thứ tự tính]", "meaning_vi": "cộng trừ sau, trong ngoặc trước", "image_keyword": "book"}
+    ],
+    "matching_pool": [
+      {"q": "7 × 8 =", "a": "56"},
+      {"q": "72 : 9 =", "a": "8"},
+      {"q": "6 × 9 =", "a": "54"},
+      {"q": "Chu vi hình vuông cạnh 9 cm", "a": "36 cm"},
+      {"q": "1/4 của 32 bông hoa là", "a": "8 bông hoa"}
+    ],
+    "mcq_pool": [
+      {"question_stem": "Giá trị của biểu thức 45 + 15 × 3 là bao nhiêu?", "options": ["90", "180", "75", "60"], "correct_option_index": 0, "explanation_vi": "Nhân trước cộng sau: 15 × 3 = 45; 45 + 45 = 90."},
+      {"question_stem": "Một hình chữ nhật có chiều dài 14 cm, chiều rộng 6 cm. Chu vi hình chữ nhật đó là bao nhiêu?", "options": ["40 cm", "20 cm", "84 cm", "36 cm"], "correct_option_index": 0, "explanation_vi": "P = (14 + 6) × 2 = 20 × 2 = 40 cm."},
+      {"question_stem": "Tìm x biết: x : 7 = 14.", "options": ["x = 98", "x = 2", "x = 21", "x = 88"], "correct_option_index": 0, "explanation_vi": "Muốn tìm số bị chia ta lấy thương nhân số chia: 14 × 7 = 98."},
+      {"question_stem": "Có 56 quyển vở xếp đều vào 8 chồng. Mỗi chồng có bao nhiêu quyển vở?", "options": ["7 quyển", "8 quyển", "6 quyển", "9 quyển"], "correct_option_index": 0, "explanation_vi": "56 : 8 = 7 quyển vở."},
+      {"question_stem": "Đồng hồ chỉ 8 giờ 45 phút còn gọi là mấy giờ kém?", "options": ["9 giờ kém 15 phút", "8 giờ kém 15 phút", "9 giờ kém 45 phút", "8 giờ rưỡi"], "correct_option_index": 0, "explanation_vi": "60 - 45 = 15 phút nên 8 giờ 45 phút là 9 giờ kém 15 phút."}
+    ],
+    "fill_pool": [
+      {"sentence_with_blank": "8 × 9 - 22 = _________.", "correct_word": "50", "first_letter_hint": "5"},
+      {"sentence_with_blank": "3 m 5 cm = _________ cm.", "correct_word": "305", "first_letter_hint": "3"},
+      {"sentence_with_blank": "Chu vi hình vuông cạnh 12 cm là _________ cm.", "correct_word": "48", "first_letter_hint": "4"},
+      {"sentence_with_blank": "1/5 của 45 kg là _________ kg.", "correct_word": "9", "first_letter_hint": "9"}
+    ],
+    "scramble_pool": [
+      {"scrambled_text": "120 / 240 / 360 / 480 / (dãy cách đều 120)", "correct_sentence": "120, 240, 360, 480"},
+      {"scrambled_text": "nhân chia / thực hiện / trước / cộng trừ / sau / .", "correct_sentence": "Thực hiện nhân chia trước, cộng trừ sau."}
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Toán giải bằng hai bước tính",
+        "passage_text": "Một cửa hàng buổi sáng bán được 36 kg gạo. Buổi chiều bán được số gạo gấp 2 lần buổi sáng.",
+        "questions": [
+          {"id": 1, "question": "Buổi chiều cửa hàng bán được bao nhiêu ki-lô-gam gạo?", "answer": "36 × 2 = 72 kg gạo."},
+          {"id": 2, "question": "Cả hai buổi cửa hàng bán được tất cả bao nhiêu ki-lô-gam gạo?", "answer": "36 + 72 = 108 kg gạo."}
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|5|Phiếu Ôn Thi Cuối Kỳ: Số thập phân, Tỉ số phần trăm & Chuyển động đều": {
+    "tracing_pool": [
+      {"word": "v = s : t", "phonetic": "[Vận tốc]", "meaning_vi": "quãng đường chia thời gian", "image_keyword": "speed"},
+      {"word": "s = v × t", "phonetic": "[Quãng đường]", "meaning_vi": "vận tốc nhân thời gian", "image_keyword": "speed"},
+      {"word": "S = r × r × 3,14", "phonetic": "[Diện tích hình tròn]", "meaning_vi": "bán kính nhân bán kính nhân 3,14", "image_keyword": "circle"},
+      {"word": "V = a × b × c", "phonetic": "[Thể tích HHCN]", "meaning_vi": "dài nhân rộng nhân cao", "image_keyword": "book"}
+    ],
+    "matching_pool": [
+      {"q": "25% của 200 là", "a": "50"},
+      {"q": "3/4 viết dưới dạng số thập phân", "a": "0,75"},
+      {"q": "1,5 giờ bằng bao nhiêu phút?", "a": "90 phút"},
+      {"q": "Diện tích tam giác đáy 10 cm, cao 6 cm", "a": "30 cm2"},
+      {"q": "Chu vi hình tròn đường kính 10 cm", "a": "31,4 cm"}
+    ],
+    "mcq_pool": [
+      {"question_stem": "Tỉ số phần trăm của 18 và 40 là bao nhiêu?", "options": ["45%", "40%", "50%", "35%"], "correct_option_index": 0, "explanation_vi": "18 : 40 = 0,45 = 45%."},
+      {"question_stem": "Một ô tô đi với vận tốc 54 km/giờ trong 2 giờ 30 phút. Quãng đường ô tô đi được là bao nhiêu?", "options": ["135 km", "108 km", "124 km", "145 km"], "correct_option_index": 0, "explanation_vi": "2 giờ 30 phút = 2,5 giờ; s = 54 × 2,5 = 135 km."},
+      {"question_stem": "Diện tích hình tròn có bán kính r = 5 cm là bao nhiêu?", "options": ["78,5 cm²", "31,4 cm²", "15,7 cm²", "25 cm²"], "correct_option_index": 0, "explanation_vi": "S = 5 × 5 × 3,14 = 78,5 cm²."},
+      {"question_stem": "Thể tích hình lập phương có cạnh 4 dm là bao nhiêu?", "options": ["64 dm³", "16 dm³", "96 dm³", "48 dm³"], "correct_option_index": 0, "explanation_vi": "V = 4 × 4 × 4 = 64 dm³."},
+      {"question_stem": "Kết quả của phép tính 12,5 × 0,4 là bao nhiêu?", "options": ["5", "50", "0,5", "4,5"], "correct_option_index": 0, "explanation_vi": "12,5 × 0,4 = 5,0 = 5."}
+    ],
+    "fill_pool": [
+      {"sentence_with_blank": "2,4 m³ = _________ dm³.", "correct_word": "2400", "first_letter_hint": "2"},
+      {"sentence_with_blank": "15% của 400 là _________.", "correct_word": "60", "first_letter_hint": "6"},
+      {"sentence_with_blank": "Một xe đạp đi 30 km hết 2,5 giờ thì vận tốc là _________ km/giờ.", "correct_word": "12", "first_letter_hint": "1"},
+      {"sentence_with_blank": "Chữ số 7 trong số thập phân 24,578 có giá trị là 7 phần _________.", "correct_word": "trăm", "first_letter_hint": "t"}
+    ],
+    "scramble_pool": [
+      {"scrambled_text": "0,5 / 0,75 / 1,25 / 2,5 / (tăng dần)", "correct_sentence": "0,5; 0,75; 1,25; 2,5"},
+      {"scrambled_text": "bán kính / Diện tích / nhân / hình tròn / 3,14 / bằng / nhân / bán kính / .", "correct_sentence": "Diện tích hình tròn bằng bán kính nhân bán kính nhân 3,14."}
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài toán Hai xe đi ngược chiều",
+        "passage_text": "Quãng đường AB dài 180 km. Lúc 7 giờ sáng, một ô tô đi từ A với vận tốc 50 km/giờ và một xe máy đi từ B ngược chiều với vận tốc 40 km/giờ.",
+        "questions": [
+          {"id": 1, "question": "Tổng vận tốc của hai xe là bao nhiêu km/giờ?", "answer": "50 + 40 = 90 km/giờ."},
+          {"id": 2, "question": "Hai xe gặp nhau lúc mấy giờ?", "answer": "Thời gian gặp nhau là 180 : 90 = 2 giờ; hai xe gặp nhau lúc 7 + 2 = 9 giờ sáng."}
+        ]
+      }
+    ]
+  },
+  "Tiếng Việt Tiểu Học (Kết Nối Tri Thức)|3|Phiếu Cuối Tuần: Chính tả (s/x, ch/tr, l/n), Biện pháp So sánh & Câu cảm": {
+    "tracing_pool": [
+      {"word": "xinh xắn", "phonetic": "[Chính tả x]", "meaning_vi": "dễ thương, đẹp mắt", "image_keyword": "flower"},
+      {"word": "siêng năng", "phonetic": "[Chính tả s]", "meaning_vi": "chăm chỉ học tập, làm việc", "image_keyword": "book"},
+      {"word": "trung thực", "phonetic": "[Chính tả tr]", "meaning_vi": "ngay thẳng, thật thà", "image_keyword": "star"},
+      {"word": "so sánh", "phonetic": "[Biện pháp tu từ]", "meaning_vi": "đối chiếu sự vật này với sự vật khác", "image_keyword": "sun"}
+    ],
+    "matching_pool": [
+      {"q": "Mặt trời buổi sớm đỏ rực như", "a": "một hòn lửa khổng lồ."},
+      {"q": "Tiếng suối chảy rì rào như", "a": "tiếng đàn cầm êm ái."},
+      {"q": "Từ chỉ hoạt động", "a": "chạy, nhảy, đọc sách, viết bài"},
+      {"q": "Từ chỉ đặc điểm", "a": "xanh biếc, dịu dàng, chăm chỉ"},
+      {"q": "Dấu câu đặt cuối câu cảm", "a": "Dấu chấm than (!)"}
+    ],
+    "mcq_pool": [
+      {"question_stem": "Từ nào dưới đây viết ĐÚNG chính tả?", "options": ["chia sẻ", "chia xẻ", "tria sẻ", "chia sẽ"], "correct_option_index": 0, "explanation_vi": "Viết đúng chính tả là 'chia sẻ' (s và thanh hỏi)."},
+      {"question_stem": "Trong câu 'Trẻ em như búp trên cành', hai sự vật nào được so sánh với nhau?", "options": ["Trẻ em và búp trên cành", "Trẻ em và cành cây", "Búp và cành", "Trẻ em và bông hoa"], "correct_option_index": 0, "explanation_vi": "Từ so sánh 'như' nối 'trẻ em' với 'búp trên cành'."},
+      {"question_stem": "Câu nào dưới đây là câu cảm (bộc lộ cảm xúc)?", "options": ["Bông hoa hướng dương này đẹp quá!", "Bạn đi học lúc mấy giờ?", "Hãy giữ gìn vệ sinh lớp học.", "Hôm nay trời nắng nhẹ."], "correct_option_index": 0, "explanation_vi": "Câu có từ cảm thán 'quá' và kết thúc bằng dấu chấm than (!)."},
+      {"question_stem": "Từ nào cùng nghĩa với từ 'chăm chỉ'?", "options": ["siêng năng", "lười biếng", "nhút nhát", "vội vàng"], "correct_option_index": 0, "explanation_vi": "Siêng năng và chăm chỉ là hai từ có nghĩa giống nhau (đồng nghĩa)."},
+      {"question_stem": "Nhóm từ nào gồm toàn từ chỉ sự vật?", "options": ["bàn ghế, quyển vở, cây bàng", "chạy bộ, viết bài, xanh tươi", "cao lớn, ngoan ngoãn, bông hoa", "học tập, giảng bài, phấn trắng"], "correct_option_index": 0, "explanation_vi": "Bàn ghế, quyển vở, cây bàng đều là danh từ chỉ sự vật."}
+    ],
+    "fill_pool": [
+      {"sentence_with_blank": "Điền s hoặc x: Ngôi trường _________ đẹp và sạch sẽ.", "correct_word": "xinh", "first_letter_hint": "x"},
+      {"sentence_with_blank": "Điền ch hoặc tr: Em rất thích ngắm vầng _________ rằm.", "correct_word": "trăng", "first_letter_hint": "t"},
+      {"sentence_with_blank": "Điền l hoặc n: Bầu trời mùa thu trong xanh và mát _________.", "correct_word": "lành", "first_letter_hint": "l"},
+      {"sentence_with_blank": "Điền từ so sánh: Mái tóc của bà bạc trắng _________ mây.", "correct_word": "như", "first_letter_hint": "n"}
+    ],
+    "scramble_pool": [
+      {"scrambled_text": "như / Mặt hồ / chiếc gương / phẳng lặng / lớn / .", "correct_sentence": "Mặt hồ phẳng lặng như chiếc gương lớn."},
+      {"scrambled_text": "thật / Bầu trời / trong xanh / mùa thu / đẹp / !", "correct_sentence": "Bầu trời mùa thu trong xanh thật đẹp!"}
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Buổi sáng trên cánh đồng quê",
+        "passage_text": "Sáng sớm, mặt trời từ từ nhô lên sau lũy tre làng, tỏa ánh nắng vàng dịu xuống cánh đồng lúa chín. Những giọt sương đêm còn đọng trên lá lúa long lanh như những hạt ngọc nhỏ. Chim chiền chiện bay vút lên cao, cất tiếng hót trong trẻo báo hiệu một ngày mới bình yên.",
+        "questions": [
+          {"id": 1, "question": "Trong đoạn văn, những giọt sương đêm được so sánh với hình ảnh nào?", "answer": "Được so sánh với những hạt ngọc nhỏ."},
+          {"id": 2, "question": "Loài chim nào cất tiếng hót báo hiệu ngày mới?", "answer": "Chim chiền chiện."}
+        ]
+      }
+    ]
+  },
+  "Tiếng Việt Tiểu Học (Kết Nối Tri Thức)|5|Phiếu Ôn Thi Cuối Kỳ: Câu ghép, Kết từ, Đại từ & Đọc hiểu Văn miêu tả": {
+    "tracing_pool": [
+      {"word": "Câu ghép", "phonetic": "[Ngữ pháp lớp 5]", "meaning_vi": "câu có từ hai cụm chủ - vị trở lên", "image_keyword": "book"},
+      {"word": "Vì ... nên ...", "phonetic": "[Cặp kết từ]", "meaning_vi": "biểu thị quan hệ nguyên nhân - kết quả", "image_keyword": "pencil"},
+      {"word": "Tuy ... nhưng ...", "phonetic": "[Cặp kết từ]", "meaning_vi": "biểu thị quan hệ tương phản", "image_keyword": "pencil"},
+      {"word": "Nếu ... thì ...", "phonetic": "[Cặp kết từ]", "meaning_vi": "biểu thị quan hệ điều kiện - kết quả", "image_keyword": "star"}
+    ],
+    "matching_pool": [
+      {"q": "Cặp kết từ 'Vì ... nên ...' biểu thị quan hệ gì?", "a": "Quan hệ nguyên nhân – kết quả"},
+      {"q": "Cặp kết từ 'Tuy ... nhưng ...' biểu thị quan hệ gì?", "a": "Quan hệ tương phản"},
+      {"q": "Cặp kết từ 'Nếu ... thì ...' biểu thị quan hệ gì?", "a": "Quan hệ điều kiện (giả thiết) – kết quả"},
+      {"q": "Cặp kết từ 'Không những ... mà còn ...' biểu thị quan hệ gì?", "a": "Quan hệ tăng tiến"},
+      {"q": "Từ 'mắt' trong 'mắt na' dùng theo nghĩa gì?", "a": "Nghĩa chuyển"}
+    ],
+    "mcq_pool": [
+      {"question_stem": "Câu nào dưới đây là câu ghép?", "options": ["Trời mưa to nên đường phố ngập nước.", "Những chú chim đang hót líu lo trên cành.", "Mùa xuân mang đến sức sống mới cho muôn loài.", "Trên cánh đồng, lúa chín vàng rực."], "correct_option_index": 0, "explanation_vi": "Có 2 vế C-V: 'Trời / mưa to' và 'đường phố / ngập nước' nối bằng kết từ 'nên'."},
+      {"question_stem": "Trong các từ in đậm sau, từ 'chân' nào được dùng theo NGHĨA GỐC?", "options": ["Bé tập đi bằng đôi chân nhỏ xíu.", "Chân bàn gỗ rất chắc chắn.", "Đứng dưới chân núi nhìn lên thật hùng vĩ.", "Chân trời phía đông ửng hồng."], "correct_option_index": 0, "explanation_vi": "Nghĩa gốc của 'chân' là bộ phận dưới cùng của cơ thể người/động vật dùng để đi đứng."},
+      {"question_stem": "Điền cặp kết từ thích hợp: '______ trời nắng gắt ______ các cô chú nông dân vẫn miệt mài gặt lúa.'", "options": ["Tuy ... nhưng ...", "Vì ... nên ...", "Nếu ... thì ...", "Hễ ... thì ..."], "correct_option_index": 0, "explanation_vi": "Hai vế có nghĩa tương phản nên dùng 'Tuy ... nhưng ...'."},
+      {"question_stem": "Chủ ngữ trong câu 'Hương hoa sữa mùa thu thoang thoảng khắp con phố nhỏ.' là bộ phận nào?", "options": ["Hương hoa sữa mùa thu", "thoang thoảng khắp con phố nhỏ", "con phố nhỏ", "mùa thu"], "correct_option_index": 0, "explanation_vi": "Hỏi 'Cái gì thoang thoảng khắp con phố nhỏ?' -> 'Hương hoa sữa mùa thu'."},
+      {"question_stem": "Từ nào dưới đây là đại từ xưng hô?", "options": ["chúng tôi", "ngôi trường", "học hành", "xinh đẹp"], "correct_option_index": 0, "explanation_vi": "'Chúng tôi' dùng để tự xưng trong giao tiếp."}
+    ],
+    "fill_pool": [
+      {"sentence_with_blank": "_________ em chăm chỉ ôn bài nên em đạt điểm cao.", "correct_word": "Vì", "first_letter_hint": "V"},
+      {"sentence_with_blank": "Nếu ngày mai trời đẹp _________ lớp em sẽ đi tham quan bảo tàng.", "correct_word": "thì", "first_letter_hint": "t"},
+      {"sentence_with_blank": "Từ 'xuân' trong 'mùa xuân' là nghĩa gốc, còn trong 'tuổi xuân' là nghĩa _________.", "correct_word": "chuyển", "first_letter_hint": "c"},
+      {"sentence_with_blank": "Câu có hai vế chủ - vị không bao chứa nhau gọi là câu _________.", "correct_word": "ghép", "first_letter_hint": "g"}
+    ],
+    "scramble_pool": [
+      {"scrambled_text": "Tuy / nhà / xa / nhưng / bạn An / luôn / đi học / đúng giờ / .", "correct_sentence": "Tuy nhà xa nhưng bạn An luôn đi học đúng giờ."},
+      {"scrambled_text": "Vì / trời / đổ mưa / nên / trận bóng / tạm hoãn / .", "correct_sentence": "Vì trời đổ mưa nên trận bóng tạm hoãn."}
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Cây phượng vĩ sân trường",
+        "passage_text": "Giữa sân trường em sừng sững một cây phượng vĩ đã nhiều năm tuổi. Tán lá xòe rộng như chiếc ô xanh khổng lồ che mát cho chúng em mỗi giờ ra chơi. Khi tháng năm gõ cửa, từng chùm hoa phượng đỏ rực bừng nở, báo hiệu mùa hè và kỳ nghỉ sắp về.",
+        "questions": [
+          {"id": 1, "question": "Tác giả đã sử dụng biện pháp nghệ thuật nào để miêu tả tán lá cây phượng?", "answer": "Biện pháp so sánh (tán lá xòe rộng như chiếc ô xanh khổng lồ)."},
+          {"id": 2, "question": "Hoa phượng nở vào tháng mấy và báo hiệu điều gì?", "answer": "Nở vào tháng năm, báo hiệu mùa hè và kỳ nghỉ sắp về."}
+        ]
+      }
+    ]
+  }
+}

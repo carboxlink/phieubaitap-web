@@ -1,259 +1,242 @@
 /* =============================================================================
-   RESPONSIVE LAYOUT — TỐI ƯU HIỂN THỊ TỪ ĐIỆN THOẠI (360px) ĐẾN MÀN 4K (3840px)
-   -----------------------------------------------------------------------------
-   - Khắc phục lỗi 2 cột quảng cáo dạt sát mép màn hình 4K/QHD (bỏ margin:auto
-     trên flex child #a4-scale-viewport để 2 cột ôm gọn cạnh tờ giấy A4).
-   - Mở rộng thanh công cụ & cỡ chữ tương xứng trên màn FHD, QHD và 4K UHD.
-   - Thu gọn khoảng đệm thanh công cụ trên điện thoại để thấy ngay tờ đề A4.
-   - Khi in (@media print): khóa cứng kích thước 1:1 khổ A4, hủy mọi scale màn hình.
+   RESPONSIVE CSS — TỐI ƯU SPLIT-SCREEN TỪ MOBILE (360px) ĐẾN MÀN 4K (3840px)
    ============================================================================= */
 
-/* --- Căn giữa cụm [Quảng cáo Trái + Tờ A4 + Quảng cáo Phải] trên mọi màn PC --- */
-.workspace-with-ads {
-    justify-content: center;
-    align-items: flex-start;
-    gap: clamp(14px, 1.8vw, 32px);
-}
-
-.workspace-with-ads > #a4-scale-viewport {
-    margin-inline: 0 !important;
-    flex: 0 0 auto;
-}
-
-/* --- Màn hình Full HD rộng (1700px – 2399px) --- */
+/* --- Màn hình Full HD lớn (1700px – 2399px) --- */
 @media (min-width: 1700px) {
-    .teacher-control-wrapper {
-        max-width: min(1680px, 92vw);
-        padding: 14px 22px 18px;
-    }
-
-    .adx-banner {
-        max-width: 1140px;
+    :root {
+        --ed-sidebar-w: 440px;
     }
 
     .ad-banner-slot {
-        width: 185px;
+        width: 180px;
     }
 }
 
-/* --- Màn hình 2K QHD & 4K Scale 150% / 125% (2400px – 3199px) --- */
+/* --- Màn hình 2K QHD & 4K Scale 150%/125% (2400px – 3199px) --- */
 @media (min-width: 2400px) {
-    .teacher-control-wrapper {
-        max-width: min(2060px, 88vw);
-        padding: 16px 26px 20px;
+    :root {
+        --ed-sidebar-w: 500px;
+        --ed-navbar-h: 72px;
     }
 
-    .brand-logo-title {
-        font-size: 18.5px;
+    .edtech-brand {
+        font-size: 1.25rem;
     }
 
-    .brand-subtitle {
-        font-size: 14.5px;
+    .edtech-sidebar {
+        padding: 18px 18px 32px 18px;
     }
 
-    .step-card {
-        padding: 14px 18px;
-        border-radius: 12px;
+    .edtech-sidebar .form-label {
+        font-size: 1rem;
     }
 
-    .step-header {
-        font-size: 15px;
-    }
-
-    .step-badge {
-        font-size: 13.5px;
-        padding: 4px 11px;
-    }
-
-    .field-label {
-        font-size: 14.5px;
-    }
-
-    .field-select,
-    .btn-tool {
+    .edtech-sidebar .form-select,
+    .edtech-sidebar .form-control,
+    .edtech-sidebar .btn {
         min-height: 52px;
-        font-size: 17.5px;
-        padding: 10px 16px;
-    }
-
-    .field-select {
-        height: 52px;
-    }
-
-    .checkbox-label,
-    .btn-fit-mode {
-        font-size: 14.5px;
-        padding: 7px 12px;
-    }
-
-    .adx-banner {
-        max-width: 1380px;
+        font-size: 1.06rem !important;
     }
 
     .ad-banner-slot {
-        width: 210px;
+        width: 205px;
     }
 }
 
 /* --- Màn hình 4K UHD Native 100% (>= 3200px) --- */
 @media (min-width: 3200px) {
-    .teacher-control-wrapper {
-        max-width: min(2520px, 84vw);
-        padding: 20px 32px 24px;
+    :root {
+        --ed-sidebar-w: 560px;
+        --ed-navbar-h: 82px;
     }
 
-    .brand-logo-title {
-        font-size: 21px;
+    .edtech-brand {
+        font-size: 1.4rem;
     }
 
-    .brand-subtitle {
-        font-size: 16px;
+    .edtech-sidebar {
+        padding: 22px 22px 36px 22px;
     }
 
-    .step-card {
-        padding: 16px 22px;
-        margin-bottom: 14px;
+    .edtech-sidebar .card-body {
+        padding: 18px;
     }
 
-    .step-header {
-        font-size: 16.5px;
+    .edtech-step-head {
+        font-size: 0.98rem;
     }
 
-    .step-badge {
-        font-size: 14.5px;
-        padding: 4px 12px;
+    .edtech-sidebar .form-label {
+        font-size: 1.08rem;
     }
 
-    .selectors-grid {
-        gap: 14px;
-    }
-
-    .field-label {
-        font-size: 15.5px;
-    }
-
-    .field-select,
-    .btn-tool {
+    .edtech-sidebar .form-select,
+    .edtech-sidebar .form-control,
+    .edtech-sidebar .btn {
         min-height: 56px;
-        font-size: 18.5px;
-        padding: 11px 18px;
-        border-radius: 10px;
-    }
-
-    .field-select {
-        height: 56px;
-    }
-
-    .checkbox-label,
-    .btn-fit-mode {
-        font-size: 15.5px;
-        padding: 8px 14px;
-    }
-
-    .fit-mode-label,
-    .fit-mode-status {
-        font-size: 14.5px;
-    }
-
-    .adx-banner {
-        max-width: 1560px;
+        font-size: 1.12rem !important;
     }
 
     .ad-banner-slot {
-        width: 230px;
+        width: 225px;
     }
 }
 
-/* --- Máy tính bảng dọc & ngang (681px – 1120px) --- */
-@media (min-width: 681px) and (max-width: 1120px) {
-    .teacher-control-wrapper {
-        padding: 10px 14px 14px;
+/* --- Tablet & Laptop nhỏ (< 992px): chuyển từ 2 cột sang 1 cột gọn gàng --- */
+@media (max-width: 991.98px) {
+    .edtech-split-shell {
+        grid-template-columns: 1fr;
     }
 
-    .workspace-with-ads {
-        padding: 14px 8px 28px;
+    .edtech-sidebar {
+        position: static;
+        height: auto;
+        border-right: none;
+        border-bottom: 1px solid #cbd5e1;
+        padding: 12px;
     }
 }
 
-/* --- Điện thoại di động (<= 680px): gọn gàng, thấy ngay tờ đề A4, không tràn ngang --- */
-@media (max-width: 680px) {
-    .top-brand-bar {
-        padding-bottom: 6px;
-        margin-bottom: 8px;
-        gap: 6px;
-    }
-
-    .brand-logo-title {
-        font-size: 14.5px;
-    }
-
-    .top-brand-bar .btn-tool {
-        min-height: 38px;
+/* --- Điện thoại di động (< 768px): đóng/mở bộ lọc qua Alpine mobileFilterOpen --- */
+@media (max-width: 767.98px) {
+    .edtech-navbar {
         padding: 6px 10px;
-        font-size: 13.5px;
     }
 
-    .step-card {
-        padding: 8px 10px;
-        margin-bottom: 8px;
+    .edtech-brand-sub {
+        display: none !important;
     }
 
-    .step-card.is-collapsed .step-header-toggle {
-        margin-bottom: 0;
+    .edtech-sidebar.is-mobile-hidden {
+        display: none;
     }
 
-    .step-header {
-        margin-bottom: 6px;
-        font-size: 12px;
+    .edtech-canvas-area {
+        padding: 10px 4px 28px 4px;
     }
 
-    .btn-tool {
-        min-height: 42px;
-        font-size: 14.5px;
-        padding: 7px 10px;
-    }
-
-    .options-bar,
-    .fit-mode-bar {
-        margin-top: 6px;
-        padding-top: 6px;
-        gap: 6px;
-    }
-
-    .fit-mode-buttons {
-        width: 100%;
-        display: grid;
+    .edtech-print-grid {
         grid-template-columns: 1fr 1fr;
     }
 
-    .btn-fit-mode {
-        min-height: 36px;
-        font-size: 12.5px;
-        padding: 5px 8px;
+    .edtech-print-grid .btn-main-print {
+        grid-column: span 2;
     }
 
-    .workspace-with-ads {
-        padding: 10px 4px 24px;
+    /* =========================================================================
+       CHẾ ĐỘ BỐ TRÍ ĐỀ THI THEO ĐIỆN THOẠI (MOBILE REFLOW MODE — KHÔNG DÙNG KHỔ A4)
+       Tự động kích hoạt trên màn hình < 768px giúp học sinh đọc & thao tác chạm dễ dàng
+       ========================================================================= */
+    body.mobile-reflow-mode:not(.is-printing-now):not(.is-exporting-pdf) #a4-scale-viewport,
+    body.mobile-reflow-mode:not(.is-printing-now):not(.is-exporting-pdf) #a4-sheets-wrapper {
+        width: 100% !important;
+        max-width: 100% !important;
+        height: auto !important;
+        transform: none !important;
+        margin: 0 !important;
     }
 
-    .adx-wrap {
-        padding-top: 14px;
+    body.mobile-reflow-mode:not(.is-printing-now):not(.is-exporting-pdf).A4 .sheet,
+    body.mobile-reflow-mode:not(.is-printing-now):not(.is-exporting-pdf) .A4 .sheet {
+        width: 100% !important;
+        min-height: auto !important;
+        height: auto !important;
+        padding: 14px 12px !important;
+        margin: 0 0 16px 0 !important;
+        border-radius: 14px !important;
+        box-shadow: 0 4px 16px rgba(15, 23, 42, 0.08) !important;
+    }
+
+    body.mobile-reflow-mode:not(.is-printing-now):not(.is-exporting-pdf) .sheet > .a4-body {
+        zoom: 1 !important;
+        transform: none !important;
+        width: 100% !important;
+        font-size: 15px !important;
+        line-height: 1.55 !important;
+    }
+
+    body.mobile-reflow-mode:not(.is-printing-now):not(.is-exporting-pdf) .ws-header {
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    body.mobile-reflow-mode:not(.is-printing-now):not(.is-exporting-pdf) .ws-title {
+        font-size: 1.12rem !important;
+    }
+
+    body.mobile-reflow-mode:not(.is-printing-now):not(.is-exporting-pdf) .ws-section-title {
+        font-size: 0.96rem !important;
+        padding: 8px 10px !important;
+        border-radius: 8px !important;
+        background: #eff6ff !important;
+        border-left: 4px solid #2563eb !important;
+    }
+
+    body.mobile-reflow-mode:not(.is-printing-now):not(.is-exporting-pdf) .ex-trace-grid,
+    body.mobile-reflow-mode:not(.is-printing-now):not(.is-exporting-pdf) .ex-mcq-list,
+    body.mobile-reflow-mode:not(.is-printing-now):not(.is-exporting-pdf) .ex-mcq-options,
+    body.mobile-reflow-mode:not(.is-printing-now):not(.is-exporting-pdf) .ex-mcq-options.cols-4,
+    body.mobile-reflow-mode:not(.is-printing-now):not(.is-exporting-pdf) .ex-mcq-options.cols-2,
+    body.mobile-reflow-mode:not(.is-printing-now):not(.is-exporting-pdf) .ex-fill-grid {
+        grid-template-columns: 1fr !important;
+        gap: 8px !important;
+        font-size: 0.95rem !important;
+    }
+
+    body.mobile-reflow-mode:not(.is-printing-now):not(.is-exporting-pdf) .ex-mcq-item,
+    body.mobile-reflow-mode:not(.is-printing-now):not(.is-exporting-pdf) .ex-fill-grid > div,
+    body.mobile-reflow-mode:not(.is-printing-now):not(.is-exporting-pdf) .ex-scram-item {
+        background: #f8fafc;
+        border: 1.5px solid #cbd5e1;
+        border-radius: 12px;
+        padding: 10px 12px;
+        margin-bottom: 6px;
+    }
+
+    body.mobile-reflow-mode:not(.is-printing-now):not(.is-exporting-pdf) .ex-mcq-options > div {
+        background: #ffffff;
+        border: 1.5px solid #e2e8f0;
+        border-radius: 10px;
+        padding: 10px 12px;
+        min-height: 44px;
+        display: flex;
+        align-items: center;
+        font-weight: 600;
+    }
+
+    body.mobile-reflow-mode:not(.is-printing-now):not(.is-exporting-pdf) .ex-match-table,
+    body.mobile-reflow-mode:not(.is-printing-now):not(.is-exporting-pdf) .ex-match-table tbody,
+    body.mobile-reflow-mode:not(.is-printing-now):not(.is-exporting-pdf) .ex-match-table tr,
+    body.mobile-reflow-mode:not(.is-printing-now):not(.is-exporting-pdf) .ex-match-table td {
+        display: block !important;
+        width: 100% !important;
+        font-size: 0.95rem !important;
+    }
+
+    body.mobile-reflow-mode:not(.is-printing-now):not(.is-exporting-pdf) .ex-match-table tr {
+        background: #f8fafc;
+        border: 1.5px solid #cbd5e1;
+        border-radius: 10px;
+        margin-bottom: 8px;
+        padding: 6px;
+    }
+
+    body.mobile-reflow-mode:not(.is-printing-now):not(.is-exporting-pdf) .a4-footer-bar {
+        flex-direction: column;
+        align-items: flex-start;
     }
 }
 
-/* --- Bản in A4: tuyệt đối không dính width/scale của màn hình --- */
+/* --- Khóa in ấn A4 1:1 trên mọi cỡ màn hình --- */
 @media print {
     .workspace-with-ads > #a4-scale-viewport,
-    #a4-scale-viewport {
+    #a4-scale-viewport,
+    #a4-sheets-wrapper {
         width: auto !important;
         max-width: none !important;
         height: auto !important;
         margin: 0 !important;
-    }
-
-    #a4-sheets-wrapper {
         transform: none !important;
-        margin: 0 !important;
     }
 }
-

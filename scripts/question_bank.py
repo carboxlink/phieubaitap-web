@@ -21,8 +21,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-import db_router  # noqa: E402
-import db_writer  # noqa: E402
+from core import db_router  # noqa: E402
+from core import db_writer  # noqa: E402
 
 
 def cmd_stats(_):

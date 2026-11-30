@@ -1,0 +1,2842 @@
+{
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|1|Tuần 2: Các số 0, 1, 2, 3, 4, 5 & So sánh nhiều hơn – ít hơn": {
+    "tracing_pool": [
+      {
+        "word": "Ghi nhớ 1",
+        "phonetic": "",
+        "meaning_vi": "Đọc kỹ đề bài trước khi khoanh hoặc điền số",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 2",
+        "phonetic": "",
+        "meaning_vi": "Viết chữ và số rõ ràng, thẳng hàng, sạch đẹp",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 3",
+        "phonetic": "",
+        "meaning_vi": "Tính nhẩm cẩn thận và kiểm tra lại kết quả",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 4",
+        "phonetic": "",
+        "meaning_vi": "Hoàn thành đủ cả phần Trắc nghiệm và Tự luận",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Số 0",
+        "a": "không có đồ vật nào"
+      },
+      {
+        "q": "3 ... 5",
+        "a": "điền dấu <"
+      },
+      {
+        "q": "4 ... 4",
+        "a": "điền dấu ="
+      },
+      {
+        "q": "5 ... 2",
+        "a": "điền dấu >"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Số nào lớn nhất trong các số 1, 4, 2, 5?",
+        "options": [
+          "5",
+          "4",
+          "2",
+          "1"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "5 lớn hơn 4, 2, 1."
+      },
+      {
+        "question_stem": "Số bé nhất trong các số 3, 0, 5, 2 là:",
+        "options": [
+          "0",
+          "2",
+          "3",
+          "5"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "0 là số bé nhất."
+      },
+      {
+        "question_stem": "Điền dấu thích hợp: 4 ... 2",
+        "options": [
+          ">",
+          "<",
+          "=",
+          "+"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "4 lớn hơn 2."
+      },
+      {
+        "question_stem": "Số liền sau của số 3 là:",
+        "options": [
+          "4",
+          "2",
+          "5",
+          "1"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Đếm 1, 2, 3, 4 -> liền sau 3 là 4."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Số lớn nhất trong dãy 0, 2, 5, 3 là _________.",
+        "correct_word": "5",
+        "first_letter_hint": "5"
+      },
+      {
+        "sentence_with_blank": "Số liền trước số 4 là _________.",
+        "correct_word": "3",
+        "first_letter_hint": "3"
+      },
+      {
+        "sentence_with_blank": "Số liền sau số 1 là _________.",
+        "correct_word": "2",
+        "first_letter_hint": "2"
+      },
+      {
+        "sentence_with_blank": "So sánh 3 và 3 ta điền dấu _________.",
+        "correct_word": "=",
+        "first_letter_hint": "="
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "5 / Số / lớn hơn / 3 / .",
+        "correct_sentence": "Số 5 lớn hơn 3."
+      },
+      {
+        "scrambled_text": "0 / bé nhất / là số / .",
+        "correct_sentence": "0 là số bé nhất."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập đọc hiểu / lời văn (Toán 1)",
+        "passage_text": "Trên bàn có 3 quả táo đỏ và 5 quả cam vàng.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Số quả nào nhiều hơn?",
+            "answer": "Quả cam nhiều hơn (5 > 3)."
+          },
+          {
+            "id": 2,
+            "question": "Có mấy quả táo đỏ trên bàn?",
+            "answer": "3 quả táo đỏ."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|1|Tuần 5: Các số 6, 7, 8, 9, 10 & Thứ tự dãy số": {
+    "tracing_pool": [
+      {
+        "word": "Ghi nhớ 1",
+        "phonetic": "",
+        "meaning_vi": "Đọc kỹ đề bài trước khi khoanh hoặc điền số",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 2",
+        "phonetic": "",
+        "meaning_vi": "Viết chữ và số rõ ràng, thẳng hàng, sạch đẹp",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 3",
+        "phonetic": "",
+        "meaning_vi": "Tính nhẩm cẩn thận và kiểm tra lại kết quả",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 4",
+        "phonetic": "",
+        "meaning_vi": "Hoàn thành đủ cả phần Trắc nghiệm và Tự luận",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Số liền sau 8",
+        "a": "9"
+      },
+      {
+        "q": "Số liền trước 10",
+        "a": "9"
+      },
+      {
+        "q": "Số lớn nhất 1 chữ số",
+        "a": "9"
+      },
+      {
+        "q": "Số giữa 6 và 8",
+        "a": "7"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Số đứng giữa số 7 và số 9 là:",
+        "options": [
+          "8",
+          "6",
+          "10",
+          "5"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "7, 8, 9."
+      },
+      {
+        "question_stem": "Dãy số nào xếp theo thứ tự từ BÉ đến LỚN?",
+        "options": [
+          "2, 5, 7, 10",
+          "10, 7, 5, 2",
+          "5, 2, 10, 7",
+          "7, 5, 2, 10"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "2 < 5 < 7 < 10."
+      },
+      {
+        "question_stem": "Số lớn nhất có MỘT chữ số là:",
+        "options": [
+          "9",
+          "10",
+          "8",
+          "7"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "9 có một chữ số; 10 có hai chữ số."
+      },
+      {
+        "question_stem": "Điền số còn thiếu: 6; 7; ...; 9; 10",
+        "options": [
+          "8",
+          "5",
+          "7",
+          "9"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Đếm tăng dần 6, 7, 8, 9, 10."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Số liền sau của số 9 là _________.",
+        "correct_word": "10",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Số liền trước của số 7 là _________.",
+        "correct_word": "6",
+        "first_letter_hint": "6"
+      },
+      {
+        "sentence_with_blank": "Số lớn nhất có một chữ số là _________.",
+        "correct_word": "9",
+        "first_letter_hint": "9"
+      },
+      {
+        "sentence_with_blank": "Số đứng giữa 5 và 7 là _________.",
+        "correct_word": "6",
+        "first_letter_hint": "6"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "10 / lớn nhất / Số / trong dãy 1 đến 10 / là / .",
+        "correct_sentence": "Số lớn nhất trong dãy 1 đến 10 là 10."
+      },
+      {
+        "scrambled_text": "6 / đứng trước / Số / số 7 / .",
+        "correct_sentence": "Số 6 đứng trước số 7."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập đọc hiểu / lời văn (Toán 1)",
+        "passage_text": "Trong hộp bút của Nam có 6 bút chì màu xanh, 8 bút chì màu đỏ và 10 bút chì màu vàng.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Màu bút nào có nhiều nhất?",
+            "answer": "Màu vàng (10 chiếc)."
+          },
+          {
+            "id": 2,
+            "question": "Màu bút nào có ít nhất?",
+            "answer": "Màu xanh (6 chiếc)."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|1|Tuần 8: Hình vuông, Hình tròn, Hình tam giác & Hình chữ nhật": {
+    "tracing_pool": [
+      {
+        "word": "Ghi nhớ 1",
+        "phonetic": "",
+        "meaning_vi": "Đọc kỹ đề bài trước khi khoanh hoặc điền số",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 2",
+        "phonetic": "",
+        "meaning_vi": "Viết chữ và số rõ ràng, thẳng hàng, sạch đẹp",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 3",
+        "phonetic": "",
+        "meaning_vi": "Tính nhẩm cẩn thận và kiểm tra lại kết quả",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 4",
+        "phonetic": "",
+        "meaning_vi": "Hoàn thành đủ cả phần Trắc nghiệm và Tự luận",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Hình tam giác",
+        "a": "có 3 cạnh, 3 đỉnh"
+      },
+      {
+        "q": "Hình vuông",
+        "a": "có 4 cạnh bằng nhau"
+      },
+      {
+        "q": "Hình tròn",
+        "a": "giống mặt đồng hồ, bánh xe"
+      },
+      {
+        "q": "Hình chữ nhật",
+        "a": "giống quyển vở, bảng đen"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Hình nào không có góc và có thể lăn tròn?",
+        "options": [
+          "Hình tròn",
+          "Hình vuông",
+          "Hình tam giác",
+          "Hình chữ nhật"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hình tròn có đường viền cong khép kín."
+      },
+      {
+        "question_stem": "Hình nào có 4 cạnh BẰNG NHAU?",
+        "options": [
+          "Hình vuông",
+          "Hình tam giác",
+          "Hình tròn",
+          "Đoạn thẳng"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hình vuông có 4 cạnh dài bằng nhau."
+      },
+      {
+        "question_stem": "Hình tam giác có mấy cạnh?",
+        "options": [
+          "3 cạnh",
+          "4 cạnh",
+          "2 cạnh",
+          "5 cạnh"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Tam = ba -> 3 cạnh."
+      },
+      {
+        "question_stem": "Cánh cửa lớp học thường có dạng hình gì?",
+        "options": [
+          "Hình chữ nhật",
+          "Hình tròn",
+          "Hình tam giác",
+          "Hình cầu"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cánh cửa có 2 cạnh dài, 2 cạnh ngắn: hình chữ nhật."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Hình tam giác có _________ cạnh.",
+        "correct_word": "3",
+        "first_letter_hint": "3"
+      },
+      {
+        "sentence_with_blank": "Hình vuông có _________ cạnh bằng nhau.",
+        "correct_word": "4",
+        "first_letter_hint": "4"
+      },
+      {
+        "sentence_with_blank": "Bánh xe đạp có dạng hình _________.",
+        "correct_word": "tròn",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "Tờ giấy A4 có dạng hình _________.",
+        "correct_word": "chữ nhật",
+        "first_letter_hint": "c"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "3 cạnh / Hình tam giác / có / .",
+        "correct_sentence": "Hình tam giác có 3 cạnh."
+      },
+      {
+        "scrambled_text": "bằng nhau / Hình vuông / 4 cạnh / có / .",
+        "correct_sentence": "Hình vuông có 4 cạnh bằng nhau."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập đọc hiểu / lời văn (Toán 1)",
+        "passage_text": "Bé Mai xếp một ngôi nhà bằng 1 hình tam giác làm mái nhà và 1 hình vuông làm thân nhà.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Mái nhà của bé Mai là hình gì?",
+            "answer": "Hình tam giác."
+          },
+          {
+            "id": 2,
+            "question": "Thân nhà của bé Mai là hình gì?",
+            "answer": "Hình vuông."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|1|Tuần 12: Phép cộng trong phạm vi 10 & Bảng cộng cơ bản": {
+    "tracing_pool": [
+      {
+        "word": "Ghi nhớ 1",
+        "phonetic": "",
+        "meaning_vi": "Đọc kỹ đề bài trước khi khoanh hoặc điền số",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 2",
+        "phonetic": "",
+        "meaning_vi": "Viết chữ và số rõ ràng, thẳng hàng, sạch đẹp",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 3",
+        "phonetic": "",
+        "meaning_vi": "Tính nhẩm cẩn thận và kiểm tra lại kết quả",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 4",
+        "phonetic": "",
+        "meaning_vi": "Hoàn thành đủ cả phần Trắc nghiệm và Tự luận",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "3 + 4 =",
+        "a": "7"
+      },
+      {
+        "q": "5 + 5 =",
+        "a": "10"
+      },
+      {
+        "q": "7 + 2 =",
+        "a": "9"
+      },
+      {
+        "q": "8 + 0 =",
+        "a": "8"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Kết quả của phép tính 6 + 3 là:",
+        "options": [
+          "9",
+          "8",
+          "10",
+          "7"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "6 + 3 = 9."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 4 + 6 là:",
+        "options": [
+          "10",
+          "9",
+          "8",
+          "7"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "4 + 6 = 10."
+      },
+      {
+        "question_stem": "Số thích hợp điền vào chỗ chấm: 5 + ... = 8 là:",
+        "options": [
+          "3",
+          "2",
+          "4",
+          "5"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "5 + 3 = 8."
+      },
+      {
+        "question_stem": "Một số cộng với 0 thì kết quả bằng:",
+        "options": [
+          "Chính số đó",
+          "0",
+          "1",
+          "10"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "a + 0 = a."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Kết quả của 4 + 5 là _________.",
+        "correct_word": "9",
+        "first_letter_hint": "9"
+      },
+      {
+        "sentence_with_blank": "Kết quả của 7 + 3 là _________.",
+        "correct_word": "10",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Kết quả của 6 + 0 là _________.",
+        "correct_word": "6",
+        "first_letter_hint": "6"
+      },
+      {
+        "sentence_with_blank": "Số điền vào chỗ chấm: 2 + _________ = 7.",
+        "correct_word": "5",
+        "first_letter_hint": "5"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "10 / bằng / 6 / cộng / 4 / .",
+        "correct_sentence": "6 cộng 4 bằng 10."
+      },
+      {
+        "scrambled_text": "9 / bằng / 5 / cộng / 4 / .",
+        "correct_sentence": "5 cộng 4 bằng 9."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập đọc hiểu / lời văn (Toán 1)",
+        "passage_text": "Trên cành cây có 5 chú chim đang đậu, lát sau có thêm 4 chú chim nữa bay đến.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Trên cành cây có tất cả bao nhiêu chú chim?",
+            "answer": "9 chú chim (5 + 4 = 9)."
+          },
+          {
+            "id": 2,
+            "question": "Phép tính đúng của bài toán là gì?",
+            "answer": "5 + 4 = 9."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|1|Tuần 15: Phép trừ trong phạm vi 10 & Mối quan hệ cộng – trừ": {
+    "tracing_pool": [
+      {
+        "word": "Ghi nhớ 1",
+        "phonetic": "",
+        "meaning_vi": "Đọc kỹ đề bài trước khi khoanh hoặc điền số",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 2",
+        "phonetic": "",
+        "meaning_vi": "Viết chữ và số rõ ràng, thẳng hàng, sạch đẹp",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 3",
+        "phonetic": "",
+        "meaning_vi": "Tính nhẩm cẩn thận và kiểm tra lại kết quả",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 4",
+        "phonetic": "",
+        "meaning_vi": "Hoàn thành đủ cả phần Trắc nghiệm và Tự luận",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "10 - 3 =",
+        "a": "7"
+      },
+      {
+        "q": "8 - 5 =",
+        "a": "3"
+      },
+      {
+        "q": "9 - 2 =",
+        "a": "7"
+      },
+      {
+        "q": "6 - 6 =",
+        "a": "0"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Kết quả của phép tính 9 - 4 là:",
+        "options": [
+          "5",
+          "4",
+          "6",
+          "3"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "9 - 4 = 5."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 10 - 6 là:",
+        "options": [
+          "4",
+          "5",
+          "3",
+          "6"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "10 - 6 = 4."
+      },
+      {
+        "question_stem": "Số thích hợp điền vào chỗ chấm: 8 - ... = 5 là:",
+        "options": [
+          "3",
+          "2",
+          "4",
+          "5"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "8 - 3 = 5."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 7 - 7 bằng:",
+        "options": [
+          "0",
+          "7",
+          "1",
+          "14"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hai số giống nhau trừ nhau bằng 0."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Kết quả của 10 - 4 là _________.",
+        "correct_word": "6",
+        "first_letter_hint": "6"
+      },
+      {
+        "sentence_with_blank": "Kết quả của 9 - 5 là _________.",
+        "correct_word": "4",
+        "first_letter_hint": "4"
+      },
+      {
+        "sentence_with_blank": "Kết quả của 8 - 0 là _________.",
+        "correct_word": "8",
+        "first_letter_hint": "8"
+      },
+      {
+        "sentence_with_blank": "Số điền vào chỗ chấm: 7 - _________ = 2.",
+        "correct_word": "5",
+        "first_letter_hint": "5"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "5 / bằng / 9 / trừ / 4 / .",
+        "correct_sentence": "9 trừ 4 bằng 5."
+      },
+      {
+        "scrambled_text": "0 / bằng / 6 / trừ / 6 / .",
+        "correct_sentence": "6 trừ 6 bằng 0."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập đọc hiểu / lời văn (Toán 1)",
+        "passage_text": "Mẹ mua 10 quả trứng gà, mẹ đã dùng 3 quả để rán cho cả nhà ăn sáng.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Mẹ còn lại bao nhiêu quả trứng gà?",
+            "answer": "7 quả trứng (10 - 3 = 7)."
+          },
+          {
+            "id": 2,
+            "question": "Viết phép tính tìm số trứng còn lại.",
+            "answer": "10 - 3 = 7."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|1|Tuần 19: Khối lập phương, Khối hộp chữ nhật & Luyện tập chung": {
+    "tracing_pool": [
+      {
+        "word": "Ghi nhớ 1",
+        "phonetic": "",
+        "meaning_vi": "Đọc kỹ đề bài trước khi khoanh hoặc điền số",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 2",
+        "phonetic": "",
+        "meaning_vi": "Viết chữ và số rõ ràng, thẳng hàng, sạch đẹp",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 3",
+        "phonetic": "",
+        "meaning_vi": "Tính nhẩm cẩn thận và kiểm tra lại kết quả",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 4",
+        "phonetic": "",
+        "meaning_vi": "Hoàn thành đủ cả phần Trắc nghiệm và Tự luận",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Con xúc xắc, khối Rubik",
+        "a": "Khối lập phương"
+      },
+      {
+        "q": "Hộp bánh, hộp phấn, viên gạch",
+        "a": "Khối hộp chữ nhật"
+      },
+      {
+        "q": "6 + 3 - 4 =",
+        "a": "5"
+      },
+      {
+        "q": "10 - 5 + 2 =",
+        "a": "7"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Con xúc xắc (xí ngầu) có dạng khối hình gì?",
+        "options": [
+          "Khối lập phương",
+          "Hình tròn",
+          "Hình tam giác",
+          "Hình chữ nhật"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Xúc xắc có 6 mặt đều là hình vuông: khối lập phương."
+      },
+      {
+        "question_stem": "Hộp sữa tươi hoặc viên gạch có dạng hình gì?",
+        "options": [
+          "Khối hộp chữ nhật",
+          "Khối lập phương",
+          "Hình tròn",
+          "Hình tam giác"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hộp sữa có dạng khối hộp chữ nhật."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 3 + 5 - 2 là:",
+        "options": [
+          "6",
+          "5",
+          "7",
+          "8"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "3 + 5 = 8; 8 - 2 = 6."
+      },
+      {
+        "question_stem": "So sánh: 4 + 4 ... 10 - 2. Dấu thích hợp là:",
+        "options": [
+          "=",
+          ">",
+          "<",
+          "+"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "4 + 4 = 8 và 10 - 2 = 8."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Khối Rubik có dạng khối _________.",
+        "correct_word": "lập phương",
+        "first_letter_hint": "l"
+      },
+      {
+        "sentence_with_blank": "Hộp bút có dạng khối _________.",
+        "correct_word": "hộp chữ nhật",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "Kết quả 9 - 3 + 2 là _________.",
+        "correct_word": "8",
+        "first_letter_hint": "8"
+      },
+      {
+        "sentence_with_blank": "Kết quả 4 + 5 - 6 là _________.",
+        "correct_word": "3",
+        "first_letter_hint": "3"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "lập phương / Khối Rubik / có dạng / khối / .",
+        "correct_sentence": "Khối Rubik có dạng khối lập phương."
+      },
+      {
+        "scrambled_text": "7 / bằng / 5 + 4 - 2 / .",
+        "correct_sentence": "5 + 4 - 2 bằng 7."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập đọc hiểu / lời văn (Toán 1)",
+        "passage_text": "Bé An có 4 khối lập phương màu xanh và 5 khối hộp chữ nhật màu đỏ để xếp tòa tháp.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Bé An có tất cả bao nhiêu khối hình?",
+            "answer": "9 khối hình (4 + 5 = 9)."
+          },
+          {
+            "id": 2,
+            "question": "Nếu bé cất đi 2 khối thì còn lại mấy khối?",
+            "answer": "7 khối hình."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|1|Tuần 23: Các số có hai chữ số (Chục và Đơn vị — Phạm vi 100)": {
+    "tracing_pool": [
+      {
+        "word": "Ghi nhớ 1",
+        "phonetic": "",
+        "meaning_vi": "Đọc kỹ đề bài trước khi khoanh hoặc điền số",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 2",
+        "phonetic": "",
+        "meaning_vi": "Viết chữ và số rõ ràng, thẳng hàng, sạch đẹp",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 3",
+        "phonetic": "",
+        "meaning_vi": "Tính nhẩm cẩn thận và kiểm tra lại kết quả",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 4",
+        "phonetic": "",
+        "meaning_vi": "Hoàn thành đủ cả phần Trắc nghiệm và Tự luận",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "6 chục và 2 đơn vị",
+        "a": "62"
+      },
+      {
+        "q": "8 chục và 0 đơn vị",
+        "a": "80"
+      },
+      {
+        "q": "Số liền sau 49",
+        "a": "50"
+      },
+      {
+        "q": "Số lớn nhất có 2 chữ số",
+        "a": "99"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Số gồm 5 chục và 3 đơn vị viết là:",
+        "options": [
+          "53",
+          "35",
+          "50",
+          "30"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "5 chục = 50; thêm 3 đơn vị = 53."
+      },
+      {
+        "question_stem": "Trong số 74, chữ số 7 chỉ:",
+        "options": [
+          "7 chục",
+          "7 đơn vị",
+          "4 chục",
+          "70 chục"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chữ số 7 ở hàng chục."
+      },
+      {
+        "question_stem": "Số tròn chục nằm giữa 35 và 45 là:",
+        "options": [
+          "40",
+          "30",
+          "50",
+          "45"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "40 là số tròn chục giữa 35 và 45."
+      },
+      {
+        "question_stem": "Số bé nhất có HAI chữ số là:",
+        "options": [
+          "10",
+          "11",
+          "99",
+          "20"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "10 là số bé nhất có hai chữ số."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Số gồm 3 chục và 8 đơn vị là _________.",
+        "correct_word": "38",
+        "first_letter_hint": "3"
+      },
+      {
+        "sentence_with_blank": "Số liền sau số 69 là _________.",
+        "correct_word": "70",
+        "first_letter_hint": "7"
+      },
+      {
+        "sentence_with_blank": "Số bé nhất có hai chữ số là _________.",
+        "correct_word": "10",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Số 45 gồm 4 chục và _________ đơn vị.",
+        "correct_word": "5",
+        "first_letter_hint": "5"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "4 chục / Số 42 / và 2 đơn vị / gồm / .",
+        "correct_sentence": "Số 42 gồm 4 chục và 2 đơn vị."
+      },
+      {
+        "scrambled_text": "99 / là / Số lớn nhất / có hai chữ số / .",
+        "correct_sentence": "Số lớn nhất có hai chữ số là 99."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập đọc hiểu / lời văn (Toán 1)",
+        "passage_text": "Cô giáo chia 3 bó que tính, mỗi bó có 1 chục que tính và thêm 6 que tính rời.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Cô giáo có tất cả bao nhiêu que tính?",
+            "answer": "36 que tính."
+          },
+          {
+            "id": 2,
+            "question": "Số 36 gồm mấy chục và mấy đơn vị?",
+            "answer": "3 chục và 6 đơn vị."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|1|Tuần 27: Phép cộng không nhớ trong phạm vi 100": {
+    "tracing_pool": [
+      {
+        "word": "Ghi nhớ 1",
+        "phonetic": "",
+        "meaning_vi": "Đọc kỹ đề bài trước khi khoanh hoặc điền số",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 2",
+        "phonetic": "",
+        "meaning_vi": "Viết chữ và số rõ ràng, thẳng hàng, sạch đẹp",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 3",
+        "phonetic": "",
+        "meaning_vi": "Tính nhẩm cẩn thận và kiểm tra lại kết quả",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 4",
+        "phonetic": "",
+        "meaning_vi": "Hoàn thành đủ cả phần Trắc nghiệm và Tự luận",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "21 + 14 =",
+        "a": "35"
+      },
+      {
+        "q": "50 + 28 =",
+        "a": "78"
+      },
+      {
+        "q": "33 + 45 =",
+        "a": "78"
+      },
+      {
+        "q": "12 + 76 =",
+        "a": "88"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Kết quả của phép tính 34 + 25 là:",
+        "options": [
+          "59",
+          "58",
+          "69",
+          "49"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "34 + 25 = 59."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 40 + 35 là:",
+        "options": [
+          "75",
+          "65",
+          "85",
+          "70"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "40 + 35 = 75."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 62 + 17 là:",
+        "options": [
+          "79",
+          "78",
+          "89",
+          "69"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "62 + 17 = 79."
+      },
+      {
+        "question_stem": "Lan gấp được 22 ngôi sao, Mai gấp được 15 ngôi sao. Cả hai bạn gấp được:",
+        "options": [
+          "37 ngôi sao",
+          "36 ngôi sao",
+          "27 ngôi sao",
+          "47 ngôi sao"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "22 + 15 = 37."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Kết quả của 42 + 36 là _________.",
+        "correct_word": "78",
+        "first_letter_hint": "7"
+      },
+      {
+        "sentence_with_blank": "Kết quả của 51 + 24 là _________.",
+        "correct_word": "75",
+        "first_letter_hint": "7"
+      },
+      {
+        "sentence_with_blank": "Kết quả của 30 + 60 là _________.",
+        "correct_word": "90",
+        "first_letter_hint": "9"
+      },
+      {
+        "sentence_with_blank": "Kết quả của 15 + 43 là _________.",
+        "correct_word": "58",
+        "first_letter_hint": "5"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "79 / bằng / 45 / cộng / 34 / .",
+        "correct_sentence": "45 cộng 34 bằng 79."
+      },
+      {
+        "scrambled_text": "80 / bằng / 50 / cộng / 30 / .",
+        "correct_sentence": "50 cộng 30 bằng 80."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập đọc hiểu / lời văn (Toán 1)",
+        "passage_text": "Thùng thứ nhất đựng 32 quả cam, thùng thứ hai đựng 26 quả cam.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Cả hai thùng đựng tất cả bao nhiêu quả cam?",
+            "answer": "58 quả cam (32 + 26 = 58)."
+          },
+          {
+            "id": 2,
+            "question": "Viết phép tính đúng.",
+            "answer": "32 + 26 = 58."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|1|Tuần 30: Phép trừ không nhớ trong phạm vi 100": {
+    "tracing_pool": [
+      {
+        "word": "Ghi nhớ 1",
+        "phonetic": "",
+        "meaning_vi": "Đọc kỹ đề bài trước khi khoanh hoặc điền số",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 2",
+        "phonetic": "",
+        "meaning_vi": "Viết chữ và số rõ ràng, thẳng hàng, sạch đẹp",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 3",
+        "phonetic": "",
+        "meaning_vi": "Tính nhẩm cẩn thận và kiểm tra lại kết quả",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 4",
+        "phonetic": "",
+        "meaning_vi": "Hoàn thành đủ cả phần Trắc nghiệm và Tự luận",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "67 - 24 =",
+        "a": "43"
+      },
+      {
+        "q": "89 - 52 =",
+        "a": "37"
+      },
+      {
+        "q": "90 - 30 =",
+        "a": "60"
+      },
+      {
+        "q": "58 - 18 =",
+        "a": "40"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Kết quả của phép tính 78 - 35 là:",
+        "options": [
+          "43",
+          "42",
+          "53",
+          "33"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "78 - 35 = 43."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 96 - 42 là:",
+        "options": [
+          "54",
+          "44",
+          "52",
+          "64"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "96 - 42 = 54."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 80 - 50 là:",
+        "options": [
+          "30",
+          "40",
+          "20",
+          "35"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "80 - 50 = 30."
+      },
+      {
+        "question_stem": "Cửa hàng có 65 quả bóng bay, đã bán đi 23 quả. Còn lại:",
+        "options": [
+          "42 quả bóng",
+          "43 quả bóng",
+          "32 quả bóng",
+          "88 quả bóng"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "65 - 23 = 42."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Kết quả của 76 - 24 là _________.",
+        "correct_word": "52",
+        "first_letter_hint": "5"
+      },
+      {
+        "sentence_with_blank": "Kết quả của 85 - 41 là _________.",
+        "correct_word": "44",
+        "first_letter_hint": "4"
+      },
+      {
+        "sentence_with_blank": "Kết quả của 99 - 55 là _________.",
+        "correct_word": "44",
+        "first_letter_hint": "4"
+      },
+      {
+        "sentence_with_blank": "Kết quả của 60 - 20 là _________.",
+        "correct_word": "40",
+        "first_letter_hint": "4"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "42 / bằng / 65 / trừ / 23 / .",
+        "correct_sentence": "65 trừ 23 bằng 42."
+      },
+      {
+        "scrambled_text": "50 / bằng / 80 / trừ / 30 / .",
+        "correct_sentence": "80 trừ 30 bằng 50."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập đọc hiểu / lời văn (Toán 1)",
+        "passage_text": "Trên giá sách có 48 quyển truyện tranh. Các bạn học sinh đã mượn đi 16 quyển.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Trên giá sách còn lại bao nhiêu quyển truyện?",
+            "answer": "32 quyển truyện (48 - 16 = 32)."
+          },
+          {
+            "id": 2,
+            "question": "Viết phép tính đúng.",
+            "answer": "48 - 16 = 32."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|1|Tuần 33: Độ dài xăng-ti-mét (cm), Xem giờ đúng & Lịch tuần lễ": {
+    "tracing_pool": [
+      {
+        "word": "Ghi nhớ 1",
+        "phonetic": "",
+        "meaning_vi": "Đọc kỹ đề bài trước khi khoanh hoặc điền số",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 2",
+        "phonetic": "",
+        "meaning_vi": "Viết chữ và số rõ ràng, thẳng hàng, sạch đẹp",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 3",
+        "phonetic": "",
+        "meaning_vi": "Tính nhẩm cẩn thận và kiểm tra lại kết quả",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 4",
+        "phonetic": "",
+        "meaning_vi": "Hoàn thành đủ cả phần Trắc nghiệm và Tự luận",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "1 tuần lễ",
+        "a": "7 ngày"
+      },
+      {
+        "q": "Kim dài chỉ số 12",
+        "a": "giờ đúng"
+      },
+      {
+        "q": "Hôm qua của Thứ Năm",
+        "a": "Thứ Tư"
+      },
+      {
+        "q": "15 cm + 20 cm",
+        "a": "35 cm"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Đơn vị đo độ dài học ở Lớp 1 viết tắt là:",
+        "options": [
+          "cm (xăng-ti-mét)",
+          "kg",
+          "lít",
+          "giờ"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Xăng-ti-mét viết tắt là cm."
+      },
+      {
+        "question_stem": "Đoạn thẳng AB dài 12 cm, đoạn thẳng BC dài 6 cm. Cả hai đoạn dài:",
+        "options": [
+          "18 cm",
+          "6 cm",
+          "16 cm",
+          "20 cm"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "12 + 6 = 18 cm."
+      },
+      {
+        "question_stem": "Hôm nay là Thứ Tư, vậy ngày mai là:",
+        "options": [
+          "Thứ Năm",
+          "Thứ Ba",
+          "Thứ Sáu",
+          "Thứ Hai"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Sau Thứ Tư là Thứ Năm."
+      },
+      {
+        "question_stem": "Kim ngắn chỉ số 7, kim dài chỉ số 12. Đồng hồ chỉ:",
+        "options": [
+          "7 giờ đúng",
+          "12 giờ đúng",
+          "6 giờ đúng",
+          "8 giờ đúng"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Kim dài chỉ số 12 là giờ đúng."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Một tuần lễ có _________ ngày.",
+        "correct_word": "7",
+        "first_letter_hint": "7"
+      },
+      {
+        "sentence_with_blank": "Hôm nay là Thứ Hai, ngày mai là Thứ _________.",
+        "correct_word": "Ba",
+        "first_letter_hint": "B"
+      },
+      {
+        "sentence_with_blank": "25 cm - 10 cm = _________ cm.",
+        "correct_word": "15",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Kim ngắn chỉ số 9, kim dài chỉ số 12 là _________ giờ.",
+        "correct_word": "9",
+        "first_letter_hint": "9"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "7 ngày / Một tuần lễ / có / .",
+        "correct_sentence": "Một tuần lễ có 7 ngày."
+      },
+      {
+        "scrambled_text": "30 cm / bằng / 18 cm + 12 cm / .",
+        "correct_sentence": "18 cm + 12 cm bằng 30 cm."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập đọc hiểu / lời văn (Toán 1)",
+        "passage_text": "Mỗi sáng, bé Minh thức dậy lúc 6 giờ đúng và đi học lúc 7 giờ đúng từ Thứ Hai đến Thứ Sáu.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Bé Minh thức dậy lúc mấy giờ?",
+            "answer": "6 giờ đúng."
+          },
+          {
+            "id": 2,
+            "question": "Mỗi tuần bé Minh đi học mấy ngày?",
+            "answer": "5 ngày (từ Thứ Hai đến Thứ Sáu)."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Việt Tiểu Học (Kết Nối Tri Thức)|1|Tuần 2: Làm quen nguyên âm a, o, ô, ơ, e, ê & Dấu thanh": {
+    "tracing_pool": [
+      {
+        "word": "Ghi nhớ 1",
+        "phonetic": "",
+        "meaning_vi": "Đọc kỹ đề bài trước khi khoanh hoặc điền số",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Ghi nhớ 2",
+        "phonetic": "",
+        "meaning_vi": "Viết chữ và số rõ ràng, thẳng hàng, sạch đẹp",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Ghi nhớ 3",
+        "phonetic": "",
+        "meaning_vi": "Tính nhẩm cẩn thận và kiểm tra lại kết quả",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Ghi nhớ 4",
+        "phonetic": "",
+        "meaning_vi": "Hoàn thành đủ cả phần Trắc nghiệm và Tự luận",
+        "image_keyword": "book"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "bà",
+        "a": "thanh huyền"
+      },
+      {
+        "q": "cá",
+        "a": "thanh sắc"
+      },
+      {
+        "q": "cỏ",
+        "a": "thanh hỏi"
+      },
+      {
+        "q": "cọ",
+        "a": "thanh nặng"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Tiếng 'bà' có thanh gì?",
+        "options": [
+          "Thanh huyền",
+          "Thanh sắc",
+          "Thanh hỏi",
+          "Thanh ngã"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Dấu huyền trên chữ a."
+      },
+      {
+        "question_stem": "Tiếng 'cá' có thanh gì?",
+        "options": [
+          "Thanh sắc",
+          "Thanh huyền",
+          "Thanh nặng",
+          "Thanh hỏi"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Dấu sắc trên chữ a."
+      },
+      {
+        "question_stem": "Trong các tiếng sau, tiếng nào có âm 'ô'?",
+        "options": [
+          "cô",
+          "ca",
+          "co",
+          "cơ"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'Cô' chứa nguyên âm ô."
+      },
+      {
+        "question_stem": "Tiếng 'bể' có thanh gì?",
+        "options": [
+          "Thanh hỏi",
+          "Thanh ngã",
+          "Thanh sắc",
+          "Thanh nặng"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'Bể' mang dấu hỏi."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Tiếng 'bố' mang thanh _________.",
+        "correct_word": "sắc",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "Tiếng 'mẹ' mang thanh _________.",
+        "correct_word": "nặng",
+        "first_letter_hint": "n"
+      },
+      {
+        "sentence_with_blank": "Tiếng 'vở' mang thanh _________.",
+        "correct_word": "hỏi",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "Tiếng 'gỗ' mang thanh _________.",
+        "correct_word": "ngã",
+        "first_letter_hint": "n"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "bế / Mẹ / bé / .",
+        "correct_sentence": "Mẹ bế bé."
+      },
+      {
+        "scrambled_text": "cá / Bố / câu / .",
+        "correct_sentence": "Bố câu cá."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập đọc hiểu / lời văn (Tiếng Việt 1)",
+        "passage_text": "Bà cho bé quả na chín. Bé khoanh tay nói cảm ơn bà.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Bà cho bé quả gì?",
+            "answer": "Quả na chín."
+          },
+          {
+            "id": 2,
+            "question": "Bé làm gì khi nhận quả từ bà?",
+            "answer": "Bé khoanh tay nói cảm ơn bà."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Việt Tiểu Học (Kết Nối Tri Thức)|1|Tuần 5: Âm đầu b, c, d, đ, h, l, m, n & Ghép tiếng đơn giản": {
+    "tracing_pool": [
+      {
+        "word": "Ghi nhớ 1",
+        "phonetic": "",
+        "meaning_vi": "Đọc kỹ đề bài trước khi khoanh hoặc điền số",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Ghi nhớ 2",
+        "phonetic": "",
+        "meaning_vi": "Viết chữ và số rõ ràng, thẳng hàng, sạch đẹp",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Ghi nhớ 3",
+        "phonetic": "",
+        "meaning_vi": "Tính nhẩm cẩn thận và kiểm tra lại kết quả",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Ghi nhớ 4",
+        "phonetic": "",
+        "meaning_vi": "Hoàn thành đủ cả phần Trắc nghiệm và Tự luận",
+        "image_keyword": "book"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "lá cờ",
+        "a": "màu đỏ sao vàng"
+      },
+      {
+        "q": "con bò",
+        "a": "ăn cỏ ngoài đồng"
+      },
+      {
+        "q": "cá mè",
+        "a": "bơi dưới ao"
+      },
+      {
+        "q": "hoa lan",
+        "a": "nở thơm ngát"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Từ nào dưới đây viết ĐÚNG chính tả?",
+        "options": [
+          "lá cờ",
+          "ná cờ",
+          "lá cò",
+          "lã cờ"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Viết đúng là 'lá cờ'."
+      },
+      {
+        "question_stem": "Tiếng 'mẹ' có âm đầu là gì?",
+        "options": [
+          "m",
+          "e",
+          "n",
+          "b"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Âm đầu là m, vần là e."
+      },
+      {
+        "question_stem": "Từ nào chỉ con vật biết bay?",
+        "options": [
+          "chim sẻ",
+          "con cá",
+          "con rùa",
+          "con mèo"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chim sẻ biết bay."
+      },
+      {
+        "question_stem": "Trong câu 'Bố đi làm', tiếng có âm đầu 'đ' là:",
+        "options": [
+          "đi",
+          "bố",
+          "làm",
+          "không có"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Tiếng 'đi' có âm đầu đ."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Điền l hoặc n: Quả _________ chín ngọt.",
+        "correct_word": "na",
+        "first_letter_hint": "n"
+      },
+      {
+        "sentence_with_blank": "Điền d hoặc đ: Cánh _________ xanh.",
+        "correct_word": "đồng",
+        "first_letter_hint": "đ"
+      },
+      {
+        "sentence_with_blank": "Điền m hoặc n: Con _________ bắt chuột.",
+        "correct_word": "mèo",
+        "first_letter_hint": "m"
+      },
+      {
+        "sentence_with_blank": "Bé rất yêu quý bố _________.",
+        "correct_word": "mẹ",
+        "first_letter_hint": "m"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "đỏ / Lá cờ / thắm / .",
+        "correct_sentence": "Lá cờ đỏ thắm."
+      },
+      {
+        "scrambled_text": "bơi / Đàn cá / dưới ao / .",
+        "correct_sentence": "Đàn cá bơi dưới ao."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập đọc hiểu / lời văn (Tiếng Việt 1)",
+        "passage_text": "Nhà bà có vườn na và giàn mướp xanh mát. Hè về, bé thích theo bà ra vườn hái quả.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Vườn nhà bà trồng những cây gì?",
+            "answer": "Cây na và giàn mướp."
+          },
+          {
+            "id": 2,
+            "question": "Mùa hè bé thích làm gì cùng bà?",
+            "answer": "Theo bà ra vườn hái quả."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Việt Tiểu Học (Kết Nối Tri Thức)|1|Tuần 8: Quy tắc g/gh, ng/ngh & Âm ghép ch, tr, kh, nh, ph, th": {
+    "tracing_pool": [
+      {
+        "word": "Ghi nhớ 1",
+        "phonetic": "",
+        "meaning_vi": "Đọc kỹ đề bài trước khi khoanh hoặc điền số",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Ghi nhớ 2",
+        "phonetic": "",
+        "meaning_vi": "Viết chữ và số rõ ràng, thẳng hàng, sạch đẹp",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Ghi nhớ 3",
+        "phonetic": "",
+        "meaning_vi": "Tính nhẩm cẩn thận và kiểm tra lại kết quả",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Ghi nhớ 4",
+        "phonetic": "",
+        "meaning_vi": "Hoàn thành đủ cả phần Trắc nghiệm và Tự luận",
+        "image_keyword": "book"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "gh đứng trước",
+        "a": "e, ê, i (ghế, ghi)"
+      },
+      {
+        "q": "ngh đứng trước",
+        "a": "e, ê, i (nghe, nghĩ)"
+      },
+      {
+        "q": "k đứng trước",
+        "a": "e, ê, i (kẻ, kiến)"
+      },
+      {
+        "q": "c, g, ng đứng trước",
+        "a": "a, o, ô, ơ, u, ư"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Điền g hay gh: 'con ...à mái'?",
+        "options": [
+          "gà",
+          "ghà",
+          "gàh",
+          "ghả"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Trước a, o, ô, ơ, u, ư dùng 'g'."
+      },
+      {
+        "question_stem": "Điền ng hay ngh: 'lắng ...e'?",
+        "options": [
+          "nghe",
+          "nge",
+          "ngê",
+          "ngẽ"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Trước e, ê, i dùng 'ngh'."
+      },
+      {
+        "question_stem": "Từ nào có âm đầu 'ch'?",
+        "options": [
+          "chú chim",
+          "con trâu",
+          "trăng tròn",
+          "tre xanh"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'Chú chim' có âm đầu ch."
+      },
+      {
+        "question_stem": "Từ nào viết ĐÚNG chính tả?",
+        "options": [
+          "ghi nhớ",
+          "gi nhớ",
+          "gì nhớ",
+          "ghì nhớ"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "gh đứng trước i -> ghi nhớ."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Điền g hoặc gh: Cái _________ gỗ.",
+        "correct_word": "ghế",
+        "first_letter_hint": "g"
+      },
+      {
+        "sentence_with_blank": "Điền ng hoặc ngh: Củ _________ vàng.",
+        "correct_word": "nghệ",
+        "first_letter_hint": "n"
+      },
+      {
+        "sentence_with_blank": "Điền c hoặc k: Con _________ đang tha mồi.",
+        "correct_word": "kiến",
+        "first_letter_hint": "k"
+      },
+      {
+        "sentence_with_blank": "Điền ch hoặc tr: Bầu _________ trong xanh.",
+        "correct_word": "trời",
+        "first_letter_hint": "t"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "nghe / Bé / kể chuyện / bà / .",
+        "correct_sentence": "Bé nghe bà kể chuyện."
+      },
+      {
+        "scrambled_text": "ghế / Em / ngay ngắn / ngồi / trên / .",
+        "correct_sentence": "Em ngồi ngay ngắn trên ghế."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập đọc hiểu / lời văn (Tiếng Việt 1)",
+        "passage_text": "Chiều thứ Bảy, cả nhà quây quần bên mâm cơm ấm cúng. Bé kể cho ông bà nghe chuyện vui ở trường.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Chiều thứ Bảy cả nhà làm gì?",
+            "answer": "Quây quần bên mâm cơm ấm cúng."
+          },
+          {
+            "id": 2,
+            "question": "Bé kể cho ông bà nghe điều gì?",
+            "answer": "Chuyện vui ở trường."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Việt Tiểu Học (Kết Nối Tri Thức)|1|Tuần 13: Vần có âm cuối n, t, m, p (an, at, am, ap, ân, ât)": {
+    "tracing_pool": [
+      {
+        "word": "Ghi nhớ 1",
+        "phonetic": "",
+        "meaning_vi": "Đọc kỹ đề bài trước khi khoanh hoặc điền số",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Ghi nhớ 2",
+        "phonetic": "",
+        "meaning_vi": "Viết chữ và số rõ ràng, thẳng hàng, sạch đẹp",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Ghi nhớ 3",
+        "phonetic": "",
+        "meaning_vi": "Tính nhẩm cẩn thận và kiểm tra lại kết quả",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Ghi nhớ 4",
+        "phonetic": "",
+        "meaning_vi": "Hoàn thành đủ cả phần Trắc nghiệm và Tự luận",
+        "image_keyword": "book"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "vần an",
+        "a": "cái bàn, bạn thân"
+      },
+      {
+        "q": "vần at",
+        "a": "ca hát, bãi cát"
+      },
+      {
+        "q": "vần am",
+        "a": "quả cam, chăm làm"
+      },
+      {
+        "q": "vần ap",
+        "a": "xe đạp, tháp rùa"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Tiếng 'bàn' có vần gì?",
+        "options": [
+          "an",
+          "at",
+          "am",
+          "ap"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "b + an + huyền = bàn."
+      },
+      {
+        "question_stem": "Từ nào có tiếng chứa vần 'ât'?",
+        "options": [
+          "mặt đất",
+          "bàn học",
+          "cam sành",
+          "xe đạp"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Đất = đ + ât + sắc."
+      },
+      {
+        "question_stem": "Từ nào viết ĐÚNG chính tả?",
+        "options": [
+          "cẩn thận",
+          "cẩn thặn",
+          "cẫn thận",
+          "cần thận"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Viết đúng là 'cẩn thận'."
+      },
+      {
+        "question_stem": "Trong câu 'Bé tập hát', tiếng có vần 'âp' là:",
+        "options": [
+          "tập",
+          "bé",
+          "hát",
+          "không có"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "t + âp + nặng = tập."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Em đi _________ bằng xe đạp.",
+        "correct_word": "học",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "Bố mua cho em quả _________ ngọt.",
+        "correct_word": "cam",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "Trên sân khấu, các bạn đang ca _________.",
+        "correct_word": "hát",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "Học sinh cần làm bài thật cẩn _________.",
+        "correct_word": "thận",
+        "first_letter_hint": "t"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "rất / Bạn Lan / hay / hát / .",
+        "correct_sentence": "Bạn Lan hát rất hay."
+      },
+      {
+        "scrambled_text": "sạch đẹp / Bàn học / gọn gàng / của em / .",
+        "correct_sentence": "Bàn học của em gọn gàng sạch đẹp."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập đọc hiểu / lời văn (Tiếng Việt 1)",
+        "passage_text": "Mặt trời vừa lên, các bạn nhỏ đã có mặt ở sân trường. Bạn nào cũng mặc đồng phục gọn gàng, sạch sẽ.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Các bạn nhỏ có mặt ở sân trường khi nào?",
+            "answer": "Khi mặt trời vừa lên."
+          },
+          {
+            "id": 2,
+            "question": "Trang phục của các bạn như thế nào?",
+            "answer": "Gọn gàng, sạch sẽ."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Việt Tiểu Học (Kết Nối Tri Thức)|1|Tuần 16: Vần có âm cuối ng, c, nh, ch (ang, ac, anh, ach)": {
+    "tracing_pool": [
+      {
+        "word": "Ghi nhớ 1",
+        "phonetic": "",
+        "meaning_vi": "Đọc kỹ đề bài trước khi khoanh hoặc điền số",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Ghi nhớ 2",
+        "phonetic": "",
+        "meaning_vi": "Viết chữ và số rõ ràng, thẳng hàng, sạch đẹp",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Ghi nhớ 3",
+        "phonetic": "",
+        "meaning_vi": "Tính nhẩm cẩn thận và kiểm tra lại kết quả",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Ghi nhớ 4",
+        "phonetic": "",
+        "meaning_vi": "Hoàn thành đủ cả phần Trắc nghiệm và Tự luận",
+        "image_keyword": "book"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "vần ang",
+        "a": "ánh sáng, làng quê"
+      },
+      {
+        "q": "vần anh",
+        "a": "bầu trời xanh, bánh chưng"
+      },
+      {
+        "q": "vần ach",
+        "a": "quyển sách, sạch sẽ"
+      },
+      {
+        "q": "vần ông",
+        "a": "bông hồng, dòng sông"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Tiếng 'sách' chứa vần gì?",
+        "options": [
+          "ach",
+          "anh",
+          "ac",
+          "ang"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "s + ach + sắc = sách."
+      },
+      {
+        "question_stem": "Từ nào có tiếng chứa vần 'anh'?",
+        "options": [
+          "cành chanh",
+          "bông hồng",
+          "con công",
+          "đồng hồ"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cành, chanh đều có vần anh."
+      },
+      {
+        "question_stem": "Từ nào viết ĐÚNG chính tả?",
+        "options": [
+          "sạch sẽ",
+          "sạch sẻ",
+          "xạch sẽ",
+          "xạch sẻ"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Viết đúng là 'sạch sẽ'."
+      },
+      {
+        "question_stem": "Đồ vật nào dùng để đọc mỗi ngày?",
+        "options": [
+          "quyển sách",
+          "cái chổi",
+          "đôi dép",
+          "cái nồi"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Quyển sách dùng để đọc."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Bé rất thích đọc quyển _________ hay.",
+        "correct_word": "sách",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "Bầu trời mùa thu _________ ngắt.",
+        "correct_word": "xanh",
+        "first_letter_hint": "x"
+      },
+      {
+        "sentence_with_blank": "Ánh nắng _________ rực rỡ.",
+        "correct_word": "vàng",
+        "first_letter_hint": "v"
+      },
+      {
+        "sentence_with_blank": "Nhà cửa luôn được quét dọn sạch _________.",
+        "correct_word": "sẽ",
+        "first_letter_hint": "s"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "giữ gìn / Em / sách vở / sạch đẹp / .",
+        "correct_sentence": "Em giữ gìn sách vở sạch đẹp."
+      },
+      {
+        "scrambled_text": "xanh / Dòng sông / chảy / hiền hòa / .",
+        "correct_sentence": "Dòng sông xanh chảy hiền hòa."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập đọc hiểu / lời văn (Tiếng Việt 1)",
+        "passage_text": "Trong thư viện trường có rất nhiều sách truyện tranh hay. Giờ ra chơi, Lan và Minh thường vào đọc sách rất chăm chú.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Thư viện trường có gì?",
+            "answer": "Rất nhiều sách truyện tranh hay."
+          },
+          {
+            "id": 2,
+            "question": "Lan và Minh thường vào thư viện lúc nào?",
+            "answer": "Vào giờ ra chơi."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Việt Tiểu Học (Kết Nối Tri Thức)|1|Tuần 21: Vần có âm đệm u/o (oa, oe, uy, uân, uyên)": {
+    "tracing_pool": [
+      {
+        "word": "Ghi nhớ 1",
+        "phonetic": "",
+        "meaning_vi": "Đọc kỹ đề bài trước khi khoanh hoặc điền số",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Ghi nhớ 2",
+        "phonetic": "",
+        "meaning_vi": "Viết chữ và số rõ ràng, thẳng hàng, sạch đẹp",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Ghi nhớ 3",
+        "phonetic": "",
+        "meaning_vi": "Tính nhẩm cẩn thận và kiểm tra lại kết quả",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Ghi nhớ 4",
+        "phonetic": "",
+        "meaning_vi": "Hoàn thành đủ cả phần Trắc nghiệm và Tự luận",
+        "image_keyword": "book"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "vần oa",
+        "a": "bông hoa, họa sĩ"
+      },
+      {
+        "q": "vần oe",
+        "a": "khỏe mạnh, chim chích chòe"
+      },
+      {
+        "q": "vần uân",
+        "a": "mùa xuân, tuần lễ"
+      },
+      {
+        "q": "vần uyên",
+        "a": "con thuyền, kể chuyện"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Từ nào chứa vần 'oa'?",
+        "options": [
+          "bông hoa",
+          "cây tre",
+          "quả cam",
+          "bút mực"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hoa = h + oa."
+      },
+      {
+        "question_stem": "Từ nào chứa vần 'uân'?",
+        "options": [
+          "mùa xuân",
+          "mùa thu",
+          "mùa hè",
+          "mùa đông"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Xuân = x + uân."
+      },
+      {
+        "question_stem": "Từ nào viết ĐÚNG chính tả?",
+        "options": [
+          "khỏe mạnh",
+          "khẻo mạnh",
+          "khỏe mạh",
+          "khõe mạnh"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Viết đúng là 'khỏe mạnh'."
+      },
+      {
+        "question_stem": "Trong câu 'Chim oanh hót líu lo', tiếng có vần 'oanh' là:",
+        "options": [
+          "oanh",
+          "chim",
+          "hót",
+          "líu"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Tiếng 'oanh' có vần oanh."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Mùa _________ về trăm hoa đua nở.",
+        "correct_word": "xuân",
+        "first_letter_hint": "x"
+      },
+      {
+        "sentence_with_blank": "Tập thể dục giúp em luôn _________ mạnh.",
+        "correct_word": "khỏe",
+        "first_letter_hint": "k"
+      },
+      {
+        "sentence_with_blank": "Con _________ lướt nhẹ trên mặt sông.",
+        "correct_word": "thuyền",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "Bé thích nghe bà kể _________ cổ tích.",
+        "correct_word": "chuyện",
+        "first_letter_hint": "c"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "nở rộ / Hoa đào / vào / mùa xuân / .",
+        "correct_sentence": "Hoa đào nở rộ vào mùa xuân."
+      },
+      {
+        "scrambled_text": "rất / Em / vẽ tranh / thích / .",
+        "correct_sentence": "Em rất thích vẽ tranh."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập đọc hiểu / lời văn (Tiếng Việt 1)",
+        "passage_text": "Mùa xuân đến, hoa đào hồng thắm nở rực rỡ khắp sân vườn. Đàn chim én bay lượn ríu rít báo hiệu năm mới đã về.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Loài hoa nào nở vào mùa xuân trong đoạn văn?",
+            "answer": "Hoa đào hồng thắm."
+          },
+          {
+            "id": 2,
+            "question": "Loài chim nào báo hiệu năm mới về?",
+            "answer": "Đàn chim én."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Việt Tiểu Học (Kết Nối Tri Thức)|1|Tuần 24: Luyện đọc hiểu & Mở rộng vốn từ Gia đình": {
+    "tracing_pool": [
+      {
+        "word": "Ghi nhớ 1",
+        "phonetic": "",
+        "meaning_vi": "Đọc kỹ đề bài trước khi khoanh hoặc điền số",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Ghi nhớ 2",
+        "phonetic": "",
+        "meaning_vi": "Viết chữ và số rõ ràng, thẳng hàng, sạch đẹp",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Ghi nhớ 3",
+        "phonetic": "",
+        "meaning_vi": "Tính nhẩm cẩn thận và kiểm tra lại kết quả",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Ghi nhớ 4",
+        "phonetic": "",
+        "meaning_vi": "Hoàn thành đủ cả phần Trắc nghiệm và Tự luận",
+        "image_keyword": "book"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "ông bà",
+        "a": "yêu quý, kể chuyện cho cháu"
+      },
+      {
+        "q": "bố mẹ",
+        "a": "chăm sóc, nuôi dạy con"
+      },
+      {
+        "q": "anh chị em",
+        "a": "hòa thuận, nhường nhịn nhau"
+      },
+      {
+        "q": "lễ phép",
+        "a": "chào hỏi, cảm ơn, xin lỗi"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Từ nào chỉ người thân trong gia đình?",
+        "options": [
+          "ông bà",
+          "cái bảng",
+          "xe buýt",
+          "bông hoa"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Ông bà là người thân."
+      },
+      {
+        "question_stem": "Khi nhận quà từ người lớn, bé nên làm gì?",
+        "options": [
+          "Đưa hai tay nhận và nói lời cảm ơn",
+          "Cầm một tay rồi chạy đi",
+          "Không nói gì",
+          "Bỏ xuống đất"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Lễ phép nhận bằng hai tay và cảm ơn."
+      },
+      {
+        "question_stem": "Từ nào viết ĐÚNG chính tả?",
+        "options": [
+          "yêu thương",
+          "iêu thương",
+          "yêu thươg",
+          "iu thương"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Viết đúng là 'yêu thương'."
+      },
+      {
+        "question_stem": "Câu nào thể hiện tình cảm yêu thương gia đình?",
+        "options": [
+          "Em luôn giúp đỡ mẹ quét nhà.",
+          "Em vứt đồ chơi bừa bãi.",
+          "Em không nghe lời bố.",
+          "Em hay cãi nhau với em."
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Giúp đỡ mẹ thể hiện lòng hiếu thảo."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Em luôn biết _________ đỡ bố mẹ việc nhà.",
+        "correct_word": "giúp",
+        "first_letter_hint": "g"
+      },
+      {
+        "sentence_with_blank": "Khi mắc lỗi, em mạnh dạn nói lời xin _________.",
+        "correct_word": "lỗi",
+        "first_letter_hint": "l"
+      },
+      {
+        "sentence_with_blank": "Cả nhà em sống rất _________ thuận.",
+        "correct_word": "hòa",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "Em rất yêu quý ông _________ và bố mẹ.",
+        "correct_word": "bà",
+        "first_letter_hint": "b"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "yêu thương / Cả nhà / nhau / rất / .",
+        "correct_sentence": "Cả nhà rất yêu thương nhau."
+      },
+      {
+        "scrambled_text": "giúp mẹ / Em / quét nhà / sạch sẽ / .",
+        "correct_sentence": "Em giúp mẹ quét nhà sạch sẽ."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập đọc hiểu / lời văn (Tiếng Việt 1)",
+        "passage_text": "Buổi tối, sau khi làm xong bài tập, bé Hà giúp mẹ gấp quần áo và sắp xếp lại góc học tập gọn gàng. Mẹ xoa đầu khen Hà thật ngoan.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Bé Hà đã giúp mẹ làm những việc gì?",
+            "answer": "Gấp quần áo và sắp xếp góc học tập gọn gàng."
+          },
+          {
+            "id": 2,
+            "question": "Thái độ của mẹ khi thấy Hà chăm ngoan như thế nào?",
+            "answer": "Mẹ xoa đầu khen Hà thật ngoan."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Việt Tiểu Học (Kết Nối Tri Thức)|1|Tuần 28: Mở rộng vốn từ Trường học & Thầy cô bạn bè": {
+    "tracing_pool": [
+      {
+        "word": "Ghi nhớ 1",
+        "phonetic": "",
+        "meaning_vi": "Đọc kỹ đề bài trước khi khoanh hoặc điền số",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Ghi nhớ 2",
+        "phonetic": "",
+        "meaning_vi": "Viết chữ và số rõ ràng, thẳng hàng, sạch đẹp",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Ghi nhớ 3",
+        "phonetic": "",
+        "meaning_vi": "Tính nhẩm cẩn thận và kiểm tra lại kết quả",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Ghi nhớ 4",
+        "phonetic": "",
+        "meaning_vi": "Hoàn thành đủ cả phần Trắc nghiệm và Tự luận",
+        "image_keyword": "book"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "cô giáo",
+        "a": "ân cần giảng bài"
+      },
+      {
+        "q": "bạn bè",
+        "a": "đoàn kết, cùng nhau học tập"
+      },
+      {
+        "q": "sân trường",
+        "a": "rộng rãi, rợp bóng cây xanh"
+      },
+      {
+        "q": "thư viện",
+        "a": "nơi đọc sách và mượn truyện"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Ai là người dạy dỗ chúng em ở trường?",
+        "options": [
+          "Thầy cô giáo",
+          "Bác thợ mộc",
+          "Chú lái tàu",
+          "Bác nông dân"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Thầy cô giáo dạy dỗ học sinh."
+      },
+      {
+        "question_stem": "Khi gặp thầy cô ở sân trường, em cần làm gì?",
+        "options": [
+          "Khoanh tay lễ phép chào thầy cô",
+          "Quay mặt đi chỗ khác",
+          "Chạy thật nhanh qua",
+          "Đứng im không nói"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Học sinh cần lễ phép chào hỏi thầy cô."
+      },
+      {
+        "question_stem": "Từ nào chỉ đồ dùng học tập?",
+        "options": [
+          "thước kẻ",
+          "cái chảo",
+          "chiếc gối",
+          "cái xô"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Thước kẻ là đồ dùng học tập."
+      },
+      {
+        "question_stem": "Ở lớp, chúng em cần đối xử với bạn bè thế nào?",
+        "options": [
+          "Đoàn kết, giúp đỡ nhau cùng tiến bộ",
+          "Trêu chọc bạn",
+          "Không cho bạn mượn bút",
+          "Gây ồn ào"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cần đoàn kết và giúp đỡ bạn."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Ở trường, em luôn _________ nghe cô giáo giảng bài.",
+        "correct_word": "chăm chú",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "Chúng em giữ gìn lớp học luôn _________ đẹp.",
+        "correct_word": "sạch",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "Bạn Nam giúp bạn Minh giải bài _________ khó.",
+        "correct_word": "toán",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "Tiếng _________ trường vang lên báo giờ vào lớp.",
+        "correct_word": "trống",
+        "first_letter_hint": "t"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "kính yêu / Em / thầy cô / rất / giáo / .",
+        "correct_sentence": "Em rất kính yêu thầy cô giáo."
+      },
+      {
+        "scrambled_text": "cùng nhau / Các bạn / vui chơi / trên sân trường / .",
+        "correct_sentence": "Các bạn cùng nhau vui chơi trên sân trường."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập đọc hiểu / lời văn (Tiếng Việt 1)",
+        "passage_text": "Cô giáo lớp 1A rất hiền và luôn ân cần cầm tay nắn nót từng nét chữ cho chúng em. Ai cũng yêu quý cô và cố gắng viết chữ thật đẹp.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Cô giáo lớp 1A hướng dẫn học sinh điều gì?",
+            "answer": "Cầm tay nắn nót từng nét chữ cho học sinh."
+          },
+          {
+            "id": 2,
+            "question": "Các bạn học sinh thể hiện tình cảm với cô bằng cách nào?",
+            "answer": "Cố gắng viết chữ thật đẹp."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Việt Tiểu Học (Kết Nối Tri Thức)|1|Tuần 31: Thiên nhiên, Bốn mùa & Bảo vệ môi trường": {
+    "tracing_pool": [
+      {
+        "word": "Ghi nhớ 1",
+        "phonetic": "",
+        "meaning_vi": "Đọc kỹ đề bài trước khi khoanh hoặc điền số",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Ghi nhớ 2",
+        "phonetic": "",
+        "meaning_vi": "Viết chữ và số rõ ràng, thẳng hàng, sạch đẹp",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Ghi nhớ 3",
+        "phonetic": "",
+        "meaning_vi": "Tính nhẩm cẩn thận và kiểm tra lại kết quả",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Ghi nhớ 4",
+        "phonetic": "",
+        "meaning_vi": "Hoàn thành đủ cả phần Trắc nghiệm và Tự luận",
+        "image_keyword": "book"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Mùa hè",
+        "a": "nắng vàng, hoa phượng đỏ"
+      },
+      {
+        "q": "Mùa thu",
+        "a": "trời mát, lá vàng rơi"
+      },
+      {
+        "q": "Trồng cây xanh",
+        "a": "giúp không khí trong lành"
+      },
+      {
+        "q": "Tiết kiệm nước",
+        "a": "tắt vòi ngay sau khi rửa tay"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Hành động nào giúp bảo vệ môi trường?",
+        "options": [
+          "Bỏ rác đúng nơi quy định và trồng cây xanh",
+          "Vứt rác ra sân trường",
+          "Bẻ cành hái hoa công viên",
+          "Để nước chảy lãng phí"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Bỏ rác đúng nơi và trồng cây bảo vệ môi trường."
+      },
+      {
+        "question_stem": "Cây xanh mang lại lợi ích gì cho con người?",
+        "options": [
+          "Cho bóng mát, không khí trong lành và quả ngọt",
+          "Làm bẩn đường phố",
+          "Gây ồn ào",
+          "Không có ích gì"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cây xanh giúp điều hòa không khí và cho bóng mát."
+      },
+      {
+        "question_stem": "Từ nào chỉ hiện tượng thiên nhiên?",
+        "options": [
+          "mưa rào",
+          "cái cặp",
+          "bàn học",
+          "bút màu"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Mưa rào là hiện tượng thiên nhiên."
+      },
+      {
+        "question_stem": "Tiếng 'gió' viết đúng âm đầu là:",
+        "options": [
+          "gi",
+          "d",
+          "r",
+          "tr"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Viết đúng là 'gió'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Chúng em không vứt _________ bừa bãi ra đường.",
+        "correct_word": "rác",
+        "first_letter_hint": "r"
+      },
+      {
+        "sentence_with_blank": "Tưới _________ cho cây mỗi sáng giúp cây mau lớn.",
+        "correct_word": "nước",
+        "first_letter_hint": "n"
+      },
+      {
+        "sentence_with_blank": "Bầu trời sau cơn _________ thật trong xanh.",
+        "correct_word": "mưa",
+        "first_letter_hint": "m"
+      },
+      {
+        "sentence_with_blank": "Cầu vồng có _________ màu rực rỡ.",
+        "correct_word": "bảy",
+        "first_letter_hint": "b"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "bỏ rác / Hãy / quy định / đúng nơi / .",
+        "correct_sentence": "Hãy bỏ rác đúng nơi quy định."
+      },
+      {
+        "scrambled_text": "cho / Cây xanh / bóng mát / chúng em / .",
+        "correct_sentence": "Cây xanh cho chúng em bóng mát."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập đọc hiểu / lời văn (Tiếng Việt 1)",
+        "passage_text": "Chiều thứ Sáu, lớp 1B cùng nhau nhặt lá khô và tưới nước cho bồn hoa trước lớp. Nhờ vậy, góc sân trường lúc nào cũng xanh mát và sạch đẹp.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Lớp 1B đã làm gì vào chiều thứ Sáu?",
+            "answer": "Nhặt lá khô và tưới nước cho bồn hoa trước lớp."
+          },
+          {
+            "id": 2,
+            "question": "Kết quả của việc làm đó là gì?",
+            "answer": "Góc sân trường lúc nào cũng xanh mát và sạch đẹp."
+          }
+        ]
+      }
+    ]
+  },
+  "Tiếng Việt Tiểu Học (Kết Nối Tri Thức)|1|Tuần 34: Ôn tập tổng hợp cuối năm Lớp 1 (Đọc hiểu & Đặt câu)": {
+    "tracing_pool": [
+      {
+        "word": "Ghi nhớ 1",
+        "phonetic": "",
+        "meaning_vi": "Đọc kỹ đề bài trước khi khoanh hoặc điền số",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Ghi nhớ 2",
+        "phonetic": "",
+        "meaning_vi": "Viết chữ và số rõ ràng, thẳng hàng, sạch đẹp",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Ghi nhớ 3",
+        "phonetic": "",
+        "meaning_vi": "Tính nhẩm cẩn thận và kiểm tra lại kết quả",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Ghi nhớ 4",
+        "phonetic": "",
+        "meaning_vi": "Hoàn thành đủ cả phần Trắc nghiệm và Tự luận",
+        "image_keyword": "book"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Đầu câu",
+        "a": "phải viết hoa chữ cái đầu"
+      },
+      {
+        "q": "Cuối câu kể",
+        "a": "đặt dấu chấm (.)"
+      },
+      {
+        "q": "Cuối câu hỏi",
+        "a": "đặt dấu chấm hỏi (?)"
+      },
+      {
+        "q": "Tên riêng",
+        "a": "viết hoa chữ cái đầu mỗi tiếng"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Từ nào dưới đây viết ĐÚNG chính tả?",
+        "options": [
+          "rèn luyện",
+          "dèn luyện",
+          "rèn luyên",
+          "gièn luyện"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Viết đúng là 'rèn luyện'."
+      },
+      {
+        "question_stem": "Câu nào dưới đây có đủ ý và đúng chính tả?",
+        "options": [
+          "Em đã hoàn thành chương trình lớp 1.",
+          "Em đã hoàn thành lớp.",
+          "chương trình lớp 1 em.",
+          "em đi học lớp 1"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Đầu câu viết hoa, cuối câu có dấu chấm, đủ ý."
+      },
+      {
+        "question_stem": "Từ trái nghĩa với 'chăm chỉ' là:",
+        "options": [
+          "lười biếng",
+          "ngoan ngoãn",
+          "thật thà",
+          "vui vẻ"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chăm chỉ trái nghĩa lười biếng."
+      },
+      {
+        "question_stem": "Khi viết tên riêng của người, em cần nhớ quy tắc gì?",
+        "options": [
+          "Viết hoa chữ cái đầu mỗi tiếng",
+          "Viết thường tất cả",
+          "Không cần bỏ dấu",
+          "Viết liền không cách"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Tên riêng phải viết hoa chữ cái đầu mỗi tiếng."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Đầu câu văn ta phải viết _________.",
+        "correct_word": "hoa",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "Cuối câu hỏi ta dùng dấu _________ hỏi.",
+        "correct_word": "chấm",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "Nghỉ hè, em được bố mẹ cho về thăm _________ nội.",
+        "correct_word": "quê",
+        "first_letter_hint": "q"
+      },
+      {
+        "sentence_with_blank": "Em hứa sẽ luôn chăm ngoan, học _________.",
+        "correct_word": "giỏi",
+        "first_letter_hint": "g"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "chuẩn bị / Em / lên / lớp 2 / rất vui / .",
+        "correct_sentence": "Em rất vui chuẩn bị lên lớp 2."
+      },
+      {
+        "scrambled_text": "kì nghỉ hè / Chúc / thật vui vẻ / các bạn / .",
+        "correct_sentence": "Chúc các bạn kì nghỉ hè thật vui vẻ."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập đọc hiểu / lời văn (Tiếng Việt 1)",
+        "passage_text": "Vậy là một năm học lớp 1 đã trôi qua thật nhanh. Từ chỗ còn bỡ ngỡ cầm bút, nay bé đã đọc trôi chảy những câu chuyện hay và tự làm được nhiều bài toán thú vị.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Sau một năm học lớp 1, bé đã làm được những gì?",
+            "answer": "Đọc trôi chảy các câu chuyện hay và tự làm được nhiều bài toán thú vị."
+          },
+          {
+            "id": 2,
+            "question": "Tâm trạng của bé khi kết thúc năm học lớp 1 như thế nào?",
+            "answer": "Tự hào và vui vẻ vì đã trưởng thành hơn rất nhiều."
+          }
+        ]
+      }
+    ]
+  }
+}

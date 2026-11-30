@@ -1,0 +1,91 @@
+{% extends "auth/base_auth.html" %}
+{% block title %}Đăng ký Tài khoản Giáo viên | {{ brand_display }}{% endblock %}
+
+{% block content %}
+<div class="container" style="max-width: 540px;" x-data="{ showPw: false }">
+    <div class="card teacher-card">
+        <div class="card-body p-4 p-md-5 teacher-form">
+            <div class="text-center mb-4">
+                <span class="avatar avatar-lg bg-green-lt text-green rounded-circle mb-2">
+                    <i class="ti ti-user-plus fs-1"></i>
+                </span>
+                <h1 class="h2 fw-extrabold mb-1">Đăng ký Tài khoản Giáo viên</h1>
+                <p class="text-secondary mb-0" style="font-size: 0.98rem;">
+                    Đăng ký miễn phí để lưu bộ đề và tự động điền thông tin Trường/Lớp lên phiếu A4
+                </p>
+            </div>
+
+            {% if error %}
+            <div class="alert alert-danger fw-bold d-flex align-items-center gap-2 py-3" role="alert" style="font-size: 0.98rem;">
+                <i class="ti ti-alert-circle fs-2 flex-shrink-0"></i>
+                <div>{{ error }}</div>
+            </div>
+            {% endif %}
+
+            <form action="/register" method="post" autocomplete="on">
+                <div class="mb-3">
+                    <label class="form-label" for="reg-fullname">
+                        <i class="ti ti-user text-primary me-1"></i>1. Họ và tên Giáo viên <span class="text-danger">*</span>
+                    </label>
+                    <input id="reg-fullname" type="text" name="full_name" class="form-control"
+                        required autofocus value="{{ full_name or '' }}"
+                        placeholder="Ví dụ: Cô Nguyễn Thị Lan">
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label" for="reg-contact">
+                        <i class="ti ti-phone text-primary me-1"></i>2. Email hoặc Số điện thoại <span class="text-danger">*</span>
+                    </label>
+                    <input id="reg-contact" type="text" name="contact" class="form-control"
+                        required value="{{ contact or '' }}"
+                        placeholder="Ví dụ: colan@gmail.com hoặc 0912345678">
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label" for="reg-password">
+                        <i class="ti ti-lock text-primary me-1"></i>3. Mật khẩu (tối thiểu 6 ký tự) <span class="text-danger">*</span>
+                    </label>
+                    <div class="input-group pw-group">
+                        <input id="reg-password" :type="showPw ? 'text' : 'password'" name="password"
+                            class="form-control" required minlength="6" placeholder="Nhập mật khẩu dễ nhớ">
+                        <button type="button" class="btn btn-pw-toggle" @click="showPw = !showPw">
+                            <i class="ti me-1" :class="showPw ? 'ti-eye-off' : 'ti-eye'"></i>
+                            <span x-text="showPw ? 'Ẩn mật khẩu' : 'Hiện mật khẩu'">Hiện mật khẩu</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label" for="reg-school">
+                        <i class="ti ti-building-community text-primary me-1"></i>4. Tên Trường học (tự điền lên đề in A4)
+                    </label>
+                    <input id="reg-school" type="text" name="school_name" class="form-control"
+                        value="{{ school_name or '' }}"
+                        placeholder="Ví dụ: TRƯỜNG TIỂU HỌC ĐOÀN THỊ ĐIỂM">
+                </div>
+
+                <div class="mb-4 p-2 rounded bg-light border">
+                    <label class="form-check m-0 d-flex align-items-start gap-2" style="cursor: pointer;">
+                        <input id="reg-consent-pdpa" type="checkbox" name="consent_pdpa" value="1" class="form-check-input mt-1 flex-shrink-0" required checked>
+                        <span class="form-check-label small fw-semibold text-secondary" style="line-height: 1.45;">
+                            Tôi xác nhận đồng ý với <a href="/phap-ly#dieu-khoan" target="_blank" class="fw-bold text-primary">Điều khoản sử dụng</a> và <a href="/phap-ly#bao-mat" target="_blank" class="fw-bold text-primary">Chính sách bảo vệ dữ liệu cá nhân (Nghị định 13/2023/NĐ-CP)</a> của {{ brand_display }}.
+                        </span>
+                    </label>
+                </div>
+
+                <button type="submit" class="btn btn-success btn-lg w-100 fw-bold py-3" style="font-size: 1.08rem;">
+                    <i class="ti ti-check me-2"></i>HOÀN TẤT ĐĂNG KÝ
+                </button>
+            </form>
+
+            <div class="text-center mt-4 pt-3 border-top">
+                <span class="text-secondary" style="font-size: 0.98rem;">Đã có tài khoản?</span>
+                <a href="/login" class="fw-extrabold text-primary ms-1" style="font-size: 1.02rem;">
+                    Đăng nhập ngay →
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+

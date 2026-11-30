@@ -1,472 +1,155 @@
-/*
-   PHÔNG CHỮ CHO TIẾNG VIỆT:
-   'Segoe UI' KHÔNG có đủ dấu tiếng Việt (Ậ, Ớ, Ừ, ĐẬ...) và line-height rất chặt
-   nên dấu bị cắt/chen vào nhau. Be Vietnam Pro là font thiết kế riêng cho tiếng Việt,
-   được tải kèm Noto Sans để hiển thị tốt tiếng Nhật/Hàn/Trung.
-   Thứ tự: Be Vietnam Pro (Việt) -> Noto CJK -> Segoe UI/Roboto (dự phòng) -> sans-serif
-*/
-@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&display=swap');
-
 /* ==========================================================================
-   YÊU CẦU 1: KHÓA KHỔ GIẤY A4 Ở CẤP CAO NHẤT
-   --------------------------------------------------------------------------
-   - Lề in do @page quyết định DUY NHẤT (8mm trên/dưới, 10mm trái/phải).
-   - `.sheet` KHÔNG còn padding mm nào → lề in trên giấy thật = đúng @page,
-     không bị nhân đôi (trước đây @page margin:0 + .sheet padding 10mm/12mm).
-   - Chiều cao vùng in khả dụng = 297 - 8*2 = 281mm
-                                = 210 - 10*2 = 190mm
+   PRINT CORE CSS — ĐỊNH DẠNG CHUẨN KHỔ GIẤY A4 (PAPER-CSS) & BẢN IN VẬT LÝ
+   - Lề in chuẩn @page: 10mm bốn phía trên khổ giấy A4 dọc (210mm x 297mm).
+   - Chống mất nội dung (Anti-Truncation): KHÔNG dùng overflow:hidden trên .sheet.
+   - Hình chìm thông minh (.a4-watermark-layer): position:absolute; z-index:0;
+     tuyệt đối không chiếm diện tích dòng chảy hay đẩy rớt câu sang trang trắng.
    ========================================================================== */
-@page {
-    size: A4 portrait;
-    margin: 8mm 10mm;
-}
+@page { size: A4 portrait; margin: 10mm; }
 
-/* Biến số đo dùng chung cho Web Preview và Bản in (đồng bộ 100% chiều cao) */
 :root {
-    --a4-page-w: 210mm;
-    --a4-page-h: 297mm;
-    --a4-pad-x: 10mm;
-    /* 8mm trên/dưới của @page */
-    --a4-pad-y: 8mm;
-    /* = 190mm */
+    --a4-page-w: 210mm; --a4-page-h: 297mm;
+    --a4-pad-x: 10mm; --a4-pad-y: 10mm;
     --a4-content-w: calc(var(--a4-page-w) - var(--a4-pad-x) * 2);
-    /* = 281mm — chính là vùng in được thật trên giấy A4 */
     --a4-content-h: calc(var(--a4-page-h) - var(--a4-pad-y) * 2);
 }
 
-* {
-    box-sizing: border-box;
+* { box-sizing: border-box; }
+
+html, body {
+    margin: 0; padding: 0; width: 100%; overflow-x: hidden;
+    -webkit-text-size-adjust: 100%; font-synthesis: none;
+    -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
 }
 
-html,
-body {
-    margin: 0;
-    padding: 0;
-    width: 100%;
-    overflow-x: hidden;
-    font-family: 'Be Vietnam Pro', 'Noto Sans SC', 'Noto Sans JP', 'Noto Sans KR',
-        'Segoe UI', Roboto, Tahoma, sans-serif;
-    color: #111;
-    background: #cbd5e1;
-    -webkit-text-size-adjust: 100%;
-    /* Dấu tiếng Việt cần khoảng thở dọc >= 1.45 mới không chạm dòng trên/dưới */
-    line-height: 1.45;
-    font-synthesis: none;
-    -webkit-font-smoothing: antialiased;
-    text-rendering: optimizeLegibility;
-}
-
-body.eco-print-mode .sheet {
-    filter: grayscale(100%) contrast(125%);
-}
+body.eco-print-mode .sheet > .a4-body,
+body.eco-print-mode .sheet > .a4-footer-bar { filter: grayscale(100%) contrast(128%); }
 
 /* ==========================================================================
-   1. KHU VỰC ĐIỀU KHIỂN ĐÁP ỨNG MỌI MÀN HÌNH (PC, LAPTOP, TABLET, ĐIỆN THOẠI)
-   ========================================================================== */
-.no-print-toolbar {
-    background: #0f172a;
-    color: #fff;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
-    width: 100%;
-    position: relative;
-    z-index: 100;
-}
-
-.teacher-control-wrapper {
-    max-width: 1360px;
-    margin: 0 auto;
-    padding: 12px 16px 16px 16px;
-}
-
-/* Thanh trên cùng: Tên web & Tài khoản */
-.top-brand-bar {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    align-items: center;
-    padding-bottom: 10px;
-    margin-bottom: 12px;
-    border-bottom: 1px solid #334155;
-    gap: 10px;
-}
-
-.brand-logo-title {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 8px;
-    font-size: 16px;
-    font-weight: 800;
-    color: #38bdf8;
-}
-
-.brand-subtitle {
-    font-size: 13px;
-    color: #cbd5e1;
-    font-weight: 500;
-}
-
-/* Khung từng bước (Step Card) */
-.step-card {
-    background: #1e293b;
-    border: 1.5px solid #334155;
-    border-radius: 10px;
-    padding: 12px 14px;
-    margin-bottom: 12px;
-}
-
-.step-card:last-child {
-    margin-bottom: 0;
-}
-
-.step-header {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    margin-bottom: 10px;
-    font-size: 13.5px;
-    font-weight: 800;
-    color: #f8fafc;
-    text-transform: uppercase;
-    /* Chữ IN HOA + dấu tiếng Việt (BƯỚC, ĐỔI) cần line-height thoáng, 1.3 sẽ bị cắt */
-    line-height: 1.5;
-    padding-block: 2px;
-}
-
-/* ---------------------------------------------------------------------------
-   TABLER UI + FLOWBITE: header Bước 1 đóng vai trò nút thu gọn (Collapse)
-   --------------------------------------------------------------------------- */
-.step-header-toggle {
-    width: 100%;
-    background: transparent;
-    border: none;
-    font-family: inherit;
-    text-align: left;
-    cursor: pointer;
-    padding: 2px 0;
-    margin-bottom: 10px;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-}
-
-.step-header-toggle:focus-visible {
-    outline: 2px solid #38bdf8;
-    outline-offset: 3px;
-    border-radius: 6px;
-}
-
-.step-header-text {
-    flex: 1 1 auto;
-    min-width: 0;
-}
-
-/* Mũi tên chevron lượn xuống khi mở */
-.step-chevron {
-    width: 18px;
-    height: 18px;
-    flex: 0 0 auto;
-    color: #93c5fd;
-    transition: transform 0.22s ease;
-}
-
-.step-card.is-collapsed .step-chevron {
-    transform: rotate(-90deg);
-}
-
-/* Flowbite Accordion: thu gọn mượt phần thân */
-.step-body {
-    overflow: hidden;
-    max-height: 2000px;
-    opacity: 1;
-    transition: max-height 0.28s ease, opacity 0.22s ease, margin 0.22s ease;
-}
-
-.step-card.is-collapsed .step-body {
-    max-height: 0;
-    opacity: 0;
-    margin-top: 0;
-}
-
-
-.step-badge {
-    background: #0284c7;
-    color: #fff;
-    padding: 3px 9px;
-    border-radius: 6px;
-    font-size: 12.5px;
-    font-weight: 800;
-    white-space: nowrap;
-    /* Chữ IN HOA có dấu (BƯỚC) dễ bị xén trên/dưới nếu line-height quá chặt */
-    line-height: 1.5;
-    display: inline-block;
-}
-
-.step-badge.step-2 {
-    background: #059669;
-}
-
-.step-badge.step-3 {
-    background: #d97706;
-}
-
-/* Lưới các ô chọn bài học (Tự động co giãn theo màn hình) */
-.selectors-grid {
-    display: grid;
-    grid-template-columns: 1.05fr 1.55fr 1.35fr 1.85fr 1.8fr;
-    gap: 10px;
-    align-items: end;
-}
-
-.field-group {
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-    min-width: 0;
-}
-
-.field-label {
-    font-size: 13px;
-    font-weight: 700;
-    color: #e2e8f0;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-}
-
-/* Icon Lucide cạnh nhãn ô chọn */
-.field-icon {
-    width: 15px;
-    height: 15px;
-    flex: 0 0 auto;
-    color: #7dd3fc;
-    stroke-width: 2.4;
-}
-
-.field-label.highlight {
-    color: #fde047;
-}
-
-.field-label.highlight .field-icon {
-    color: #fde047;
-}
-
-/* Tabler form-select + phóng to cho giáo viên lớn tuổi */
-.field-select {
-    width: 100%;
-    min-height: 46px;
-    height: 46px;
-    padding: 8px 14px;
-    border-radius: 8px;
-    border: 1.5px solid #cbd5e1;
-    background-color: #ffffff;
-    color: #0f172a;
-    font-size: 16px;
-    font-weight: 700;
-    cursor: pointer;
-    text-overflow: ellipsis;
-    transition: border-color 0.15s ease, box-shadow 0.15s ease;
-}
-
-.field-select:focus {
-    outline: none;
-    border-color: #38bdf8;
-    box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.25);
-}
-
-.field-select.style-highlight {
-    border: 1.5px solid #38bdf8;
-    background-color: #f0f9ff;
-    color: #1e3a8a;
-}
-
-/* Hàng Bước 2 & Bước 3 */
-.actions-row {
-    display: grid;
-    grid-template-columns: 1fr 1.45fr;
-    gap: 12px;
-    align-items: stretch;
-}
-
-.toolbar-group {
-    display: flex;
-    gap: 8px;
-    align-items: center;
-    flex-wrap: wrap;
-}
-
-.btn-tool {
-    background: #3b82f6;
-    color: white;
-    border: 1.5px solid transparent;
-    min-height: 46px;
-    padding: 8px 14px;
-    border-radius: 8px;
-    cursor: pointer;
-    font-family: inherit;
-    font-weight: 700;
-    font-size: 16px;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 7px;
-    text-decoration: none;
-    white-space: nowrap;
-    transition: filter 0.15s ease, background-color 0.15s ease;
-}
-
-/* Icon Lucide trong nút: rõ nét cho người lớn tuổi */
-.btn-tool .lucide,
-.btn-tool [data-lucide] {
-    width: 19px;
-    height: 19px;
-    flex: 0 0 auto;
-    stroke-width: 2.5;
-}
-
-.btn-tool:hover {
-    filter: brightness(1.08);
-}
-
-.btn-generate-main {
-    background: #10b981;
-    color: #ffffff;
-    font-size: 15px;
-    font-weight: 800;
-    padding: 11px 18px;
-    border-radius: 8px;
-    box-shadow: 0 3px 8px rgba(16, 185, 129, 0.35);
-    border: 1px solid #34d399;
-    width: 100%;
-}
-
-.btn-tool.btn-print {
-    background: #16a34a;
-    color: #ffffff;
-    font-size: 16px;
-    font-weight: 800;
-    padding: 10px 16px;
-    border-radius: 8px;
-    box-shadow: 0 3px 8px rgba(22, 163, 74, 0.4);
-    border: 1px solid #4ade80;
-}
-
-.btn-tool.btn-pdf {
-    background: #e11d48;
-    color: #ffffff;
-    font-size: 16px;
-    font-weight: 800;
-    padding: 10px 14px;
-    border-radius: 8px;
-    border: 1px solid #fb7185;
-}
-
-/* Khung tùy chọn hiển thị (Checkboxes) */
-.options-bar {
-    margin-top: 10px;
-    padding-top: 10px;
-    border-top: 1px dashed #475569;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    align-items: center;
-    gap: 8px;
-}
-
-.checkbox-label {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    font-size: 13px;
-    font-weight: 600;
-    color: #f1f5f9;
-    cursor: pointer;
-    user-select: none;
-    padding: 5px 9px;
-    border-radius: 6px;
-    background: #0f172a;
-    border: 1px solid #334155;
-}
-
-.checkbox-label input[type="checkbox"] {
-    width: 16px;
-    height: 16px;
-    cursor: pointer;
-    accent-color: #10b981;
-}
-
-/* ==========================================================================
-   2. KHUNG CHỨA TỜ GIẤY A4 TỰ ĐỘNG CO GIÃN TRÊN MÀN HÌNH NHỎ & ĐIỆN THOẠI
+   1. BÀN LÀM VIỆC & KHUNG GIẤY A4 (PAPER-CSS LIVE PREVIEW CANVAS)
    ========================================================================== */
 .workspace-with-ads {
     display: flex;
     justify-content: center;
     align-items: flex-start;
-    gap: 16px;
-    padding: 18px 8px 36px 8px;
+    gap: 18px;
+    padding: 8px 4px 28px 4px;
     width: 100%;
-    max-width: 100vw;
-    overflow-x: hidden;
+    max-width: 100%;
 }
 
-/* Vùng bọc tờ A4 để tự động thu phóng mượt mà trên Mobile/Tablet */
 #a4-scale-viewport {
     display: flex;
     flex-direction: column;
     align-items: center;
     width: 100%;
-    max-width: var(--a4-content-w);
-    margin-inline: auto;
+    max-width: var(--a4-page-w);
+    margin: 0;
 }
 
-/* Wrapper rộng ĐÚNG bằng vùng in (190mm) → Web Preview cùng khung với bản in */
 #a4-sheets-wrapper {
-    width: var(--a4-content-w);
+    width: var(--a4-page-w);
     transform-origin: top center;
-    transition: transform 0.15s ease;
+    transition: transform 0.16s ease;
 }
 
-/* ==========================================================================
-   YÊU CẦU 3+4: HAI CHẾ ĐỘ DÀN TRANG A4 (DỒN LẠI / DÃN RA)
-   --------------------------------------------------------------------------
-   [compact]  = auto-fit: JS gán --fit-scale để thu nhỏ cỡ chữ vừa 1 trang.
-   [relaxed]  = giữ cỡ chữ gốc, cho phép tràn sang trang 2.
-   Cả 2 đều GIỮ NGUYÊN Footer QR.
-   ========================================================================== */
+body.A4 .sheet,
+.A4 .sheet {
+    position: relative !important;
+    width: var(--a4-page-w) !important;
+    min-height: var(--a4-page-h) !important;
+    height: auto !important;
+    max-height: none !important;
+    padding: var(--a4-pad-y) var(--a4-pad-x) !important;
+    margin: 0 auto 20px auto !important;
+    background: #ffffff !important;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.12);
+    border-radius: 2px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: visible !important;
+    box-sizing: border-box;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+}
+
+.sheet > .a4-body,
+.sheet > div:not(.a4-watermark-layer) {
+    flex: 1 1 auto;
+    min-height: 0;
+}
+
+.sheet > .a4-body,
+.sheet > .a4-footer-bar {
+    position: relative;
+    z-index: 1;
+}
+
+/* --- Lớp Watermark A4 cô lập hoàn toàn (Zero Pagination Impact) --- */
+.a4-watermark-layer {
+    position: absolute !important;
+    inset: 0 !important;
+    flex: none !important;
+    width: 100% !important;
+    height: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none !important;
+    user-select: none !important;
+    z-index: 0 !important;
+    overflow: hidden !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+}
+
+.a4-watermark-layer.is-wm-off { display: none !important; }
+
+/* --- Auto-fit tỷ lệ co giãn thân đề (Đề 1 Trang) --- */
+.sheet > .a4-body { zoom: calc(var(--fit-scale, 1) * var(--sheet-font-scale, 1)); }
+
+@supports not (zoom: 1) {
+    .sheet > .a4-body {
+        transform: scale(var(--fit-scale, 1)) scale(var(--sheet-font-scale, 1));
+        transform-origin: top left;
+        width: calc(100% / var(--fit-scale, 1) / var(--sheet-font-scale, 1));
+    }
+}
+
+/* --- Chế độ xuất file PDF qua html2pdf --- */
+body.is-exporting-pdf #a4-sheets-wrapper { width: var(--a4-content-w) !important; }
+
+body.is-exporting-pdf .sheet {
+    position: relative !important;
+    width: var(--a4-content-w) !important;
+    min-height: calc(var(--a4-content-h) - 1mm) !important;
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    box-shadow: none !important;
+}
+
+/* --- Thanh trạng thái chế độ dàn trang (Dồn 1 trang / Nhiều trang) --- */
 .fit-mode-bar {
-    margin-top: 8px;
-    padding-top: 8px;
-    border-top: 1px dashed #475569;
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 8px;
-}
-
-.fit-mode-label {
-    display: inline-flex;
-    align-items: center;
     gap: 6px;
-    font-size: 13px;
-    font-weight: 700;
-    color: #e2e8f0;
-    white-space: nowrap;
-}
-
-.fit-mode-icon {
-    width: 16px;
-    height: 16px;
-    color: #7dd3fc;
-    flex: 0 0 auto;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px dashed #cbd5e1;
 }
 
 .fit-mode-buttons {
-    display: inline-flex;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
     gap: 6px;
-    flex-wrap: wrap;
+    width: 100%;
 }
 
 .btn-fit-mode {
@@ -474,288 +157,48 @@ body.eco-print-mode .sheet {
     align-items: center;
     justify-content: center;
     gap: 6px;
-    min-height: 40px;
-    padding: 6px 14px;
+    min-height: 38px;
+    padding: 6px 10px;
     border-radius: 8px;
-    border: 1.5px solid #475569;
-    background: #1e293b;
-    color: #cbd5e1;
-    font-family: inherit;
-    font-size: 14px;
+    border: 1.5px solid #cbd5e1;
+    background: #f8fafc;
+    color: #334155;
+    font-size: 0.85rem;
     font-weight: 700;
     cursor: pointer;
-    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    transition: all 0.15s ease;
 }
 
-.btn-fit-mode .lucide,
-.btn-fit-mode [data-lucide] {
-    width: 16px;
-    height: 16px;
-    flex: 0 0 auto;
+.btn-fit-mode.is-active { background: #eff6ff; border-color: #2563eb; color: #1d4ed8; }
+.fit-mode-status { font-size: 0.78rem; font-weight: 700; color: #64748b; width: 100%; }
+.fit-mode-status.is-ok { color: #059669; }
+.fit-mode-status.is-warn { color: #d97706; }
+
+/* --- Bảo vệ vùng giấy A4 & Watermark VIP/Free ngay trên màn hình --- */
+.sheet .ad-slot-container, .sheet .adsbygoogle, .sheet .google-auto-placed, .sheet ins.adsbygoogle {
+    display: none !important;
+    height: 0 !important;
 }
 
-.btn-fit-mode:hover {
-    border-color: #64748b;
-    color: #f1f5f9;
-}
-
-.btn-fit-mode.is-active {
-    background: #0284c7;
-    border-color: #38bdf8;
-    color: #ffffff;
-}
-
-.btn-fit-mode:focus-visible {
-    outline: 2px solid #38bdf8;
-    outline-offset: 2px;
-}
-
-.fit-mode-status {
-    font-size: 12px;
-    font-weight: 700;
-    color: #94a3b8;
-    margin-left: auto;
-}
-
-.fit-mode-status.is-warn {
-    color: #fbbf24;
-}
-
-.fit-mode-status.is-ok {
-    color: #34d399;
-}
-
-@media (max-width: 680px) {
-    .fit-mode-status {
-        margin-left: 0;
-        flex-basis: 100%;
-    }
-}
-
-/* --- Áp dụng tỷ lệ co giãn cho THÂN tờ giấy (không đụng tới khung A4) --- */
-.sheet>.a4-body {
-    zoom: var(--fit-scale, 1);
-}
-
-/* WebKit/Blink đã hỗ trợ zoom tốt; Firefox cần khai báo thêm qua @supports */
-@supports not (zoom: 1) {
-    .sheet>.a4-body {
-        transform: scale(var(--fit-scale, 1));
-        transform-origin: top left;
-        width: calc(100% / var(--fit-scale, 1));
-    }
-}
-
-/* Ẩn thanh chọn chế độ khi in */
-@media print {
-    .fit-mode-bar {
-        display: none !important;
-    }
-}
-
-/* [Dãn ra]: tờ giấy được phép cao hơn 1 trang -> trình duyệt tự ngắt sang trang 2.
-   Bội số 281mm giữ cho Web Preview khớp đúng số trang sẽ in ra. */
-body.fit-relaxed.A4 .sheet {
-    height: auto !important;
-    max-height: none !important;
-    overflow: visible !important;
-}
-
-body.fit-relaxed .sheet.padding-10mm {
-    overflow: visible !important;
-}
-
-@media print {
-    body.fit-relaxed.A4 .sheet {
-        height: auto !important;
-        max-height: none !important;
-        overflow: visible !important;
-        break-inside: auto;
-        page-break-inside: auto;
-    }
-
-    /* Không cắt đôi 1 Part giữa 2 trang */
-    body.fit-relaxed .ws-section {
-        break-inside: avoid;
-        page-break-inside: avoid;
-    }
-}
+body.is-vip-user .a4-free-watermark { display: none !important; }
 
 /* ==========================================================================
-   YÊU CẦU 2: ĐỒNG BỘ 100% CHIỀU CAO WEB PREVIEW ↔ BẢN IN PDF
-   --------------------------------------------------------------------------
-   - Trước đây: .sheet cao 296mm (Web Preview tự giãn) nhưng vùng in thật chỉ
-     297 - lề trình duyệt ≈ 271mm → Part 6 + Footer QR bị đẩy sang trang 2.
-   - Nay: .sheet cao CHÍNH XÁC bằng vùng in (--a4-content-h = 281mm) và
-     overflow: hidden → những gì thấy trên Web Preview là đúng những gì in ra.
+   2. THANH TÁC VỤ ĐÁY CỐ ĐỊNH TRÊN MOBILE (< 768px)
    ========================================================================== */
-body.A4 .sheet {
-    width: var(--a4-content-w) !important;
-    height: var(--a4-content-h) !important;
-    min-height: var(--a4-content-h) !important;
-    max-height: var(--a4-content-h) !important;
-    margin: 0 auto 16px auto !important;
-    background: #ffffff;
-    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.18);
-    overflow: hidden;
-    /* Bù lại lề trái/phải mà @page đã chừa ra, để tờ giấy nằm giữa khổ 210mm */
-    box-sizing: border-box;
-}
-
-/* .sheet KHÔNG còn padding mm — lề đã do @page đảm nhiệm (tránh nhân đôi) */
-.sheet.padding-10mm {
-    padding: 0 !important;
-    box-sizing: border-box;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    overflow: hidden;
-}
-
-/* Khối nội dung co giãn được (dùng cho auto-fit khi đề quá dài) */
-.sheet>.a4-body,
-.sheet>div {
-    flex: 1 1 auto;
-    min-height: 0;
-}
-
-/* Quảng cáo 2 bên (Chỉ hiện trên màn hình PC lớn >= 1220px) */
-.ad-banner-slot {
-    width: 165px;
-    min-height: 520px;
-    flex-shrink: 0;
-    background: #ffffff;
-    border: 2px dashed #94a3b8;
-    border-radius: 10px;
-    padding: 12px;
-    position: sticky;
-    top: 16px;
-    text-align: center;
-    font-size: 12.5px;
-    color: #334155;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-}
-
-@media (max-width: 1220px) {
-    .ad-banner-slot {
-        display: none !important;
-    }
-}
-
-/* ==========================================================================
-   3. BREAKPOINTS CHO LAPTOP NHỎ, MÁY TÍNH BẢNG & ĐIỆN THOẠI
-   ========================================================================== */
-@media (max-width: 1120px) {
-    .selectors-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .selectors-grid .field-group:last-child {
-        grid-column: span 2;
-    }
-
-    .actions-row {
-        grid-template-columns: 1fr;
-    }
-}
-
-@media (max-width: 680px) {
-    .teacher-control-wrapper {
-        padding: 10px 10px 14px 10px;
-    }
-
-    .brand-subtitle {
-        display: none;
-    }
-
-    .selectors-grid {
-        grid-template-columns: 1fr;
-        gap: 8px;
-    }
-
-    .selectors-grid .field-group:last-child {
-        grid-column: span 1;
-    }
-
-    .field-select {
-        min-height: 46px;
-        height: 46px;
-        font-size: 16px;
-        padding: 8px 12px;
-    }
-
-    .step-card {
-        padding: 10px 10px;
-        min-width: 0;
-    }
-
-    .step-header {
-        font-size: 12.5px;
-        flex-wrap: wrap;
-    }
-
-    .code-and-print-row {
-        flex-direction: column;
-        align-items: stretch !important;
-    }
-
-    .code-buttons-group {
-        display: grid !important;
-        grid-template-columns: repeat(3, 1fr);
-        width: 100%;
-    }
-
-    .print-buttons-group {
-        display: grid !important;
-        grid-template-columns: 1fr 1fr;
-        width: 100%;
-    }
-
-    .print-buttons-group .btn-print {
-        grid-column: span 2;
-    }
-
-    .options-bar .toolbar-group {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        width: 100%;
-    }
-
-    .checkbox-label {
-        font-size: 12px;
-        padding: 6px 8px;
-    }
-}
-
-/* ==========================================================================
-   FLOWBITE PATTERN: STICKY BOTTOM NAVIGATION BAR (CHỈ TRÊN ĐIỆN THOẠI)
-   --------------------------------------------------------------------------
-   - Mặc định ẨN hoàn toàn (desktop không thấy).
-   - Chỉ bật khi màn hình < 768px.
-   - @media print luôn ẩn !important.
-   ========================================================================== */
-.mobile-bottom-bar {
-    display: none;
-}
+.mobile-bottom-bar { display: none; }
 
 @media (max-width: 767.98px) {
     .mobile-bottom-bar {
         display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 10px;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 8px;
         position: fixed;
-        bottom: 0;
-        left: 0;
-        right: 0;
-        z-index: 1000;
-        padding: 10px 12px calc(10px + env(safe-area-inset-bottom, 0px)) 12px;
-        background: rgba(15, 23, 42, 0.97);
-        border-top: 1px solid #334155;
-        box-shadow: 0 -6px 20px rgba(0, 0, 0, 0.35);
-        -webkit-backdrop-filter: blur(8px);
+        bottom: 0; left: 0; right: 0;
+        z-index: 1030;
+        padding: 8px 10px calc(8px + env(safe-area-inset-bottom, 0px)) 10px;
+        background: rgba(255, 255, 255, 0.98);
+        border-top: 1px solid #cbd5e1;
+        box-shadow: 0 -6px 20px rgba(15, 23, 42, 0.12);
         backdrop-filter: blur(8px);
     }
 
@@ -763,291 +206,102 @@ body.A4 .sheet {
         display: inline-flex;
         align-items: center;
         justify-content: center;
-        gap: 8px;
-        min-height: 52px;
-        padding: 10px 12px;
+        gap: 6px;
+        min-height: 46px;
+        padding: 8px 10px;
         border: none;
         border-radius: 10px;
-        font-family: inherit;
-        font-size: 15px;
+        font-size: 0.88rem;
         font-weight: 800;
-        color: #fff;
+        color: #ffffff;
         cursor: pointer;
-        line-height: 1.2;
-        text-align: center;
     }
 
-    .mbb-btn .lucide,
-    .mbb-btn [data-lucide] {
-        width: 21px;
-        height: 21px;
-        flex: 0 0 auto;
-        stroke-width: 2.6;
-    }
-
-    .mbb-primary {
-        background: #10b981;
-    }
-
-    .mbb-print {
-        background: #ef4444;
-    }
-
-    .mbb-btn:active {
-        filter: brightness(0.92);
-    }
-
-    /* Chừa chỗ để thanh đáy không che nội dung cuối trang */
-    body {
-        padding-bottom: 86px;
-    }
+    .mbb-filter { background: #334155; }
+    .mbb-primary { background: #10b981; }
+    .mbb-print { background: #2563eb; }
+    body { padding-bottom: 74px; }
 }
 
 /* ==========================================================================
-   4. ĐỊNH DẠNG NỘI DUNG BÊN TRONG TỜ GIẤY A4 & KHI BẤM IN (CTRL + P)
+   3. CHẾ ĐỘ IN ẤN VẬT LÝ (@media print) — ĐA TRANG & KHÔNG MẤT NỘI DUNG
    ========================================================================== */
-.ws-header {
-    border-bottom: 2px solid #111;
-    padding-bottom: 6px;
-    margin-bottom: 8px;
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-}
-
-.ws-teacher-brand {
-    font-size: 11px;
-    text-transform: uppercase;
-    font-weight: 700;
-    color: #333;
-}
-
-.ws-title {
-    font-size: 16px;
-    font-weight: 800;
-    margin: 3px 0;
-    text-transform: uppercase;
-}
-
-.ws-student-info {
-    font-size: 12px;
-    margin-top: 4px;
-}
-
-.ws-code-badge {
-    border: 2px solid #111;
-    padding: 4px 10px;
-    font-weight: 800;
-    font-size: 13px;
-    border-radius: 4px;
-    text-align: center;
-    white-space: nowrap;
-}
-
-.ws-section {
-    margin-bottom: 8px;
-    break-inside: avoid;
-}
-
-.ws-section-title {
-    font-size: 13px;
-    font-weight: 700;
-    background: #f3f4f6;
-    border-left: 4px solid #111;
-    padding: 3px 8px;
-    margin-bottom: 6px;
-}
-
-.ex-trace-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 6px;
-}
-
-.ex-trace-item {
-    border: 1px dashed #666;
-    padding: 4px 8px;
-    border-radius: 4px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    background: repeating-linear-gradient(to bottom, transparent 0px, transparent 9px, #d1d5db 10px);
-}
-
-.ex-trace-word-dots {
-    font-size: 18px;
-    letter-spacing: 3px;
-    color: #9ca3af;
-    font-weight: 600;
-}
-
-.ex-match-table {
-    width: 100%;
-    border-collapse: collapse;
-    font-size: 12.5px;
-}
-
-.ex-match-table td {
-    padding: 3px 6px;
-    border: 1px solid #d1d5db;
-}
-
-.ex-mcq-list {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 6px 14px;
-    font-size: 12.5px;
-}
-
-.ex-mcq-options {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    font-size: 12px;
-    margin-top: 2px;
-    padding-left: 8px;
-}
-
-.ex-fill-wordbank {
-    border: 1px solid #111;
-    padding: 4px 10px;
-    margin-bottom: 6px;
-    font-size: 12.5px;
-    font-weight: 700;
-    text-align: center;
-    border-radius: 4px;
-}
-
-.ex-fill-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 5px 14px;
-    font-size: 12.5px;
-}
-
-.first-letter-hint {
-    display: none;
-    font-weight: 700;
-    color: #4b5563;
-}
-
-body.show-first-letter .first-letter-hint {
-    display: inline;
-}
-
-body.hide-wordbank .ex-fill-wordbank {
-    display: none;
-}
-
-body.hide-answer-key #answer-key-sheet {
-    display: none !important;
-}
-
-.ex-scram-item,
-.ex-read-box {
-    font-size: 12.5px;
-    margin-bottom: 4px;
-}
-
-.ex-read-passage {
-    border: 1px solid #9ca3af;
-    padding: 6px 8px;
-    border-radius: 4px;
-    font-size: 12px;
-    margin-bottom: 5px;
-    line-height: 1.4;
-}
-
-.a4-footer-bar {
-    border-top: 1.5px solid #111;
-    padding-top: 6px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    font-size: 11px;
-}
-
-.footer-qr-box {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-}
-
-[contenteditable="true"]:hover {
-    outline: 1px dashed #3b82f6;
-    background: rgba(59, 130, 246, 0.05);
-}
-
-/* KHI BẤM IN (CTRL + P): HỦY MỌI TỶ LỆ THU NHỎ MÀN HÌNH ĐỂ IN CHUẨN 100% KHỔ A4 */
 @media print {
-
-    .no-print-toolbar,
-    .ad-banner-slot,
-    .no-print-ad,
-    .no-print,
-    .mobile-bottom-bar {
+    .no-print, .d-print-none, .no-print-toolbar, .no-print-ad, .ad-banner-slot, .adx-wrap,
+    .ad-slot-container, .adsbygoogle, .google-auto-placed, ins.adsbygoogle, .adsbox,
+    #modal-print-interstitial, #modal-vip-watermark, .smart-print-backdrop, .modal-backdrop,
+    iframe[id^="aswift"], iframe[id^="google_ads"], iframe[src*="googlesyndication"], iframe[src*="doubleclick"],
+    .edtech-navbar, .edtech-sidebar, .mobile-bottom-bar, .fit-mode-bar, .ta-toolbar-wrap, .ta-coffee-card, .geo-top-wrap, .geo-summary-box, .geo-topic-cluster, .geo-breadcrumbs, .geo-seo-footer,
+    header.navbar, nav, aside, .sidebar, .toolbar {
         display: none !important;
         visibility: hidden !important;
+        height: 0 !important;
+        min-height: 0 !important;
+        max-height: 0 !important;
+        overflow: hidden !important;
     }
 
-    html,
-    body {
-        background: #fff !important;
-        overflow: visible !important;
-        padding: 0 !important;
-        margin: 0 !important;
+    body:not(.is-vip-user) .sheet .a4-free-watermark { display: inline !important; visibility: visible !important; }
+    body.is-vip-user .sheet .a4-free-watermark { display: none !important; visibility: hidden !important; }
+
+    .sheet > .a4-watermark-layer:not(.is-wm-off) {
+        display: flex !important;
+        visibility: visible !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
     }
 
-    .workspace-with-ads {
+    html, body, .edtech-split-shell, .edtech-canvas-area, .workspace,
+    .preview-container, .workspace-with-ads, #a4-scale-viewport, #a4-sheets-wrapper {
         display: block !important;
-        padding: 0 !important;
+        width: auto !important;
+        max-width: none !important;
+        height: auto !important;
+        min-height: 0 !important;
         margin: 0 !important;
+        padding: 0 !important;
+        background: #ffffff !important;
+        overflow: visible !important;
+        transform: none !important;
     }
 
-    #a4-scale-viewport {
-        max-width: none !important;
-        width: auto !important;
+    body.A4 .sheet, .A4 .sheet {
+        position: relative !important;
+        transform: none !important;
+        width: var(--a4-content-w) !important;
+        max-width: 100% !important;
+        min-height: calc(var(--a4-content-h) - 1mm) !important;
         height: auto !important;
         max-height: none !important;
-        overflow: visible !important;
-        padding: 0 !important;
-        margin: 0 !important;
-        display: block !important;
-    }
-
-    #a4-sheets-wrapper {
-        transform: none !important;
-        transform-origin: initial !important;
-        width: var(--a4-content-w) !important;
-        height: auto !important;
-        margin: 0 !important;
-        padding: 0 !important;
-    }
-
-    /* Mỗi .sheet = ĐÚNG 1 trang giấy, cao bằng vùng in @page (281mm) */
-    body.A4 .sheet {
-        transform: none !important;
-        width: var(--a4-content-w) !important;
-        height: var(--a4-content-h) !important;
-        min-height: var(--a4-content-h) !important;
-        max-height: var(--a4-content-h) !important;
         margin: 0 !important;
         padding: 0 !important;
         box-shadow: none !important;
-        overflow: hidden;
-        break-inside: avoid;
+        border-radius: 0 !important;
+        overflow: visible !important;
+        break-inside: auto;
+        page-break-inside: auto;
         break-after: page;
         page-break-after: always;
-        page-break-inside: avoid;
     }
 
-    /* Trang cuối không sinh thêm trang trắng */
-    body.A4 .sheet:last-of-type {
-        break-after: auto;
-        page-break-after: auto;
+    /* The answer key is a separate print unit, never a continuation of the exam body. */
+    body.A4 #answer-key-sheet,
+    .A4 #answer-key-sheet {
+        break-before: page !important;
+        page-break-before: always !important;
     }
 
-    [contenteditable="true"]:hover {
-        outline: none;
-        background: transparent;
+    body.A4 .ak-cont-sheet,
+    .A4 .ak-cont-sheet {
+        break-before: auto !important;
+        page-break-before: auto !important;
     }
+
+    body.A4 .sheet:last-of-type, .A4 .sheet:last-of-type,
+    body.A4 .sheet.is-last-visible-sheet, .A4 .sheet.is-last-visible-sheet {
+        break-after: auto !important;
+        page-break-after: auto !important;
+    }
+
+    [contenteditable="true"]:hover { outline: none !important; background: transparent !important; }
 }

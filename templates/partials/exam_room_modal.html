@@ -1,0 +1,221 @@
+{# ============================================================================
+   MODAL TẠO PHÒNG THI & GIAO BÀI TẬP TRỰC TUYẾN CHO HỌC SINH
+   - Giáo viên cấu hình: Tên kỳ thi, Lớp, Đồng hồ đếm ngược, Ẩn/Hiện đề, Xem đáp án.
+   - Sinh link `/thi/{room_code}` gửi qua Zalo/Lớp học & lưu kết quả vào tài khoản GV.
+   ============================================================================ #}
+<div class="modal modal-blur fade d-print-none no-print" id="modal-create-exam-room" tabindex="-1" role="dialog"
+     aria-labelledby="modal-exam-room-title" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document" style="max-width: 560px;">
+        <div class="modal-content shadow-lg border-0">
+            <div class="modal-status bg-success"></div>
+            <div class="modal-header py-3">
+                <h5 class="modal-title fw-extrabold d-flex align-items-center gap-2" id="modal-exam-room-title">
+                    <i class="ti ti-device-laptop text-success fs-2"></i>
+                    <span>Giao Bài Tập &amp; Mở Phòng Thi Trực Tuyến</span>
+                </h5>
+                <button type="button" class="btn-close" aria-label="Đóng" onclick="closeExamRoomModal()"></button>
+            </div>
+
+            <div class="modal-body py-3">
+                <div class="alert alert-info bg-blue-lt border-0 py-2 px-3 mb-3 text-dark small fw-semibold">
+                    <i class="ti ti-info-circle text-blue me-1"></i>
+                    Học sinh mở link sẽ <strong>điền Họ tên, Lớp, SBD</strong> rồi làm bài với <strong>đồng hồ đếm ngược như kỳ thi chính thức</strong>. Mọi bài nộp được chấm tự động và lưu vào tài khoản của thầy cô!
+                </div>
+
+                <div class="mb-2">
+                    <label class="form-label small fw-bold mb-1" for="er-inp-title">1. Tên bài tập / Kỳ thi hiển thị cho học sinh:</label>
+                    <input type="text" id="er-inp-title" class="form-control fw-bold"
+                           value="{{ worksheet.worksheet_title }}" maxlength="200"
+                           placeholder="VD: Kiểm tra 15 phút Tiếng Anh - Unit 4">
+                </div>
+
+                <div class="row g-2 mb-2">
+                    <div class="col-sm-6">
+                        <label class="form-label small fw-bold mb-1" for="er-inp-class">2. Lớp giao bài (Gợi ý sẵn):</label>
+                        <input type="text" id="er-inp-class" class="form-control fw-semibold"
+                               value="{{ active_user.default_class if (active_user and active_user.default_class) else ('Lớp ' ~ worksheet.grade) }}"
+                               placeholder="VD: 6A1, 3B...">
+                    </div>
+                    <div class="col-sm-6">
+                        <label class="form-label small fw-bold mb-1" for="er-sel-timer">3. Đồng hồ đếm ngược:</label>
+                        <select id="er-sel-timer" class="form-select fw-bold text-primary">
+                            <option value="10">⏱️ 10 phút (Ôn tập nhanh)</option>
+                            <option value="15" selected>⏱️ 15 phút (Kiểm tra 15p)</option>
+                            <option value="30">⏱️ 30 phút (Kiểm tra chuyên đề)</option>
+                            <option value="45">⏱️ 45 phút (Kiểm tra 1 tiết / Giữa kỳ)</option>
+                            <option value="60">⏱️ 60 phút (Thi Học kỳ chuẩn)</option>
+                            <option value="90">⏱️ 90 phút (Đề thi tổng hợp)</option>
+                            <option value="0">♾️ Không giới hạn giờ (Bài tập về nhà)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="row g-2 mb-2">
+                    <div class="col-sm-6">
+                        <label class="form-label small fw-bold mb-1" for="er-sel-open">4. Trạng thái bài thi (Ẩn / Hiện):</label>
+                        <select id="er-sel-open" class="form-select fw-bold">
+                            <option value="true" selected>🟢 Hiện đề ngay (Cho phép vào thi)</option>
+                            <option value="false">🔒 Tạm ẩn đề (Chờ giáo viên mở sau)</option>
+                        </select>
+                    </div>
+                    <div class="col-sm-6">
+                        <label class="form-label small fw-bold mb-1" for="er-sel-review">5. Sau khi học sinh nộp bài:</label>
+                        <select id="er-sel-review" class="form-select fw-semibold">
+                            <option value="true" selected>👁️ Báo điểm &amp; Hiện đáp án đúng/sai</option>
+                            <option value="false">🛡️ Chỉ báo điểm (Ẩn đáp án chống lộ đề)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="mb-2">
+                    <label class="form-label small fw-bold mb-1" for="er-inp-note">6. Lời dặn thí sinh trước khi bấm giờ (Tùy chọn):</label>
+                    <input type="text" id="er-inp-note" class="form-control form-control-sm"
+                           placeholder="VD: Các em điền đúng Họ tên và Lớp, kiểm tra kỹ trước khi bấm Nộp bài nhé!">
+                </div>
+
+                <!-- KẾT QUẢ TẠO LINK PHÒNG THI -->
+                <div id="er-created-result" class="alert alert-success bg-green-lt border-success mt-3 mb-0 d-none">
+                    <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-2">
+                        <div class="fw-extrabold text-dark">
+                            🎉 Đã tạo Phòng Thi thành công! Mã phòng: <span id="er-out-code" class="badge bg-green text-white px-2 py-1">THI000</span>
+                        </div>
+                        <span id="er-out-status-badge" class="badge bg-green-lt text-green fw-bold">🟢 Đang mở đề</span>
+                    </div>
+                    <label class="form-label small fw-bold text-dark mb-1">Đường link gửi cho Học sinh / Nhóm Zalo lớp:</label>
+                    <div class="input-group mb-2">
+                        <input type="text" id="er-out-url" class="form-control fw-bold text-primary bg-white" readonly>
+                        <button type="button" id="btn-copy-exam-url" class="btn btn-primary fw-bold" onclick="copyExamRoomUrl()">
+                            <i class="ti ti-copy me-1"></i>Sao chép Link
+                        </button>
+                    </div>
+                    <div class="d-flex flex-wrap gap-2 mt-2">
+                        <a id="er-btn-preview-student" href="#" target="_blank" class="btn btn-sm btn-outline-primary fw-bold flex-fill">
+                            <i class="ti ti-external-link me-1"></i>Xem thử giao diện Học sinh thi
+                        </a>
+                        <a id="er-btn-manage-room" href="/exam-rooms" class="btn btn-sm btn-dark fw-bold flex-fill">
+                            <i class="ti ti-chart-bar me-1"></i>Quản lý Phòng Thi &amp; Xem Bảng Điểm
+                        </a>
+                    </div>
+                </div>
+
+                <div id="er-error-msg" class="alert alert-danger py-2 px-3 mt-2 mb-0 small fw-bold d-none"></div>
+            </div>
+
+            <div class="modal-footer bg-light py-2 d-flex justify-content-between">
+                <a href="/exam-rooms" class="btn btn-outline-secondary fw-bold">
+                    <i class="ti ti-list-check me-1"></i>DS Phòng Thi Đã Tạo
+                </a>
+                <button type="button" id="btn-submit-create-exam-room" class="btn btn-success fw-extrabold px-4 shadow-sm"
+                        onclick="submitCreateExamRoom()">
+                    <i class="ti ti-rocket me-1"></i>Tạo Link Phòng Thi Ngay
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+function openExamRoomModal() {
+    const el = document.getElementById("modal-create-exam-room");
+    if (!el) return;
+    const titleInp = document.getElementById("er-inp-title");
+    const liveTitle = document.querySelector(".ws-title")?.textContent?.trim();
+    if (titleInp && liveTitle) titleInp.value = liveTitle;
+    if (window.tabler?.bootstrap?.Modal) {
+        window.tabler.bootstrap.Modal.getOrCreateInstance(el).show();
+    } else if (window.bootstrap?.Modal) {
+        window.bootstrap.Modal.getOrCreateInstance(el).show();
+    } else {
+        el.style.display = "block";
+        el.classList.add("show");
+        el.removeAttribute("aria-hidden");
+    }
+}
+
+function closeExamRoomModal() {
+    const el = document.getElementById("modal-create-exam-room");
+    if (!el) return;
+    const api = window.tabler?.bootstrap?.Modal || window.bootstrap?.Modal;
+    const inst = api ? api.getInstance(el) : null;
+    if (inst) { inst.hide(); return; }
+    el.classList.remove("show");
+    el.style.display = "none";
+    el.setAttribute("aria-hidden", "true");
+}
+
+async function submitCreateExamRoom() {
+    const btn = document.getElementById("btn-submit-create-exam-room");
+    const errBox = document.getElementById("er-error-msg");
+    const resBox = document.getElementById("er-created-result");
+    if (errBox) errBox.classList.add("d-none");
+    if (btn) btn.disabled = true;
+
+    try {
+        const ctx = JSON.parse(document.getElementById("json-current-context")?.textContent || "{}");
+        const payload = {
+            worksheet_id: ctx.short_id || "8f2a9",
+            title: document.getElementById("er-inp-title")?.value?.trim() || ctx.title || "Đề kiểm tra trực tuyến",
+            style: document.getElementById("sel-style")?.value || ctx.style || "standard",
+            exam_code: (document.getElementById("exam-code-label")?.textContent || "101").replace(/[^0-9A-Z]/gi, "") || "101",
+            class_name: document.getElementById("er-inp-class")?.value?.trim() || "",
+            time_limit_minutes: parseInt(document.getElementById("er-sel-timer")?.value || "15", 10),
+            is_open: document.getElementById("er-sel-open")?.value === "true",
+            allow_review_answers: document.getElementById("er-sel-review")?.value === "true",
+            note: document.getElementById("er-inp-note")?.value?.trim() || ""
+        };
+
+        const res = await fetch("/api/exam-rooms/create", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload)
+        });
+        const data = await res.json();
+        if (!res.ok || !data.ok) {
+            if (data.need_login && data.login_url) {
+                window.location.href = data.login_url;
+                return;
+            }
+            if (errBox) {
+                errBox.textContent = data.detail || "Không thể tạo phòng thi lúc này.";
+                errBox.classList.remove("d-none");
+            }
+            return;
+        }
+
+        document.getElementById("er-out-code").textContent = data.room_code;
+        document.getElementById("er-out-url").value = data.share_url;
+        document.getElementById("er-btn-preview-student").href = data.share_url;
+        document.getElementById("er-btn-manage-room").href = data.manage_url;
+        const stBadge = document.getElementById("er-out-status-badge");
+        if (stBadge) {
+            stBadge.textContent = data.is_open ? "🟢 Đang hiện đề (Cho phép thi)" : "🔒 Đang tạm ẩn đề";
+            stBadge.className = data.is_open ? "badge bg-green text-white fw-bold" : "badge bg-secondary text-white fw-bold";
+        }
+        if (resBox) resBox.classList.remove("d-none");
+    } catch (e) {
+        if (errBox) {
+            errBox.textContent = "Lỗi kết nối khi tạo phòng thi.";
+            errBox.classList.remove("d-none");
+        }
+    } finally {
+        if (btn) btn.disabled = false;
+    }
+}
+
+function copyExamRoomUrl() {
+    const inp = document.getElementById("er-out-url");
+    const btn = document.getElementById("btn-copy-exam-url");
+    if (!inp) return;
+    inp.select();
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(inp.value);
+    } else {
+        document.execCommand("copy");
+    }
+    if (btn) {
+        const orig = btn.innerHTML;
+        btn.innerHTML = '<i class="ti ti-check me-1"></i>Đã sao chép!';
+        setTimeout(() => { btn.innerHTML = orig; }, 2000);
+    }
+}
+</script>

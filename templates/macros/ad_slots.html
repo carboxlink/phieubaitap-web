@@ -1,0 +1,112 @@
+{# ============================================================================
+   SMART AD & MONETIZATION MACRO (Tabler UI + Alpine.js + Zero CLS + Print-Safe)
+   ============================================================================ #}
+{% macro render_ad_slot(position, width, height, current_user) -%}
+{%- if ads_enabled is defined and not ads_enabled -%}
+{%- else -%}
+{%- set slot_map = smart_ads if smart_ads is defined else {} -%}
+{%- set item = slot_map.get(position, {}) -%}
+{%- set ad_type = item.get('ad_type', 'affiliate_banner') -%}
+{%- set title = item.get('title', 'Ủng hộ PhieuBaiTap.net') -%}
+{%- set desc = item.get('description', 'Quảng cáo tài trợ giúp duy trì ứng dụng miễn phí.') -%}
+{%- set cta = item.get('cta_text', 'Tìm hiểu ngay') -%}
+{%- set img_url = item.get('image_url', '/static/img/teacher_supplies_banner.svg') -%}
+{%- set click_url = item.get('click_url', '/donate') -%}
+{%- set slot_id = item.get('adsense_slot_id', '') -%}
+{%- set client_id = adsense_client_id | default('') -%}
+{%- set use_adsense = (adsense_enabled | default(false)) and (client_id | length > 0) and (item.get('prefer_adsense', false) or (slot_id | length > 0)) -%}
+{%- set is_compact = (height | int) <= 135 -%}
+{%- set is_external = click_url.startswith('http://') or click_url.startswith('https://') or (ad_type == 'affiliate_banner') -%}
+<div class="ad-slot-container d-print-none no-print no-print-ad mx-auto"
+     style="min-height: {{ height }}px; max-width: {{ width }}px; width: 100%;"
+     data-slot-position="{{ position }}"
+     data-adsense-enabled="{{ 'true' if use_adsense else 'false' }}"
+     data-adsense-client="{{ client_id }}"
+     data-adsense-slot="{{ slot_id }}"
+     x-data="smartAdSlot('{{ position }}')">
+
+    {# --- STATE 1: LOADING SKELETON (CLS = 0) --- #}
+    <div x-show="state === 'loading'"
+         class="card card-sm smart-ad-skeleton placeholder-glow h-100 m-0"
+         style="min-height: {{ height }}px;">
+        <div class="card-body d-flex flex-column justify-content-between p-2">
+            <div class="d-flex justify-content-between align-items-center">
+                <span class="badge bg-secondary-lt text-secondary fw-semibold">Quảng cáo tài trợ</span>
+                <span class="placeholder col-2 rounded"></span>
+            </div>
+            <div class="my-auto py-1">
+                <div class="placeholder col-10 mb-2 rounded" style="height: 14px;"></div>
+                <div class="placeholder col-7 rounded" style="height: 12px;"></div>
+            </div>
+            <div class="placeholder col-12 rounded" style="height: 30px;"></div>
+        </div>
+    </div>
+
+    {# --- STATE 2: GOOGLE ADSENSE (LAZY-LOADED VIA INTERSECTION OBSERVER) --- #}
+    <div x-show="state === 'adsense'" x-cloak
+         class="card card-sm smart-ad-live m-0"
+         style="min-height: {{ height }}px;">
+        <div class="card-body p-2 d-flex flex-column justify-content-between">
+            <div class="d-flex justify-content-between align-items-center mb-1">
+                <span class="badge bg-secondary-lt text-secondary fw-semibold">Quảng cáo tài trợ</span>
+                <a href="/donate" class="small text-secondary text-decoration-underline">Ủng hộ dự án</a>
+            </div>
+            <ins class="adsbygoogle"
+                 style="display:block; width:100%; min-height: {{ [height - 34, 60] | max }}px;"
+                 data-ad-client="{{ client_id }}"
+                 {% if slot_id %}data-ad-slot="{{ slot_id }}"{% endif %}
+                 data-ad-format="{{ 'horizontal' if is_compact else 'auto' }}"
+                 data-full-width-responsive="true"
+                 {% if ads_test_mode %}data-adtest="on"{% endif %}></ins>
+        </div>
+    </div>
+
+    {# --- STATE 3: POLITE FALLBACK HOUSE AD --- #}
+    <div x-show="state === 'fallback_house_ad'" x-cloak
+         class="card card-sm smart-house-card m-0"
+         style="min-height: {{ height }}px;">
+        <div class="card-body p-2 d-flex flex-column justify-content-between">
+            <div class="d-flex justify-content-between align-items-center gap-1 mb-1">
+                <span class="badge bg-teal-lt text-teal fw-bold">
+                    <i class="ti ti-sparkles me-1"></i>Quảng cáo tài trợ
+                </span>
+                <a href="/donate" class="small text-secondary text-decoration-underline" style="font-size: 0.72rem;">Ủng hộ</a>
+            </div>
+
+            {% if is_compact %}
+            <div class="d-flex align-items-center justify-content-between gap-2 my-auto flex-wrap flex-sm-nowrap">
+                <div class="min-w-0">
+                    <div class="fw-bold text-dark text-truncate" style="font-size: 0.9rem;">{{ title }}</div>
+                    <div class="text-secondary small text-truncate">{{ desc }}</div>
+                </div>
+                <a href="{{ click_url }}"
+                   {% if is_external %}target="_blank" rel="sponsored nofollow noopener"{% endif %}
+                   class="btn btn-sm btn-success fw-bold flex-shrink-0">
+                    {{ cta }}
+                </a>
+            </div>
+            {% else %}
+            {% if img_url %}
+            <a href="{{ click_url }}"
+               {% if is_external %}target="_blank" rel="sponsored nofollow noopener"{% endif %}
+               class="d-block rounded overflow-hidden mb-2 smart-house-img-wrap">
+                <img src="{{ img_url }}" alt="{{ title }}" loading="lazy"
+                     class="w-100 d-block" style="max-height: 82px; object-fit: cover;">
+            </a>
+            {% endif %}
+            <div class="mb-2">
+                <div class="fw-bold text-dark lh-sm mb-1" style="font-size: 0.92rem;">{{ title }}</div>
+                <div class="text-secondary" style="font-size: 0.79rem; line-height: 1.35;">{{ desc }}</div>
+            </div>
+            <a href="{{ click_url }}"
+               {% if is_external %}target="_blank" rel="sponsored nofollow noopener"{% endif %}
+               class="btn btn-sm w-100 btn-success fw-bold">
+                <i class="ti ti-external-link me-1"></i>{{ cta }}
+            </a>
+            {% endif %}
+        </div>
+    </div>
+</div>
+{%- endif -%}
+{%- endmacro %}
+

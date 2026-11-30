@@ -1,0 +1,336 @@
+{
+  "Toán THCS & Ôn Thi Vào Lớp 10 (Lớp 6 – Lớp 9)|6|Chuyên đề 1: Tập hợp số tự nhiên, Lũy thừa, Dấu hiệu chia hết, ƯCLN & BCNN": {
+    "tracing_pool": [
+      {"word": "a^m · a^n = a^(m+n)", "phonetic": "[Nhân hai lũy thừa cùng cơ số]", "meaning_vi": "giữ nguyên cơ số, cộng hai số mũ", "image_keyword": "math"},
+      {"word": "a^m : a^n = a^(m-n) (a ≠ 0, m ≥ n)", "phonetic": "[Chia hai lũy thừa cùng cơ số]", "meaning_vi": "giữ nguyên cơ số, trừ hai số mũ", "image_keyword": "math"},
+      {"word": "ƯCLN(a, b) · BCNN(a, b) = a · b", "phonetic": "[Quan hệ ƯCLN và BCNN]", "meaning_vi": "tích ƯCLN và BCNN của hai số bằng tích hai số đó", "image_keyword": "star"},
+      {"word": "Chia hết cho 9 khi tổng chữ số ⋮ 9", "phonetic": "[Dấu hiệu chia hết]", "meaning_vi": "dấu hiệu chia hết cho 3 và 9", "image_keyword": "book"}
+    ],
+    "matching_pool": [
+      {"q": "Giá trị của lũy thừa 2⁵ là:", "a": "32"},
+      {"q": "Giá trị của lũy thừa 3⁴ là:", "a": "81"},
+      {"q": "Ước chung lớn nhất ƯCLN(24, 36) là:", "a": "12"},
+      {"q": "Bội chung nhỏ nhất BCNN(12, 18) là:", "a": "36"}
+    ],
+    "mcq_pool": [
+      {"question_stem": "Kết quả của phép tính 3² · 3³ viết dưới dạng một lũy thừa là:", "options": ["3⁵", "3⁶", "9⁵", "6⁵"], "correct_option_index": 0, "explanation_vi": "Áp dụng công thức a^m · a^n = a^(m+n): 3² · 3³ = 3^(2+3) = 3⁵."},
+      {"question_stem": "Giá trị của biểu thức 2⁴ + 5² - 2026⁰ là:", "options": ["40", "41", "25", "18"], "correct_option_index": 0, "explanation_vi": "2⁴ = 16, 5² = 25, 2026⁰ = 1 -> 16 + 25 - 1 = 40."},
+      {"question_stem": "Trong các số sau, số nào là số nguyên tố?", "options": ["29", "27", "35", "39"], "correct_option_index": 0, "explanation_vi": "29 chỉ có hai ước là 1 và 29 nên là số nguyên tố (27 ⋮ 3, 35 ⋮ 5, 39 ⋮ 3)."},
+      {"question_stem": "Tìm chữ số x để số tự nhiên 45x chia hết cho cả 2, 3, 5 và 9.", "options": ["x = 0", "x = 5", "x = 9", "x = 4"], "correct_option_index": 0, "explanation_vi": "Chia hết cho cả 2 và 5 nên tận cùng x = 0; khi đó 4 + 5 + 0 = 9 chia hết cho 3 và 9."}
+    ],
+    "fill_pool": [
+      {"sentence_with_blank": "Ước chung lớn nhất của 18 và 30 là ƯCLN(18, 30) = _________.", "correct_word": "6", "first_letter_hint": "6"},
+      {"sentence_with_blank": "Bội chung nhỏ nhất của 8 và 12 là BCNN(8, 12) = _________.", "correct_word": "24", "first_letter_hint": "2"},
+      {"sentence_with_blank": "Số nguyên tố chẵn duy nhất trong tập hợp số tự nhiên là số _________.", "correct_word": "2", "first_letter_hint": "2"},
+      {"sentence_with_blank": "Tìm số tự nhiên x biết 2^x = 16. Giá trị của x là _________.", "correct_word": "4", "first_letter_hint": "4"}
+    ],
+    "scramble_pool": [
+      {"scrambled_text": "Lũy thừa / → / Nhân và chia / → / Cộng và trừ", "correct_sentence": "Lũy thừa → Nhân và chia → Cộng và trừ"},
+      {"scrambled_text": "( ) / → / [ ] / → / { } (Thứ tự ngoặc)", "correct_sentence": "( ) → [ ] → { }"},
+      {"scrambled_text": "2 / 3 / 5 / 7 / 11 / 13 (Các số nguyên tố đầu tiên)", "correct_sentence": "2 3 5 7 11 13"}
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Chia phần thưởng tổng kết học kỳ",
+        "passage_text": "Nhà trường chuẩn bị 72 quyển vở và 48 cây bút bi để chia đều thành các phần quà tặng học sinh vượt khó sao cho số phần quà là nhiều nhất có thể.",
+        "questions": [
+          {"id": 1, "question": "Có thể chia được nhiều nhất bao nhiêu phần quà?", "answer": "Số phần quà nhiều nhất là ƯCLN(72, 48) = 24 (phần quà)."},
+          {"id": 2, "question": "Khi đó mỗi phần quà gồm bao nhiêu quyển vở và bao nhiêu cây bút bi?", "answer": "Mỗi phần quà có: 72 : 24 = 3 (quyển vở) và 48 : 24 = 2 (cây bút bi)."}
+        ]
+      }
+    ]
+  },
+  "Toán THCS & Ôn Thi Vào Lớp 10 (Lớp 6 – Lớp 9)|6|Chuyên đề 2: Số nguyên âm, Phân số, Số thập phân & Hình học trực quan": {
+    "tracing_pool": [
+      {"word": "(-a) · (-b) = a · b", "phonetic": "[Nhân hai số nguyên cùng dấu]", "meaning_vi": "âm nhân âm ra kết quả dương", "image_keyword": "math"},
+      {"word": "a - b = a + (-b)", "phonetic": "[Trừ hai số nguyên]", "meaning_vi": "cộng với số đối của số trừ", "image_keyword": "minus"},
+      {"word": "S_thoi = (d₁ · d₂) / 2", "phonetic": "[Diện tích hình thoi]", "meaning_vi": "nửa tích hai đường chéo", "image_keyword": "star"},
+      {"word": "Tam giác đều có 3 góc 60°", "phonetic": "[Hình có trục đối xứng]", "meaning_vi": "3 cạnh bằng nhau và 3 trục đối xứng", "image_keyword": "triangle"}
+    ],
+    "matching_pool": [
+      {"q": "(-15) + (-25) = ?", "a": "-40"},
+      {"q": "(-12) · (-5) = ?", "a": "60"},
+      {"q": "(-48) : 6 = ?", "a": "-8"},
+      {"q": "Số đối của số nguyên -19 là:", "a": "19"}
+    ],
+    "mcq_pool": [
+      {"question_stem": "Kết quả của phép tính (-24) + 16 là:", "options": ["-8", "8", "-40", "40"], "correct_option_index": 0, "explanation_vi": "Hai số nguyên trái dấu: -(24 - 16) = -8."},
+      {"question_stem": "Tính nhanh giá trị biểu thức: (-125) · 7 · (-8).", "options": ["7000", "-7000", "700", "-700"], "correct_option_index": 0, "explanation_vi": "[(-125) · (-8)] · 7 = 1000 · 7 = 7000."},
+      {"question_stem": "Trong các hình sau: Hình vuông, Hình tròn, Hình chữ nhật, Hình bình hành, hình nào có tâm đối xứng nhưng KHÔNG có trục đối xứng (trong trường hợp tổng quát)?", "options": ["Hình bình hành", "Hình vuông", "Hình chữ nhật", "Hình tròn"], "correct_option_index": 0, "explanation_vi": "Hình bình hành luôn nhận giao điểm hai đường chéo làm tâm đối xứng nhưng không có trục đối xứng."},
+      {"question_stem": "Tìm x ∈ Z biết: 2x - 15 = -27.", "options": ["x = -6", "x = 6", "x = -21", "x = 21"], "correct_option_index": 0, "explanation_vi": "2x = -27 + 15 = -12 => x = -12 : 2 = -6."}
+    ],
+    "fill_pool": [
+      {"sentence_with_blank": "Tính giá trị lũy thừa: (-3)³ = _________.", "correct_word": "-27", "first_letter_hint": "-"},
+      {"sentence_with_blank": "Tổng tất cả các số nguyên x thỏa mãn -4 ≤ x ≤ 4 bằng _________.", "correct_word": "0", "first_letter_hint": "0"},
+      {"sentence_with_blank": "Hình lục giác đều có tất cả _________ cạnh bằng nhau.", "correct_word": "6", "first_letter_hint": "6"},
+      {"sentence_with_blank": "Tung một đồng xu cân đối 20 lần thấy có 11 lần xuất hiện mặt Sấp (S). Xác suất thực nghiệm xuất hiện mặt Sấp là _________.", "correct_word": "11/20", "first_letter_hint": "1"}
+    ],
+    "scramble_pool": [
+      {"scrambled_text": "-15 / -3 / 0 / -9 / 4 (Sắp xếp theo thứ tự tăng dần)", "correct_sentence": "-15 -9 -3 0 4"},
+      {"scrambled_text": "Âm / nhân / Âm / bằng / Dương", "correct_sentence": "Âm nhân Âm bằng Dương"},
+      {"scrambled_text": "a / - / (b - c) / = / a - b + c (Quy tắc dấu ngoặc)", "correct_sentence": "a - (b - c) = a - b + c"}
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Nhiệt độ mùa đông tại đỉnh Mẫu Sơn",
+        "passage_text": "Lúc 12 giờ trưa, nhiệt độ tại đỉnh Mẫu Sơn (Lạng Sơn) là 4°C. Đến 2 giờ sáng hôm sau, do không khí lạnh tăng cường nên nhiệt độ giảm xuống thêm 7°C.",
+        "questions": [
+          {"id": 1, "question": "Nhiệt độ tại đỉnh Mẫu Sơn lúc 2 giờ sáng hôm sau là bao nhiêu độ C?", "answer": "4 - 7 = -3 (°C)."},
+          {"id": 2, "question": "Đến 9 giờ sáng hôm sau nhiệt độ tăng thêm 5°C so với lúc 2 giờ sáng thì nhiệt độ lúc đó là bao nhiêu?", "answer": "-3 + 5 = 2 (°C)."}
+        ]
+      }
+    ]
+  },
+  "Toán THCS & Ôn Thi Vào Lớp 10 (Lớp 6 – Lớp 9)|7|Chuyên đề 1: Số hữu tỉ, Số thực, Căn bậc hai, Tỉ lệ thức & Tính chất dãy tỉ số bằng nhau": {
+    "tracing_pool": [
+      {"word": "a/b = c/d ⇔ a·d = b·c", "phonetic": "[Tỉ lệ thức]", "meaning_vi": "tích ngoại tỉ bằng tích trung tỉ", "image_keyword": "math"},
+      {"word": "a/b = c/d = (a + c)/(b + d)", "phonetic": "[Dãy tỉ số bằng nhau]", "meaning_vi": "tính chất dãy tỉ số bằng nhau", "image_keyword": "star"},
+      {"word": "√a² = |a|", "phonetic": "[Căn bậc hai số học]", "meaning_vi": "căn bậc hai số học luôn không âm", "image_keyword": "math"},
+      {"word": "Tổng 3 góc trong tam giác = 180°", "phonetic": "[Định lý tổng ba góc]", "meaning_vi": "A + B + C = 180°", "image_keyword": "triangle"}
+    ],
+    "matching_pool": [
+      {"q": "Căn bậc hai số học của 81 (√81) là:", "a": "9"},
+      {"q": "Giá trị tuyệt đối của -3,5 (|-3,5|) là:", "a": "3,5"},
+      {"q": "Từ tỉ lệ thức x/6 = 10/15, giá trị của x là:", "a": "4"},
+      {"q": "Tam giác ABC vuông tại A có góc B = 35° thì góc C bằng:", "a": "55°"}
+    ],
+    "mcq_pool": [
+      {"question_stem": "Tìm hai số x và y biết x/3 = y/5 và x + y = 32.", "options": ["x = 12; y = 20", "x = 15; y = 17", "x = 9; y = 23", "x = 10; y = 22"], "correct_option_index": 0, "explanation_vi": "Áp dụng tính chất dãy tỉ số bằng nhau: x/3 = y/5 = (x+y)/(3+5) = 32/8 = 4 => x = 12, y = 20."},
+      {"question_stem": "Giá trị của biểu thức √49 + √25 - √16 là:", "options": ["8", "16", "6", "10"], "correct_option_index": 0, "explanation_vi": "√49 = 7, √25 = 5, √16 = 4 => 7 + 5 - 4 = 8."},
+      {"question_stem": "Trong các số sau: 3/7; -2,5; √2; 0, số nào là số vô tỉ?", "options": ["√2", "3/7", "-2,5", "0"], "correct_option_index": 0, "explanation_vi": "√2 = 1,41421356... là số thập phân vô hạn không tuần hoàn nên là số vô tỉ."},
+      {"question_stem": "Cho tam giác ABC cân tại A có góc ở đỉnh A = 50°. Số đo góc ở đáy B là:", "options": ["65°", "50°", "80°", "70°"], "correct_option_index": 0, "explanation_vi": "Tam giác cân tại A nên góc B = góc C = (180° - 50°) : 2 = 65°."}
+    ],
+    "fill_pool": [
+      {"sentence_with_blank": "Làm tròn số 3,14159 đến chữ số thập phân thứ hai ta được _________.", "correct_word": "3,14", "first_letter_hint": "3"},
+      {"sentence_with_blank": "Nếu đại lượng y tỉ lệ thuận với đại lượng x theo hệ số tỉ lệ k = 3 thì khi x = 5, giá trị của y = _________.", "correct_word": "15", "first_letter_hint": "1"},
+      {"sentence_with_blank": "Bậc của đa thức một biến P(x) = 5x⁴ - 3x² + 7x - 1 là bậc _________.", "correct_word": "4", "first_letter_hint": "4"},
+      {"sentence_with_blank": "Ba đường trung tuyến của một tam giác cùng đi qua một điểm gọi là _________ của tam giác.", "correct_word": "trọng tâm", "first_letter_hint": "t"}
+    ],
+    "scramble_pool": [
+      {"scrambled_text": "c.c.c / c.g.c / g.c.g (Ba trường hợp bằng nhau của tam giác)", "correct_sentence": "c.c.c c.g.c g.c.g"},
+      {"scrambled_text": "Trọng tâm / cách đỉnh / một khoảng bằng / 2/3 độ dài đường trung tuyến", "correct_sentence": "Trọng tâm cách đỉnh một khoảng bằng 2/3 độ dài đường trung tuyến"},
+      {"scrambled_text": "a/b = c/d / ⇔ / a·d = b·c", "correct_sentence": "a/b = c/d ⇔ a·d = b·c"}
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài toán chia cây trồng theo tỉ lệ của ba lớp 7",
+        "passage_text": "Ba lớp 7A, 7B, 7C cùng tham gia trồng được 120 cây xanh trong khuôn viên trường. Biết số cây trồng được của ba lớp 7A, 7B, 7C lần lượt tỉ lệ với các số 3, 4 và 5.",
+        "questions": [
+          {"id": 1, "question": "Mỗi lớp 7A, 7B, 7C đã trồng được bao nhiêu cây xanh?", "answer": "Áp dụng dãy tỉ số bằng nhau: x/3 = y/4 = z/5 = 120/(3+4+5) = 10. Vậy 7A: 30 cây, 7B: 40 cây, 7C: 50 cây."},
+          {"id": 2, "question": "Lớp 7C trồng nhiều hơn lớp 7A bao nhiêu cây xanh?", "answer": "50 - 30 = 20 (cây xanh)."}
+        ]
+      }
+    ]
+  },
+  "Toán THCS & Ôn Thi Vào Lớp 10 (Lớp 6 – Lớp 9)|8|Chuyên đề 1: 7 Hằng đẳng thức đáng nhớ, Phân thức đại số, Định lý Pythagore & Định lý Thalès": {
+    "tracing_pool": [
+      {"word": "(a + b)² = a² + 2ab + b²", "phonetic": "[Bình phương của một tổng]", "meaning_vi": "hằng đẳng thức số 1", "image_keyword": "math"},
+      {"word": "a² - b² = (a - b)(a + b)", "phonetic": "[Hiệu hai bình phương]", "meaning_vi": "hằng đẳng thức số 3", "image_keyword": "math"},
+      {"word": "a² + b² = c² (Tam giác vuông)", "phonetic": "[Định lý Pythagore]", "meaning_vi": "bình phương cạnh huyền bằng tổng bình phương hai cạnh góc vuông", "image_keyword": "triangle"},
+      {"word": "MN // BC ⇒ AM/AB = AN/AC", "phonetic": "[Định lý Thalès]", "meaning_vi": "định lý Thalès trong tam giác", "image_keyword": "star"}
+    ],
+    "matching_pool": [
+      {"q": "Khai triển hằng đẳng thức (x + 3)² ta được:", "a": "x² + 6x + 9"},
+      {"q": "Phân tích đa thức x² - 25 thành nhân tử ta được:", "a": "(x - 5)(x + 5)"},
+      {"q": "Tam giác vuông có hai cạnh góc vuông là 6 cm và 8 cm thì cạnh huyền bằng:", "a": "10 cm"},
+      {"q": "Nghiệm của phương trình bậc nhất 3x - 12 = 0 là:", "a": "x = 4"}
+    ],
+    "mcq_pool": [
+      {"question_stem": "Giá trị của biểu thức x² - 4x + 4 tại x = 102 là:", "options": ["10.000", "1.000", "10.404", "9.604"], "correct_option_index": 0, "explanation_vi": "Ta có x² - 4x + 4 = (x - 2)². Thay x = 102 ta được (102 - 2)² = 100² = 10.000."},
+      {"question_stem": "Điều kiện xác định của phân thức đại số (2x + 1)/(x - 3) là:", "options": ["x ≠ 3", "x ≠ -3", "x ≠ -1/2", "x > 3"], "correct_option_index": 0, "explanation_vi": "Phân thức xác định khi mẫu thức khác 0: x - 3 ≠ 0 ⇔ x ≠ 3."},
+      {"question_stem": "Cho tam giác ABC có M là trung điểm AB, N là trung điểm AC và cạnh BC = 16 cm. Độ dài đường trung bình MN bằng:", "options": ["8 cm", "16 cm", "32 cm", "4 cm"], "correct_option_index": 0, "explanation_vi": "Đường trung bình của tam giác song song với cạnh thứ ba và bằng nửa cạnh ấy: MN = BC : 2 = 8 (cm)."},
+      {"question_stem": "Đồ thị hàm số bậc nhất y = 2x - 4 cắt trục tung Oy tại điểm có tọa độ là:", "options": ["(0; -4)", "(2; 0)", "(0; 4)", "(-4; 0)"], "correct_option_index": 0, "explanation_vi": "Giao điểm với trục tung Oy có hoành độ x = 0 => y = -4, tức điểm (0; -4)."}
+    ],
+    "fill_pool": [
+      {"sentence_with_blank": "Rút gọn biểu thức (x + 2)(x - 2) - x² ta được kết quả bằng _________.", "correct_word": "-4", "first_letter_hint": "-"},
+      {"sentence_with_blank": "Tam giác ABC vuông tại A có AB = 5 cm, BC = 13 cm. Theo định lý Pythagore, độ dài cạnh AC = _________ cm.", "correct_word": "12", "first_letter_hint": "1"},
+      {"sentence_with_blank": "Tổng số đo bốn góc của một tứ giác lồi bất kỳ luôn bằng _________ độ.", "correct_word": "360", "first_letter_hint": "3"},
+      {"sentence_with_blank": "Hệ số góc của đường thẳng y = -3x + 5 là a = _________.", "correct_word": "-3", "first_letter_hint": "-"}
+    ],
+    "scramble_pool": [
+      {"scrambled_text": "(a - b)² / = / a² / - / 2ab / + / b²", "correct_sentence": "(a - b)² = a² - 2ab + b²"},
+      {"scrambled_text": "a³ - b³ / = / (a - b) / · / (a² + ab + b²)", "correct_sentence": "a³ - b³ = (a - b) · (a² + ab + b²)"},
+      {"scrambled_text": "Hình bình hành / có một góc vuông / là / Hình chữ nhật", "correct_sentence": "Hình bình hành có một góc vuông là Hình chữ nhật"}
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài toán đo chiều cao cây bằng bóng nắng (Định lý Thalès)",
+        "passage_text": "Vào cùng một thời điểm trong ngày, một chiếc cọc thẳng đứng cao 1,5 m có bóng trên mặt đất dài 2 m. Cùng lúc đó, một cây thông thẳng đứng gần đó có bóng trên mặt đất dài 12 m.",
+        "questions": [
+          {"id": 1, "question": "Tỉ số giữa chiều cao vật và chiều dài bóng nắng tại thời điểm đó là bao nhiêu?", "answer": "1,5 : 2 = 3/4 = 0,75."},
+          {"id": 2, "question": "Chiều cao thực tế của cây thông là bao nhiêu mét?", "answer": "Áp dụng tam giác đồng dạng: h / 12 = 1,5 / 2 => h = 12 × 1,5 : 2 = 9 (m)."}
+        ]
+      }
+    ]
+  },
+  "Toán THCS & Ôn Thi Vào Lớp 10 (Lớp 6 – Lớp 9)|9|Chuyên đề 1: Căn bậc hai, Hệ phương trình, Phương trình bậc hai (Định lý Viète) & Đường tròn (Ôn Thi Vào Lớp 10)": {
+    "tracing_pool": [
+      {"word": "Δ = b² - 4ac", "phonetic": "[Biệt thức Delta]", "meaning_vi": "xét nghiệm phương trình bậc hai ax² + bx + c = 0", "image_keyword": "math"},
+      {"word": "x₁ + x₂ = -b/a | x₁·x₂ = c/a", "phonetic": "[Hệ thức Viète]", "meaning_vi": "tổng và tích hai nghiệm của phương trình bậc hai", "image_keyword": "star"},
+      {"word": "sin α = Đối/Huyền | cos α = Kề/Huyền", "phonetic": "[Tỉ số lượng giác]", "meaning_vi": "tỉ số lượng giác của góc nhọn trong tam giác vuông", "image_keyword": "triangle"},
+      {"word": "Góc nội tiếp = 1/2 số đo cung bị chắn", "phonetic": "[Hình học Đường tròn]", "meaning_vi": "tính chất góc nội tiếp và tứ giác nội tiếp", "image_keyword": "circle"}
+    ],
+    "matching_pool": [
+      {"q": "Điều kiện xác định của căn thức √(x - 3) là:", "a": "x ≥ 3"},
+      {"q": "Rút gọn biểu thức √50 - √18 + √8 ta được:", "a": "4√2"},
+      {"q": "Nghiệm của hệ phương trình { x + y = 5 ; x - y = 1 } là:", "a": "(x; y) = (3; 2)"},
+      {"q": "Theo định lý Viète, tổng hai nghiệm của phương trình x² - 7x + 10 = 0 là:", "a": "x₁ + x₂ = 7"}
+    ],
+    "mcq_pool": [
+      {"question_stem": "Phương trình bậc hai x² - 5x + 6 = 0 có tập nghiệm là:", "options": ["S = {2; 3}", "S = {-2; -3}", "S = {1; 6}", "S = {-1; -6}"], "correct_option_index": 0, "explanation_vi": "Ta có a + b + c = 1 - 5 + 6 ≠ 0; nhẩm theo Viète: x₁ + x₂ = 5 và x₁·x₂ = 6 => hai nghiệm là 2 và 3."},
+      {"question_stem": "Parabol (P): y = x² và đường thẳng (d): y = 2x + 3 cắt nhau tại hai điểm có hoành độ là:", "options": ["x = -1 và x = 3", "x = 1 và x = -3", "x = 1 và x = 3", "x = -1 và x = -3"], "correct_option_index": 0, "explanation_vi": "Phương trình hoành độ giao điểm: x² - 2x - 3 = 0 (a - b + c = 0) => x₁ = -1, x₂ = 3."},
+      {"question_stem": "Trong tam giác ABC vuông tại A, biết AB = 6 cm, AC = 8 cm. Giá trị của sin C bằng:", "options": ["3/5 (0,6)", "4/5 (0,8)", "3/4 (0,75)", "4/3"], "correct_option_index": 0, "explanation_vi": "Cạnh huyền BC = √(6² + 8²) = 10 cm. Khi đó sin C = AB / BC = 6/10 = 3/5."},
+      {"question_stem": "Tứ giác ABCD nội tiếp đường tròn (O) có góc A = 75°. Số đo của góc đối diện C bằng:", "options": ["105°", "75°", "115°", "95°"], "correct_option_index": 0, "explanation_vi": "Trong tứ giác nội tiếp, tổng hai góc đối diện bằng 180° nên góc C = 180° - 75° = 105°."}
+    ],
+    "fill_pool": [
+      {"sentence_with_blank": "Gọi x₁, x₂ là hai nghiệm của phương trình x² - 6x + 4 = 0. Giá trị của biểu thức A = x₁² + x₂² bằng _________.", "correct_word": "28", "first_letter_hint": "2"},
+      {"sentence_with_blank": "Góc nội tiếp chắn nửa đường tròn có số đo bằng _________ độ.", "correct_word": "90", "first_letter_hint": "9"},
+      {"sentence_with_blank": "Với x ≥ 0, x ≠ 4, rút gọn biểu thức P = (√x + 2)/(x - 4) ta được 1 / (√x - _________).", "correct_word": "2", "first_letter_hint": "2"},
+      {"sentence_with_blank": "Một hình trụ có bán kính đáy R = 3 cm và chiều cao h = 5 cm thì thể tích V = _________π cm³.", "correct_word": "45", "first_letter_hint": "4"}
+    ],
+    "scramble_pool": [
+      {"scrambled_text": "x₁² + x₂² / = / (x₁ + x₂)² / - / 2x₁x₂ (Biến đổi đối xứng Viète)", "correct_sentence": "x₁² + x₂² = (x₁ + x₂)² - 2x₁x₂"},
+      {"scrambled_text": "sin²α / + / cos²α / = / 1", "correct_sentence": "sin²α + cos²α = 1"},
+      {"scrambled_text": "Tổng hai góc đối / của tứ giác nội tiếp / bằng / 180°", "correct_sentence": "Tổng hai góc đối của tứ giác nội tiếp bằng 180°"}
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài toán thực tế trong Đề thi Tuyển sinh vào Lớp 10",
+        "passage_text": "Một mảnh vườn hình chữ nhật có chu vi bằng 56 m. Nếu tăng chiều rộng thêm 4 m và giảm chiều dài đi 4 m thì mảnh vườn đó trở thành một hình vuông.",
+        "questions": [
+          {"id": 1, "question": "Nửa chu vi (tổng chiều dài và chiều rộng) của mảnh vườn là bao nhiêu mét?", "answer": "56 : 2 = 28 (m)."},
+          {"id": 2, "question": "Tính diện tích ban đầu của mảnh vườn hình chữ nhật đó.", "answer": "Gọi chiều dài là x, chiều rộng là y: x + y = 28 và x - 4 = y + 4 (tức x - y = 8) => x = 18 m, y = 10 m. Diện tích: 18 × 10 = 180 (m²)."}
+        ]
+      }
+    ]
+  },
+  "Toán THPT & Thi Tốt Nghiệp THPT (Lớp 10 – Lớp 12)|10|Chuyên đề 1: Mệnh đề, Tập hợp, Hàm số bậc hai, Hệ thức lượng trong tam giác & Vectơ Oxy": {
+    "tracing_pool": [
+      {"word": "Đỉnh Parabol I(-b/2a ; -Δ/4a)", "phonetic": "[Hàm số bậc hai]", "meaning_vi": "tọa độ đỉnh của parabol y = ax² + bx + c", "image_keyword": "math"},
+      {"word": "a² = b² + c² - 2bc·cos A", "phonetic": "[Định lý Côsin]", "meaning_vi": "tính cạnh trong tam giác bất kỳ", "image_keyword": "triangle"},
+      {"word": "a/sin A = b/sin B = c/sin C = 2R", "phonetic": "[Định lý Sin]", "meaning_vi": "quan hệ giữa cạnh, góc và bán kính ngoại tiếp", "image_keyword": "circle"},
+      {"word": "cos(u, v) = (u·v) / (|u|·|v|)", "phonetic": "[Tích vô hướng hai vectơ]", "meaning_vi": "góc và tích vô hướng trong mặt phẳng Oxy", "image_keyword": "star"}
+    ],
+    "matching_pool": [
+      {"q": "Hoành độ đỉnh của Parabol (P): y = x² - 4x + 3 là:", "a": "x = 2"},
+      {"q": "Trong mặt phẳng Oxy, cho A(1; 2) và B(5; -2). Tọa độ trung điểm I của AB là:", "a": "I(3; 0)"},
+      {"q": "Độ dài của vectơ u = (3; -4) là:", "a": "|u| = 5"},
+      {"q": "Số các hoán vị của tập hợp gồm 5 phần tử (P₅ = 5!) bằng:", "a": "120"}
+    ],
+    "mcq_pool": [
+      {"question_stem": "Cho hai tập hợp A = (-2; 5] và B = [1; 8). Tập hợp giao A ∩ B là:", "options": ["[1; 5]", "(-2; 8)", "(1; 5)", "[-2; 1]"], "correct_option_index": 0, "explanation_vi": "Giao của (-2; 5] và [1; 8) gồm các phần tử chung thuộc đoạn [1; 5]."},
+      {"question_stem": "Trong tam giác ABC có b = 6, c = 8 và góc A = 60°. Độ dài cạnh a tính theo định lý Côsin là:", "options": ["2√13", "10", "√52", "7"], "correct_option_index": 0, "explanation_vi": "a² = b² + c² - 2bc·cos 60° = 36 + 64 - 2·6·8·(1/2) = 52 => a = √52 = 2√13."},
+      {"question_stem": "Trong mặt phẳng Oxy, đường thẳng d đi qua điểm M(1; 2) và có vectơ pháp tuyến n = (3; -4) có phương trình tổng quát là:", "options": ["3x - 4y + 5 = 0", "3x - 4y - 5 = 0", "4x + 3y - 10 = 0", "3x + 4y - 11 = 0"], "correct_option_index": 0, "explanation_vi": "3(x - 1) - 4(y - 2) = 0 ⇔ 3x - 4y + 5 = 0."},
+      {"question_stem": "Từ một tổ gồm 10 học sinh, có bao nhiêu cách chọn ra 3 học sinh tham gia đội văn nghệ (không phân biệt chức vụ)?", "options": ["C₁₀³ = 120 cách", "A₁₀³ = 720 cách", "30 cách", "1000 cách"], "correct_option_index": 0, "explanation_vi": "Chọn 3 học sinh không phân biệt thứ tự là tổ hợp chập 3 của 10: C₁₀³ = (10·9·8)/(3·2·1) = 120."}
+    ],
+    "fill_pool": [
+      {"sentence_with_blank": "Hàm số y = x² - 6x + 10 đạt giá trị nhỏ nhất trên R bằng _________.", "correct_word": "1", "first_letter_hint": "1"},
+      {"sentence_with_blank": "Hai vectơ u = (2; m) và v = (-6; 3) vuông góc với nhau (u · v = 0) khi m = _________.", "correct_word": "4", "first_letter_hint": "4"},
+      {"sentence_with_blank": "Hệ số của x³ trong khai triển nhị thức Newton (x + 2)⁴ là _________.", "correct_word": "8", "first_letter_hint": "8"},
+      {"sentence_with_blank": "Bán kính của đường tròn (C): (x - 1)² + (y + 3)² = 25 là R = _________.", "correct_word": "5", "first_letter_hint": "5"}
+    ],
+    "scramble_pool": [
+      {"scrambled_text": "S_ABC / = / (1/2)·b·c·sin A / = / a·b·c / (4R)", "correct_sentence": "S_ABC = (1/2)·b·c·sin A = a·b·c / (4R)"},
+      {"scrambled_text": "GA / + / GB / + / GC / = / 0 (Hệ thức trọng tâm G)", "correct_sentence": "GA + GB + GC = 0"},
+      {"scrambled_text": "d(M₀, Δ) / = / |ax₀ + by₀ + c| / : / √(a² + b²)", "correct_sentence": "d(M₀, Δ) = |ax₀ + by₀ + c| : √(a² + b²)"}
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài toán tối ưu doanh thu bằng Hàm số bậc hai (Toán 10 GDPT 2018)",
+        "passage_text": "Một cửa hàng bán áo thun với giá 100 nghìn đồng/chiếc thì mỗi tháng bán được 200 chiếc. Cứ mỗi lần giảm giá 5 nghìn đồng/chiếc thì số áo bán được tăng thêm 20 chiếc. Biết giá vốn mỗi chiếc áo là 50 nghìn đồng.",
+        "questions": [
+          {"id": 1, "question": "Gọi x là số lần giảm giá 5 nghìn đồng (0 ≤ x ≤ 10), biểu thức lợi nhuận P(x) theo x là gì?", "answer": "P(x) = (50 - 5x)(200 + 20x) = -100x² + 10000 (nghìn đồng)."},
+          {"id": 2, "question": "Cửa hàng đạt lợi nhuận tối đa khi bán với giá bao nhiêu nghìn đồng/chiếc?", "answer": "P(x) đạt cực đại tại x = 0, tức giữ giá bán 100 nghìn đồng/chiếc, lợi nhuận đạt 10 triệu đồng/tháng."}
+        ]
+      }
+    ]
+  },
+  "Toán THPT & Thi Tốt Nghiệp THPT (Lớp 10 – Lớp 12)|11|Chuyên đề 1: Lượng giác, Cấp số cộng – Cấp số nhân, Giới hạn, Hàm số Mũ – Lôgarit & Đạo hàm": {
+    "tracing_pool": [
+      {"word": "u_n = u₁ + (n - 1)d", "phonetic": "[Cấp số cộng]", "meaning_vi": "số hạng tổng quát của cấp số cộng", "image_keyword": "math"},
+      {"word": "u_n = u₁ · q^(n-1)", "phonetic": "[Cấp số nhân]", "meaning_vi": "số hạng tổng quát của cấp số nhân", "image_keyword": "math"},
+      {"word": "log_a(x·y) = log_a(x) + log_a(y)", "phonetic": "[Lôgarit của một tích]", "meaning_vi": "tính chất lôgarit với x, y > 0, 0 < a ≠ 1", "image_keyword": "star"},
+      {"word": "(x^n)' = n·x^(n-1) | (sin x)' = cos x", "phonetic": "[Công thức Đạo hàm]", "meaning_vi": "bảng đạo hàm các hàm số sơ cấp", "image_keyword": "book"}
+    ],
+    "matching_pool": [
+      {"q": "Cho cấp số cộng (u_n) có u₁ = 3 và công sai d = 4. Số hạng u₅ bằng:", "a": "19"},
+      {"q": "Giá trị của biểu thức log₂(32) là:", "a": "5"},
+      {"q": "Nghiệm của phương trình mũ 3^(x - 1) = 27 là:", "a": "x = 4"},
+      {"q": "Đạo hàm của hàm số y = x³ - 3x² + 2 tại điểm x = 1 là y'(1) =", "a": "-3"}
+    ],
+    "mcq_pool": [
+      {"question_stem": "Tập giá trị của hàm số lượng giác y = 2sin x - 1 là đoạn nào?", "options": ["[-3; 1]", "[-2; 2]", "[-1; 1]", "[-1; 3]"], "correct_option_index": 0, "explanation_vi": "Vì -1 ≤ sin x ≤ 1 nên -2 ≤ 2sin x ≤ 2 ⇒ -3 ≤ 2sin x - 1 ≤ 1."},
+      {"question_stem": "Cho cấp số nhân (u_n) có số hạng đầu u₁ = 2 và công bội q = 3. Số hạng thứ tư u₄ bằng:", "options": ["54", "18", "162", "24"], "correct_option_index": 0, "explanation_vi": "u₄ = u₁ · q³ = 2 · 3³ = 2 · 27 = 54."},
+      {"question_stem": "Giới hạn của dãy số lim (3n + 1)/(n + 2) khi n → +∞ bằng:", "options": ["3", "1/2", "1", "+∞"], "correct_option_index": 0, "explanation_vi": "Chia cả tử và mẫu cho n: lim (3 + 1/n)/(1 + 2/n) = 3/1 = 3."},
+      {"question_stem": "Phương trình tiếp tuyến của đồ thị hàm số y = x² - 2x + 3 tại điểm M(2; 3) là:", "options": ["y = 2x - 1", "y = 2x + 1", "y = 4x - 5", "y = -2x + 7"], "correct_option_index": 0, "explanation_vi": "Ta có y' = 2x - 2 => hệ số góc k = y'(2) = 2. Tiếp tuyến: y = 2(x - 2) + 3 ⇔ y = 2x - 1."}
+    ],
+    "fill_pool": [
+      {"sentence_with_blank": "Tính tổng 10 số hạng đầu của cấp số cộng có u₁ = 2 và d = 2: S₁₀ = _________.", "correct_word": "110", "first_letter_hint": "1"},
+      {"sentence_with_blank": "Tập xác định của hàm số y = ln(x - 5) là khoảng (_________; +∞).", "correct_word": "5", "first_letter_hint": "5"},
+      {"sentence_with_blank": "Cho hình chóp S.ABCD có đáy là hình vuông cạnh a = 3, SA ⊥ (ABCD) và SA = 4. Thể tích khối chóp V = _________.", "correct_word": "12", "first_letter_hint": "1"},
+      {"sentence_with_blank": "Nếu hai biến cố A và B độc lập có P(A) = 0,4 và P(B) = 0,5 thì P(A ∩ B) = _________.", "correct_word": "0,2", "first_letter_hint": "0"}
+    ],
+    "scramble_pool": [
+      {"scrambled_text": "cos 2x / = / cos²x - sin²x / = / 2cos²x - 1", "correct_sentence": "cos 2x = cos²x - sin²x = 2cos²x - 1"},
+      {"scrambled_text": "(u·v)' / = / u'·v / + / u·v'", "correct_sentence": "(u·v)' = u'·v + u·v'"},
+      {"scrambled_text": "V_chóp / = / (1/3) / · / S_đáy / · / h", "correct_sentence": "V_chóp = (1/3) · S_đáy · h"}
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài toán lãi kép ngân hàng (Hàm số mũ & Lôgarit Lớp 11)",
+        "passage_text": "Bác An gửi tiết kiệm 100 triệu đồng vào ngân hàng theo thể thức lãi kép kỳ hạn 1 năm với lãi suất cố định 7%/năm. Giả sử bác không rút gốc và lãi trong suốt thời gian gửi.",
+        "questions": [
+          {"id": 1, "question": "Công thức tính tổng số tiền cả gốc lẫn lãi T_n (triệu đồng) sau n năm là gì?", "answer": "T_n = 100 · (1 + 0,07)^n = 100 · (1,07)^n (triệu đồng)."},
+          {"id": 2, "question": "Sau 2 năm, tổng số tiền cả gốc lẫn lãi bác An nhận được là bao nhiêu triệu đồng?", "answer": "T₂ = 100 · (1,07)² = 114,49 (triệu đồng)."}
+        ]
+      }
+    ]
+  },
+  "Toán THPT & Thi Tốt Nghiệp THPT (Lớp 10 – Lớp 12)|12|Chuyên đề 1: Khảo sát Hàm số, Nguyên hàm – Tích phân, Tọa độ không gian Oxyz & Đề Thi TN THPT 2025": {
+    "tracing_pool": [
+      {"word": "f'(x) > 0 ∀x ∈ K ⇒ f(x) đồng biến trên K", "phonetic": "[Tính đơn điệu hàm số]", "meaning_vi": "điều kiện hàm số đồng biến trên khoảng K", "image_keyword": "math"},
+      {"word": "∫[a→b] f(x)dx = F(b) - F(a)", "phonetic": "[Công thức Newton - Leibniz]", "meaning_vi": "tính tích phân xác định qua nguyên hàm", "image_keyword": "star"},
+      {"word": "Mặt phẳng (P): Ax + By + Cz + D = 0", "phonetic": "[Hình học Oxyz]", "meaning_vi": "vectơ pháp tuyến n = (A; B; C)", "image_keyword": "box"},
+      {"word": "P(A|B) = P(A ∩ B) / P(B)", "phonetic": "[Xác suất có điều kiện]", "meaning_vi": "công thức xác suất có điều kiện & công thức Bayes", "image_keyword": "book"}
+    ],
+    "matching_pool": [
+      {"q": "Đường tiệm cận ngang của đồ thị hàm số y = (2x - 1)/(x + 3) là:", "a": "y = 2"},
+      {"q": "Đường tiệm cận đứng của đồ thị hàm số y = (2x - 1)/(x + 3) là:", "a": "x = -3"},
+      {"q": "Giá trị của tích phân I = ∫[0→2] 2x dx bằng:", "a": "4"},
+      {"q": "Trong không gian Oxyz, mặt phẳng (P): 2x - y + 3z - 5 = 0 có một vectơ pháp tuyến là:", "a": "n = (2; -1; 3)"}
+    ],
+    "mcq_pool": [
+      {"question_stem": "Hàm số y = x³ - 3x + 2 đạt cực đại tại điểm nào dưới đây?", "options": ["x = -1 (y_CĐ = 4)", "x = 1 (y_CT = 0)", "x = 0", "x = 2"], "correct_option_index": 0, "explanation_vi": "y' = 3x² - 3 = 0 ⇔ x = ±1. Bảng biến thiên cho thấy y' đổi dấu từ + sang - qua x = -1 nên hàm số đạt cực đại tại x = -1, y_CĐ = 4."},
+      {"question_stem": "Giá trị lớn nhất của hàm số f(x) = x³ - 3x² - 9x + 10 trên đoạn [-2; 2] bằng:", "options": ["15 (tại x = -1)", "10 (tại x = 0)", "2 (tại x = -2)", "-12 (tại x = 2)"], "correct_option_index": 0, "explanation_vi": "f'(x) = 3x² - 6x - 9 = 0 ⇒ x = -1 ∈ [-2; 2] (loại x = 3). Ta có f(-2) = 8, f(-1) = 15, f(2) = -12 ⇒ max = 15."},
+      {"question_stem": "Họ tất cả các nguyên hàm của hàm số f(x) = 3x² + cos x là:", "options": ["x³ + sin x + C", "x³ - sin x + C", "6x + sin x + C", "3x³ + sin x + C"], "correct_option_index": 0, "explanation_vi": "∫(3x² + cos x)dx = x³ + sin x + C."},
+      {"question_stem": "Trong không gian Oxyz, mặt cầu (S): (x - 1)² + (y + 2)² + (z - 3)² = 16 có tâm I và bán kính R lần lượt là:", "options": ["I(1; -2; 3) và R = 4", "I(-1; 2; -3) và R = 4", "I(1; -2; 3) và R = 16", "I(-1; 2; -3) và R = 16"], "correct_option_index": 0, "explanation_vi": "Phương trình mặt cầu (x - a)² + (y - b)² + (z - c)² = R² có tâm I(1; -2; 3) và bán kính R = √16 = 4."},
+      {"question_stem": "Hàm số y = x³ - 3x² + 2 nghịch biến trên khoảng nào dưới đây?", "options": ["(0; 2)", "(-∞; 0)", "(2; +∞)", "(-2; 0)"], "correct_option_index": 0, "explanation_vi": "Ta có y' = 3x² - 6x < 0 ⇔ 0 < x < 2 nên hàm số nghịch biến trên khoảng (0; 2)."},
+      {"question_stem": "Tập nghiệm của bất phương trình mũ 2^(x - 1) > 8 là:", "options": ["(4; +∞)", "(3; +∞)", "(-∞; 4)", "[4; +∞)"], "correct_option_index": 0, "explanation_vi": "2^(x - 1) > 2³ ⇔ x - 1 > 3 ⇔ x > 4."},
+      {"question_stem": "Biết ∫[1→2] f(x)dx = 3 và ∫[1→2] g(x)dx = -2. Giá trị của ∫[1→2] [2f(x) - g(x)]dx bằng:", "options": ["8", "4", "1", "5"], "correct_option_index": 0, "explanation_vi": "2·3 - (-2) = 6 + 2 = 8."},
+      {"question_stem": "Trong không gian Oxyz, đường thẳng d: (x - 1)/2 = (y + 3)/(-1) = z/4 có một vectơ chỉ phương là:", "options": ["u = (2; -1; 4)", "u = (1; -3; 0)", "u = (-1; 3; 0)", "u = (2; 1; 4)"], "correct_option_index": 0, "explanation_vi": "Vectơ chỉ phương đọc từ mẫu số của phương trình chính tắc: u = (2; -1; 4)."},
+      {"question_stem": "Trong không gian Oxyz, cho hai điểm A(1; 0; -2) và B(3; -4; 2). Tọa độ của vectơ AB là:", "options": ["(2; -4; 4)", "(4; -4; 0)", "(-2; 4; -4)", "(2; -2; 0)"], "correct_option_index": 0, "explanation_vi": "Vectơ AB = (x_B - x_A; y_B - y_A; z_B - z_A) = (2; -4; 4)."},
+      {"question_stem": "Khoảng tứ phân vị Δ_Q của mẫu số liệu ghép nhóm được xác định bởi công thức nào?", "options": ["Δ_Q = Q₃ - Q₁", "Δ_Q = Q₃ + Q₁", "Δ_Q = Q₂ - Q₁", "Δ_Q = (Q₃ - Q₁)/2"], "correct_option_index": 0, "explanation_vi": "Khoảng tứ phân vị là hiệu giữa tứ phân vị thứ ba Q₃ và tứ phân vị thứ nhất Q₁."}
+    ],
+    "fill_pool": [
+      {"sentence_with_blank": "Số điểm cực trị của hàm số bậc bốn trùng phương y = x⁴ - 2x² + 3 là _________.", "correct_word": "3", "first_letter_hint": "3"},
+      {"sentence_with_blank": "Diện tích hình phẳng giới hạn bởi đồ thị hàm số y = x², trục hoành Ox và hai đường thẳng x = 0, x = 3 bằng _________.", "correct_word": "9", "first_letter_hint": "9"},
+      {"sentence_with_blank": "Trong không gian Oxyz, khoảng cách từ điểm M(1; 2; 2) đến mặt phẳng (P): 2x + y + 2z - 1 = 0 bằng _________.", "correct_word": "7/3", "first_letter_hint": "7"},
+      {"sentence_with_blank": "Cho P(B) = 0,5 và P(A ∩ B) = 0,3. Xác suất có điều kiện P(A | B) bằng _________.", "correct_word": "0,6", "first_letter_hint": "0"}
+    ],
+    "scramble_pool": [
+      {"scrambled_text": "∫[a→b] f(x)dx / = / F(b) / - / F(a)", "correct_sentence": "∫[a→b] f(x)dx = F(b) - F(a)"},
+      {"scrambled_text": "V_khối_tròn_xoay / = / π · ∫[a→b] [f(x)]² dx", "correct_sentence": "V_khối_tròn_xoay = π · ∫[a→b] [f(x)]² dx"},
+      {"scrambled_text": "P(A | B) / = / P(A ∩ B) / : / P(B)", "correct_sentence": "P(A | B) = P(A ∩ B) : P(B)"}
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài toán chuyển động biến đổi đều ứng dụng Đạo hàm & Tích phân (Đề TN THPT 2025)",
+        "passage_text": "Một ô tô đang chạy với vận tốc 20 m/s thì người lái xe đạp phanh. Từ thời điểm đạp phanh, ô tô chuyển động chậm dần đều với vận tốc v(t) = -5t + 20 (m/s), trong đó t là khoảng thời gian tính bằng giây kể từ lúc bắt đầu đạp phanh.",
+        "questions": [
+          {"id": 1, "question": "Kể từ lúc bắt đầu đạp phanh, sau bao nhiêu giây thì ô tô dừng hẳn?", "answer": "Khi dừng hẳn thì v(t) = 0 ⇔ -5t + 20 = 0 ⇔ t = 4 (giây)."},
+          {"id": 2, "question": "Từ lúc đạp phanh đến khi dừng hẳn, ô tô còn di chuyển được quãng đường bao nhiêu mét?", "answer": "Quãng đường s = ∫[0→4] (-5t + 20)dt = (-5t²/2 + 20t)|[0→4] = -40 + 80 = 40 (m)."}
+        ]
+      }
+    ]
+  }
+}

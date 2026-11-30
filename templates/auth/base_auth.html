@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>{% block title %}{{ brand_display }}{% endblock %}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/core@1.0.0-beta20/dist/css/tabler.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+    {% include "partials/security_head.html" %}
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/@tabler/core@1.0.0-beta20/dist/js/tabler.min.js"></script>
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: #e2e8f0;
+            color: #0f172a;
+        }
+
+        .auth-top-bar {
+            background: #ffffff;
+            border-bottom: 1px solid #cbd5e1;
+            padding: 10px 16px;
+        }
+
+        .auth-brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none !important;
+            color: #0f172a !important;
+            font-weight: 800;
+            font-size: 1.12rem;
+        }
+
+        .auth-brand-badge {
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            background: linear-gradient(135deg, #2563eb, #0284c7);
+            color: #ffffff;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+        }
+
+        /* Cỡ chữ to, viền đậm rõ ràng cho giáo viên lớn tuổi */
+        .teacher-card {
+            border: 1px solid #cbd5e1;
+            border-radius: 14px;
+            box-shadow: 0 10px 28px rgba(15, 23, 42, 0.08);
+        }
+
+        .teacher-form .form-label {
+            font-size: 1rem;
+            font-weight: 700;
+            color: #1e293b;
+            margin-bottom: 6px;
+        }
+
+        .teacher-form .form-control {
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: #0f172a;
+            min-height: 50px;
+            border: 1.5px solid #94a3b8;
+            border-radius: 10px;
+            padding: 10px 14px;
+        }
+
+        .teacher-form .form-control:focus {
+            border-color: #2563eb;
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+        }
+
+        .btn-pw-toggle {
+            min-height: 50px;
+            font-weight: 700;
+            font-size: 0.95rem;
+            border: 1.5px solid #94a3b8;
+            border-left: none;
+            border-radius: 0 10px 10px 0 !important;
+            background: #f8fafc;
+            color: #1e293b;
+            padding: 0 14px;
+        }
+
+        .pw-group .form-control {
+            border-radius: 10px 0 0 10px !important;
+        }
+
+        [x-cloak] {
+            display: none !important;
+        }
+    </style>
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+    <header class="auth-top-bar">
+        <div class="container-xl d-flex justify-content-between align-items-center flex-wrap gap-2">
+            <a href="/" class="auth-brand">
+                <span class="auth-brand-badge"><i class="ti ti-printer"></i></span>
+                <span>{{ brand_display | upper }}</span>
+            </a>
+            <div class="d-flex align-items-center gap-2">
+                <a href="/" class="btn btn-outline-primary fw-bold">
+                    <i class="ti ti-arrow-left me-1"></i>Quay lại Trang Tạo Đề A4
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-fill d-flex align-items-center py-4">
+        {% block content %}{% endblock %}
+    </main>
+</body>
+
+</html>
+

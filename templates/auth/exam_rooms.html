@@ -1,0 +1,332 @@
+{% extends "auth/base_auth.html" %}
+{% block title %}Quản Lý Phòng Thi &amp; Bảng Điểm Học Sinh | {{ brand_display }}{% endblock %}
+
+{% block content %}
+<div class="container-xl py-4" style="max-width: 1140px;" x-data="{ qRoom: '', qSub: '', openSubId: null }">
+    <!-- HEADER -->
+    <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-4">
+        <div>
+            <div class="d-flex align-items-center gap-2 mb-1">
+                <span class="avatar bg-green-lt text-green rounded"><i class="ti ti-device-laptop fs-2"></i></span>
+                <h1 class="h2 fw-extrabold m-0 text-dark">Phòng Thi &amp; Bảng Điểm Học Sinh</h1>
+                <span class="badge bg-green-lt text-green fw-bold px-2 py-1">{{ rooms_data | length }} phòng thi</span>
+            </div>
+            <p class="text-secondary m-0" style="font-size: 0.95rem;">
+                Giáo viên: <strong>{{ current_user.full_name or current_user.email }}</strong>
+                · Quản lý đóng/mở (Ẩn/Hiện) đề thi, gửi link cho học sinh và kiểm tra chi tiết điểm số từng em.
+            </p>
+        </div>
+
+        <div class="d-flex flex-wrap gap-2">
+            <a href="/" class="btn btn-primary fw-bold shadow-sm">
+                <i class="ti ti-plus me-1"></i>Tạo Đề &amp; Mở Phòng Thi Mới
+            </a>
+            <a href="/my-worksheets" class="btn btn-outline-primary fw-bold">
+                <i class="ti ti-archive me-1"></i>Tủ Đề Của Tôi
+            </a>
+        </div>
+    </div>
+
+    {% if selected_room %}
+    <!-- =====================================================================
+         CHI TIẾT PHÒNG THI & BẢNG ĐIỂM HỌC SINH (`/exam-rooms/{room_code}`)
+         ===================================================================== -->
+    <div class="card border-primary shadow-sm mb-4" style="border-width: 2px;">
+        <div class="card-header bg-blue-lt d-flex flex-wrap align-items-center justify-content-between gap-2 py-3">
+            <div>
+                <div class="d-flex align-items-center gap-2 flex-wrap">
+                    <span class="badge bg-primary text-white fw-extrabold px-2 py-1">MÃ PHÒNG: {{ selected_room.room_code }}</span>
+                    <span class="badge bg-dark text-white fw-bold">Mã đề {{ selected_room.exam_code }}</span>
+                    {% if selected_room.is_open %}
+                    <span class="badge bg-green text-white fw-bold">🟢 Đang HIỆN đề (Nhận bài thi)</span>
+                    {% else %}
+                    <span class="badge bg-secondary text-white fw-bold">🔒 Đang ẨN đề (Tạm khóa)</span>
+                    {% endif %}
+                    <span class="badge bg-amber text-dark fw-bold">
+                        ⏱️ {{ selected_room.time_limit_minutes ~ ' phút' if selected_room.time_limit_minutes > 0 else 'Không giới hạn giờ' }}
+                    </span>
+                </div>
+                <h2 class="h3 fw-extrabold text-dark m-0 mt-2">{{ selected_room.title }}</h2>
+                <div class="text-secondary small fw-semibold mt-1">
+                    {{ selected_room.book_series }} — Khối {{ selected_room.grade }} · Lớp giao: <strong>{{ selected_room.class_name or 'Tất cả' }}</strong>
+                </div>
+            </div>
+
+            <div class="d-flex flex-wrap align-items-center gap-2">
+                <!-- NÚT ẨN / HIỆN BÀI THI TỨC THÌ -->
+                <form action="/api/exam-rooms/{{ selected_room.room_code }}/toggle" method="post" class="m-0">
+                    <input type="hidden" name="is_open" value="{{ 'false' if selected_room.is_open else 'true' }}">
+                    <input type="hidden" name="next_url" value="/exam-rooms/{{ selected_room.room_code }}">
+                    <button type="submit" class="btn {{ 'btn-warning text-dark' if selected_room.is_open else 'btn-success' }} fw-bold shadow-sm">
+                        <i class="ti {{ 'ti-lock' if selected_room.is_open else 'ti-lock-open' }} me-1"></i>
+                        {{ 'Tạm Ẩn / Khóa Bài Thi' if selected_room.is_open else 'Mở Lại (Hiện Bài Thi)' }}
+                    </button>
+                </form>
+
+                <a href="/thi/{{ selected_room.room_code }}" target="_blank" class="btn btn-outline-primary fw-bold">
+                    <i class="ti ti-external-link me-1"></i>Mở Trang Thi
+                </a>
+
+                <a href="/exam-rooms/{{ selected_room.room_code }}/export.csv" class="btn btn-success fw-bold">
+                    <i class="ti ti-file-spreadsheet me-1"></i>Xuất Bảng Điểm CSV/Excel
+                </a>
+            </div>
+        </div>
+
+        <div class="card-body">
+            <!-- Thanh copy nhanh đường link gửi học sinh -->
+            <div class="row g-2 align-items-center mb-3 p-2 rounded bg-light border">
+                <div class="col-md-3 fw-bold text-dark small">
+                    <i class="ti ti-link text-primary me-1"></i>Link gửi Học sinh làm bài:
+                </div>
+                <div class="col-md-9">
+                    <div class="input-group input-group-sm">
+                        <input type="text" id="detail-share-url" class="form-control fw-bold text-primary bg-white"
+                               value="{{ base_url }}/thi/{{ selected_room.room_code }}" readonly>
+                        <button type="button" class="btn btn-primary fw-bold"
+                                onclick="navigator.clipboard.writeText(document.getElementById('detail-share-url').value); this.textContent='✓ Đã sao chép Link!';">
+                            📋 Sao chép Link gửi lớp
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4 THẺ THỐNG KÊ KẾT QUẢ CỦA LỚP -->
+            <div class="row g-3 mb-4 text-center">
+                <div class="col-6 col-md-3">
+                    <div class="p-3 rounded border bg-white shadow-sm">
+                        <div class="text-secondary small fw-bold">SỐ HỌC SINH ĐÃ NỘP</div>
+                        <div class="h1 fw-extrabold text-primary m-0 mt-1" id="stat-total-subs">{{ submissions | length }}</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="p-3 rounded border bg-white shadow-sm">
+                        <div class="text-secondary small fw-bold">ĐIỂM TRUNG BÌNH</div>
+                        <div class="h1 fw-extrabold text-dark m-0 mt-1">{{ avg_score }}<span class="fs-4 text-secondary">/10</span></div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="p-3 rounded border bg-white shadow-sm">
+                        <div class="text-secondary small fw-bold">ĐIỂM CAO NHẤT</div>
+                        <div class="h1 fw-extrabold text-success m-0 mt-1">{{ max_score }}<span class="fs-4 text-secondary">/10</span></div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="p-3 rounded border bg-white shadow-sm">
+                        <div class="text-secondary small fw-bold">ĐẠT &ge; 5.0 ĐIỂM</div>
+                        <div class="h1 fw-extrabold text-azure m-0 mt-1">{{ pass_count }}<span class="fs-4 text-secondary">/{{ submissions | length }}</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BẢNG DANH SÁCH HỌC SINH ĐÃ NỘP BÀI -->
+            <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
+                <h4 class="fw-extrabold text-dark m-0">
+                    <i class="ti ti-users text-primary me-1"></i>Danh sách bài làm của học sinh ({{ submissions | length }})
+                </h4>
+                {% if submissions %}
+                <div class="input-icon" style="min-width: 250px;">
+                    <span class="input-icon-addon"><i class="ti ti-search"></i></span>
+                    <input type="search" x-model="qSub" class="form-control form-control-sm" placeholder="Tìm tên học sinh, lớp, SBD...">
+                </div>
+                {% endif %}
+            </div>
+
+            {% if submissions %}
+            <div class="table-responsive">
+                <table class="table table-vcenter table-bordered mb-0" id="teacher-submissions-table">
+                    <thead class="bg-light">
+                        <tr>
+                            <th>STT</th>
+                            <th>Họ và tên học sinh</th>
+                            <th>Lớp</th>
+                            <th>SBD / Mã HS</th>
+                            <th class="text-center">Điểm số</th>
+                            <th class="text-center">Số câu đúng</th>
+                            <th class="text-center">Thời gian làm</th>
+                            <th>Thời điểm nộp</th>
+                            <th class="text-end">Kiểm tra bài</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for item in submissions %}
+                        {% set s = item.sub %}
+                        {% set det = item.details %}
+                        <tr x-show="!qSub || '{{ (s.student_name ~ ' ' ~ s.student_class ~ ' ' ~ (s.student_code or '')) | lower | e }}'.includes(qSub.toLowerCase())">
+                            <td class="text-secondary fw-bold">{{ loop.index }}</td>
+                            <td class="fw-extrabold text-dark">{{ s.student_name }}</td>
+                            <td><span class="badge bg-blue-lt text-blue fw-bold">{{ s.student_class }}</span></td>
+                            <td class="text-secondary fw-semibold">{{ s.student_code or '—' }}</td>
+                            <td class="text-center">
+                                <span class="badge {{ 'bg-green text-white' if s.score_10 >= 8.0 else ('bg-azure text-white' if s.score_10 >= 5.0 else 'bg-red text-white') }} fs-5 fw-extrabold px-2 py-1">
+                                    {{ s.score_10 }} / 10
+                                </span>
+                            </td>
+                            <td class="text-center fw-bold">
+                                {{ s.correct_count }} / {{ s.total_questions }}
+                            </td>
+                            <td class="text-center text-secondary small fw-semibold">
+                                {{ (s.duration_seconds // 60) }}p {{ (s.duration_seconds % 60) }}s
+                                {% if s.auto_submitted %}
+                                <span class="badge bg-amber-lt text-amber d-block mt-1">Hết giờ tự thu</span>
+                                {% endif %}
+                            </td>
+                            <td class="text-secondary small">
+                                {{ s.submitted_at.strftime('%d/%m/%Y %H:%M:%S') if s.submitted_at else '' }}
+                            </td>
+                            <td class="text-end">
+                                <button type="button" class="btn btn-sm btn-outline-primary fw-bold"
+                                        @click="openSubId = (openSubId === {{ s.id }} ? null : {{ s.id }})">
+                                    <i class="ti ti-eye me-1"></i>Xem bài làm
+                                </button>
+                            </td>
+                        </tr>
+                        <tr x-show="openSubId === {{ s.id }}" x-cloak class="bg-light">
+                            <td colspan="9" class="p-3">
+                                <div class="fw-extrabold text-dark mb-2">
+                                    📋 Chi tiết bài làm của học sinh: <span class="text-primary">{{ s.student_name }}</span> (Lớp {{ s.student_class }})
+                                </div>
+                                <div class="row g-2">
+                                    {% for sec_key, sec_label in [('matching', 'Part 2 - Nối cột'), ('mcq', 'Part 3 - Trắc nghiệm'), ('fill', 'Part 4 - Điền từ'), ('scramble', 'Part 5 - Sắp xếp câu'), ('reading', 'Part 6 - Đọc hiểu')] %}
+                                    {% if det.get(sec_key) %}
+                                    <div class="col-md-6">
+                                        <div class="p-2 rounded bg-white border h-100">
+                                            <div class="fw-bold text-primary small mb-1">{{ sec_label }}</div>
+                                            <ul class="list-unstyled m-0 small">
+                                                {% for qid, qrow in det.get(sec_key, {}).items() %}
+                                                <li class="py-1 border-bottom d-flex justify-content-between gap-2">
+                                                    <span><strong>Câu {{ qid }}:</strong> HS chọn/điền: <code>{{ qrow.given or '(Bỏ trống)' }}</code></span>
+                                                    {% if qrow.is_correct %}
+                                                    <span class="text-success fw-bold">✓ Đúng</span>
+                                                    {% else %}
+                                                    <span class="text-danger fw-bold">✗ Sai (Đáp án: {{ qrow.expected }})</span>
+                                                    {% endif %}
+                                                </li>
+                                                {% endfor %}
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    {% endif %}
+                                    {% endfor %}
+                                </div>
+                            </td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+            {% else %}
+            <div class="text-center py-4 bg-light rounded border">
+                <i class="ti ti-inbox text-secondary fs-1"></i>
+                <div class="fw-bold text-dark mt-1">Chưa có học sinh nào nộp bài trong phòng thi này</div>
+                <div class="text-secondary small">Thầy cô hãy sao chép đường link phía trên gửi cho học sinh để các em bắt đầu làm bài nhé!</div>
+            </div>
+            {% endif %}
+        </div>
+    </div>
+    {% endif %}
+
+    <!-- =====================================================================
+         DANH SÁCH TẤT CẢ PHÒNG THI ĐÃ TẠO CỦA GIÁO VIÊN
+         ===================================================================== -->
+    <div class="card shadow-sm">
+        <div class="card-header d-flex flex-wrap align-items-center justify-content-between gap-2 py-3">
+            <h3 class="card-title fw-bold m-0">
+                <i class="ti ti-list-check text-primary me-1"></i>Danh Sách Phòng Thi Đã Tạo ({{ rooms_data | length }})
+            </h3>
+            {% if rooms_data %}
+            <div class="input-icon" style="min-width: 250px;">
+                <span class="input-icon-addon"><i class="ti ti-search"></i></span>
+                <input type="search" x-model="qRoom" class="form-control form-control-sm" placeholder="Tìm theo mã phòng, tên đề, lớp...">
+            </div>
+            {% endif %}
+        </div>
+
+        {% if rooms_data %}
+        <div class="table-responsive">
+            <table class="table table-vcenter card-table mb-0">
+                <thead>
+                    <tr>
+                        <th>Mã Phòng</th>
+                        <th>Tên Kỳ Thi / Bài Tập</th>
+                        <th>Đồng hồ &amp; Lớp</th>
+                        <th>Trạng thái (Ẩn / Hiện)</th>
+                        <th class="text-center">Bài đã nộp</th>
+                        <th class="text-end">Thao tác quản lý</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for item in rooms_data %}
+                    {% set r = item.room %}
+                    <tr x-show="!qRoom || '{{ (r.room_code ~ ' ' ~ r.title ~ ' ' ~ (r.class_name or '')) | lower | e }}'.includes(qRoom.toLowerCase())">
+                        <td>
+                            <a href="/exam-rooms/{{ r.room_code }}" class="badge bg-blue text-white fw-extrabold px-2 py-1 text-decoration-none">
+                                {{ r.room_code }}
+                            </a>
+                        </td>
+                        <td>
+                            <a href="/exam-rooms/{{ r.room_code }}" class="fw-bold text-dark text-decoration-none">{{ r.title }}</a>
+                            <div class="text-secondary small">{{ r.book_series }} — Khối {{ r.grade }} · Mã đề {{ r.exam_code }}</div>
+                        </td>
+                        <td>
+                            <span class="badge bg-amber-lt text-dark fw-bold">
+                                ⏱️ {{ r.time_limit_minutes ~ ' phút' if r.time_limit_minutes > 0 else 'Tự do' }}
+                            </span>
+                            {% if r.class_name %}
+                            <span class="badge bg-secondary-lt text-secondary ms-1">{{ r.class_name }}</span>
+                            {% endif %}
+                        </td>
+                        <td>
+                            <form action="/api/exam-rooms/{{ r.room_code }}/toggle" method="post" class="m-0 d-inline">
+                                <input type="hidden" name="is_open" value="{{ 'false' if r.is_open else 'true' }}">
+                                <input type="hidden" name="next_url" value="/exam-rooms">
+                                <button type="submit" class="btn btn-sm {{ 'btn-outline-success' if r.is_open else 'btn-outline-secondary' }} fw-bold"
+                                        title="Bấm để chuyển đổi Ẩn / Hiện bài thi với học sinh">
+                                    {{ '🟢 Đang Hiện (Bấm để Ẩn)' if r.is_open else '🔒 Đang Ẩn (Bấm để Hiện)' }}
+                                </button>
+                            </form>
+                        </td>
+                        <td class="text-center">
+                            <a href="/exam-rooms/{{ r.room_code }}" class="badge bg-green-lt text-green fw-extrabold px-2 py-1 text-decoration-none">
+                                {{ item.total_submissions }} bài nộp
+                            </a>
+                            {% if item.avg_score is not none %}
+                            <div class="small text-secondary fw-semibold mt-1">TB: {{ item.avg_score }}/10</div>
+                            {% endif %}
+                        </td>
+                        <td class="text-end">
+                            <div class="d-inline-flex gap-1">
+                                <button type="button" class="btn btn-outline-primary btn-sm fw-bold"
+                                        onclick="navigator.clipboard.writeText('{{ base_url }}/thi/{{ r.room_code }}'); this.textContent='✓ Đã copy';">
+                                    <i class="ti ti-copy me-1"></i>Copy Link
+                                </button>
+                                <a href="/exam-rooms/{{ r.room_code }}" class="btn btn-primary btn-sm fw-bold">
+                                    <i class="ti ti-chart-bar me-1"></i>Bảng điểm ({{ item.total_submissions }})
+                                </a>
+                                <form action="/api/exam-rooms/{{ r.room_code }}/delete" method="post" class="m-0"
+                                      onsubmit="return confirm('Xóa phòng thi {{ r.room_code }} và toàn bộ bảng điểm học sinh của phòng này?');">
+                                    <button type="submit" class="btn btn-outline-danger btn-sm" title="Xóa phòng thi">
+                                        <i class="ti ti-trash"></i>
+                                    </button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        {% else %}
+        <div class="card-body text-center py-5">
+            <div class="mb-2"><i class="ti ti-device-laptop text-secondary" style="font-size: 2.5rem;"></i></div>
+            <h4 class="fw-bold text-dark mb-1">Chưa có Phòng Thi trực tuyến nào</h4>
+            <p class="text-secondary mb-3">
+                Trên màn hình soạn đề A4, thầy cô hãy bấm nút <strong>"📝 Giao Bài / Mở Phòng Thi"</strong> để tạo link gửi học sinh làm bài có đồng hồ đếm ngược nhé!
+            </p>
+            <a href="/" class="btn btn-primary fw-bold"><i class="ti ti-sparkles me-1"></i>Tạo đề &amp; Mở phòng thi đầu tiên</a>
+        </div>
+        {% endif %}
+    </div>
+</div>
+<script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.3/dist/cdn.min.js"></script>
+{% endblock %}

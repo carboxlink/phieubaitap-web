@@ -1,126 +1,75 @@
 import json
 import logging
-import secrets
-from pathlib import Path
+from contextlib import asynccontextmanager
 
-from fastapi import FastAPI, Request, Form
-from fastapi.responses import HTMLResponse, RedirectResponse, Response
+from fastapi import FastAPI, Request
+from fastapi.responses import HTMLResponse, PlainTextResponse, Response
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
-from sqlalchemy.exc import IntegrityError
-from starlette.middleware.sessions import SessionMiddleware
-from sqladmin import Admin, ModelView
-
-from config import settings
-import db_router
-from database import engine, SessionLocal, init_db, User, Worksheet, Transaction
-from ai_engine.schemas import WorksheetSchema
+from ai_engine.exam_pool import DEFAULT_STYLE_CURRICULUM, count_active_questions, get_exam_style_quotas
 from ai_engine.generator import (
-    get_language_curriculum_tree, detect_language_label,
-    create_worksheet_ai, mix_worksheet_from_library,
+    detect_language_label,
     get_available_units_tree,
+    get_language_curriculum_tree,
+    is_vietnamese_subject,
+    mix_worksheet_from_library,
 )
-from auth.admin_auth import AdminAuth
-from auth.google_oauth import router as auth_router, get_current_user
-from billing.sepay_webhook import router as billing_router
-from analytics.ads import router as ads_router, ads_context
-
-_WS_ID_ALPHABET = "23456789abcdefghjkmnpqrstuvwxyz"
+from ai_engine.router import router as ai_router
+from ai_engine.tts_router import router as tts_router
+from ai_engine.service import (
+    detect_speech_lang,
+    get_worksheet_by_id,
+    load_mock_worksheet,
+    load_worksheet_for_qr,
+)
+from analytics.ads import ads_context
+from analytics.router import router as ads_router
+from auth.watermark import resolve_effective_watermark, router as watermark_router
+from core import db_router
+from core.config import BASE_DIR, settings
+from core.database import init_db
+from monitor import SecurityShieldMiddleware, build_security_context, router as monitor_router
+from seo import build_worksheet_seo_context, router as seo_router
+from seo.markdown_mirror import render_worksheet_markdown
 
 init_db()
-if not db_router.shards_ready():
-    logging.getLogger("startup").critical(
-        "KHÔNG TÌM THẤY KHO ĐỀ trong %s. Khôi phục từ databases/backups/ hoặc chạy "
-        "python scripts/shard_databases.py --force-rebuild-from-json", db_router.DATABASES_DIR
-    )
 
-app = FastAPI(title=settings.APP_NAME)
-app.add_middleware(
-    SessionMiddleware,
-    secret_key=settings.SECRET_KEY,
-    same_site="lax",
-    https_only=not settings.is_local_dev,
-    max_age=14 * 24 * 3600,
-)
-app.mount("/print_engine", StaticFiles(directory="print_engine"), name="print_engine")
-templates = Jinja2Templates(directory="print_engine")
 
-app.include_router(auth_router)
-app.include_router(billing_router)
+@asynccontextmanager
+async def lifespan(_app: FastAPI):
+    init_db()
+    if not db_router.shards_ready():
+        logging.getLogger("startup").critical(
+            "KHÔNG TÌM THẤY KHO ĐỀ trong %s. Khôi phục từ databases/backups/ hoặc chạy "
+            "python scripts/shard_databases.py --force-rebuild-from-json",
+            db_router.DATABASES_DIR,
+        )
+    yield
+
+
+app = FastAPI(title=settings.APP_NAME, lifespan=lifespan)
+app.add_middleware(SecurityShieldMiddleware)
+(BASE_DIR / "static").mkdir(parents=True, exist_ok=True)
+app.mount("/static", StaticFiles(directory=str(BASE_DIR / "static")), name="static")
+app.mount("/print_engine", StaticFiles(directory=str(BASE_DIR / "print_engine")), name="print_engine")
+templates = Jinja2Templates(directory=[str(BASE_DIR / "print_engine"), str(BASE_DIR / "templates")])
+
+app.include_router(watermark_router)
 app.include_router(ads_router)
-
-admin = Admin(
-    app,
-    engine,
-    title="Quản Trị PhieuBaiTap.net",
-    authentication_backend=AdminAuth(secret_key=settings.SECRET_KEY),
-)
+app.include_router(ai_router)
+app.include_router(tts_router)
+app.include_router(monitor_router)
+app.include_router(seo_router)
 
 
-class UserAdmin(ModelView, model=User):
-    column_list = [
-        User.id, User.email, User.full_name, User.credits,
-        User.is_vip, User.vip_expires_at, User.custom_header_title, User.total_spent_vnd, User.created_at,
-    ]
-    can_export = True
-
-
-class WorksheetAdmin(ModelView, model=Worksheet):
-    column_list = [
-        Worksheet.id, Worksheet.user_email, Worksheet.title,
-        Worksheet.book_series, Worksheet.grade, Worksheet.qr_scan_count, Worksheet.created_at,
-    ]
-    can_export = True
-
-
-class TransactionAdmin(ModelView, model=Transaction):
-    column_list = [
-        Transaction.transaction_code, Transaction.user_email,
-        Transaction.amount_vnd, Transaction.plan_type, Transaction.status, Transaction.created_at,
-    ]
-    can_export = True
-
-
-admin.add_view(UserAdmin)
-admin.add_view(WorksheetAdmin)
-admin.add_view(TransactionAdmin)
-
-
-def _new_worksheet_id() -> str:
-    return "".join(secrets.choice(_WS_ID_ALPHABET) for _ in range(8))
-
-
-def _insert_worksheet_with_retry(db, **kwargs) -> str:
-    """Lưu phiếu với mã 8 ký tự (~852 tỷ tổ hợp) và tự thử lại nếu đụng khóa chính."""
-    for _ in range(8):
-        wid = _new_worksheet_id()
-        try:
-            with db.begin_nested():
-                db.add(Worksheet(id=wid, **kwargs))
-                db.flush()
-            return wid
-        except IntegrityError:
-            continue
-    raise RuntimeError("Không thể sinh mã phiếu duy nhất sau 8 lần thử.")
-
-
-def detect_speech_lang(book_series: str) -> str:
-    b = (book_series or "").lower()
-    if "trung" in b or "hsk" in b or "hán" in b:
-        return "zh-CN"
-    if "nhật" in b or "minna" in b or "jlpt" in b:
-        return "ja-JP"
-    if "hàn" in b or "topik" in b:
-        return "ko-KR"
-    if "tiếng việt" in b:
-        return "vi-VN"
-    if "pháp" in b:
-        return "fr-FR"
-    return "en-US"
-
-
-def load_mock_worksheet() -> WorksheetSchema:
-    return WorksheetSchema(**json.loads(Path("data/mock_worksheet.json").read_text(encoding="utf-8")))
+@app.get("/api/app-version", include_in_schema=False)
+def app_version():
+    return {
+        "ok": True,
+        "version": settings.APP_VERSION,
+        "download_url": "https://phieubaitap.net/tai-phan-mem",
+        "channel": "official",
+    }
 
 
 @app.get("/favicon.ico", include_in_schema=False)
@@ -129,162 +78,131 @@ def favicon():
 
 
 @app.get("/", response_class=HTMLResponse)
-def preview_a4_worksheet(request: Request, wid: str = None, utm_source: str = None):
-    if utm_source and "utm_source" not in request.session:
-        request.session["utm_source"] = utm_source[:100]
-    user = get_current_user(request)
-    short_id = "8f2a9"
-    worksheet_data = None
-    if wid:
-        db = SessionLocal()
-        try:
-            row = db.query(Worksheet).filter(Worksheet.id == wid).first()
-            if row:
-                short_id = row.id
-                worksheet_data = WorksheetSchema(**json.loads(row.worksheet_json))
-        finally:
-            db.close()
+def preview_a4_worksheet(
+    request: Request,
+    wid: str = None,
+    format: str = None,
+):
+    eff_style = request.query_params.get("style", "standard")
+    short_id, worksheet_data = get_worksheet_by_id(wid) if (wid and wid != "8f2a9") else ("8f2a9", None)
     if not worksheet_data:
-        worksheet_data = load_mock_worksheet()
+        if eff_style.startswith("exam_"):
+            b_def, g_def, u_def = DEFAULT_STYLE_CURRICULUM.get(
+                eff_style, ("Global Success", 6 if eff_style == "exam_term" else 3, "Unit 1: My New School" if eff_style == "exam_term" else "Unit 4: Our Bodies")
+            )
+            worksheet_data = mix_worksheet_from_library(b_def, g_def, u_def, style=eff_style)["worksheet"]
+        else:
+            worksheet_data = load_mock_worksheet()
+    elif eff_style.startswith("exam_") and not (wid or "").startswith("cab_"):
+        is_vi = is_vietnamese_subject(worksheet_data.book_series)
+        q_cfg = get_exam_style_quotas(eff_style, worksheet_data.grade, book=worksheet_data.book_series, is_vi_book=is_vi)
+        if q_cfg.get("target", 0) > 0 and count_active_questions(worksheet_data, eff_style, is_vi_book=is_vi) < q_cfg["target"]:
+            worksheet_data = mix_worksheet_from_library(
+                worksheet_data.book_series, worksheet_data.grade, worksheet_data.unit_topic, style=eff_style
+            )["worksheet"]
+    seo_ctx = build_worksheet_seo_context(request, worksheet_data, short_id=short_id, style=eff_style)
+    if (format or "").strip().lower() == "md":
+        md = render_worksheet_markdown(
+            worksheet_data,
+            seo_ctx["seo_info"],
+            canonical_url=seo_ctx["seo_info"]["canonical_url"],
+            md_url=seo_ctx["seo_info"]["md_url"],
+            qr_url=settings.get_short_qr_url(short_id),
+        )
+        return PlainTextResponse(content=md, media_type="text/markdown; charset=utf-8")
 
-    custom_header = user.custom_header_title if (user and user.is_vip and user.custom_header_title) else None
-    custom_footer = user.custom_footer_contact if (user and user.is_vip and user.custom_footer_contact) else None
-
-    units_tree = get_language_curriculum_tree()
-    flat_tree = get_available_units_tree()
-    pool_keys = db_router.list_pool_keys()
+    custom_header = None
+    custom_footer = None
+    wm_ctx = resolve_effective_watermark(request, None)
+    sec_ctx = build_security_context(request, None, short_id=short_id, wm_ctx=wm_ctx)
 
     return templates.TemplateResponse(
         request=request,
         name="base_a4.html",
         context={
-            "user": user,
+            "user": None,
+            "current_user": None,
             "worksheet": worksheet_data,
             "brand_display": settings.BRAND_DISPLAY,
             "short_id": short_id,
             "qr_url": settings.get_short_qr_url(short_id),
             "custom_header": custom_header,
             "custom_footer": custom_footer,
-            "lang_tree_json": json.dumps(units_tree, ensure_ascii=False),
+            "lang_tree_json": json.dumps(get_language_curriculum_tree(), ensure_ascii=False),
             "current_lang": detect_language_label(worksheet_data.book_series),
             "speech_lang": detect_speech_lang(worksheet_data.book_series),
             "qr_text": settings.get_short_qr_url(short_id),
-            "style": request.query_params.get("style", "standard"),
-            "units_tree_json": json.dumps(flat_tree, ensure_ascii=False),
-            "pool_keys_json": json.dumps(pool_keys, ensure_ascii=False),
-            **ads_context(user, worksheet_data.book_series),
+            "style": eff_style,
+            "units_tree_json": json.dumps(get_available_units_tree(), ensure_ascii=False),
+            "pool_keys_json": json.dumps(db_router.list_pool_keys(), ensure_ascii=False),
+            **wm_ctx,
+            **sec_ctx,
+            **seo_ctx,
+            **ads_context(
+                None,
+                worksheet_data.book_series,
+                worksheet_data.grade,
+                force_vip=wm_ctx["effective_is_vip"],
+                student_mode=bool(sec_ctx.get("student_mode")),
+            ),
         },
     )
 
 
-@app.post("/generate")
-def generate_new_worksheet(
-    request: Request,
-    book: str = Form(...),
-    grade: int = Form(...),
-    unit_name: str = Form(...),
-    mode: str = Form("library"),
-    style: str = Form("standard"),
-    custom_prompt: str = Form(""),
-):
-    user = get_current_user(request)
-
-    if mode == "library":
-        res = mix_worksheet_from_library(book, grade, unit_name)
-        ws_obj: WorksheetSchema = res["worksheet"]
-        owner_email = user.email if user else "free_guest@phieubaitap.net"
-
-        db = SessionLocal()
-        try:
-            short_id = _insert_worksheet_with_retry(
-                db,
-                user_email=owner_email,
-                title=ws_obj.worksheet_title,
-                book_series=book,
-                grade=grade,
-                unit_name=unit_name,
-                worksheet_json=ws_obj.model_dump_json(),
-                ai_cost_vnd=0.0,
-            )
-            db.commit()
-        finally:
-            db.close()
-        return RedirectResponse(url=f"/?wid={short_id}&style={style}", status_code=303)
-
-    if not user:
-        return RedirectResponse(url="/login", status_code=303)
-    if (user.credits or 0) <= 0:
-        return RedirectResponse(url="/pricing?reason=out_of_credits", status_code=303)
-
-    res = create_worksheet_ai(book, grade, unit_name, custom_prompt=custom_prompt)
-    ws_obj: WorksheetSchema = res["worksheet"]
-
-    db = SessionLocal()
-    try:
-        deducted = db.query(User).filter(
-            User.email == user.email,
-            User.credits > 0,
-        ).update(
-            {
-                User.credits: User.credits - 1,
-                User.total_worksheets_created: User.total_worksheets_created + 1,
-            },
-            synchronize_session=False,
-        )
-        if deducted != 1:
-            db.rollback()
-            return RedirectResponse(url="/pricing?reason=out_of_credits", status_code=303)
-
-        short_id = _insert_worksheet_with_retry(
-            db,
-            user_email=user.email,
-            title=ws_obj.worksheet_title,
-            book_series=book,
-            grade=grade,
-            unit_name=unit_name,
-            worksheet_json=ws_obj.model_dump_json(),
-            prompt_tokens=res.get("prompt_tokens", 0),
-            completion_tokens=res.get("completion_tokens", 0),
-            ai_cost_vnd=res["ai_cost_vnd"],
-            generation_time_ms=res.get("generation_time_ms", 0),
-        )
-        db.commit()
-    finally:
-        db.close()
-    return RedirectResponse(url=f"/?wid={short_id}&style={style}", status_code=303)
-
-
 @app.get("/q/{short_id}", response_class=HTMLResponse)
-def qr_audio_landing_page(request: Request, short_id: str):
-    """Trang phụ huynh quét QR trên phiếu: nghe phát âm + xem đáp án (+ quảng cáo, Ngăn 6)."""
-    db = SessionLocal()
-    try:
-        row = db.query(Worksheet).filter(Worksheet.id == short_id).first()
-        if row:
-            row.qr_scan_count = int(row.qr_scan_count or 0) + 1
-            ws = WorksheetSchema(**json.loads(row.worksheet_json))
-            db.commit()
-        else:
-            ws = load_mock_worksheet()
-    finally:
-        db.close()
-
-    letters = ["A", "B", "C", "D"]
+def qr_audio_landing_page(
+    request: Request,
+    short_id: str,
+    format: str = None,
+):
+    """Trang phụ huynh/học sinh quét QR: nghe phát âm + tự làm bài kiểm tra (Zero Answer Leakage)."""
+    ws = load_worksheet_for_qr(short_id)
+    seo_ctx = build_worksheet_seo_context(request, ws, short_id=short_id, style="standard")
+    if (format or "").strip().lower() == "md":
+        md = render_worksheet_markdown(
+            ws,
+            seo_ctx["seo_info"],
+            canonical_url=f"{seo_ctx['seo_info']['canonical_url']}",
+            md_url=seo_ctx["seo_info"]["md_url"],
+            qr_url=settings.get_short_qr_url(short_id),
+        )
+        return PlainTextResponse(content=md, media_type="text/markdown; charset=utf-8")
+    wm_ctx = resolve_effective_watermark(request, None)
+    sec_ctx = build_security_context(request, None, short_id=short_id, wm_ctx=wm_ctx)
     right = {
         r.right_column_match.split(".", 1)[0].strip(): r.right_column_match.split(".", 1)[-1].strip()
         for r in ws.matching_section
     }
     dialogues = [(p.left_column_word, right.get(p.correct_match_letter, "")) for p in ws.matching_section]
-    return templates.TemplateResponse(request=request, name="qr_landing.html", context={
-        "ws": ws,
-        "dialogues": [d for d in dialogues if d[1]],
-        "speech_lang": detect_speech_lang(ws.book_series),
-        "brand_display": settings.BRAND_DISPLAY,
-        "match_ans": " | ".join(f"{p.id}-{p.correct_match_letter}" for p in ws.matching_section),
-        "mcq_ans": " | ".join(f"{q.id}:{letters[q.correct_option_index]}" for q in ws.mcq_section),
-        "fill_ans": " | ".join(f"{f.id}: {f.correct_word}" for f in ws.fill_blank_section.questions),
-        **ads_context(get_current_user(request), ws.book_series),
-    })
+    return templates.TemplateResponse(
+        request=request,
+        name="qr_landing.html",
+        context={
+            "ws": ws,
+            "short_id": short_id,
+            "user": None,
+            "current_user": None,
+            "dialogues": [d for d in dialogues if d[1]],
+            "speech_lang": detect_speech_lang(ws.book_series),
+            "brand_display": settings.BRAND_DISPLAY,
+            **wm_ctx,
+            **sec_ctx,
+            **seo_ctx,
+            **ads_context(None, ws.book_series, ws.grade, student_mode=True),
+        },
+    )
+
+
+@app.get("/my-worksheets", response_class=HTMLResponse)
+def my_local_worksheets(request: Request):
+    return templates.TemplateResponse(
+        request=request,
+        name="auth/my_cabinet.html",
+        context={
+            "brand_display": settings.BRAND_DISPLAY,
+            "current_user": None,
+        },
+    )
 
 
 if __name__ == "__main__":
@@ -292,6 +210,6 @@ if __name__ == "__main__":
     import uvicorn
 
     host = os.getenv("HOST", "127.0.0.1")
-    port = int(os.getenv("PORT", "8000"))
+    port = int(os.getenv("PORT", "8068"))
     reload_flag = os.getenv("RELOAD", "true").lower() == "true"
     uvicorn.run("main:app", host=host, port=port, reload=reload_flag)

@@ -1,0 +1,186 @@
+{
+  "Global Success|9|Đề Tuyển Sinh Vào Lớp 10 THPT (Chuẩn Sở GD&ĐT — 40 Câu)": {
+    "tracing_pool": [
+      {"word": "artisan", "phonetic": "/ˌɑːtɪˈzæn/", "meaning_vi": "nghệ nhân làng nghề", "image_keyword": "painter"},
+      {"word": "handicraft", "phonetic": "/ˈhændikrɑːft/", "meaning_vi": "sản phẩm thủ công mỹ nghệ", "image_keyword": "gift"},
+      {"word": "metropolis", "phonetic": "/məˈtrɒpəlɪs/", "meaning_vi": "đô thị sầm uất", "image_keyword": "city"},
+      {"word": "sustainable", "phonetic": "/səˈsteɪnəbl/", "meaning_vi": "bền vững, thân thiện môi trường", "image_keyword": "plant"}
+    ],
+    "matching_pool": [
+      {"q": "Lan: 'Thank you so much for showing me around Bat Trang Pottery Village!'", "a": "Minh: 'You're welcome! I'm glad you enjoyed making your own clay cup.'"},
+      {"q": "Nam: 'Would you mind turning down the volume a bit? I'm revising for tomorrow's exam.'", "a": "Hoa: 'Not at all. Sorry for disturbing you, Nam.'"},
+      {"q": "Tourist: 'Could you tell me how to get to the Temple of Literature from here?'", "a": "Local: 'Go straight for two blocks and turn left; you can't miss it.'"},
+      {"q": "Mom: 'I've just passed the entrance exam to Chu Van An High School!'", "a": "Dad: 'Congratulations, sweetheart! We are so proud of your hard work.'"},
+      {"q": "Mai: 'Why don't we cycle around West Lake this Sunday morning?'", "a": "Khoa: 'That's a great idea! Let's meet at the park gate at 6:30 a.m.'"},
+      {"q": "Student: 'I'm really worried about speaking English in front of a crowd.'", "a": "Teacher: 'Take a deep breath and practise in small groups first; you'll do great.'"}
+    ],
+    "mcq_pool": [
+      {"question_stem": "Skilled artisans in Non Nuoc Village have ______ down the craft of stone carving from generation to generation.", "options": ["passed", "turned", "looked", "taken"], "correct_option_index": 0, "explanation_vi": "Cụm động từ 'pass down' = truyền lại (nghề truyền thống từ thế hệ này sang thế hệ khác)."},
+      {"question_stem": "The more trees we plant in urban areas, ______ the air in our city becomes.", "options": ["fresher", "the freshest", "the fresher", "more fresh"], "correct_option_index": 2, "explanation_vi": "So sánh kép 'The + so sánh hơn ..., the + so sánh hơn ...' -> 'the fresher'."},
+      {"question_stem": "Ha Long Bay, ______ was twice recognised by UNESCO as a World Natural Heritage Site, attracts millions of visitors.", "options": ["who", "which", "where", "whose"], "correct_option_index": 1, "explanation_vi": "Đại từ quan hệ 'which' thay thế cho danh từ chỉ sự vật/địa danh 'Ha Long Bay' làm chủ ngữ trong mệnh đề quan hệ không xác định."},
+      {"question_stem": "My brother wishes he ______ speak English as fluently as a native speaker.", "options": ["can", "will", "could", "may"], "correct_option_index": 2, "explanation_vi": "Câu ước ở hiện tại 'wish + S + V2/ed (could)' diễn tả điều mong ước trái hoặc khó có thật ở hiện tại."},
+      {"question_stem": "If teenagers ______ their study time and rest reasonably, they will feel much less stressed before exams.", "options": ["balance", "balanced", "will balance", "would balance"], "correct_option_index": 0, "explanation_vi": "Câu điều kiện loại 1 có thật ở hiện tại/tương lai: 'If + S + V(s/es), S + will + V'."},
+      {"question_stem": "We didn't know ______ to ask for reliable career advice before choosing our high school subjects.", "options": ["what", "where", "who", "when"], "correct_option_index": 2, "explanation_vi": "Cấu trúc từ để hỏi + to-V: 'who to ask' (nên hỏi ai)."},
+      {"question_stem": "______ the heavy traffic during rush hour, Mr Tuan arrived at the conference hall right on time.", "options": ["Although", "Because", "Despite", "Because of"], "correct_option_index": 2, "explanation_vi": "Sau chỗ trống là cụm danh từ 'the heavy traffic' và hai vế mang nghĩa tương phản -> dùng 'Despite'."},
+      {"question_stem": "Ms Lan suggested ______ used textbooks to build a mini library for disadvantaged children.", "options": ["collect", "to collect", "collecting", "collected"], "correct_option_index": 2, "explanation_vi": "Cấu trúc 'suggest + V-ing' = đề xuất cùng làm việc gì."},
+      {"question_stem": "Before the internet became popular, students ______ spend hours searching for reference books in paper libraries.", "options": ["used to", "are used to", "get used to", "use to"], "correct_option_index": 0, "explanation_vi": "'used to + V' diễn tả thói quen trong quá khứ nay không còn nữa."},
+      {"question_stem": "Many young people move to big cities in search of better job ______ and modern healthcare services.", "options": ["opportunities", "traditions", "customs", "monuments"], "correct_option_index": 0, "explanation_vi": "'job opportunities' = cơ hội việc làm."},
+      {"question_stem": "The counselor advised the ninth-graders ______ up too late the night before the entrance exam.", "options": ["not stay", "not to stay", "don't stay", "to not staying"], "correct_option_index": 1, "explanation_vi": "Cấu trúc 'advise sb (not) to V' = khuyên ai (không) làm gì."},
+      {"question_stem": "Dong Ho paintings are made on traditional *diep* paper ______ natural colours from plants and seashells.", "options": ["by", "with", "in", "from"], "correct_option_index": 1, "explanation_vi": "'with natural colours' = bằng các màu sắc tự nhiên (chỉ chất liệu/công cụ đi kèm)."},
+      {"question_stem": "Phong asked his cousin whether she ______ the Viet Nam Museum of Ethnology the following weekend.", "options": ["visits", "visited", "will visit", "would visit"], "correct_option_index": 3, "explanation_vi": "Câu tường thuật Yes/No với 'the following weekend' -> lùi thì 'will visit' thành 'would visit'."},
+      {"question_stem": "To maintain good physical and mental health, adolescents should ______ regular exercise and eat a balanced diet.", "options": ["make", "take", "put", "keep"], "correct_option_index": 1, "explanation_vi": "Cụm cố định 'take regular exercise' = tập thể dục đều đặn."},
+      {"question_stem": "The artisan ______ workshop we visited yesterday has made conical hats in Hue for over forty years.", "options": ["who", "whom", "whose", "which"], "correct_option_index": 2, "explanation_vi": "Đại từ quan hệ sở hữu 'whose + danh từ (workshop)' chỉ xưởng nghề của người nghệ nhân."},
+      {"question_stem": "Students should look ______ unfamiliar words in an English-English dictionary to understand their exact usage.", "options": ["after", "for", "up", "into"], "correct_option_index": 2, "explanation_vi": "'look up (a word)' = tra cứu từ trong từ điển."},
+      {"question_stem": "It was ______ an inspiring documentary about Viet Nam's heritage that our whole class watched it twice.", "options": ["so", "such", "very", "too"], "correct_option_index": 1, "explanation_vi": "Cấu trúc 'such + a/an + adj + N + that ...' (quá ... đến nỗi mà ...)."},
+      {"question_stem": "Solar panels ______ on the roofs of many public schools in Ho Chi Minh City since 2023.", "options": ["installed", "were installing", "have been installed", "are installing"], "correct_option_index": 2, "explanation_vi": "Dấu hiệu 'since 2023' + chủ ngữ bị động 'Solar panels' -> hiện tại hoàn thành bị động 'have been installed'."}
+    ],
+    "fill_pool": [
+      {"sentence_with_blank": "Preserving traditional craft villages helps protect our national cultural _________.", "correct_word": "identity", "first_letter_hint": "i"},
+      {"sentence_with_blank": "The new metro line makes daily _________ much faster and cleaner for city residents.", "correct_word": "commuting", "first_letter_hint": "c"},
+      {"sentence_with_blank": "Teenagers need to learn time-management skills so they can study _________.", "correct_word": "effectively", "first_letter_hint": "e"},
+      {"sentence_with_blank": "Bat Trang is one of the most famous _________ villages in northern Viet Nam.", "correct_word": "pottery", "first_letter_hint": "p"},
+      {"sentence_with_blank": "Eco-tourists always respect local customs and avoid _________ the natural environment.", "correct_word": "damaging", "first_letter_hint": "d"},
+      {"sentence_with_blank": "English plays an essential role in international _________ and science.", "correct_word": "communication", "first_letter_hint": "c"},
+      {"sentence_with_blank": "Parents should _________ their children to explore career paths that match their strengths.", "correct_word": "encourage", "first_letter_hint": "e"},
+      {"sentence_with_blank": "Many historical _________ in Hue Imperial City have been carefully restored.", "correct_word": "monuments", "first_letter_hint": "m"}
+    ],
+    "scramble_pool": [
+      {"scrambled_text": "harder / The / you / practise / , / the / confident / more / become / you / .", "correct_sentence": "The harder you practise, the more confident you become."},
+      {"scrambled_text": "suggested / Our / teacher / visiting / the / Museum / History / on / Sunday / .", "correct_sentence": "Our teacher suggested visiting the History Museum on Sunday."},
+      {"scrambled_text": "wish / I / there / green / were / more / parks / neighbourhood / in / my / .", "correct_sentence": "I wish there were more green parks in my neighbourhood."},
+      {"scrambled_text": "Craft / traditional / villages / attract / domestic / both / and / foreign / tourists / .", "correct_sentence": "Traditional craft villages attract both domestic and foreign tourists."}
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read the passage about Smart Study Habits for High School Entrance Exams",
+        "passage_text": "Preparing for the Grade 10 entrance examination is an important milestone for ninth-grade students in Viet Nam. However, studying for ten hours straight without breaks is neither healthy nor effective. Educational psychologists recommend spacing out revision sessions over several weeks instead of cramming at the last minute. First, students should create a realistic weekly timetable that divides each subject into clear, manageable topics. Using active recall—such as closing the textbook and summarising key points in one's own words—helps strengthen long-term memory far better than passive re-reading. Second, taking a ten-minute walk or stretching after every forty-five minutes of focused study refreshes the brain. Finally, getting at least seven to eight hours of sleep each night allows the brain to consolidate new knowledge and keeps students calm and sharp on exam day.",
+        "questions": [
+          {"id": 1, "question": "Why do educational psychologists advise against cramming at the last minute?", "answer": "Because spacing out revision sessions over several weeks is healthier and much more effective."},
+          {"id": 2, "question": "How does active recall help students remember knowledge better than passive re-reading?", "answer": "Closing the textbook and summarising key points in one's own words strengthens long-term memory."},
+          {"id": 3, "question": "What should students do after every forty-five minutes of focused study?", "answer": "They should take a ten-minute walk or stretch to refresh the brain."},
+          {"id": 4, "question": "How many hours of sleep each night do students need to consolidate new knowledge?", "answer": "They need at least seven to eight hours of sleep each night."}
+        ]
+      }
+    ]
+  },
+  "Global Success|12|Đề Thi Tốt Nghiệp THPT 2025 — Chuẩn Bộ GD&ĐT (40 Câu / 50 Phút)": {
+    "tracing_pool": [
+      {"word": "urbanisation", "phonetic": "/ˌɜːbənaɪˈzeɪʃn/", "meaning_vi": "quá trình đô thị hóa", "image_keyword": "city"},
+      {"word": "artificial intelligence", "phonetic": "/ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/", "meaning_vi": "trí tuệ nhân tạo", "image_keyword": "robot"},
+      {"word": "lifelong learning", "phonetic": "/ˌlaɪflɒŋ ˈlɜːnɪŋ/", "meaning_vi": "việc học tập suốt đời", "image_keyword": "book"},
+      {"word": "biodiversity", "phonetic": "/ˌbaɪəʊdaɪˈvɜːsəti/", "meaning_vi": "đa dạng sinh học", "image_keyword": "forest"}
+    ],
+    "matching_pool": [
+      {"q": "Arrange the utterances to make a meaningful exchange: (a) Mai: Not yet. How can I sign up? | (b) Nam: Hi Mai! Have you registered for the Green Campus Campaign yet? | (c) Nam: Just scan the QR code on the school noticeboard before Friday.", "a": "b – a – c"},
+      {"q": "Arrange the utterances to make a meaningful exchange: (a) Lan: That makes total sense. Could you recommend a reliable science site? | (b) Khoa: Because fact-checked articles help me avoid fake news on social media. | (c) Lan: Why do you prefer reading digital news on verified portals?", "a": "c – b – a"},
+      {"q": "Arrange the sentences to make a coherent letter: (a) First, could you let me know whether high school seniors are eligible to apply? | (b) Dear Ms Parker, I am writing to enquire about the Youth Environmental Leadership Workshop. | (c) I look forward to hearing from you soon. Yours sincerely, Minh Anh. | (d) Moreover, I would appreciate information regarding the registration fee and schedule.", "a": "b – a – d – c"},
+      {"q": "Arrange the sentences to make a coherent paragraph: (a) Online courses and community workshops now make self-improvement accessible to people of all ages. | (b) As automation transforms traditional industries, workers must continually update their digital and critical-thinking skills. | (c) Lifelong learning has become essential in today's rapidly changing job market. | (d) Ultimately, those who embrace continuous learning adapt more confidently to future career shifts.", "a": "c – b – a – d"},
+      {"q": "Arrange the sentences to make a coherent paragraph: (a) This natural insulation lowers indoor cooling costs and reduces the urban heat-island effect. | (b) By covering concrete rooftops with native plants, buildings absorb significantly less heat in summer. | (c) In addition, rooftop gardens provide peaceful green spaces for urban residents. | (d) Green roofs are gaining popularity across densely populated cities worldwide.", "a": "d – b – a – c"}
+    ],
+    "mcq_pool": [
+      {"question_stem": "[Announcement Cloze] GREEN SCHOOL INITIATIVE: All students are kindly reminded to bring ______ water bottles instead of single-use plastic cups during Sports Week.", "options": ["reusable", "reuse", "reusably", "reusing"], "correct_option_index": 0, "explanation_vi": "Trước cụm danh từ 'water bottles' cần tính từ bổ nghĩa -> 'reusable' (có thể tái sử dụng)."},
+      {"question_stem": "[Announcement Cloze] The Career Orientation Seminar will take ______ in the Main Auditorium at 8:00 a.m. this Saturday.", "options": ["part", "place", "care", "advantage"], "correct_option_index": 1, "explanation_vi": "Cụm cố định 'take place' = diễn ra, được tổ chức."},
+      {"question_stem": "[Announcement Cloze] Participants ______ register online before May 20th will receive a free Career Handbook.", "options": ["whom", "which", "who", "whose"], "correct_option_index": 2, "explanation_vi": "Đại từ quan hệ 'who' làm chủ ngữ thay cho danh từ chỉ người 'Participants'."},
+      {"question_stem": "[Announcement Cloze] Should you require any further details, please contact the Youth Union Office ______ email.", "options": ["by", "on", "in", "with"], "correct_option_index": 0, "explanation_vi": "Cụm cố định 'by email' = qua thư điện tử."},
+      {"question_stem": "[Leaflet Cloze] PROTECTING DIGITAL PRIVACY: Avoid clicking on suspicious links sent from ______ sources.", "options": ["unknown", "well-known", "familiar", "trusted"], "correct_option_index": 0, "explanation_vi": "'unknown sources' = các nguồn không rõ danh tính."},
+      {"question_stem": "[Leaflet Cloze] Turn off unnecessary electrical devices; ______, your household electricity bill will rise sharply.", "options": ["therefore", "otherwise", "however", "moreover"], "correct_option_index": 1, "explanation_vi": "'otherwise' = nếu không thì (chỉ hệ quả ngược lại nếu không thực hiện mệnh lệnh trước đó)."},
+      {"question_stem": "[Leaflet Cloze] Every citizen can make a meaningful ______ to wildlife conservation by refusing illegal wildlife products.", "options": ["contribute", "contributory", "contribution", "contributor"], "correct_option_index": 2, "explanation_vi": "Cấu trúc 'make a contribution to sth' = đóng góp vào việc gì."},
+      {"question_stem": "[Leaflet Cloze] Instead of throwing away old clothes, consider giving them away to ______ organisations in your neighbourhood.", "options": ["charitable", "commercial", "industrial", "temporary"], "correct_option_index": 0, "explanation_vi": "'charitable organisations' = các tổ chức từ thiện."},
+      {"question_stem": "[Contextual Grammar] Having ______ all the necessary volunteer training courses, Lan felt confident joining the international cultural festival.", "options": ["complete", "completed", "completing", "to complete"], "correct_option_index": 1, "explanation_vi": "Phân từ hoàn thành 'Having + V3/ed (completed)' nhấn mạnh hành động đã hoàn tất trước một hành động khác trong quá khứ."},
+      {"question_stem": "[Contextual Grammar] Rapid urbanisation has brought modern infrastructure to rural towns; ______, it has also placed pressure on public housing.", "options": ["consequently", "nevertheless", "furthermore", "for instance"], "correct_option_index": 1, "explanation_vi": "'nevertheless' (tuy nhiên) nối hai mệnh đề mang ý nghĩa đối lập (lợi ích hạ tầng >< áp lực nhà ở)."},
+      {"question_stem": "[Contextual Grammar] Many universities now integrate AI literacy into their curricula ______ equip graduates for the digital economy.", "options": ["so that", "in order to", "because of", "in spite of"], "correct_option_index": 1, "explanation_vi": "'in order to + V nguyên thể (equip)' = để làm gì (chỉ mục đích)."},
+      {"question_stem": "[Contextual Grammar] It is traditional festivals ______ help younger generations appreciate their ancestors' cultural values.", "options": ["who", "where", "that", "when"], "correct_option_index": 2, "explanation_vi": "Câu chẻ nhấn mạnh chủ ngữ: 'It is + N + that + V ...'."},
+      {"question_stem": "[Contextual Vocabulary] Fact-checking information from multiple reputable newspapers helps readers ______ misinformation online.", "options": ["spot", "spread", "invent", "ignore"], "correct_option_index": 0, "explanation_vi": "'spot misinformation' = phát hiện, nhận diện thông tin sai lệch."},
+      {"question_stem": "[Contextual Vocabulary] Switching to solar and wind power is a key step toward cutting global carbon ______.", "options": ["emissions", "collections", "permissions", "impressions"], "correct_option_index": 0, "explanation_vi": "'carbon emissions' = lượng khí thải các-bon."},
+      {"question_stem": "[Contextual Vocabulary] Employers increasingly value ______ skills such as teamwork, adaptability, and critical thinking alongside academic degrees.", "options": ["transferable", "disposable", "predictable", "replaceable"], "correct_option_index": 0, "explanation_vi": "'transferable skills' = các kỹ năng mềm linh hoạt áp dụng được ở nhiều môi trường làm việc."},
+      {"question_stem": "[Contextual Grammar] Hardly ______ the museum exhibition opened when hundreds of students arrived to explore the digital heritage gallery.", "options": ["did", "was", "had", "has"], "correct_option_index": 2, "explanation_vi": "Đảo ngữ 'Hardly + had + S + V3/ed + when + S + V2/ed' (Vừa mới ... thì ...)."},
+      {"question_stem": "[Contextual Grammar] Young professionals should keep ______ new foreign languages to broaden their international career prospects.", "options": ["learn", "to learn", "learning", "learned"], "correct_option_index": 2, "explanation_vi": "'keep + V-ing' = duy trì, tiếp tục làm việc gì."},
+      {"question_stem": "[Contextual Vocabulary] Preserving folk music such as *Quan Ho* and *Ca Tru* ensures that intangible cultural ______ continues to thrive.", "options": ["heritage", "machinery", "currency", "commerce"], "correct_option_index": 0, "explanation_vi": "'intangible cultural heritage' = di sản văn hóa phi vật thể."}
+    ],
+    "fill_pool": [
+      {"sentence_with_blank": "[Cloze Passage] Artificial intelligence tools can assist students in brainstorming ideas, provided they use technology _________.", "correct_word": "responsibly", "first_letter_hint": "r"},
+      {"sentence_with_blank": "[Cloze Passage] Eco-friendly public buses run on clean electricity, reducing noise and air _________ in metropolitan centres.", "correct_word": "pollution", "first_letter_hint": "p"},
+      {"sentence_with_blank": "[Cloze Passage] Volunteering at international events allows students to build cross-cultural _________ and confidence.", "correct_word": "understanding", "first_letter_hint": "u"},
+      {"sentence_with_blank": "[Cloze Passage] Many craft villages combine traditional techniques with e-commerce platforms to reach global _________.", "correct_word": "customers", "first_letter_hint": "c"},
+      {"sentence_with_blank": "[Cloze Passage] Developing critical-reading habits protects teenagers from misleading clickbait _________ on social media.", "correct_word": "headlines", "first_letter_hint": "h"},
+      {"sentence_with_blank": "[Cloze Passage] Vocational colleges offer practical hands-on apprenticeships tailored to modern industry _________.", "correct_word": "demands", "first_letter_hint": "d"},
+      {"sentence_with_blank": "[Cloze Passage] Conserving mangrove forests along Viet Nam's coastline shields coastal communities from severe _________.", "correct_word": "storms", "first_letter_hint": "s"},
+      {"sentence_with_blank": "[Cloze Passage] Balancing screen time with outdoor activities improves both concentration and emotional _________.", "correct_word": "well-being", "first_letter_hint": "w"}
+    ],
+    "scramble_pool": [
+      {"scrambled_text": "tackle / Only / by / working / together / can / nations / global / climate / change / .", "correct_sentence": "Only by working together can nations tackle global climate change."},
+      {"scrambled_text": "helps / Lifelong / learning / individuals / adapt / to / technological / rapid / changes / .", "correct_sentence": "Lifelong learning helps individuals adapt to rapid technological changes."},
+      {"scrambled_text": "cultural / Preserving / heritage / strengthens / sense / a / of / pride / national / .", "correct_sentence": "Preserving cultural heritage strengthens a sense of national pride."},
+      {"scrambled_text": "verify / Readers / should / sources / reliable / before / sharing / news / online / .", "correct_sentence": "Readers should verify reliable sources before sharing news online."}
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Read the following passage about Urban Green Spaces and Sustainable Cities",
+        "passage_text": "As more than half of the world's population now lives in urban centres, city planners face the urgent challenge of balancing economic growth with environmental sustainability. Concrete skyscrapers and asphalt roads absorb solar radiation throughout the day, creating the 'urban heat-island effect' that makes cities several degrees warmer than surrounding rural areas. In response, pioneering cities from Singapore to Copenhagen are redesigning neighbourhoods around pocket parks, tree-lined cycling corridors, and vertical gardens.\n\nResearch published by urban ecologists demonstrates that accessible green spaces deliver far more than aesthetic appeal. Mature street trees filter fine particulate matter from vehicle exhaust and absorb stormwater during heavy monsoon rains, reducing urban flooding. Equally important, residents who live within a ten-minute walk of a park report lower stress levels and stronger community bonds. Ultimately, investing in urban nature is not a luxury but a cost-effective public-health and climate resilience strategy for twenty-first-century cities.",
+        "questions": [
+          {"id": 1, "question": "What causes the 'urban heat-island effect' in modern cities?", "answer": "Concrete skyscrapers and asphalt roads absorbing solar radiation throughout the day."},
+          {"id": 2, "question": "How are pioneering cities like Singapore and Copenhagen redesigning neighbourhoods?", "answer": "Around pocket parks, tree-lined cycling corridors, and vertical gardens."},
+          {"id": 3, "question": "How do mature street trees help prevent urban flooding during heavy rains?", "answer": "They absorb stormwater during heavy monsoon rains (and filter fine particulate matter)."},
+          {"id": 4, "question": "What benefits do residents living within a ten-minute walk of a park experience?", "answer": "Lower stress levels and stronger community bonds."},
+          {"id": 5, "question": "What is the author's main conclusion about investing in urban nature?", "answer": "It is a cost-effective public-health and climate resilience strategy, not a luxury."}
+        ]
+      }
+    ]
+  },
+  "Tiếng Việt Tiểu Học (Kết Nối Tri Thức)|5|Đề Thi Trạng Nguyên & Kiểm Tra Cuối Cấp Lớp 5 (30 Câu)": {
+    "tracing_pool": [
+      {"word": "non sông gấm vóc", "phonetic": "Thành ngữ", "meaning_vi": "ca ngợi vẻ đẹp giàu có, tươi đẹp của đất nước", "image_keyword": "vietnam"},
+      {"word": "uống nước nhớ nguồn", "phonetic": "Tục ngữ", "meaning_vi": "lòng biết ơn đối với những người làm ra thành quả", "image_keyword": "heart"},
+      {"word": "đồng tâm hiệp lực", "phonetic": "Thành ngữ", "meaning_vi": "cùng chung lòng, góp sức để làm việc lớn", "image_keyword": "helpful"},
+      {"word": "cần cù bù thông minh", "phonetic": "Tục ngữ", "meaning_vi": "chăm chỉ rèn luyện sẽ bù đắp và vươn tới thành công", "image_keyword": "study"}
+    ],
+    "matching_pool": [
+      {"q": "Đi một ngày đàng,", "a": "học một sàng khôn."},
+      {"q": "Có công mài sắt,", "a": "có ngày nên kim."},
+      {"q": "Lá lành đùm lá rách,", "a": "lá rách ít đùm lá rách nhiều."},
+      {"q": "Ăn quả nhớ kẻ trồng cây,", "a": "ăn khoai nhớ kẻ cho dây mà trồng."},
+      {"q": "Đoàn kết, đoàn kết, đại đoàn kết;", "a": "thành công, thành công, đại thành công."},
+      {"q": "Nhiễu điều phủ lấy giá gương,", "a": "người trong một nước phải thương nhau cùng."}
+    ],
+    "mcq_pool": [
+      {"question_stem": "Dòng nào dưới đây gồm các từ đồng nghĩa với từ 'hòa bình'?", "options": ["thái bình, thanh bình, yên bình", "hiền hòa, dịu dàng, nết na", "nhộn nhịp, tấp nập, đông đúc", "kiên cường, bất khuất, dũng cảm"], "correct_option_index": 0, "explanation_vi": "'thái bình, thanh bình, yên bình' đều cùng chỉ trạng thái đất nước yên ổn, không có chiến tranh."},
+      {"question_stem": "Trong câu 'Mùa xuân đã về trên những cánh đồng lúa chín vàng ươm', từ 'chín' được dùng theo nghĩa nào?", "options": ["Nghĩa gốc (quả/hạt phát triển đến mức thu hoạch được)", "Nghĩa chuyển chỉ suy nghĩ kỹ lưỡng", "Nghĩa chuyển chỉ sự ngượng ngùng (đỏ chín mặt)", "Từ đồng âm khác nghĩa hoàn toàn"], "correct_option_index": 0, "explanation_vi": "'lúa chín' mang nghĩa gốc: hạt lúa đã già, chuyển màu vàng đến độ thu hoạch."},
+      {"question_stem": "Cặp kết từ nào thích hợp nhất để điền vào câu ghép: '______ trời mưa rất to ______ các bạn học sinh vẫn đến lớp đúng giờ.'?", "options": ["Vì ... nên ...", "Nếu ... thì ...", "Tuy ... nhưng ...", "Chẳng những ... mà còn ..."], "correct_option_index": 2, "explanation_vi": "Hai vế câu có quan hệ tương phản -> dùng cặp kết từ 'Tuy ... nhưng ...'."},
+      {"question_stem": "Trong câu 'Dòng sông Hồng như một dải lụa đào vắt ngang cánh đồng xanh mướt', tác giả đã sử dụng biện pháp tu từ nào?", "options": ["Nhân hóa", "So sánh", "Điệp từ, điệp ngữ", "Nói quá"], "correct_option_index": 1, "explanation_vi": "Hình ảnh 'Dòng sông Hồng' được đối chiếu với 'một dải lụa đào' qua từ so sánh 'như'."},
+      {"question_stem": "Từ 'mắt' trong trường hợp nào dưới đây được dùng với nghĩa gốc?", "options": ["Quả na mở mắt thơm lừng.", "Đôi mắt của bé tròn xoe và đen láy.", "Những mắt lưới đan rất đều tay.", "Cành bưởi đang nhú những mắt lá non."], "correct_option_index": 1, "explanation_vi": "'Đôi mắt của bé' chỉ cơ quan thị giác của người/động vật -> nghĩa gốc."},
+      {"question_stem": "Chủ ngữ trong câu 'Dưới ánh trăng vàng dịu, lũy tre làng rì rào kể chuyện ngàn xưa.' là bộ phận nào?", "options": ["Dưới ánh trăng vàng dịu", "lũy tre làng", "lũy tre làng rì rào", "ánh trăng vàng dịu"], "correct_option_index": 1, "explanation_vi": "'Dưới ánh trăng vàng dịu' là trạng ngữ; 'lũy tre làng' là chủ ngữ; 'rì rào kể chuyện ngàn xưa' là vị ngữ."},
+      {"question_stem": "Hai câu văn: 'Bác Hồ rất yêu thương thiếu nhi. Người luôn dành cho các cháu tình cảm ấm áp nhất.' liên kết với nhau bằng phép nào?", "options": ["Phép lặp từ ngữ", "Phép thế (dùng đại từ 'Người' thay cho 'Bác Hồ')", "Phép nối bằng kết từ", "Không dùng phép liên kết nào"], "correct_option_index": 1, "explanation_vi": "Từ 'Người' ở câu thứ hai thay thế cho 'Bác Hồ' ở câu thứ nhất -> phép thế."},
+      {"question_stem": "Từ nào dưới đây viết ĐÚNG chính tả tiếng Việt?", "options": ["giành giật (tranh giành)", "dành dật", "rành giật", "giành rật"], "correct_option_index": 0, "explanation_vi": "'giành giật' (đều viết với 'gi'); lưu ý phân biệt với 'để dành' (viết với 'd') và 'rành mạch' (viết với 'r')."},
+      {"question_stem": "Câu nào dưới đây là câu ghép có các vế câu nối trực tiếp (không dùng kết từ)?", "options": ["Mặt trời vừa nhô lên, sương mù đã tan dần trên sườn núi.", "Vì em chăm đọc sách nên vốn từ của em ngày càng phong phú.", "Trên cánh đồng làng, các bác nông dân đang gặt lúa.", "Những chú chim sâu nhảy nhót và ca hát trên vòm lá xanh."], "correct_option_index": 0, "explanation_vi": "Câu có 2 cụm C-V ('Mặt trời / vừa nhô lên', 'sương mù / đã tan dần...') ngăn cách trực tiếp bằng dấu phẩy."},
+      {"question_stem": "Thành ngữ nào dưới đây ca ngợi tinh thần đoàn kết, gắn bó vượt qua gian khó?", "options": ["Kề vai sát cánh", "Đứng núi này trông núi nọ", "Nước đổ đầu vịt", "Cưỡi ngựa xem hoa"], "correct_option_index": 0, "explanation_vi": "'Kề vai sát cánh' chỉ sự đồng lòng, sát cánh bên nhau cùng vượt khó khăn."},
+      {"question_stem": "Cách viết hoa tên cơ quan, tổ chức nào dưới đây ĐÚNG quy chuẩn chính tả?", "options": ["Trường Tiểu học Chu Văn An", "Trường tiểu Học Chu văn An", "trường Tiểu Học chu Văn an", "Trường Tiểu Học Chu văn an"], "correct_option_index": 0, "explanation_vi": "Viết hoa chữ cái đầu của các từ/cụm từ chỉ loại hình ('Trường', 'Tiểu học') và tên riêng ('Chu Văn An')."},
+      {"question_stem": "Dấu gạch ngang trong câu: 'Các danh lam thắng cảnh nổi tiếng của nước ta gồm: – Vịnh Hạ Long; – Phố cổ Hội An; – Phong Nha – Kẻ Bàng.' có tác dụng gì?", "options": ["Đánh dấu lời nói trực tiếp của nhân vật", "Đánh dấu các ý trong một đoạn liệt kê (và nối các tên địa danh liên danh)", "Đánh dấu bộ phận chú thích trong câu", "Kết thúc câu cảm thán"], "correct_option_index": 1, "explanation_vi": "Các dấu gạch ngang đầu dòng đánh dấu các ý liệt kê, đồng thời gạch ngang giữa 'Phong Nha – Kẻ Bàng' nối tên liên danh."}
+    ],
+    "fill_pool": [
+      {"sentence_with_blank": "Công cha như núi Thái Sơn, nghĩa mẹ như nước trong _________ chảy ra.", "correct_word": "nguồn", "first_letter_hint": "n"},
+      {"sentence_with_blank": "Dù ai đi ngược về xuôi, nhớ ngày Giỗ Tổ mồng _________ tháng Ba.", "correct_word": "mười", "first_letter_hint": "m"},
+      {"sentence_with_blank": "Chẳng những Lan học giỏi Toán mà bạn ấy còn viết văn rất _________.", "correct_word": "hay", "first_letter_hint": "h"},
+      {"sentence_with_blank": "Bầu ơi thương lấy bí cùng, tuy rằng khác _________ nhưng chung một giàn.", "correct_word": "giống", "first_letter_hint": "g"},
+      {"sentence_with_blank": "Non sông Việt Nam có trở nên tươi đẹp hay không chính là nhờ một phần lớn ở công _________ của các cháu.", "correct_word": "học tập", "first_letter_hint": "h"},
+      {"sentence_with_blank": "Mùa thu, bầu trời cao xanh _________ và gió heo may thổi dịu mát.", "correct_word": "thăm thẳm", "first_letter_hint": "t"}
+    ],
+    "scramble_pool": [
+      {"scrambled_text": "dân tộc / Truyền thống / quý báu / tôn sư trọng đạo / là / nét đẹp / của / ta / .", "correct_sentence": "Truyền thống tôn sư trọng đạo là nét đẹp quý báu của dân tộc ta."},
+      {"scrambled_text": "rực rỡ / Khi / phượng vĩ / nở / đỏ / sân trường / , / mùa hè / đã / đến / .", "correct_sentence": "Khi phượng vĩ nở đỏ rực rỡ sân trường, mùa hè đã đến."},
+      {"scrambled_text": "bảo vệ / Mỗi / học sinh / cần / chung tay / môi trường / xanh, sạch, đẹp / .", "correct_sentence": "Mỗi học sinh cần chung tay bảo vệ môi trường xanh, sạch, đẹp."},
+      {"scrambled_text": "hiền hòa / Con sông / quê hương / ôm ấp / những / bãi ngô / xanh mướt / .", "correct_sentence": "Con sông quê hương hiền hòa ôm ấp những bãi ngô xanh mướt."}
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đọc đoạn văn sau: Vẻ đẹp mùa thu đất Việt",
+        "passage_text": "Mùa thu về, đất trời như khoác lên mình tấm áo mới dịu dàng và trong trẻo. Buổi sớm, làn sương mỏng mảnh giăng nhẹ trên mặt hồ phẳng lặng như gương. Nắng thu vàng óng như mật mới rót xuống những hàng cây cơm nguội bên đường. Trên những cánh đồng làng xa xa, hương cốm mới thơm dịu lan tỏa trong làn gió heo may se lạnh. Tiếng trống trường rộn rã vang lên báo hiệu một năm học mới đầy ắp ước mơ của tuổi học trò.",
+        "questions": [
+          {"id": 1, "question": "Trong đoạn văn, mặt hồ và nắng thu buổi sớm được so sánh với những hình ảnh nào?", "answer": "Mặt hồ phẳng lặng như gương; nắng thu vàng óng như mật mới."},
+          {"id": 2, "question": "Hương thơm đặc trưng nào của mùa thu lan tỏa trên cánh đồng làng trong gió heo may?", "answer": "Hương cốm mới thơm dịu lan tỏa trong làn gió heo may se lạnh."},
+          {"id": 3, "question": "Âm thanh nào vang lên báo hiệu một năm học mới đầy ắp ước mơ của tuổi học trò?", "answer": "Tiếng trống trường rộn rã vang lên báo hiệu năm học mới."},
+          {"id": 4, "question": "Nêu nội dung chính của đoạn văn trên.", "answer": "Ca ngợi vẻ đẹp thanh bình, trong trẻo của thiên nhiên đất Việt khi mùa thu và mùa tựu trường về."}
+        ]
+      }
+    ]
+  }
+}
