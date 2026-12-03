@@ -46,7 +46,11 @@ class Settings(BaseSettings):
     DONATE_URL: str = os.getenv("DONATE_URL", "")
     DONATE_QR_IMAGE_URL: str = os.getenv("DONATE_QR_IMAGE_URL", "")
     ACTIVE_LANGUAGES: str = os.getenv("ACTIVE_LANGUAGES", "en,vi")
-    TTS_CDN_BASE_URL: str = os.getenv("TTS_CDN_BASE_URL", "")
+    TTS_CDN_BASE_URL: str = (os.getenv("TTS_CDN_BASE_URL") or "").strip() or (
+        "https://carboxlink.github.io/phieubaitap-audio"
+        if os.getenv("TTS_STATIC_ONLY", "False").lower() in ("true", "1", "yes", "on")
+        else ""
+    )
     TTS_STATIC_ONLY: bool = os.getenv("TTS_STATIC_ONLY", "False").lower() in ("true", "1", "yes", "on")
 
     @property
