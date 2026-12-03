@@ -144,11 +144,11 @@ request.query_params.get('wid') else '/' -%}
                     <i class="ti ti-books"></i><span>Kho học liệu</span>
                 </a>
 
-                <a href="/danh-muc?level=semester"
+                <button type="button" id="btn-open-semester"
                     class="btn ed-nav-btn ed-nav-hot rounded-pill d-none d-lg-inline-flex"
-                    title="Tổng hợp Đề Thi Học Kỳ I & II các lớp">
+                    title="Chọn nhanh Môn học, Lớp & Học kỳ để tạo đề thi ngay">
                     <i class="ti ti-flame"></i><span>Ôn thi Học kỳ</span>
-                </a>
+                </button>
 
             </div>
 
@@ -989,6 +989,7 @@ request.query_params.get('wid') else '/' -%}
     <script src="/print_engine/batch_exam_pack.js"></script>
     <script src="/print_engine/quick_pdf.js"></script>
     <script src="/print_engine/wizard.js"></script>
+    <script src="/print_engine/semester_picker.js"></script>
     <script src="/print_engine/history_nav.js"></script>
     <script src="/print_engine/voice.js"></script>
     <script src="/print_engine/voice_export.js"></script>
