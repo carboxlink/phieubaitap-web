@@ -285,3 +285,7 @@ body.is-batch-pack-printing #a4-sheets-wrapper > .sheet:not(.batch-pack-sheet) {
 .ed-dd-item .ti { font-size: 1.15rem; margin-top: 2px; color: #2563eb; flex-shrink: 0; }
 .ed-dd-item b { display: block; font-size: 0.84rem; line-height: 1.25; }
 .ed-dd-item small { display: block; font-size: 0.72rem; color: #64748b; font-weight: 500; }
+.ed-dd-custom { display: flex; align-items: center; gap: 6px; padding: 6px 8px 4px; margin-top: 2px; border-top: 1px dashed #e2e8f0; }
+.edtech-sidebar .ed-dd { width: 100%; }
+.edtech-sidebar .ed-dd:first-child .ed-dd-menu { left: 0; right: auto; }
+.edtech-sidebar .card { overflow: visible; }

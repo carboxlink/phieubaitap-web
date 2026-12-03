@@ -292,26 +292,12 @@ request.query_params.get('wid') else '/' -%}
                             <span>Xuất bản &amp; In giấy A4</span>
                         </div>
 
-                        <!-- Cụm nút Nghe phát âm (chỉ Tiếng Anh), Tải PDF & In A4 (1 đề / 10 đề) -->
+                        <!-- Cụm nút Tải PDF & In A4 (1 đề / 5 đề / nhập số đề) + Nghe phát âm -->
                         <div class="edtech-print-grid">
-                            <button id="btn-download-pdf" type="button" class="btn btn-danger fw-bold"
-                                onclick="window.triggerQuickPdf && triggerQuickPdf()">
-                                <i class="ti ti-file-download me-1"></i>Tải 1 đề PDF
-                            </button>
-                            <button type="button" class="btn btn-outline-danger fw-bold"
-                                onclick="window.triggerQuickBatchPdf && triggerQuickBatchPdf()">
-                                <i class="ti ti-files me-1"></i>Tải 10 đề PDF
-                            </button>
-                            <button type="button" id="btn-sidebar-print" class="btn btn-primary fw-bold"
-                                onclick="triggerSmartPrint(Boolean(window.__IS_VIP_USER))">
-                                <i class="ti ti-printer me-1"></i>In 1 đề A4
-                            </button>
-                            <button type="button" class="btn btn-outline-primary fw-bold"
-                                onclick="window.triggerBatchExamPack && triggerBatchExamPack(10)">
-                                <i class="ti ti-files me-1"></i>In 10 đề A4
-                            </button>
+                            {{ render_quick_pdf_menu('btn-download-pdf', 'btn btn-danger fw-bold w-100') }}
+                            {{ render_print_menu('btn-sidebar-print', 'btn btn-primary fw-bold w-100') }}
                             {% if current_lang == "🇬🇧 Tiếng Anh" %}
-                            <a href="/q/{{ short_id }}" target="_blank" class="btn btn-outline-secondary fw-bold px-2"
+                            <a href="/q/{{ short_id }}" target="_blank" class="btn btn-outline-primary fw-bold px-2"
                                 style="grid-column: 1 / -1;" title="Mở trang nghe phát âm">
                                 <i class="ti ti-headphones me-1"></i>Nghe phát âm
                             </a>

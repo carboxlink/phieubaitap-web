@@ -249,8 +249,8 @@
     window.triggerSmartPrint = triggerSmartPrint;
     window.triggerSmartExportPDF = function (isVip) { triggerSmartPrint(isVip, "pdf"); };
     window.triggerQuickPdf = function () { triggerSmartPrint(Boolean(window.__IS_VIP_USER), "quickpdf"); };
-    window.triggerQuickBatchPdf = function () {
-        if (typeof window.triggerBatchExamPack === "function") window.triggerBatchExamPack(10, "pdf");
+    window.triggerQuickBatchPdf = function (count) {
+        if (typeof window.triggerBatchExamPack === "function") window.triggerBatchExamPack(Number(count) || 5, "pdf");
     };
     window.proceedFreeOutputNow = proceedFreeOutputNow;
     window.cancelSmartPrint = closeSmartPrintModal;

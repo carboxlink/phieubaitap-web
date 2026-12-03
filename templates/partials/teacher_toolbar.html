@@ -154,34 +154,46 @@
 </div>
 {%- endmacro %}
 {% macro render_quick_pdf_menu(btn_id='btn-quickpdf', btn_class='btn btn-danger', drop_up=false) -%}
-<div class="ed-dd no-print d-print-none" x-data="{ open: false }" @click.outside="open = false" @keydown.escape.window="open = false">
+<div class="ed-dd no-print d-print-none" x-data="{ open: false, customN: 3 }" @click.outside="open = false" @keydown.escape.window="open = false">
     <button type="button" id="{{ btn_id }}" class="{{ btn_class }}" @click="open = !open" :aria-expanded="open.toString()"
-            aria-haspopup="true" title="Tải thẳng file PDF về máy (1 đề hoặc bộ 10 đề)">
+            aria-haspopup="true" title="Tải thẳng file PDF về máy (1 đề, 5 đề hoặc nhập số đề)">
         <i class="ti ti-download"></i><span>Tải PDF</span><i class="ti" :class="open ? 'ti-chevron-up' : 'ti-chevron-down'"></i>
     </button>
     <div class="ed-dd-menu{{ ' ed-dd-up' if drop_up else '' }}" x-show="open" x-cloak x-transition.opacity.duration.120ms role="menu">
         <button type="button" class="ed-dd-item" role="menuitem" @click="open = false; window.triggerQuickPdf && triggerQuickPdf()">
             <i class="ti ti-file-download"></i><span><b>Tải 1 đề (PDF)</b><small>Đề đang xem, tải thẳng về máy</small></span>
         </button>
-        <button type="button" class="ed-dd-item" role="menuitem" @click="open = false; window.triggerQuickBatchPdf && triggerQuickBatchPdf()">
-            <i class="ti ti-files"></i><span><b>Tải bộ 10 đề (PDF)</b><small>Mã 101–110 + bảng đáp án tổng hợp</small></span>
+        <button type="button" class="ed-dd-item" role="menuitem" @click="open = false; window.triggerQuickBatchPdf && triggerQuickBatchPdf(5)">
+            <i class="ti ti-files"></i><span><b>Tải 5 đề khác nhau (PDF)</b><small>5 đề câu hỏi khác nhau + bảng đáp án</small></span>
         </button>
+        <div class="ed-dd-custom" @click.stop>
+            <span class="small fw-bold text-secondary">Số đề:</span>
+            <input type="number" min="1" max="20" x-model.number="customN" class="form-control form-control-sm" style="width: 62px;">
+            <button type="button" class="btn btn-danger btn-sm fw-bold flex-fill"
+                    @click="open = false; window.triggerQuickBatchPdf && triggerQuickBatchPdf(customN)">Tải PDF</button>
+        </div>
     </div>
 </div>
 {%- endmacro %}
 {% macro render_print_menu(btn_id='btn-print-menu', btn_class='btn btn-primary', drop_up=false) -%}
-<div class="ed-dd no-print d-print-none" x-data="{ open: false }" @click.outside="open = false" @keydown.escape.window="open = false">
+<div class="ed-dd no-print d-print-none" x-data="{ open: false, customN: 3 }" @click.outside="open = false" @keydown.escape.window="open = false">
     <button type="button" id="{{ btn_id }}" class="{{ btn_class }}" @click="open = !open" :aria-expanded="open.toString()"
-            aria-haspopup="true" title="In giấy A4 chuẩn vector sắc nét (1 đề hoặc bộ 10 đề)">
+            aria-haspopup="true" title="In giấy A4 chuẩn vector sắc nét (1 đề, 5 đề hoặc nhập số đề)">
         <i class="ti ti-printer"></i><span>In A4</span><i class="ti" :class="open ? 'ti-chevron-up' : 'ti-chevron-down'"></i>
     </button>
     <div class="ed-dd-menu{{ ' ed-dd-up' if drop_up else '' }}" x-show="open" x-cloak x-transition.opacity.duration.120ms role="menu">
         <button type="button" class="ed-dd-item" role="menuitem" @click="open = false; triggerSmartPrint(Boolean(window.__IS_VIP_USER))">
             <i class="ti ti-printer"></i><span><b>In 1 đề A4</b><small>Đề đang xem, chữ vector sắc nét</small></span>
         </button>
-        <button type="button" class="ed-dd-item" role="menuitem" @click="open = false; window.triggerBatchExamPack && triggerBatchExamPack(10)">
-            <i class="ti ti-files"></i><span><b>In bộ 10 đề A4</b><small>Mã 101–110 + bảng đáp án tổng hợp</small></span>
+        <button type="button" class="ed-dd-item" role="menuitem" @click="open = false; window.triggerBatchExamPack && triggerBatchExamPack(5, 'print')">
+            <i class="ti ti-files"></i><span><b>In 5 đề khác nhau A4</b><small>5 đề câu hỏi khác nhau + bảng đáp án</small></span>
         </button>
+        <div class="ed-dd-custom" @click.stop>
+            <span class="small fw-bold text-secondary">Số đề:</span>
+            <input type="number" min="1" max="20" x-model.number="customN" class="form-control form-control-sm" style="width: 62px;">
+            <button type="button" class="btn btn-primary btn-sm fw-bold flex-fill"
+                    @click="open = false; window.triggerBatchExamPack && triggerBatchExamPack(customN, 'print')">In A4</button>
+        </div>
     </div>
 </div>
 {%- endmacro %}

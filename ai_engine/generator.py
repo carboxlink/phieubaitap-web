@@ -1,4 +1,5 @@
 import re, json, time, uuid, random
+from typing import Optional
 
 from core.config import BASE_DIR
 from core import db_router
@@ -67,13 +68,17 @@ def _sanitize_fill(f: dict) -> dict:
     return item
 
 
-def _sample_unique(items: list, k: int, key_fn, preserve_priority: bool = False) -> list:
-    """Chọn tối đa k phần tử không trùng khóa; giữ thứ tự ưu tiên Unit->Khối khi tạo đề thi."""
+def _sample_unique(items: list, k: int, key_fn, preserve_priority: bool = False, exclude_keys: Optional[set] = None) -> list:
+    """Chọn tối đa k phần tử không trùng khóa; ưu tiên bỏ qua các khóa đã dùng ở đề trước."""
     if k <= 0 or not items:
         return []
     source = list(items)
     if not preserve_priority:
         random.shuffle(source)
+    if exclude_keys:
+        fresh = [it for it in source if str(key_fn(it) or "").strip().lower() not in exclude_keys]
+        stale = [it for it in source if str(key_fn(it) or "").strip().lower() in exclude_keys]
+        source = fresh + stale
     picked, seen = [], set()
     for it in source:
         key = str(key_fn(it) or "").strip().lower()
@@ -86,32 +91,39 @@ def _sample_unique(items: list, k: int, key_fn, preserve_priority: bool = False)
         for it in source:
             if it not in picked and len(picked) < k:
                 picked.append(it)
+    if exclude_keys is not None:
+        exclude_keys.update(str(key_fn(it) or "").strip().lower() for it in picked)
     if preserve_priority:
         random.shuffle(picked)
     return picked
 
 
-def _sample_prefer_native(items: list, k: int, text_fn, is_vi_book: bool, preserve_priority: bool = False) -> list:
-    """Với sách ngoại ngữ, ưu tiên lấy câu không có lời dẫn tiếng Việt ngoài ngoặc."""
+def _sample_prefer_native(items: list, k: int, text_fn, is_vi_book: bool, preserve_priority: bool = False, exclude_keys: Optional[set] = None) -> list:
+    """Với sách ngoại ngữ, ưu tiên lấy câu không có lời dẫn tiếng Việt ngoài ngoặc và tránh lặp đề trước."""
     if k <= 0 or not items:
         return []
     if is_vi_book:
-        picked = list(items[:k]) if preserve_priority else random.sample(items, min(k, len(items)))
-        if preserve_priority:
-            random.shuffle(picked)
-        return picked
-    native = [x for x in items if not _has_vi_outside_gloss(text_fn(x))]
-    rest = [x for x in items if _has_vi_outside_gloss(text_fn(x))]
-    if not preserve_priority:
-        random.shuffle(native)
-        random.shuffle(rest)
-    picked = (native + rest)[:min(k, len(items))]
+        ordered = list(items) if preserve_priority else random.sample(items, len(items))
+    else:
+        native = [x for x in items if not _has_vi_outside_gloss(text_fn(x))]
+        rest = [x for x in items if _has_vi_outside_gloss(text_fn(x))]
+        if not preserve_priority:
+            random.shuffle(native)
+            random.shuffle(rest)
+        ordered = native + rest
+    if exclude_keys:
+        fresh = [x for x in ordered if str(text_fn(x) or "").strip().lower() not in exclude_keys]
+        stale = [x for x in ordered if str(text_fn(x) or "").strip().lower() in exclude_keys]
+        ordered = fresh + stale
+    picked = ordered[:min(k, len(ordered))]
+    if exclude_keys is not None:
+        exclude_keys.update(str(text_fn(x) or "").strip().lower() for x in picked)
     if preserve_priority:
         random.shuffle(picked)
     return picked
 
 
-def mix_worksheet_from_library(book: str, grade: int, unit_name: str, style: str = "standard") -> dict:
+def mix_worksheet_from_library(book: str, grade: int, unit_name: str, style: str = "standard", exclude_keys: Optional[set] = None) -> dict:
     """Trộn ngẫu nhiên từ Kho đề chuẩn theo đúng định mức đầy đủ 100% câu hỏi của từng kỳ thi."""
     start_t, book = time.time(), db_router.canonical_book_name(book, grade)
     is_exam = (style or "").strip().startswith("exam_")
@@ -121,8 +133,8 @@ def mix_worksheet_from_library(book: str, grade: int, unit_name: str, style: str
     ws_title = build_worksheet_title(unit_name, style)
 
     if pool:
-        traces = _sample_unique(pool["tracing_pool"], q_cfg["trace"], lambda t: t.get("word"), preserve_priority=is_exam)
-        raw_matches = _sample_unique(pool["matching_pool"], min(26, q_cfg["match"]), lambda m: m.get("a"), preserve_priority=is_exam)
+        traces = _sample_unique(pool["tracing_pool"], q_cfg["trace"], lambda t: t.get("word"), preserve_priority=is_exam, exclude_keys=exclude_keys)
+        raw_matches = _sample_unique(pool["matching_pool"], min(26, q_cfg["match"]), lambda m: m.get("a"), preserve_priority=is_exam, exclude_keys=exclude_keys)
         right_answers = [m["a"] for m in raw_matches]
         random.shuffle(right_answers)
         letters = list("ABCDEFGHIJKLMNOPQRSTUVWXYZ")[:len(raw_matches)]
@@ -133,20 +145,20 @@ def mix_worksheet_from_library(book: str, grade: int, unit_name: str, style: str
         ]
         fills_picked = [
             _sanitize_fill(f)
-            for f in _sample_unique(pool["fill_pool"], q_cfg["fill"], lambda f: f.get("correct_word"), preserve_priority=is_exam)
+            for f in _sample_unique(pool["fill_pool"], q_cfg["fill"], lambda f: f.get("correct_word"), preserve_priority=is_exam, exclude_keys=exclude_keys)
         ]
         wb = [f["correct_word"] for f in fills_picked]
         random.shuffle(wb)
         fill_sec = {"word_bank": wb, "questions": [{"id": i + 1, **f} for i, f in enumerate(fills_picked)]}
         scrams_picked = _sample_prefer_native(
-            pool["scramble_pool"], q_cfg["scram"], lambda s: s.get("scrambled_text", ""), is_vi_book, preserve_priority=is_exam)
+            pool["scramble_pool"], q_cfg["scram"], lambda s: s.get("scrambled_text", ""), is_vi_book, preserve_priority=is_exam, exclude_keys=exclude_keys)
         scram_sec = [{"id": i + 1, **s} for i, s in enumerate(scrams_picked)]
 
         read_need = max(1, int(q_cfg.get("read_q", 2)))
         read_candidates = _sample_prefer_native(
             pool["reading_pool"], max(1, (read_need + 1) // 2 + 2),
             lambda r: " ".join(q.get("question", "") for q in r.get("questions", [])),
-            is_vi_book, preserve_priority=is_exam,
+            is_vi_book, preserve_priority=is_exam, exclude_keys=exclude_keys,
         )
         read_sec = compose_reading_section(read_candidates or pool["reading_pool"], read_need)
         read_q_cnt = len(read_sec.get("questions", [])) if isinstance(read_sec, dict) else 0
@@ -164,7 +176,7 @@ def mix_worksheet_from_library(book: str, grade: int, unit_name: str, style: str
         mcqs_picked = _sample_prefer_native(
             pool["mcq_pool"], mcq_quota,
             lambda q: f"{q.get('question_stem', '')} {' '.join(q.get('options', []))}",
-            is_vi_book, preserve_priority=is_exam,
+            is_vi_book, preserve_priority=is_exam, exclude_keys=exclude_keys,
         )
         mcq_sec = [{"id": i + 1, **_sanitize_mcq(q)} for i, q in enumerate(mcqs_picked)]
         ws_obj = WorksheetSchema(
