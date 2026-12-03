@@ -40,7 +40,7 @@ from seo.catalog import (
     query_exam_repository,
     summarize_worksheet_metrics,
 )
-from seo.catalog_ux import build_catalog_ux_context
+from seo.catalog_ux import build_catalog_ux_context, infer_curriculum_basis
 from seo.markdown_mirror import render_llms_full_txt, render_llms_txt, render_worksheet_markdown
 from seo.og_image import render_og_svg, render_robots_txt, render_sitemap_xml
 from seo.structured_data import (
@@ -137,6 +137,7 @@ def build_worksheet_seo_context(
         "md_path": md_path,
         "shard_slug": shard_slug,
         "og_image_url": og_image_url,
+        "curriculum_basis": infer_curriculum_basis(ws.book_series, ws.grade, ws.unit_topic),
     }
     return {
         "seo_title": page_title,

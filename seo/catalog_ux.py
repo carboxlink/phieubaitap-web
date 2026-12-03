@@ -5,6 +5,8 @@ Tách riêng khỏi `seo/router.py` và `seo/catalog.py` để giữ mỗi file 
 """
 from typing import Dict, List, Tuple
 
+from sqlalchemy import or_
+
 LEVEL_TABS: List[Dict[str, str]] = [
     {"key": "", "label": "Tất cả"},
     {"key": "semester", "label": "📋 Đề Thi Học Kỳ I & II"},
@@ -119,6 +121,44 @@ def infer_subject_pill(book_series: str, grade: object) -> Tuple[str, str]:
     return (f"Tiếng Anh {g}" if 1 <= g <= 12 else "Tiếng Anh"), "pill-green"
 
 
+_REMOVED_BOOKS = ("toeic", "toefl", "cambridge", "ielts", "family and friends", "smart start", "friends plus", "friends global")
+_OTHER_EXAM_SQL_KWS = ("toeic", "ielts", "thpt", "tốt nghiệp", "Tốt nghiệp", "TỐT NGHIỆP", "vào lớp 10", "Vào lớp 10", "VÀO LỚP 10", "hsk", "jlpt", "topik")
+_PRE_PRIMARY_SQL_KWS = ("tiền tiểu học", "Tiền tiểu học", "Tiền Tiểu Học", "TIỀN TIỂU HỌC", "hành trang", "Hành trang", "HÀNH TRANG")
+_SEMESTER_SQL_KWS = (
+    "học kỳ", "Học kỳ", "Học Kỳ", "HỌC KỲ", "học kì", "Học kì", "Học Kì", "HỌC KÌ",
+    "cuối kỳ", "Cuối kỳ", "Cuối Kỳ", "CUỐI KỲ", "cuối kì", "Cuối kì", "CUỐI KÌ",
+    "giữa kỳ", "Giữa kỳ", "Giữa Kỳ", "GIỮA KỲ", "giữa kì", "Giữa kì", "GIỮA KÌ",
+)
+
+
+def is_active_2026_book(book_series: str) -> bool:
+    low = (book_series or "").lower()
+    return not any(b in low for b in _REMOVED_BOOKS)
+
+
+def apply_active_2026_filter(qry, model):
+    for b in _REMOVED_BOOKS:
+        qry = qry.filter(~model.book_series.ilike(f"%{b}%"))
+    return qry
+
+
+def apply_level_filter(qry, model, level: str = ""):
+    lv = normalize_level(level)
+    if lv == "semester":
+        return qry.filter(or_(
+            *[model.title.ilike(f"%{k}%") for k in _SEMESTER_SQL_KWS],
+            *[model.unit_name.ilike(f"%{k}%") for k in _SEMESTER_SQL_KWS],
+        ))
+    if lv == "pre_primary":
+        return qry.filter(or_(model.grade == 0, *[model.book_series.ilike(f"%{k}%") for k in _PRE_PRIMARY_SQL_KWS]))
+    if lv in ("primary", "secondary"):
+        lo, hi = (1, 5) if lv == "primary" else (6, 9)
+        qry = qry.filter(model.grade.between(lo, hi))
+        for k in _PRE_PRIMARY_SQL_KWS + _OTHER_EXAM_SQL_KWS:
+            qry = qry.filter(~model.book_series.ilike(f"%{k}%"))
+    return qry
+
+
 def enrich_card(entry: dict) -> dict:
     pill_text, pill_cls = infer_subject_pill(entry.get("book_series", ""), entry.get("grade"))
     return {
@@ -134,7 +174,8 @@ def build_catalog_ux_context(items: List[dict], exam_repo: dict, active_level: s
     lv = normalize_level(active_level)
     filtered_items = [
         enrich_card(it) for it in items
-        if matches_level(it.get("grade"), it.get("book_series", ""), lv, it.get("unit_name", ""))
+        if is_active_2026_book(it.get("book_series", ""))
+        and matches_level(it.get("grade"), it.get("book_series", ""), lv, it.get("unit_name", ""))
     ]
     enriched_exams = [enrich_card(ex) for ex in exam_repo.get("exams", [])]
     return {
@@ -144,3 +185,26 @@ def build_catalog_ux_context(items: List[dict], exam_repo: dict, active_level: s
         "active_level": lv,
         "featured_packs": FEATURED_PACKS,
     }
+
+
+def infer_curriculum_basis(book_series: str, grade: int, unit_topic: str = "") -> str:
+    hay = f"{book_series or ''} {unit_topic or ''}".lower()
+    g = int(grade if grade is not None else 3)
+    if "tiền tiểu học" in hay or g == 0:
+        return "Cập nhật 2026 · Theo chuẩn phát triển trẻ 5 tuổi & hành trang vào Lớp 1 (GDPT 2018)"
+    if "vào 10" in hay or "lớp 10" in hay:
+        subj = "môn Toán" if "toán" in hay else "môn Tiếng Anh"
+        return f"Cập nhật 2026 · Theo cấu trúc đề tuyển sinh vào Lớp 10 THPT {subj} 2026 (GDPT 2018)"
+    if "thpt" in hay or g == 12:
+        return "Cập nhật 2026 · Theo đề tham khảo Tốt nghiệp THPT 2025–2026 của Bộ GD&ĐT (QĐ 764/QĐ-BGDĐT)"
+    if "toán" in hay:
+        if g <= 5:
+            return "Cập nhật 2026–2027 · Bám sát SGK Toán Kết nối tri thức (QĐ 3588/QĐ-BGDĐT) & Thông tư 27/2020/TT-BGDĐT"
+        return "Cập nhật 2026–2027 · Bám sát SGK Toán Kết nối tri thức THCS (GDPT 2018) & Công văn 7991/BGDĐT"
+    if "tiếng việt" in hay or "kết nối tri thức" in hay:
+        return "Cập nhật 2026–2027 · Bám sát SGK Tiếng Việt Kết nối tri thức (QĐ 3588/QĐ-BGDĐT) & Thông tư 27/2020/TT-BGDĐT"
+    if "khoa học tự nhiên" in hay or "khtn" in hay:
+        return "Cập nhật 2026–2027 · Bám sát SGK KHTN Kết nối tri thức (GDPT 2018), danh pháp IUPAC & chuẩn 24,79 L/mol (CV 7991)"
+    if "global success" in hay:
+        return "Cập nhật 2026–2027 · Bám sát SGK Tiếng Anh Global Success (NXB GDVN) & GDPT 2018 (QĐ 3588/QĐ-BGDĐT)"
+    return "Cập nhật 2026–2027 · Biên soạn bám sát Chương trình GDPT 2018 (Bộ GD&ĐT)"

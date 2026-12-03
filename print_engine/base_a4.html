@@ -133,84 +133,57 @@ request.query_params.get('wid') else '/' -%}
                 </a>
 
                 <button type="button" id="btn-open-wizard"
-                    class="btn btn-outline-primary btn-sm fw-bold rounded-pill px-3"
+                    class="btn ed-nav-btn ed-nav-wizard rounded-pill"
                     title="Hỏi từng bước để chọn bài thật nhanh">
-                    <i class="ti ti-compass me-1"></i>Chọn bài nhanh
+                    <i class="ti ti-compass"></i><span>Chọn bài nhanh</span>
                 </button>
 
                 <a href="/danh-muc"
-                    class="btn btn-outline-secondary btn-sm fw-bold rounded-pill px-3 d-none d-md-inline-flex"
+                    class="btn ed-nav-btn ed-nav-neutral rounded-pill d-none d-md-inline-flex"
                     title="Duyệt toàn bộ Kho Phiếu Bài Tập & Đề Thi chuẩn A4">
-                    <i class="ti ti-books me-1"></i>Kho học liệu
+                    <i class="ti ti-books"></i><span>Kho học liệu</span>
+                </a>
+
+                <a href="/danh-muc?level=semester"
+                    class="btn ed-nav-btn ed-nav-hot rounded-pill d-none d-lg-inline-flex"
+                    title="Tổng hợp Đề Thi Học Kỳ I & II các lớp">
+                    <i class="ti ti-flame"></i><span>Ôn thi Học kỳ</span>
                 </a>
 
             </div>
 
-            <!-- Cụm Công cụ nhanh (Alpine.js Micro-interactions) & Tài khoản -->
+            <!-- Cụm Công cụ nhanh (Gọn sạch cho phụ huynh) -->
             <div class="edtech-navbar-tools">
 
-                {% if not is_student_mode %}
-                <!-- 1. Công tắc Bật/Tắt Tờ Đáp Án + Xem nhanh trên đề -->
-                <div class="edtech-pill-box" title="Bật/tắt trang Đáp án phía dưới đề bài">
-                    <label class="form-check form-switch m-0 d-inline-flex align-items-center gap-2"
-                        style="cursor: pointer;">
-                        <input class="form-check-input m-0" type="checkbox" x-model="showAnswers"
-                            @change="onToggleAnswers()">
-                        <span>Đáp án</span>
-                    </label>
-                    <button type="button" class="edtech-font-btn" :class="{ 'is-on': inlineAnswers }"
-                        @click="inlineAnswers = !inlineAnswers"
-                        title="Hiện/ẩn nhãn đáp án đúng trực tiếp ngay trên tờ đề (không in ra giấy)">
-                        <i class="ti ti-eye-check"></i>
-                    </button>
-                </div>
-                {% endif %}
-
-                <!-- 2. Tùy chỉnh cỡ chữ Tờ Giấy A4 theo từng bước 5% -->
-                <div class="edtech-pill-box" role="group" aria-label="Cỡ chữ phiếu bài tập">
-                    <button type="button" class="edtech-font-btn" @click="adjustSheetFont(-5)"
-                        :disabled="fontScale <= 80" aria-label="Giảm cỡ chữ" title="Giảm cỡ chữ 5%">
-                        A−
-                    </button>
-                    <span class="text-secondary" style="min-width: 42px; text-align: center;"
-                        aria-live="polite" x-text="fontScale + '%'">100%</span>
-                    <button type="button" class="edtech-font-btn" @click="adjustSheetFont(5)"
-                        :disabled="fontScale >= 150" aria-label="Tăng cỡ chữ" title="Tăng cỡ chữ 5%">
-                        A+
-                    </button>
-                    <button type="button" class="edtech-font-btn" @click="setSheetFont(100)"
-                        :disabled="fontScale === 100" aria-label="Đặt lại cỡ chữ" title="Đặt lại cỡ chữ 100%">
-                        ↺
-                    </button>
-                </div>
-
                 <button type="button" id="btn-app-update"
-                    class="btn btn-outline-success btn-sm btn-pill fw-bold px-3 d-none d-xl-inline-flex"
+                    class="d-none"
                     title="Kiểm tra phiên bản mới tại PhieuBaiTap.net">
                     <i class="ti ti-refresh me-1"></i><span id="app-version-label">Phiên bản 1.1.0</span>
                 </button>
 
-                <!-- 3. Thu phóng khung xem trước trên màn hình Desktop -->
-                <div class="edtech-pill-box d-none d-lg-inline-flex" title="Thu phóng tờ giấy xem trước">
-                    <button type="button" class="edtech-font-btn px-2" @click="adjustZoom(-10)"
-                        aria-label="Thu nhỏ">-</button>
-                    <span class="text-secondary" style="min-width: 40px; text-align: center;"
-                        x-text="zoomLevel + '%'">100%</span>
-                    <button type="button" class="edtech-font-btn px-2" @click="adjustZoom(10)"
-                        aria-label="Phóng to">+</button>
-                </div>
+                <a href="/my-worksheets" class="btn ed-nav-btn ed-nav-neutral rounded-pill"
+                    title="Kho đề đã lưu trên máy này">
+                    <i class="ti ti-folder"></i><span>Tủ đề đã lưu</span>
+                </a>
 
-                <!-- 4. Nút chính: In Phiếu / Xuất PDF -->
-                <button type="button" id="btn-navbar-print" class="btn btn-primary btn-pill fw-bold shadow-sm px-3"
-                    onclick="triggerSmartPrint(Boolean(window.__IS_VIP_USER))">
-                    <i class="ti ti-printer me-1"></i>
-                    <span>In Phiếu / Xuất PDF</span>
+                <a href="https://t.me/+BDNeNnXS3uozNzI1" target="_blank" rel="noopener noreferrer"
+                    id="btn-navbar-feedback" class="btn ed-nav-btn ed-nav-feedback rounded-pill"
+                    title="Góp ý, báo lỗi đề hoặc đề xuất bài học mới qua Telegram">
+                    <i class="ti ti-brand-telegram"></i><span>Góp ý</span>
+                </a>
+
+                <button type="button" id="btn-navbar-batch-10"
+                    class="btn ed-nav-btn ed-nav-batch rounded-pill"
+                    onclick="window.triggerBatchExamPack && triggerBatchExamPack(10)"
+                    title="Tạo nhanh 10 mã đề trộn khác nhau (101–110) kèm Bảng Đáp Án Tổng Hợp 10 cột để tải PDF">
+                    <i class="ti ti-files"></i><span>Bộ 10 đề PDF</span>
                 </button>
 
-                <a href="/my-worksheets" class="btn btn-outline-secondary btn-sm btn-pill fw-bold px-3"
-                    title="Kho đề đã lưu trên máy này">
-                    <i class="ti ti-folder me-1"></i>Tủ đề trên máy
-                </a>
+                <button type="button" id="btn-navbar-pdf" class="btn btn-primary ed-nav-cta rounded-pill shadow-sm"
+                    onclick="triggerSmartExportPDF(Boolean(window.__IS_VIP_USER))"
+                    title="Tự động tạo và tải xuống file PDF phiếu bài tập (chuẩn khổ A4)">
+                    <i class="ti ti-download"></i><span>Tải 1 đề PDF</span>
+                </button>
             </div>
 
         </div>
@@ -254,7 +227,7 @@ request.query_params.get('wid') else '/' -%}
                             <select id="sel-lang" class="form-select d-none" onchange="onLanguageChange(false)"></select>
                         </div>
 
-                        <div class="mb-2">
+                        <div class="mb-2" id="book-select-wrap">
                             <label class="form-label" for="sel-book">
                                 <i class="ti ti-books text-primary"></i>
                                 <span id="label-book">2. Chương trình / Bộ sách</span>
@@ -263,6 +236,7 @@ request.query_params.get('wid') else '/' -%}
                                 <option value="Global Success">Global Success</option>
                             </select>
                         </div>
+                        <div id="book-single-badge" class="small text-secondary fw-semibold mb-2 px-2 py-1 rounded bg-light border d-none"></div>
 
                         <div class="mb-2">
                             <label class="form-label" for="sel-grade">
@@ -319,11 +293,44 @@ request.query_params.get('wid') else '/' -%}
                     </div>
                 </div>
 
-                <!-- CARD BƯỚC 2: TÙY CHỈNH TRÌNH BÀY, GIỌNG ĐỌC AI & ĐÓNG DẤU BẢN QUYỀN -->
+                <!-- CARD BƯỚC 2: XUẤT BẢN & IN GIẤY A4 -->
                 <div class="card">
                     <div class="card-body">
                         <div class="edtech-step-head">
-                            <span class="badge bg-green text-white">BƯỚC 2</span>
+                            <span class="badge bg-azure text-white">BƯỚC 2</span>
+                            <span>Xuất bản &amp; In giấy A4</span>
+                        </div>
+
+                        <!-- Cụm nút Nghe phát âm (chỉ Tiếng Anh), Tải PDF & Nút In A4 -->
+                        <div class="edtech-print-grid">
+                            {% if current_lang == "🇬🇧 Tiếng Anh" %}
+                            <a href="/q/{{ short_id }}" target="_blank" class="btn btn-outline-primary fw-bold px-2"
+                                title="Mở trang nghe phát âm">
+                                <i class="ti ti-headphones me-1"></i>Nghe phát âm
+                            </a>
+                            {% endif %}
+                            <button id="btn-download-pdf" type="button" class="btn btn-danger fw-bold"
+                                onclick="triggerSmartExportPDF({{ 'true' if is_vip_clean else 'false' }})">
+                                <i class="ti ti-download me-1"></i>Tải PDF
+                            </button>
+                            <button type="button" id="btn-sidebar-print" class="btn btn-primary fw-bold btn-main-print"
+                                onclick="triggerSmartPrint(Boolean(window.__IS_VIP_USER))">
+                                <i class="ti ti-printer me-1"></i>IN GIẤY A4
+                            </button>
+                        </div>
+
+                        <div class="text-secondary small mt-2 fw-semibold">
+                            <i class="ti ti-pencil text-primary me-1"></i>
+                            <i>Chạm trực tiếp vào chữ trên tờ giấy để sửa nội dung</i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD BƯỚC 3: TÙY CHỈNH TRÌNH BÀY, GIỌNG ĐỌC AI & ĐÓNG DẤU BẢN QUYỀN -->
+                <div class="card">
+                    <div class="card-body">
+                        <div class="edtech-step-head">
+                            <span class="badge bg-green text-white">BƯỚC 3</span>
                             <span id="step2-title">Tùy chỉnh tờ đề{% if current_lang == "🇬🇧 Tiếng Anh" %} &amp; Giọng đọc{% else %} &amp; Bản in{% endif %}</span>
                         </div>
 
@@ -349,9 +356,9 @@ request.query_params.get('wid') else '/' -%}
                             <span id="fit-mode-status" class="fit-mode-status" aria-live="polite"></span>
                         </div>
 
-                        <!-- Tùy chỉnh hiển thị trước khi in -->
+                        {% if current_lang == "🇬🇧 Tiếng Anh" %}
+                        <!-- Tùy chỉnh hiển thị trước khi in (Tiếng Anh) -->
                         <div class="row g-2 mt-2 pt-2 border-top">
-                            {% if current_lang == "🇬🇧 Tiếng Anh" %}
                             <div class="col-6">
                                 <label class="form-check form-switch m-0">
                                     <input id="chk-wordbank" class="form-check-input" type="checkbox" checked
@@ -366,18 +373,9 @@ request.query_params.get('wid') else '/' -%}
                                     <span class="form-check-label small fw-bold">Gợi ý chữ đầu</span>
                                 </label>
                             </div>
-                            {% endif %}
-                            <div class="col-6">
-                                <label class="form-check form-switch m-0">
-                                    <input class="form-check-input" type="checkbox" x-model="showAnswers"
-                                        @change="onToggleAnswers()">
-                                    <span class="form-check-label small fw-bold">Tờ Đáp án</span>
-                                </label>
-                            </div>
                         </div>
 
                         <!-- Thanh chọn Giọng đọc phát âm & Tốc độ nghe (chỉ đề Tiếng Anh) -->
-                        {% if current_lang == "🇬🇧 Tiếng Anh" %}
                         {% include "partials/tts_voice_bar.html" %}
                         {% endif %}
                     </div>
@@ -386,58 +384,11 @@ request.query_params.get('wid') else '/' -%}
                 <!-- BẢNG ĐIỀU KHIỂN ĐÓNG DẤU BẢN QUYỀN (WATERMARK FREE / VIP) -->
                 {% include "partials/watermark_controls.html" %}
 
-                <!-- CARD BƯỚC 3: TRỘN MÃ ĐỀ 101–104 & XUẤT BẢN GIẤY A4 -->
-                <div class="card mb-0">
-                    <div class="card-body">
-                        <div class="edtech-step-head">
-                            <span class="badge bg-azure text-white">BƯỚC 3</span>
-                            <span>Trộn mã đề &amp; Xuất bản A4</span>
-                        </div>
-
-                        <!-- Cụm nút trộn mã đề chuẩn Việt Nam 101 / 102 / 103 / 104 -->
-                        <div class="d-grid gap-1 mb-2" style="grid-template-columns: repeat(4, 1fr);">
-                            <template x-for="c in ['101', '102', '103', '104']" :key="'sb-' + c">
-                                <button type="button" class="btn btn-sm fw-bold"
-                                    :class="examCode === c ? 'btn-primary' : 'btn-outline-secondary'"
-                                    @click="selectExamCode(c)">
-                                    <span x-text="'Mã ' + c"></span>
-                                </button>
-                            </template>
-                        </div>
-
-                        <!-- Cụm nút Nghe phát âm (chỉ Tiếng Anh), Tải PDF & Nút In A4 -->
-                        <div class="edtech-print-grid" {% if current_lang != "🇬🇧 Tiếng Anh" %}style="grid-template-columns: 1fr 1.15fr;"{% endif %}>
-                            {% if current_lang == "🇬🇧 Tiếng Anh" %}
-                            <a href="/q/{{ short_id }}" target="_blank" class="btn btn-outline-primary fw-bold px-2"
-                                title="Mở trang nghe phát âm">
-                                <i class="ti ti-headphones me-1"></i>Nghe phát âm
-                            </a>
-                            {% endif %}
-                            <button id="btn-download-pdf" type="button" class="btn btn-danger fw-bold"
-                                onclick="triggerSmartExportPDF({{ 'true' if is_vip_clean else 'false' }})">
-                                <i class="ti ti-download me-1"></i>Tải PDF
-                            </button>
-                            <button type="button" id="btn-sidebar-print" class="btn btn-primary fw-bold btn-main-print"
-                                onclick="triggerSmartPrint(Boolean(window.__IS_VIP_USER))">
-                                <i class="ti ti-printer me-1"></i>IN GIẤY A4
-                            </button>
-                        </div>
-
-                        <div class="text-secondary small mt-2 fw-semibold">
-                            <i class="ti ti-pencil text-primary me-1"></i>
-                            <i>Chạm trực tiếp vào chữ trên tờ giấy để sửa nội dung</i>
-                        </div>
-                    </div>
-                </div>
-
             </form>
         </aside>
 
         <!-- CỘT PHẢI: BÀN LÀM VIỆC & KHUNG GIẤY A4 LIVE PREVIEW (PAPER-CSS CANVAS) -->
         <main class="edtech-canvas-area">
-
-            <!-- KHỐI TÓM TẮT HỌC LIỆU & BREADCRUMBS CHO GOOGLEBOT / AI AGENTS (TỰ ẨN 100% KHI IN) -->
-            {{ render_geo_summary_box(worksheet, seo_info | default({})) }}
 
             {% if is_student_mode %}
             <!-- THANH LÀM BÀI TRỰC TUYẾN CHO HỌC SINH (ZERO ANSWER LEAKAGE — ẨN KHI IN) -->
@@ -465,8 +416,11 @@ request.query_params.get('wid') else '/' -%}
                 </div>
             </div>
             {% else %}
-            <!-- THANH CÔNG CỤ TRỢ LÝ GIÁO VIÊN THÔNG MINH (TRỘN 101-104, SỬA TRỰC TIẾP, TỦ ĐỀ — ẨN KHI IN) -->
-            {{ render_teacher_assistant_toolbar(short_id, style | default('standard')) }}
+            <!-- THANH CÔNG CỤ TRỢ LÝ GIÁO VIÊN THÔNG MINH (1 THANH GỌN DUY NHẤT PHÍA TRÊN A4 — ẨN KHI IN) -->
+            {{ render_teacher_assistant_toolbar(short_id, style | default('standard'), worksheet, seo_info | default({})) }}
+            <div class="ta-top-ad-wrap d-print-none no-print no-print-ad">
+                {{ render_ad_slot('header_banner', 794, 86, active_user) }}
+            </div>
             {% endif %}
 
             <!-- Thanh chuyển đổi Bố cục Điện thoại (Không theo khổ A4) vs Xem trước khổ A4 trên màn hình nhỏ -->
@@ -521,13 +475,24 @@ request.query_params.get('wid') else '/' -%}
                                             contenteditable="true">Bộ sách: {{ worksheet.book_series }} - Khối {{
                                             worksheet.grade }} | {{ worksheet.unit_topic }}</div>
                                         <div class="ws-student-info" id="ws-student-line" contenteditable="true">Full
-                                            name: ........................................ Class: {{
+                                            name: ........................................................................ Class: {{
                                             active_user.default_class if (active_user and active_user.default_class)
-                                            else "............" }} Score: ...... / 10 | Remarks: .....................
+                                            else "............" }}
                                         </div>
                                     </div>
                                     <div class="ws-code-badge" id="exam-code-label">MÃ ĐỀ: 101</div>
                                 </header>
+
+                                {% if not is_student_mode %}
+                                <div class="ws-score-strip" aria-label="Ô chấm điểm và lời phê">
+                                    <div class="ws-score-cell">
+                                        <span class="ws-score-label" contenteditable="true">Điểm:</span>
+                                    </div>
+                                    <div class="ws-remark-cell">
+                                        <span class="ws-score-label" contenteditable="true">Lời phê của giáo viên:</span>
+                                    </div>
+                                </div>
+                                {% endif %}
 
                                 {% if worksheet.tracing_section %}
                                 {% set is_concept_box = (worksheet.grade | int >= 6) or ('Toán' in worksheet.book_series) or ('Khoa Học Tự Nhiên' in worksheet.book_series) %}
@@ -680,8 +645,7 @@ request.query_params.get('wid') else '/' -%}
                                                     data-q-id="{{ item.id }}" placeholder="Gõ lại câu hoàn chỉnh...">
                                             </div>
                                             {% else %}
-                                            <div style="border-bottom: 1px dotted #666; height: 16px; margin-top: 2px;">
-                                                &#10132;</div>
+                                            <div class="ex-scram-line">&#10132;</div>
                                             {% endif %}
                                         </div>
                                         {% endfor %}
@@ -714,12 +678,12 @@ request.query_params.get('wid') else '/' -%}
                                         <button type="button" class="btn-speak-inline" contenteditable="false"
                                             data-text="{{ rq.question }}" onclick="speakWord(this.dataset.text)"
                                             title="Nghe câu hỏi">🔊</button>
-                                        {% endif %} &#10132;
+                                        {% endif %}
                                         {% if is_student_mode %}
-                                        <input type="text" class="student-ans-input w-75 mt-1" data-q-sec="reading"
+                                        &#10132; <input type="text" class="student-ans-input w-75 mt-1" data-q-sec="reading"
                                             data-q-id="{{ rq.id }}" placeholder="Nhập câu trả lời...">
                                         {% else %}
-                                        ............................................................................................................
+                                        <div class="ex-read-line">&#10132;</div>
                                         {% endif %}
                                     </div>
                                     {% endfor %}
@@ -869,28 +833,46 @@ request.query_params.get('wid') else '/' -%}
                 <div class="modal-header py-3">
                     <h5 class="modal-title fw-extrabold d-flex align-items-center gap-2" id="modal-print-title">
                         <i class="ti ti-heart text-danger" aria-hidden="true"></i>
-                        <span id="modal-print-title-text">PhieuBaiTap.net miễn phí trọn đời</span>
+                        <span id="modal-print-title-text">PhieuBaiTap.net — Miễn phí trọn đời</span>
                     </h5>
                     <button type="button" class="btn-close" aria-label="Đóng" onclick="cancelSmartPrint()"></button>
                 </div>
-                <div class="modal-body py-3">
-                    <p class="mb-2">
-                        Phần mềm luôn miễn phí, không cần tài khoản hay thanh toán. Nếu thấy hữu ích, thầy cô có thể
-                        <a href="/donate" target="_blank" rel="noopener">ủng hộ tùy tâm</a>; không ủng hộ cũng cứ dùng bình thường.
+                <div class="modal-body py-3 text-center">
+                    <p class="mb-2 text-start">
+                        PhieuBaiTap.net cam kết <strong class="fw-extrabold text-success" style="font-weight: 800;">MIỄN PHÍ 100%</strong> và <strong class="fw-extrabold text-success" style="font-weight: 800;">KHÔNG THU PHÍ</strong> — không cần tạo tài khoản hay thanh toán. Nếu học liệu hữu ích, thầy cô và phụ huynh có thể đồng hành cùng dự án bằng cách <strong class="fw-extrabold text-dark" style="font-weight: 800;">chia sẻ với bạn bè, đồng nghiệp</strong>, <strong class="fw-extrabold text-dark" style="font-weight: 800;">gửi góp ý hoàn thiện</strong>, hoặc <strong class="fw-extrabold text-dark" style="font-weight: 800;">ủng hộ tùy tâm qua mã VietQR TPBank</strong> bên dưới <em>(hoàn toàn tự nguyện)</em>.
                     </p>
-                    <div class="small mb-2">
-                        Trang web chính thức:
-                        <a href="https://phieubaitap.net" target="_blank" rel="noopener noreferrer">phieubaitap.net</a>
+                    <div class="p-2 mb-2 rounded-3 border bg-light d-inline-block">
+                        <img src="/static/img/donate-qr.jpg" alt="VietQR TPBank ủng hộ PhieuBaiTap.net"
+                            style="width: 210px; max-width: 100%; border-radius: 10px; border: 1px solid #e2e8f0;">
+                        <div class="d-flex align-items-center justify-content-center gap-2 mt-2 small fw-bold text-dark">
+                            <span>TPBank · STK: <code>10003334345</code></span>
+                            <button type="button" class="btn btn-sm btn-warning text-dark fw-bold py-0 px-2"
+                                onclick="navigator.clipboard?.writeText('10003334345'); this.textContent='✓ Đã sao chép';">
+                                Sao chép STK
+                            </button>
+                        </div>
                     </div>
-                    <div class="small text-secondary mb-2">
-                        <i class="ti ti-info-circle me-1"></i>Quảng cáo và lời nhắn này chỉ hiển thị trên màn hình, không xuất hiện trên giấy.
+                    <div class="d-flex flex-wrap align-items-center justify-content-center gap-2 mb-2">
+                        <button type="button" class="btn btn-sm btn-outline-primary fw-bold"
+                            onclick="if(navigator.share){navigator.share({title:'PhieuBaiTap.net',url:'https://phieubaitap.net'}).catch(()=>{});}else{navigator.clipboard?.writeText('https://phieubaitap.net');this.innerHTML='<i class=\'ti ti-check me-1\'></i>✓ Đã sao chép liên kết';}">
+                            <i class="ti ti-share me-1"></i>Chia sẻ trang này
+                        </button>
+                        <a href="https://t.me/+BDNeNnXS3uozNzI1" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-sm btn-info text-white fw-bold shadow-sm">
+                            <i class="ti ti-brand-telegram me-1"></i>Góp ý qua Telegram
+                        </a>
                     </div>
-                    {{ render_ad_slot('print_modal', 460, 175, active_user) }}
+                    <div class="small text-secondary">
+                        <i class="ti ti-info-circle me-1"></i>Mã QR và lời nhắn này chỉ hiển thị trên màn hình, không xuất hiện trên giấy A4.
+                    </div>
                 </div>
-                <div class="modal-footer bg-light py-2 d-flex flex-column gap-1">
-                    <button type="button" class="btn btn-primary fw-bold w-100"
-                        onclick="proceedFreeOutputNow()">
-                        <i class="ti ti-printer me-1"></i>Tiếp tục in / xuất PDF
+                <div class="modal-footer bg-light py-2 d-flex flex-column gap-2">
+                    <div class="progress w-100" style="height: 4px;">
+                        <div id="print-countdown-bar" class="progress-bar bg-primary" style="width: 0%; transition: width 0.9s linear;"></div>
+                    </div>
+                    <button type="button" id="btn-proceed-print-countdown" class="btn btn-primary fw-bold w-100"
+                        disabled onclick="proceedFreeOutputNow()">
+                        <i class="ti ti-clock me-1"></i>Đang chuẩn bị file PDF... (5s)
                     </button>
                 </div>
             </div>
@@ -1296,11 +1278,13 @@ request.query_params.get('wid') else '/' -%}
                 scale = Math.max(0.32, (canvasWidth - 12) / paperWidth);
             }
 
+            document.documentElement.style.setProperty("--a4-shown-w", `${paperWidth}px`);
             if (!(scale > 0) || Math.abs(scale - 1) <= 0.005) return;
 
             const realHeight = wrapper.offsetHeight;
             const shownWidth = Math.ceil(paperWidth * scale);
             const shownHeight = Math.ceil(realHeight * scale);
+            document.documentElement.style.setProperty("--a4-shown-w", `${Math.max(paperWidth, shownWidth)}px`);
 
             viewport.style.width = `${shownWidth}px`;
             viewport.style.maxWidth = `${shownWidth}px`;
@@ -2357,6 +2341,18 @@ request.query_params.get('wid') else '/' -%}
                     if (isInit && b === CURRENT_BOOK) opt.selected = true;
                     bookSel.add(opt);
                 });
+            }
+            const bookWrap = document.getElementById("book-select-wrap");
+            const bookBadge = document.getElementById("book-single-badge");
+            if (bookWrap && bookBadge) {
+                if (sortedBooks.length <= 1 && sortedBooks.length > 0) {
+                    bookWrap.classList.add("d-none");
+                    bookBadge.textContent = "📚 SGK Chuẩn 2026: " + sortedBooks[0];
+                    bookBadge.classList.remove("d-none");
+                } else {
+                    bookWrap.classList.remove("d-none");
+                    bookBadge.classList.add("d-none");
+                }
             }
             onBookOrGradeChange(isInit);
         }

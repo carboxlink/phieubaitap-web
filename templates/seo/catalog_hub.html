@@ -48,6 +48,7 @@
 </head>
 <body>
     {% set base_path = '/danh-muc/' ~ active_shard.slug if active_shard else '/danh-muc' %}
+    {% set is_semester_mode = (active_level == 'semester' and not active_shard) %}
     <header class="navbar navbar-light bg-white border-bottom sticky-top py-2 shadow-sm">
         <div class="container-xl d-flex justify-content-between align-items-center flex-wrap gap-2">
             <a href="/" class="text-decoration-none d-inline-flex align-items-center gap-2 text-dark fw-extrabold fs-3">
@@ -55,7 +56,7 @@
                 <span>{{ brand_display | upper }}</span>
             </a>
             <div class="d-flex align-items-center gap-2">
-                <a href="/llms.txt" target="_blank" class="d-none">/llms.txt</a>
+                <a href="/llms.txt" target="_blank" class="d-none">/llms.txt</a><a href="https://t.me/+BDNeNnXS3uozNzI1" target="_blank" rel="noopener noreferrer" class="btn btn-info text-white btn-sm btn-pill fw-bold px-3"><i class="ti ti-brand-telegram me-1"></i>Góp ý</a>
                 <a href="/" class="btn btn-primary btn-sm btn-pill fw-bold px-3">
                     <i class="ti ti-sparkles me-1"></i>Trình tạo Phiếu A4
                 </a>
@@ -77,6 +78,32 @@
         </nav>
 
         <!-- HERO + BỘ LỌC CẤP HỌC & TÌM KIẾM -->
+        {% if is_semester_mode %}
+        <section class="card shadow-sm border-0 rounded-4 mb-3">
+            <div class="card-body p-3">
+                <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+                    <div>
+                        <h1 class="h3 fw-extrabold text-dark m-0">Bộ Đề Ôn Thi Học Kỳ I &amp; II — Chuẩn In A4 &amp; Đáp Án</h1>
+                        <a href="/danh-muc" class="small fw-bold text-primary text-decoration-none">← Xem toàn bộ Kho học liệu</a>
+                    </div>
+                    <form method="get" action="/danh-muc" class="d-flex gap-2" style="min-width: 260px;">
+                        <input type="hidden" name="level" value="semester">
+                        <input type="search" name="q" value="{{ query }}" class="form-control form-control-sm" placeholder="Tìm theo môn hoặc lớp (VD: Tiếng Anh 4, Toán 3)...">
+                        <button type="submit" class="btn btn-primary btn-sm fw-bold px-3 flex-shrink-0">Tìm</button>
+                    </form>
+                </div>
+                <div class="cat-level-bar pt-2 border-top" aria-label="Lọc nhanh môn và lớp">
+                    {% set q_low = (query or '') | lower %}
+                    {% for lbl in ['', 'Tiếng Anh', 'Toán', 'Tiếng Việt', 'KHTN', 'Lớp 3', 'Lớp 4', 'Lớp 5', 'Lớp 6', 'Lớp 7', 'Lớp 8', 'Lớp 9'] %}
+                    <a href="/danh-muc?level=semester{{ '&q=' ~ (lbl | urlencode) if lbl else '' }}"
+                       class="cat-level-pill py-1 px-3 {{ 'is-active' if (not lbl and not q_low) or (lbl and q_low == (lbl | lower)) else '' }}">
+                        {{ lbl if lbl else 'Tất cả' }}
+                    </a>
+                    {% endfor %}
+                </div>
+            </div>
+        </section>
+        {% else %}
         <section class="card shadow-sm border-0 rounded-4 mb-4">
             <div class="card-body p-3 p-md-4">
                 <div class="row g-3 align-items-center">
@@ -161,6 +188,7 @@
         </section>
 
         <!-- PHẦN 1: NGÂN HÀNG ĐỀ THI & PHIẾU BÀI TẬP ĐỘC LẬP -->
+        {% endif %}
         <section class="mb-4">
             <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3">
                 <div>
@@ -225,6 +253,7 @@
         </section>
 
         <!-- PHẦN 2: CHUYÊN ĐỀ GỐC THEO BỘ SÁCH & CHỨNG CHỈ -->
+        {% if not is_semester_mode %}
         <section>
             <h2 class="h3 fw-extrabold text-dark mb-3 pt-3 border-top">
                 <i class="ti ti-bookmarks text-primary me-1"></i>Danh Mục {{ items | length }} Chuyên Đề Chuẩn SGK &amp; Chứng Chỉ Quốc Tế
@@ -265,6 +294,7 @@
                 {% endfor %}
             </div>
         </section>
+        {% endif %}
     </main>
 </body>
 </html>

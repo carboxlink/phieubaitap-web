@@ -1,0 +1,1922 @@
+{
+  "Khoa Học Tự Nhiên THCS GDPT 2018 (Lớp 6 – Lớp 9)|6|Chủ đề 1: Các phép đo (Chiều dài, Khối lượng, Thời gian, Nhiệt độ) & Chất quanh ta": {
+    "tracing_pool": [
+      {
+        "word": "Mét (m)",
+        "phonetic": "",
+        "meaning_vi": "đơn vị đo độ dài chuẩn SI",
+        "image_keyword": "ruler"
+      },
+      {
+        "word": "Kilôgam (kg)",
+        "phonetic": "",
+        "meaning_vi": "đơn vị đo khối lượng chuẩn SI",
+        "image_keyword": "scale"
+      },
+      {
+        "word": "Giây (s)",
+        "phonetic": "",
+        "meaning_vi": "đơn vị đo thời gian chuẩn SI",
+        "image_keyword": "clock"
+      },
+      {
+        "word": "Độ C (°C)",
+        "phonetic": "",
+        "meaning_vi": "thang nhiệt độ Celsius",
+        "image_keyword": "thermometer"
+      },
+      {
+        "word": "Rắn – Lỏng – Khí",
+        "phonetic": "",
+        "meaning_vi": "ba trạng thái cơ bản của vật chất",
+        "image_keyword": "water"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Dụng cụ dùng để đo khối lượng của một vật",
+        "a": "Cân đồng hồ hoặc cân điện tử"
+      },
+      {
+        "q": "Dụng cụ dùng để đo nhiệt độ cơ thể người",
+        "a": "Nhiệt kế y tế"
+      },
+      {
+        "q": "Hiện tượng nước lỏng chuyển thành hơi nước",
+        "a": "Sự bay hơi"
+      },
+      {
+        "q": "Hiện tượng hơi nước gặp lạnh tạo thành giọt nước",
+        "a": "Sự ngưng tụ"
+      },
+      {
+        "q": "Khí chiếm khoảng 21% thể tích không khí và duy trì sự cháy",
+        "a": "Khí Oxygen (O2)"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Đơn vị đo chiều dài hợp pháp trong hệ đo lường SI là gì?",
+        "options": [
+          "Mét (m)",
+          "Kilôgam (kg)",
+          "Giây (s)",
+          "Lít (L)"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Trong hệ SI, đơn vị chuẩn đo chiều dài là mét (m)."
+      },
+      {
+        "question_stem": "Giới hạn đo (GHĐ) của một chiếc thước là gì?",
+        "options": [
+          "Độ dài lớn nhất ghi trên thước",
+          "Độ dài giữa hai vạch chia liên tiếp",
+          "Chiều dày của chiếc thước",
+          "Độ dài nhỏ nhất đo được"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "GHĐ là giá trị lớn nhất ghi trên dụng cụ đo; còn khoảng cách giữa hai vạch liên tiếp là ĐCNN."
+      },
+      {
+        "question_stem": "Trong không khí khô sạch, thành phần khí chiếm tỉ lệ thể tích lớn nhất (~78%) là gì?",
+        "options": [
+          "Khí Nitrogen (N2)",
+          "Khí Oxygen (O2)",
+          "Khí Carbon dioxide (CO2)",
+          "Khí Hydrogen (H2)"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Không khí gồm khoảng 78% N2, 21% O2 và 1% các khí khác."
+      },
+      {
+        "question_stem": "Nhiệt độ sôi của nước tinh khiết ở áp suất tiêu chuẩn (1 atm) là bao nhiêu?",
+        "options": [
+          "100 °C",
+          "0 °C",
+          "37 °C",
+          "80 °C"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Ở áp suất 1 atm, nước đông đặc ở 0 °C và sôi ở 100 °C."
+      },
+      {
+        "question_stem": "Quá trình chuyển từ thể rắn sang thể lỏng được gọi là gì?",
+        "options": [
+          "Sự nóng chảy",
+          "Sự đông đặc",
+          "Sự ngưng tụ",
+          "Sự bay hơi"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chuyển từ rắn sang lỏng là sự nóng chảy (VD: đá tan thành nước)."
+      },
+      {
+        "question_stem": "Đơn vị cấu tạo và chức năng cơ bản của mọi cơ thể sống là gì?",
+        "options": [
+          "Tế bào",
+          "Mô",
+          "Cơ quan",
+          "Hệ cơ quan"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Mọi sinh vật sống đều được cấu tạo từ tế bào."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "1 kilômét (km) bằng _________ mét (m).",
+        "correct_word": "1000",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "1 giờ có _________ phút.",
+        "correct_word": "60",
+        "first_letter_hint": "6"
+      },
+      {
+        "sentence_with_blank": "Dụng cụ dùng để quan sát tế bào rất nhỏ là kính _________.",
+        "correct_word": "hiển vi",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "Chất ở thể _________ có hình dạng và thể tích xác định.",
+        "correct_word": "rắn",
+        "first_letter_hint": "r"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "tế bào / Mọi / đều / sống / từ / cấu tạo / cơ thể / .",
+        "correct_sentence": "Mọi cơ thể sống đều cấu tạo từ tế bào."
+      },
+      {
+        "scrambled_text": "sự sống / Oxygen / duy trì / và / sự cháy / .",
+        "correct_sentence": "Oxygen duy trì sự sống và sự cháy."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Tuần hoàn của nước trong tự nhiên",
+        "passage_text": "Dưới ánh nắng mặt trời, nước từ sông, hồ, biển bay hơi lên cao tạo thành hơi nước. Khi lên tầng không khí lạnh, hơi nước ngưng tụ thành các hạt nước nhỏ li ti hợp lại thành mây. Khi hạt nước đủ nặng sẽ rơi xuống mặt đất tạo thành mưa.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Hiện tượng nước sông hồ chuyển thành hơi nước dưới ánh nắng gọi là gì?",
+            "answer": "Sự bay hơi."
+          },
+          {
+            "id": 2,
+            "question": "Mây được tạo thành nhờ hiện tượng chuyển thể nào của hơi nước?",
+            "answer": "Sự ngưng tụ khi hơi nước gặp lạnh ở trên cao."
+          }
+        ]
+      }
+    ]
+  },
+  "Khoa Học Tự Nhiên THCS GDPT 2018 (Lớp 6 – Lớp 9)|7|Chủ đề 1: Nguyên tử, Bảng tuần hoàn, Tốc độ & Quang hợp ở thực vật": {
+    "tracing_pool": [
+      {
+        "word": "Proton (+)",
+        "phonetic": "",
+        "meaning_vi": "hạt mang điện tích dương",
+        "image_keyword": "atom"
+      },
+      {
+        "word": "Electron (-)",
+        "phonetic": "",
+        "meaning_vi": "hạt mang điện tích âm",
+        "image_keyword": "atom"
+      },
+      {
+        "word": "v = s / t",
+        "phonetic": "",
+        "meaning_vi": "tốc độ bằng quãng đường chia thời gian",
+        "image_keyword": "speed"
+      },
+      {
+        "word": "Quang hợp",
+        "phonetic": "",
+        "meaning_vi": "cây xanh tổng hợp chất hữu cơ nhờ ánh sáng",
+        "image_keyword": "leaf"
+      },
+      {
+        "word": "Phản xạ ánh sáng",
+        "phonetic": "",
+        "meaning_vi": "góc phản xạ bằng góc tới (i' = i)",
+        "image_keyword": "sun"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Kí hiệu hóa học của nguyên tố Oxygen",
+        "a": "O"
+      },
+      {
+        "q": "Kí hiệu hóa học của nguyên tố Carbon",
+        "a": "C"
+      },
+      {
+        "q": "Công thức tính tốc độ chuyển động",
+        "a": "v = s / t"
+      },
+      {
+        "q": "Bào quan thực hiện quá trình quang hợp ở lá cây",
+        "a": "Lục lạp (chứa chất diệp lục)"
+      },
+      {
+        "q": "Đơn vị đo tần số của sóng âm",
+        "a": "Hertz (Hz)"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Trong nguyên tử trung hòa về điện, số hạt nào luôn bằng nhau?",
+        "options": [
+          "Số proton bằng số electron",
+          "Số proton bằng số neutron",
+          "Số neutron bằng số electron",
+          "Số electron gấp đôi số proton"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Nguyên tử trung hòa điện vì tổng điện tích dương (proton) bằng tổng điện tích âm (electron)."
+      },
+      {
+        "question_stem": "Một xe máy đi quãng đường 90 km trong thời gian 2 giờ. Tốc độ của xe máy là bao nhiêu?",
+        "options": [
+          "45 km/h",
+          "180 km/h",
+          "30 km/h",
+          "40 km/h"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Áp dụng v = s / t = 90 / 2 = 45 km/h."
+      },
+      {
+        "question_stem": "Sóng âm KHÔNG thể truyền được trong môi trường nào sau đây?",
+        "options": [
+          "Chân không",
+          "Chất rắn",
+          "Chất lỏng",
+          "Chất khí"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Sóng âm là sóng cơ học nên cần môi trường vật chất (rắn, lỏng, khí) để truyền đi, không truyền trong chân không."
+      },
+      {
+        "question_stem": "Theo định luật phản xạ ánh sáng, nếu góc tới bằng 35° thì góc phản xạ bằng bao nhiêu?",
+        "options": [
+          "35°",
+          "55°",
+          "70°",
+          "90°"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Góc phản xạ luôn bằng góc tới: i' = i = 35°."
+      },
+      {
+        "question_stem": "Nguyên liệu chính của quá trình quang hợp ở thực vật là gì?",
+        "options": [
+          "Nước và khí Carbon dioxide (CO2)",
+          "Khí Oxygen và đường Glucose",
+          "Muối khoáng và khí Nitrogen",
+          "Tinh bột và khí Oxygen"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cây xanh hấp thụ nước và CO2 dưới ánh sáng để tạo chất hữu cơ và giải phóng O2."
+      },
+      {
+        "question_stem": "Nam châm có mấy từ cực?",
+        "options": [
+          "2 từ cực (Bắc N và Nam S)",
+          "1 từ cực",
+          "3 từ cực",
+          "4 từ cực"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Mọi nam châm đều có hai cực là cực Bắc (N) và cực Nam (S)."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Kí hiệu hóa học của nguyên tố Sắt (Iron) là _________.",
+        "correct_word": "Fe",
+        "first_letter_hint": "F"
+      },
+      {
+        "sentence_with_blank": "Đổi 36 km/h sang m/s ta được _________ m/s.",
+        "correct_word": "10",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Hai cực cùng tên của hai nam châm khi đặt gần nhau sẽ _________ nhau.",
+        "correct_word": "đẩy",
+        "first_letter_hint": "đ"
+      },
+      {
+        "sentence_with_blank": "Khí do cây xanh thải ra trong quá trình quang hợp là _________.",
+        "correct_word": "oxygen",
+        "first_letter_hint": "o"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "góc tới / Góc phản xạ / bằng / luôn / .",
+        "correct_sentence": "Góc phản xạ luôn bằng góc tới."
+      },
+      {
+        "scrambled_text": "quãng đường / Tốc độ / chia / bằng / thời gian / .",
+        "correct_sentence": "Tốc độ bằng quãng đường chia thời gian."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Vai trò của lá cây xanh với bầu khí quyển",
+        "passage_text": "Vào ban ngày có ánh sáng mặt trời, lá cây hấp thụ khí carbon dioxide qua khí khổng và nước từ rễ để quang hợp, tạo ra chất hữu cơ nuôi cây đồng thời giải phóng khí oxygen giúp duy trì sự hô hấp của con người và động vật.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Khí carbon dioxide đi vào trong lá cây thông qua bộ phận nào?",
+            "answer": "Thông qua khí khổng trên bề mặt lá."
+          },
+          {
+            "id": 2,
+            "question": "Quang hợp tạo ra loại khí nào cần thiết cho hô hấp của con người?",
+            "answer": "Khí oxygen (O2)."
+          }
+        ]
+      }
+    ]
+  },
+  "Khoa Học Tự Nhiên THCS GDPT 2018 (Lớp 6 – Lớp 9)|8|Chủ đề 1: Phản ứng hóa học, Định luật Bảo toàn Khối lượng, Áp suất & Hệ cơ quan người": {
+    "tracing_pool": [
+      {
+        "word": "p = F / S",
+        "phonetic": "",
+        "meaning_vi": "áp suất bằng áp lực chia diện tích bị ép",
+        "image_keyword": "scale"
+      },
+      {
+        "word": "FA = d × V",
+        "phonetic": "",
+        "meaning_vi": "lực đẩy chất lỏng tác dụng lên vật nhúng chìm",
+        "image_keyword": "water"
+      },
+      {
+        "word": "pH < 7",
+        "phonetic": "",
+        "meaning_vi": "làm quỳ tím hóa đỏ",
+        "image_keyword": "science"
+      },
+      {
+        "word": "pH > 7",
+        "phonetic": "",
+        "meaning_vi": "làm quỳ tím hóa xanh",
+        "image_keyword": "science"
+      },
+      {
+        "word": "n = m / M",
+        "phonetic": "",
+        "meaning_vi": "khối lượng chia khối lượng mol",
+        "image_keyword": "book"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Dung dịch acid (HCl, H2SO4) làm giấy quỳ tím chuyển màu gì?",
+        "a": "Màu đỏ"
+      },
+      {
+        "q": "Dung dịch base kiềm (NaOH, KOH) làm giấy quỳ tím chuyển màu gì?",
+        "a": "Màu xanh"
+      },
+      {
+        "q": "Đơn vị đo áp suất chuẩn trong hệ SI",
+        "a": "Pascal (Pa hoặc N/m2)"
+      },
+      {
+        "q": "Đơn vị đo khối lượng riêng",
+        "a": "kg/m3 hoặc g/cm3"
+      },
+      {
+        "q": "Thành phần máu có chức năng vận chuyển khí O2",
+        "a": "Hồng cầu (chứa Hemoglobin)"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Theo Định luật Bảo toàn Khối lượng, trong một phản ứng hóa học, tổng khối lượng các chất sản phẩm như thế nào so với tổng khối lượng các chất tham gia?",
+        "options": [
+          "Bằng nhau",
+          "Lớn hơn",
+          "Nhỏ hơn",
+          "Thay đổi tùy nhiệt độ"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Tổng khối lượng các chất sản phẩm luôn bằng tổng khối lượng các chất tham gia phản ứng."
+      },
+      {
+        "question_stem": "Ở điều kiện chuẩn (25 °C, 1 bar), 1 mol bất kỳ chất khí nào đều chiếm thể tích bằng bao nhiêu?",
+        "options": [
+          "24,79 lít",
+          "22,4 lít",
+          "10 lít",
+          "100 lít"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Theo GDPT 2018 (điều kiện chuẩn 25 °C, 1 bar), V = 24,79 × n (lít)."
+      },
+      {
+        "question_stem": "Để tăng áp suất tác dụng lên một bề mặt, ta có thể làm cách nào?",
+        "options": [
+          "Tăng áp lực và giảm diện tích bị ép",
+          "Giảm áp lực và tăng diện tích bị ép",
+          "Giữ nguyên áp lực và tăng diện tích bị ép",
+          "Giảm cả áp lực lẫn diện tích như nhau"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Vì p = F / S nên p tăng khi F tăng hoặc S giảm (VD: mài sắc lưỡi dao)."
+      },
+      {
+        "question_stem": "Dung dịch nào sau đây có giá trị pH nhỏ hơn 7?",
+        "options": [
+          "Nước chanh (chứa citric acid)",
+          "Nước cất tinh khiết",
+          "Dung dịch NaOH loãng",
+          "Nước vôi trong Ca(OH)2"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Môi trường acid có pH < 7, trung tính pH = 7, base pH > 7."
+      },
+      {
+        "question_stem": "Cơ quan nào trong cơ thể người giữ vai trò bơm máu đi khắp hệ tuần hoàn?",
+        "options": [
+          "Tim",
+          "Phổi",
+          "Dạ dày",
+          "Thận"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Tim co bóp nhịp nhàng tạo lực đẩy máu lưu thông trong mạch máu."
+      },
+      {
+        "question_stem": "Khối lượng mol (M) của phân tử nước H2O là bao nhiêu (cho H = 1, O = 16)?",
+        "options": [
+          "18 g/mol",
+          "17 g/mol",
+          "32 g/mol",
+          "16 g/mol"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "M(H2O) = 2 × 1 + 16 = 18 g/mol."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Nước tinh khiết có môi trường trung tính nên pH bằng _________.",
+        "correct_word": "7",
+        "first_letter_hint": "7"
+      },
+      {
+        "sentence_with_blank": "Công thức tính khối lượng riêng là D = m / _________.",
+        "correct_word": "V",
+        "first_letter_hint": "V"
+      },
+      {
+        "sentence_with_blank": "Tế bào máu có nhiệm vụ bảo vệ cơ thể, tiêu diệt vi khuẩn là _________.",
+        "correct_word": "bạch cầu",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "Muối ăn quen thuộc hàng ngày có công thức hóa học là _________.",
+        "correct_word": "NaCl",
+        "first_letter_hint": "N"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "làm / Acid / hóa đỏ / quỳ tím / .",
+        "correct_sentence": "Acid làm quỳ tím hóa đỏ."
+      },
+      {
+        "scrambled_text": "trung tính / Nước cất / có / bằng 7 / pH / .",
+        "correct_sentence": "Nước cất trung tính có pH bằng 7."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Lực đẩy Archimedes trong đời sống",
+        "passage_text": "Một vật nhúng chìm trong chất lỏng luôn chịu một lực đẩy hướng thẳng đứng từ dưới lên trên gọi là lực đẩy Archimedes. Độ lớn lực đẩy này bằng trọng lượng của phần chất lỏng bị vật chiếm chỗ. Nhờ có khoang rỗng lớn nên tàu thủy bằng thép vẫn nổi được trên mặt biển.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Lực đẩy Archimedes có phương và chiều như thế nào?",
+            "answer": "Phương thẳng đứng, chiều từ dưới lên trên."
+          },
+          {
+            "id": 2,
+            "question": "Vì sao tàu thủy làm bằng thép nặng nhưng vẫn nổi trên mặt biển?",
+            "answer": "Vì tàu có khoang rỗng lớn làm thể tích chiếm chỗ lớn, giúp lực đẩy Archimedes cân bằng với trọng lượng tàu."
+          }
+        ]
+      }
+    ]
+  },
+  "Khoa Học Tự Nhiên THCS GDPT 2018 (Lớp 6 – Lớp 9)|9|Chủ đề 1: Định luật Ohm, Công suất điện, Kim loại – Hợp chất Hữu cơ & Di truyền Mendel": {
+    "tracing_pool": [
+      {
+        "word": "I = U / R",
+        "phonetic": "",
+        "meaning_vi": "cường độ dòng điện tỉ lệ thuận hiệu điện thế",
+        "image_keyword": "light"
+      },
+      {
+        "word": "P = U × I",
+        "phonetic": "",
+        "meaning_vi": "đơn vị Watt (W)",
+        "image_keyword": "light"
+      },
+      {
+        "word": "CH4 / C2H5OH",
+        "phonetic": "",
+        "meaning_vi": "methane và ethylic alcohol",
+        "image_keyword": "science"
+      },
+      {
+        "word": "DNA (A-T, G-C)",
+        "phonetic": "",
+        "meaning_vi": "nguyên tắc bổ sung của phân tử DNA",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Wđ = 1/2 m v²",
+        "phonetic": "",
+        "meaning_vi": "năng lượng vật có được do chuyển động",
+        "image_keyword": "speed"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Đơn vị đo điện trở R của dây dẫn",
+        "a": "Ohm (Ω)"
+      },
+      {
+        "q": "Đơn vị đo công suất điện P",
+        "a": "Watt (W)"
+      },
+      {
+        "q": "Công thức hóa học của khí Methane (thành phần chính khí biogas)",
+        "a": "CH4"
+      },
+      {
+        "q": "Công thức hóa học của Acetic acid (có trong giấm ăn)",
+        "a": "CH3COOH"
+      },
+      {
+        "q": "Nguyên tắc bổ sung giữa các nucleotide trên hai mạch DNA",
+        "a": "A liên kết T; G liên kết C"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Đặt hiệu điện thế U = 12 V vào hai đầu một điện trở R = 4 Ω. Cường độ dòng điện chạy qua điện trở là bao nhiêu?",
+        "options": [
+          "3 A",
+          "48 A",
+          "8 A",
+          "0,33 A"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Theo định luật Ohm: I = U / R = 12 / 4 = 3 A."
+      },
+      {
+        "question_stem": "Hai điện trở R1 = 6 Ω và R2 = 12 Ω mắc nối tiếp. Điện trở tương đương của đoạn mạch là bao nhiêu?",
+        "options": [
+          "18 Ω",
+          "4 Ω",
+          "6 Ω",
+          "72 Ω"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Mắc nối tiếp: Rtđ = R1 + R2 = 6 + 12 = 18 Ω."
+      },
+      {
+        "question_stem": "Hai điện trở R1 = 6 Ω và R2 = 12 Ω mắc song song. Điện trở tương đương của đoạn mạch là bao nhiêu?",
+        "options": [
+          "4 Ω",
+          "18 Ω",
+          "9 Ω",
+          "3 Ω"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Mắc song song: Rtđ = (R1 × R2) / (R1 + R2) = 72 / 18 = 4 Ω."
+      },
+      {
+        "question_stem": "Kim loại nào sau đây dẫn điện tốt nhất trong điều kiện thường?",
+        "options": [
+          "Bạc (Ag)",
+          "Sắt (Fe)",
+          "Nhôm (Al)",
+          "Kẽm (Zn)"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Thứ tự dẫn điện giảm dần: Ag > Cu > Au > Al > Fe."
+      },
+      {
+        "question_stem": "Trong cấu trúc xoắn kép của phân tử DNA, loại nucleotide A (Adenine) luôn liên kết bổ sung với loại nào?",
+        "options": [
+          "T (Thymine)",
+          "G (Guanine)",
+          "C (Cytosine)",
+          "U (Uracil)"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Theo nguyên tắc bổ sung trong DNA: A liên kết với T, G liên kết với C."
+      },
+      {
+        "question_stem": "Một bóng đèn ghi 220V - 44W hoạt động bình thường. Cường độ dòng điện qua đèn là bao nhiêu?",
+        "options": [
+          "0,2 A",
+          "5 A",
+          "2 A",
+          "0,5 A"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Từ P = U × I suy ra I = P / U = 44 / 220 = 0,2 A."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "1 số điện (1 kWh) bằng _________ Jun (J).",
+        "correct_word": "3600000",
+        "first_letter_hint": "3"
+      },
+      {
+        "sentence_with_blank": "Công thức hóa học của ethylic alcohol (rượu etylic) là _________.",
+        "correct_word": "C2H5OH",
+        "first_letter_hint": "C"
+      },
+      {
+        "sentence_with_blank": "Trong phân tử DNA, Guanine (G) liên kết bổ sung với _________.",
+        "correct_word": "C",
+        "first_letter_hint": "C"
+      },
+      {
+        "sentence_with_blank": "Tia sáng đi qua quang tâm O của thấu kính hội tụ sẽ tiếp tục truyền _________.",
+        "correct_word": "thẳng",
+        "first_letter_hint": "t"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "tỉ lệ thuận / Cường độ dòng điện / với / hiệu điện thế / .",
+        "correct_sentence": "Cường độ dòng điện tỉ lệ thuận với hiệu điện thế."
+      },
+      {
+        "scrambled_text": "giấm ăn / Acetic acid / tạo / vị chua / cho / .",
+        "correct_sentence": "Acetic acid tạo vị chua cho giấm ăn."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Tiết kiệm điện năng trong gia đình",
+        "passage_text": "Điện năng tiêu thụ của một thiết bị điện được tính theo công thức A = P × t, trong đó P là công suất điện và t là thời gian sử dụng. Việc tắt các thiết bị khi không sử dụng và thay bóng đèn sợi đốt bằng đèn LED giúp giảm đáng kể chi phí tiền điện hàng tháng và bảo vệ môi trường.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Công thức tính điện năng tiêu thụ theo công suất P và thời gian t là gì?",
+            "answer": "A = P × t."
+          },
+          {
+            "id": 2,
+            "question": "Nêu một biện pháp tiết kiệm điện năng được nhắc đến trong đoạn văn.",
+            "answer": "Tắt thiết bị khi không sử dụng hoặc thay bóng đèn sợi đốt bằng đèn LED."
+          }
+        ]
+      }
+    ]
+  },
+  "Khoa Học Tự Nhiên THCS GDPT 2018 (Lớp 6 – Lớp 9)|6|Đề Kiểm Tra Cuối Học Kỳ I KHTN Lớp 6 — Phép đo, Chất, Hỗn hợp & Tế bào": {
+    "tracing_pool": [
+      {
+        "word": "Chú ý 1",
+        "phonetic": "",
+        "meaning_vi": "Hệ SI dùng kilôgam (kg) đo khối lượng.",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Chú ý 2",
+        "phonetic": "",
+        "meaning_vi": "Muối tan hoàn toàn trong nước tạo dung dịch.",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Chú ý 3",
+        "phonetic": "",
+        "meaning_vi": "Muối không bay hơi nên dùng cô cạn.",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Chú ý 4",
+        "phonetic": "",
+        "meaning_vi": "Lục lạp giúp thực vật quang hợp.",
+        "image_keyword": "science"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Tách cát khỏi nước",
+        "a": "Phương pháp lọc"
+      },
+      {
+        "q": "Tách dầu ăn nổi trên nước",
+        "a": "Phương pháp chiết"
+      },
+      {
+        "q": "Tách muối khỏi nước muối",
+        "a": "Phương pháp cô cạn"
+      },
+      {
+        "q": "Đo thể tích chất lỏng",
+        "a": "Bình chia độ"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Đơn vị đo khối lượng chuẩn trong hệ SI là:",
+        "options": [
+          "Kilôgam (kg)",
+          "Mét (m)",
+          "Giây (s)",
+          "Độ C (°C)"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hệ SI dùng kilôgam (kg) đo khối lượng."
+      },
+      {
+        "question_stem": "Nước muối pha loãng là ví dụ của:",
+        "options": [
+          "Dung dịch (hỗn hợp đồng nhất)",
+          "Huyền phù",
+          "Nhũ tương",
+          "Chất tinh khiết"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Muối tan hoàn toàn trong nước tạo dung dịch."
+      },
+      {
+        "question_stem": "Phương pháp thích hợp nhất để tách muối ăn ra khỏi nước biển là:",
+        "options": [
+          "Cô cạn (bay hơi)",
+          "Lọc",
+          "Chiết",
+          "Dùng nam châm"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Muối không bay hơi nên dùng cô cạn."
+      },
+      {
+        "question_stem": "Bào quan chứa chất diệp lục chỉ có ở tế bào thực vật là:",
+        "options": [
+          "Lục lạp",
+          "Nhân tế bào",
+          "Màng tế bào",
+          "Tế bào chất"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Lục lạp giúp thực vật quang hợp."
+      },
+      {
+        "question_stem": "Khí nào chiếm khoảng 21% thể tích không khí và cần cho sự hô hấp?",
+        "options": [
+          "Oxygen (O2)",
+          "Nitrogen (N2)",
+          "Carbon dioxide (CO2)",
+          "Helium (He)"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "O2 chiếm ~21% không khí."
+      },
+      {
+        "question_stem": "Vật nào sau đây là vật sống?",
+        "options": [
+          "Cây bàng",
+          "Hòn đá",
+          "Cái bàn gỗ",
+          "Chiếc xe đạp"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cây bàng có trao đổi chất, lớn lên và sinh sản."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Đơn vị đo nhiệt độ thông dụng ở Việt Nam là độ _________.",
+        "correct_word": "C",
+        "first_letter_hint": "C"
+      },
+      {
+        "sentence_with_blank": "Mọi cơ thể sống đều được cấu tạo từ _________.",
+        "correct_word": "tế bào",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "Thành phần chiếm 78% không khí là khí _________.",
+        "correct_word": "Nitrogen",
+        "first_letter_hint": "N"
+      },
+      {
+        "sentence_with_blank": "Quá trình lỏng chuyển thành rắn gọi là sự _________.",
+        "correct_word": "đông đặc",
+        "first_letter_hint": "đ"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "đồng nhất / Dung dịch / hỗn hợp / là / một / .",
+        "correct_sentence": "Dung dịch là một hỗn hợp đồng nhất."
+      },
+      {
+        "scrambled_text": "tế bào / Cơ thể sống / từ / cấu tạo / được / .",
+        "correct_sentence": "Cơ thể sống được cấu tạo từ tế bào."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập vận dụng (Lớp 6 — HK I)",
+        "passage_text": "Người làm muối dẫn nước biển vào các ruộng muối phơi dưới ánh nắng mặt trời. Nước biển bay hơi dần để lại các tinh thể muối trắng.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Nghề làm muối ứng dụng hiện tượng chuyển thể nào của nước?",
+            "answer": "Sự bay hơi."
+          },
+          {
+            "id": 2,
+            "question": "Phương pháp tách chất được sử dụng ở đây là gì?",
+            "answer": "Phương pháp cô cạn (làm bay hơi dung môi)."
+          }
+        ]
+      }
+    ]
+  },
+  "Khoa Học Tự Nhiên THCS GDPT 2018 (Lớp 6 – Lớp 9)|7|Đề Kiểm Tra Cuối Học Kỳ I KHTN Lớp 7 — Nguyên tử, Phân tử, Tốc độ & Âm thanh": {
+    "tracing_pool": [
+      {
+        "word": "Chú ý 1",
+        "phonetic": "",
+        "meaning_vi": "Hạt nhân gồm proton (+) và neutron (không mang điện).",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Chú ý 2",
+        "phonetic": "",
+        "meaning_vi": "12 + 16 × 2 = 44 amu.",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Chú ý 3",
+        "phonetic": "",
+        "meaning_vi": "v = s / t = 100 / 10 = 10 m/s.",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Chú ý 4",
+        "phonetic": "",
+        "meaning_vi": "Tần số càng lớn âm càng bổng (cao).",
+        "image_keyword": "science"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Proton (+)",
+        "a": "Nằm trong hạt nhân, mang điện dương"
+      },
+      {
+        "q": "Electron (-)",
+        "a": "Chuyển động ở vỏ, mang điện âm"
+      },
+      {
+        "q": "Tần số (Hz)",
+        "a": "Quyết định độ cao của âm"
+      },
+      {
+        "q": "Biên độ dao động",
+        "a": "Quyết định độ to của âm"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Hạt nhân nguyên tử được cấu tạo từ hai loại hạt nào?",
+        "options": [
+          "Proton và Neutron",
+          "Proton và Electron",
+          "Neutron và Electron",
+          "Chỉ có Electron"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hạt nhân gồm proton (+) và neutron (không mang điện)."
+      },
+      {
+        "question_stem": "Khối lượng phân tử của khí Carbon dioxide (CO₂, cho C = 12, O = 16) là:",
+        "options": [
+          "44 amu",
+          "28 amu",
+          "32 amu",
+          "40 amu"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "12 + 16 × 2 = 44 amu."
+      },
+      {
+        "question_stem": "Một vận động viên chạy 100 m trong 10 giây. Tốc độ trung bình là:",
+        "options": [
+          "10 m/s",
+          "100 m/s",
+          "1 m/s",
+          "20 m/s"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "v = s / t = 100 / 10 = 10 m/s."
+      },
+      {
+        "question_stem": "Độ cao của âm thanh phụ thuộc vào đại lượng nào của dao động?",
+        "options": [
+          "Tần số dao động",
+          "Biên độ dao động",
+          "Vận tốc gió",
+          "Màu sắc vật"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Tần số càng lớn âm càng bổng (cao)."
+      },
+      {
+        "question_stem": "Sóng âm truyền NHANH NHẤT trong môi trường nào?",
+        "options": [
+          "Chất rắn",
+          "Chất lỏng",
+          "Chất khí",
+          "Chân không"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "v_rắn > v_lỏng > v_khí."
+      },
+      {
+        "question_stem": "Hóa trị của nguyên tố Hydrogen (H) theo quy ước luôn bằng:",
+        "options": [
+          "I",
+          "II",
+          "III",
+          "IV"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "H luôn có hóa trị I, O có hóa trị II."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Đơn vị đo tần số của sóng âm là _________ (Hz).",
+        "correct_word": "Hertz",
+        "first_letter_hint": "H"
+      },
+      {
+        "sentence_with_blank": "Đổi 72 km/h sang m/s ta được _________ m/s.",
+        "correct_word": "20",
+        "first_letter_hint": "2"
+      },
+      {
+        "sentence_with_blank": "Trong bảng tuần hoàn, các nguyên tố sắp xếp theo chiều tăng điện tích _________.",
+        "correct_word": "hạt nhân",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "Kí hiệu hóa học của nguyên tố Đồng (Copper) là _________.",
+        "correct_word": "Cu",
+        "first_letter_hint": "C"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "nhanh nhất / Sóng âm / chất rắn / truyền / trong / .",
+        "correct_sentence": "Sóng âm truyền nhanh nhất trong chất rắn."
+      },
+      {
+        "scrambled_text": "tần số / Độ cao / phụ thuộc / của âm / vào / .",
+        "correct_sentence": "Độ cao của âm phụ thuộc vào tần số."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập vận dụng (Lớp 7 — HK I)",
+        "passage_text": "Khi đi xe trên đường cao tốc, xe ô tô giữ tốc độ đều 72 km/h trong 1,5 giờ. Bảng báo tốc độ giúp tài xế giữ khoảng cách an toàn.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Quãng đường ô tô đi được trong 1,5 giờ là bao nhiêu km?",
+            "answer": "108 km (72 × 1,5)."
+          },
+          {
+            "id": 2,
+            "question": "Tốc độ 72 km/h tương đương bao nhiêu m/s?",
+            "answer": "20 m/s (72 : 3,6)."
+          }
+        ]
+      }
+    ]
+  },
+  "Khoa Học Tự Nhiên THCS GDPT 2018 (Lớp 6 – Lớp 9)|8|Đề Kiểm Tra Cuối Học Kỳ I KHTN Lớp 8 — Phản ứng hóa học, Mol, Acid–Base & Áp suất": {
+    "tracing_pool": [
+      {
+        "word": "Chú ý 1",
+        "phonetic": "",
+        "meaning_vi": "Có tạo ra chất mới là biến đổi hóa học.",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Chú ý 2",
+        "phonetic": "",
+        "meaning_vi": "n = m / M = 36 / 18 = 2 mol.",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Chú ý 3",
+        "phonetic": "",
+        "meaning_vi": "Base làm quỳ tím hóa xanh.",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Chú ý 4",
+        "phonetic": "",
+        "meaning_vi": "Áp suất p = áp lực F / diện tích S.",
+        "image_keyword": "science"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Quỳ tím hóa đỏ",
+        "a": "Dung dịch Acid (pH < 7)"
+      },
+      {
+        "q": "Quỳ tím hóa xanh",
+        "a": "Dung dịch Base (pH > 7)"
+      },
+      {
+        "q": "FA = d × V",
+        "a": "Lực đẩy Archimedes"
+      },
+      {
+        "q": "n = m / M",
+        "a": "Công thức tính số mol"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Biến đổi nào sau đây là biến đổi HÓA HỌC?",
+        "options": [
+          "Đốt cháy thanh gỗ thành than và khí CO₂",
+          "Nước đá tan thành nước lỏng",
+          "Cắt tờ giấy thành nhiều mảnh",
+          "Hòa tan đường vào nước"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Có tạo ra chất mới là biến đổi hóa học."
+      },
+      {
+        "question_stem": "Số mol có trong 36 gam nước (H₂O, M = 18 g/mol) là:",
+        "options": [
+          "2 mol",
+          "1 mol",
+          "0,5 mol",
+          "3 mol"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "n = m / M = 36 / 18 = 2 mol."
+      },
+      {
+        "question_stem": "Dung dịch làm giấy quỳ tím chuyển sang màu XANH là:",
+        "options": [
+          "Dung dịch NaOH (Base)",
+          "Dung dịch HCl (Acid)",
+          "Nước cất (Trung tính)",
+          "Giấm ăn (Acid)"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Base làm quỳ tím hóa xanh."
+      },
+      {
+        "question_stem": "Công thức tính áp suất tác dụng lên bề mặt bị ép là:",
+        "options": [
+          "p = F / S",
+          "p = F × S",
+          "p = m / V",
+          "p = d × V"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Áp suất p = áp lực F / diện tích S."
+      },
+      {
+        "question_stem": "Vật sẽ NỔI lên trên mặt chất lỏng khi lực đẩy Archimedes F_A như thế nào so với trọng lượng P?",
+        "options": [
+          "F_A > P",
+          "F_A < P",
+          "F_A = 0",
+          "P > 2F_A"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Khi F_A > P, vật nổi lên mặt thoáng."
+      },
+      {
+        "question_stem": "Đơn vị đo khối lượng riêng chuẩn trong hệ SI là:",
+        "options": [
+          "kg/m³",
+          "N/m²",
+          "g/mol",
+          "Joule (J)"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "D = m / V có đơn vị kg/m³."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Ở 25 °C và 1 bar, 1 mol khí chiếm thể tích _________ lít.",
+        "correct_word": "24,79",
+        "first_letter_hint": "2"
+      },
+      {
+        "sentence_with_blank": "Phản ứng giữa Acid và Base gọi là phản ứng _________.",
+        "correct_word": "trung hòa",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "Đơn vị đo áp suất là _________ (Pa).",
+        "correct_word": "Pascal",
+        "first_letter_hint": "P"
+      },
+      {
+        "sentence_with_blank": "Công thức tính khối lượng riêng là D = m / _________.",
+        "correct_word": "V",
+        "first_letter_hint": "V"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "làm / Base / quỳ tím / hóa xanh / .",
+        "correct_sentence": "Base làm quỳ tím hóa xanh."
+      },
+      {
+        "scrambled_text": "tổng khối lượng / luôn bằng / chất sản phẩm / chất tham gia / .",
+        "correct_sentence": "Tổng khối lượng chất tham gia luôn bằng chất sản phẩm."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập vận dụng (Lớp 8 — HK I)",
+        "passage_text": "Một viên gạch có trọng lượng 20 N đặt lên mặt bàn nằm ngang với diện tích tiếp xúc là 0,02 m².",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Tính áp suất của viên gạch tác dụng lên mặt bàn.",
+            "answer": "1 000 Pa (p = 20 / 0,02 = 1 000 Pa)."
+          },
+          {
+            "id": 2,
+            "question": "Nếu dựng đứng viên gạch làm giảm diện tích tiếp xúc thì áp suất thay đổi ra sao?",
+            "answer": "Áp suất sẽ tăng lên."
+          }
+        ]
+      }
+    ]
+  },
+  "Khoa Học Tự Nhiên THCS GDPT 2018 (Lớp 6 – Lớp 9)|9|Đề Kiểm Tra Cuối Học Kỳ I KHTN Lớp 9 — Quang học, Điện học (Định luật Ohm) & Kim loại": {
+    "tracing_pool": [
+      {
+        "word": "Chú ý 1",
+        "phonetic": "",
+        "meaning_vi": "Định luật Ohm: I = U / R.",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Chú ý 2",
+        "phonetic": "",
+        "meaning_vi": "I = 12 / 6 = 2 A.",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Chú ý 3",
+        "phonetic": "",
+        "meaning_vi": "Mắc nối tiếp: R = R₁ + R₂ = 10 Ω.",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Chú ý 4",
+        "phonetic": "",
+        "meaning_vi": "Thấu kính hội tụ rìa mỏng, giữa dày.",
+        "image_keyword": "science"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "I = U / R",
+        "a": "Định luật Ohm"
+      },
+      {
+        "q": "P = U × I",
+        "a": "Công suất điện (W)"
+      },
+      {
+        "q": "R_nt = R₁ + R₂",
+        "a": "Mạch mắc nối tiếp"
+      },
+      {
+        "q": "Ag > Cu > Al > Fe",
+        "a": "Khả năng dẫn điện của kim loại"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Hệ thức của Định luật Ohm cho đoạn mạch có điện trở R là:",
+        "options": [
+          "I = U / R",
+          "I = U × R",
+          "U = I / R",
+          "R = U × I"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Định luật Ohm: I = U / R."
+      },
+      {
+        "question_stem": "Đặt hiệu điện thế U = 12 V vào hai đầu điện trở R = 6 Ω. Cường độ dòng điện là:",
+        "options": [
+          "2 A",
+          "72 A",
+          "0,5 A",
+          "6 A"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "I = 12 / 6 = 2 A."
+      },
+      {
+        "question_stem": "Hai điện trở R₁ = 4 Ω và R₂ = 6 Ω mắc NỐI TIẾP có điện trở tương đương là:",
+        "options": [
+          "10 Ω",
+          "2,4 Ω",
+          "24 Ω",
+          "2 Ω"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Mắc nối tiếp: R = R₁ + R₂ = 10 Ω."
+      },
+      {
+        "question_stem": "Thấu kính có phần rìa mỏng hơn phần giữa là:",
+        "options": [
+          "Thấu kính hội tụ",
+          "Thấu kính phân kì",
+          "Gương phẳng",
+          "Lăng kính"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Thấu kính hội tụ rìa mỏng, giữa dày."
+      },
+      {
+        "question_stem": "Kim loại nào sau đây dẫn điện TỐT NHẤT?",
+        "options": [
+          "Bạc (Ag)",
+          "Sắt (Fe)",
+          "Chì (Pb)",
+          "Kẽm (Zn)"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Thứ tự dẫn điện: Ag > Cu > Au > Al > Fe."
+      },
+      {
+        "question_stem": "Đơn vị đo công suất điện là:",
+        "options": [
+          "Oát (W)",
+          "Vôn (V)",
+          "Ampe (A)",
+          "Ôm (Ω)"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Công suất P = U × I đo bằng Oát (W)."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Đơn vị đo điện trở là _________ (Ω).",
+        "correct_word": "Ôm",
+        "first_letter_hint": "Ô"
+      },
+      {
+        "sentence_with_blank": "Công thức tính công suất điện là P = U × _________.",
+        "correct_word": "I",
+        "first_letter_hint": "I"
+      },
+      {
+        "sentence_with_blank": "Ánh sáng trắng đi qua lăng kính bị tách thành dải màu từ đỏ đến _________.",
+        "correct_word": "tím",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "Kim loại duy nhất ở thể lỏng ở nhiệt độ thường là _________ (Hg).",
+        "correct_word": "thủy ngân",
+        "first_letter_hint": "t"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "tỉ lệ thuận / Cường độ dòng điện / với / hiệu điện thế / .",
+        "correct_sentence": "Cường độ dòng điện tỉ lệ thuận với hiệu điện thế."
+      },
+      {
+        "scrambled_text": "dẫn điện / Bạc / tốt nhất / là kim loại / .",
+        "correct_sentence": "Bạc là kim loại dẫn điện tốt nhất."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập vận dụng (Lớp 9 — HK I)",
+        "passage_text": "Một bóng đèn có ghi 12 V – 6 W được mắc vào nguồn điện có hiệu điện thế đúng 12 V và thắp sáng liên tục trong 2 giờ.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Tính cường độ dòng điện định mức chạy qua bóng đèn.",
+            "answer": "0,5 A (I = P / U = 6 / 12 = 0,5 A)."
+          },
+          {
+            "id": 2,
+            "question": "Tính điện trở của bóng đèn khi sáng bình thường.",
+            "answer": "24 Ω (R = U / I = 12 / 0,5 = 24 Ω)."
+          }
+        ]
+      }
+    ]
+  },
+  "Khoa Học Tự Nhiên THCS GDPT 2018 (Lớp 6 – Lớp 9)|6|Đề Kiểm Tra Cuối Học Kỳ II KHTN Lớp 6 — Đa dạng sinh học, Lực, Năng lượng & Trái Đất": {
+    "tracing_pool": [
+      {
+        "word": "Đơn vị đo lực",
+        "phonetic": "",
+        "meaning_vi": "Newton (N)",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Lực hấp dẫn (Trọng lực)",
+        "phonetic": "",
+        "meaning_vi": "Hướng thẳng đứng từ trên xuống dưới",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Nhóm thực vật có hạt kín",
+        "phonetic": "",
+        "meaning_vi": "Có hoa, quả chứa hạt bên trong (Thực vật hạt kín)",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Năng lượng tái tạo",
+        "phonetic": "",
+        "meaning_vi": "Mặt trời, gió, thủy điện",
+        "image_keyword": "science"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Lực kế",
+        "a": "Dụng cụ đo độ lớn của lực (N)"
+      },
+      {
+        "q": "Năng lượng gió",
+        "a": "Năng lượng tái tạo sạch"
+      },
+      {
+        "q": "Cây thông",
+        "a": "Thực vật hạt trần"
+      },
+      {
+        "q": "Mặt Trăng",
+        "a": "Vệ tinh tự nhiên của Trái Đất"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Đơn vị đo lực trong hệ đo lường quốc tế SI là gì?",
+        "options": [
+          "Newton (N)",
+          "Kilôgam (kg)",
+          "Mét (m)",
+          "Giây (s)"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Lực đo bằng Newton (N)."
+      },
+      {
+        "question_stem": "Một vật có khối lượng 2 kg đặt trên mặt đất chịu trọng lực khoảng:",
+        "options": [
+          "20 N",
+          "2 N",
+          "200 N",
+          "0,2 N"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "P ≈ 10 × m = 20 N."
+      },
+      {
+        "question_stem": "Lực nào giữ cho các hành tinh chuyển động quanh Mặt Trời?",
+        "options": [
+          "Lực hấp dẫn",
+          "Lực ma sát nghỉ",
+          "Lực đàn hồi",
+          "Lực đẩy tay"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Lực hấp dẫn giữa các thiên thể."
+      },
+      {
+        "question_stem": "Ngành thực vật tiến hóa nhất, có hoa và hạt được bảo vệ trong quả là:",
+        "options": [
+          "Ngành Hạt kín",
+          "Ngành Rêu",
+          "Ngành Dương xỉ",
+          "Ngành Hạt trần"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hạt kín có hoa và quả."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Dụng cụ dùng để đo lực là _________ kế.",
+        "correct_word": "lực",
+        "first_letter_hint": "l"
+      },
+      {
+        "sentence_with_blank": "Công thức liên hệ trọng lượng và khối lượng gần đúng là P = 10 × _________.",
+        "correct_word": "m",
+        "first_letter_hint": "m"
+      },
+      {
+        "sentence_with_blank": "Vi khuẩn thuộc nhóm sinh vật có cấu tạo tế bào nhân _________.",
+        "correct_word": "sơ",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "Than đá, dầu mỏ thuộc nguồn năng lượng _________ tái tạo.",
+        "correct_word": "không",
+        "first_letter_hint": "k"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "lực / làm biến đổi / chuyển động / của vật / Có thể / .",
+        "correct_sentence": "Lực có thể làm biến đổi chuyển động của vật."
+      },
+      {
+        "scrambled_text": "hướng về / Trọng lực / tâm Trái Đất / luôn / .",
+        "correct_sentence": "Trọng lực luôn hướng về tâm Trái Đất."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Lực ma sát trong đời sống",
+        "passage_text": "Khi đi trên đường trơn trượt, rãnh sâu ở đế giày giúp tăng lực ma sát trượt để tránh té ngã. Ngược lại, tra dầu mỡ vào xích xe đạp giúp giảm ma sát.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Rãnh ở đế giày có tác dụng gì?",
+            "answer": "Tăng lực ma sát giúp đi lại an toàn không trơn trượt."
+          },
+          {
+            "id": 2,
+            "question": "Tra dầu mỡ vào xích xe nhằm mục đích gì?",
+            "answer": "Giảm lực ma sát giúp xe chạy nhẹ và bền hơn."
+          }
+        ]
+      }
+    ]
+  },
+  "Khoa Học Tự Nhiên THCS GDPT 2018 (Lớp 6 – Lớp 9)|7|Đề Kiểm Tra Cuối Học Kỳ II KHTN Lớp 7 — Từ trường, Hô hấp, Cảm ứng & Sinh sản ở sinh vật": {
+    "tracing_pool": [
+      {
+        "word": "Hai cực nam châm",
+        "phonetic": "",
+        "meaning_vi": "Cực Bắc (N) và cực Nam (S)",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Trao đổi khí ở lá",
+        "phonetic": "",
+        "meaning_vi": "Thực hiện qua khí khổng",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Sinh sản vô tính",
+        "phonetic": "",
+        "meaning_vi": "Con sinh ra giống hệt cơ thể mẹ",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Hô hấp tế bào",
+        "phonetic": "",
+        "meaning_vi": "Phân giải glucose + Oxygen -> năng lượng + CO₂ + nước",
+        "image_keyword": "science"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Cực Bắc và cực Nam đặt gần",
+        "a": "Hút nhau"
+      },
+      {
+        "q": "Khí khổng lá cây",
+        "a": "Thoát hơi nước và trao đổi khí"
+      },
+      {
+        "q": "Tiêu hóa",
+        "a": "Cung cấp chất dinh dưỡng"
+      },
+      {
+        "q": "Hô hấp tế bào",
+        "a": "Giải phóng năng lượng ATP"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Hai từ cực KHÁC TÊN của hai thanh nam châm khi đưa lại gần nhau sẽ:",
+        "options": [
+          "Hút nhau",
+          "Đẩy nhau",
+          "Không tương tác",
+          "Tự mất từ tính"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Khác tên hút nhau, cùng tên đẩy nhau."
+      },
+      {
+        "question_stem": "Kim nam châm của la bàn luôn định hướng theo phương nào?",
+        "options": [
+          "Bắc – Nam",
+          "Đông – Tây",
+          "Đông Bắc – Tây Nam",
+          "Thẳng đứng"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Do từ trường Trái Đất."
+      },
+      {
+        "question_stem": "Quá trình hô hấp tế bào diễn ra chủ yếu ở bào quan nào?",
+        "options": [
+          "Ti thể",
+          "Lục lạp",
+          "Không bào",
+          "Thành tế bào"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Ti thể là 'nhà máy năng lượng' của tế bào."
+      },
+      {
+        "question_stem": "Chất tham gia của quá trình hô hấp tế bào là:",
+        "options": [
+          "Chất hữu cơ (Glucose) và Oxygen",
+          "Khí Nitrogen và muối",
+          "Chỉ cần CO₂",
+          "Chỉ cần ánh sáng"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cần chất hữu cơ + Oxygen."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Hai cực cùng tên của hai nam châm đặt gần nhau thì _________ nhau.",
+        "correct_word": "đẩy",
+        "first_letter_hint": "đ"
+      },
+      {
+        "sentence_with_blank": "Vùng không gian xung quanh nam châm có tác dụng lực từ gọi là _________ trường.",
+        "correct_word": "từ",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "Nước và muối khoáng đi từ rễ lên lá theo mạch _________.",
+        "correct_word": "gỗ",
+        "first_letter_hint": "g"
+      },
+      {
+        "sentence_with_blank": "Sinh trưởng giúp cơ thể tăng về _________ và khối lượng.",
+        "correct_word": "kích thước",
+        "first_letter_hint": "k"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "từ trường / xung quanh / Nam châm / luôn có / .",
+        "correct_sentence": "Xung quanh nam châm luôn có từ trường."
+      },
+      {
+        "scrambled_text": "hút nhau / Hai cực / khác tên / luôn / .",
+        "correct_sentence": "Hai cực khác tên luôn hút nhau."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Nam châm điện trong cần cẩu",
+        "passage_text": "Nam châm điện gồm một cuộn dây dẫn quấn quanh lõi sắt non. Khi có dòng điện chạy qua, nó hút được hàng tấn phế liệu sắt thép; ngắt điện thì thả vật xuống.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Nam châm điện cấu tạo gồm những bộ phận chính nào?",
+            "answer": "Cuộn dây dẫn và lõi sắt non (khi có dòng điện chạy qua)."
+          },
+          {
+            "id": 2,
+            "question": "Ưu điểm lớn nhất của nam châm điện so với nam châm vĩnh cửu là gì?",
+            "answer": "Có thể bật/tắt từ trường và thay đổi lực hút bằng dòng điện."
+          }
+        ]
+      }
+    ]
+  },
+  "Khoa Học Tự Nhiên THCS GDPT 2018 (Lớp 6 – Lớp 9)|8|Đề Kiểm Tra Cuối Học Kỳ II KHTN Lớp 8 — Mạch điện, Nhiệt năng, Hệ thần kinh & Sinh thái (Chuẩn 2026)": {
+    "tracing_pool": [
+      {
+        "word": "Đơn vị cường độ dòng điện",
+        "phonetic": "",
+        "meaning_vi": "Ampe (A), đo bằng ampe kế mắc nối tiếp",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Đơn vị hiệu điện thế",
+        "phonetic": "",
+        "meaning_vi": "Vôn (V), đo bằng vôn kế mắc song song",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Acid theo GDPT 2018",
+        "phonetic": "",
+        "meaning_vi": "Làm quỳ tím hóa đỏ, tạo ion H⁺",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Base theo GDPT 2018",
+        "phonetic": "",
+        "meaning_vi": "Làm quỳ tím hóa xanh, tạo ion OH⁻",
+        "image_keyword": "science"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Ampe kế",
+        "a": "Đo cường độ dòng điện (A)"
+      },
+      {
+        "q": "Vôn kế",
+        "a": "Đo hiệu điện thế (V)"
+      },
+      {
+        "q": "Dung dịch HCl, H₂SO₄",
+        "a": "Acid (pH < 7)"
+      },
+      {
+        "q": "Dung dịch NaOH, KOH",
+        "a": "Base (pH > 7)"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Dụng cụ dùng để đo cường độ dòng điện chạy qua đèn là:",
+        "options": [
+          "Ampe kế",
+          "Vôn kế",
+          "Nhiệt kế",
+          "Lực kế"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Ampe kế đo cường độ dòng điện."
+      },
+      {
+        "question_stem": "Kim loại nào sau đây phản ứng với dung dịch Hydrochloric acid (HCl) giải phóng khí Hydrogen (H₂)?",
+        "options": [
+          "Kẽm (Zn)",
+          "Đồng (Cu)",
+          "Bạc (Ag)",
+          "Vàng (Au)"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Zn đứng trước H trong dãy hoạt động."
+      },
+      {
+        "question_stem": "Ở điều kiện chuẩn (25 °C, 1 bar), thể tích của 0,5 mol khí Oxygen (O₂) bằng:",
+        "options": [
+          "12,395 lít",
+          "11,2 lít",
+          "24,79 lít",
+          "22,4 lít"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "V = 0,5 × 24,79 = 12,395 lít."
+      },
+      {
+        "question_stem": "Nhiệt độ bình thường ổn định của cơ thể người khỏe mạnh khoảng:",
+        "options": [
+          "37 °C",
+          "35 °C",
+          "40 °C",
+          "32 °C"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Thân nhiệt người khoảng 36,5–37 °C."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Cường độ dòng điện đo bằng đơn vị _________ (A).",
+        "correct_word": "Ampe",
+        "first_letter_hint": "A"
+      },
+      {
+        "sentence_with_blank": "Dung dịch có pH > 7 mang môi trường _________.",
+        "correct_word": "Base",
+        "first_letter_hint": "B"
+      },
+      {
+        "sentence_with_blank": "Phân bón chứa nguyên tố Nitrogen (N) gọi là phân _________.",
+        "correct_word": "đạm",
+        "first_letter_hint": "đ"
+      },
+      {
+        "sentence_with_blank": "Bức xạ nhiệt là hình thức truyền nhiệt duy nhất truyền qua môi trường _________.",
+        "correct_word": "chân không",
+        "first_letter_hint": "c"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "dẫn điện / Kim loại / rất tốt / thường / .",
+        "correct_sentence": "Kim loại thường dẫn điện rất tốt."
+      },
+      {
+        "scrambled_text": "24,79 lít / Ở điều kiện chuẩn, / chiếm / 1 mol khí / .",
+        "correct_sentence": "Ở điều kiện chuẩn, 1 mol khí chiếm 24,79 lít."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "An toàn điện và phòng cháy",
+        "passage_text": "Khi sử dụng điện trong gia đình, cầu chì hoặc aptomat tự ngắt mạch khi dòng điện vượt quá mức cho phép do hiện tượng đoản mạch hay quá tải.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Aptomat có vai trò gì trong mạch điện gia đình?",
+            "answer": "Tự động ngắt điện khi quá tải hoặc đoản mạch để tránh cháy nổ."
+          },
+          {
+            "id": 2,
+            "question": "Vì sao không nên cắm quá nhiều thiết bị công suất lớn vào cùng 1 ổ cắm?",
+            "answer": "Vì gây quá tải, làm dây dẫn nóng chảy dễ phát sinh hỏa hoạn."
+          }
+        ]
+      }
+    ]
+  },
+  "Khoa Học Tự Nhiên THCS GDPT 2018 (Lớp 6 – Lớp 9)|9|Đề Kiểm Tra Cuối Học Kỳ II KHTN Lớp 9 — Hóa hữu cơ (Alkane, Alkene, Ethanol), Di truyền & Tiến hóa": {
+    "tracing_pool": [
+      {
+        "word": "Hydrocarbon no mạch hở",
+        "phonetic": "",
+        "meaning_vi": "Alkane (VD: Methane CH₄)",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Hydrocarbon có nối đôi C=C",
+        "phonetic": "",
+        "meaning_vi": "Alkene (VD: Ethylene C₂H₄)",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Công thức Ethanol (Rượu ethylic)",
+        "phonetic": "",
+        "meaning_vi": "C₂H₅OH",
+        "image_keyword": "science"
+      },
+      {
+        "word": "Phân tử truyền đạt thông tin di truyền",
+        "phonetic": "",
+        "meaning_vi": "DNA (chuỗi xoắn kép gồm A, T, G, C)",
+        "image_keyword": "science"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Methane (CH₄)",
+        "a": "Alkane đơn giản nhất"
+      },
+      {
+        "q": "Ethylene (C₂H₄)",
+        "a": "Làm mất màu dung dịch Bromine"
+      },
+      {
+        "q": "Ethanol (C₂H₅OH)",
+        "a": "Nhóm -OH phản ứng với Na"
+      },
+      {
+        "q": "Acetic acid (CH₃COOH)",
+        "a": "Thành phần chính của giấm ăn"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Chất nào sau đây làm mất màu dung dịch Bromine (Br₂) ở điều kiện thường?",
+        "options": [
+          "Ethylene (C₂H₄)",
+          "Methane (CH₄)",
+          "Ethane (C₂H₆)",
+          "Nước cất (H₂O)"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Liên kết đôi C=C trong Ethylene cộng với Br₂."
+      },
+      {
+        "question_stem": "Thành phần tạo độ chua cho giấm ăn là acid hữu cơ nào?",
+        "options": [
+          "Acetic acid (CH₃COOH)",
+          "Ethanol (C₂H₅OH)",
+          "Hydrochloric acid (HCl)",
+          "Methane (CH₄)"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Giấm ăn chứa khoảng 2–5% Acetic acid."
+      },
+      {
+        "question_stem": "Trong phân tử DNA, các nucleotide giữa hai mạch liên kết theo nguyên tắc bổ sung là:",
+        "options": [
+          "A liên kết T; G liên kết C",
+          "A liên kết G; T liên kết C",
+          "A liên kết C; T liên kết G",
+          "A liên kết U; G liên kết C"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "A = T và G ≡ C."
+      },
+      {
+        "question_stem": "Năng lượng nào được sinh ra từ phản ứng phân hạch hạt nhân Uranium trong nhà máy điện?",
+        "options": [
+          "Năng lượng hạt nhân",
+          "Năng lượng thủy triều",
+          "Năng lượng gió",
+          "Hóa năng từ than"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Phản ứng hạt nhân giải phóng năng lượng hạt nhân."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Công thức phân tử của Ethylene là C₂H_________.",
+        "correct_word": "4",
+        "first_letter_hint": "4"
+      },
+      {
+        "sentence_with_blank": "Phản ứng giữa Acetic acid và Ethanol tạo thành ester gọi là phản ứng _________ hóa.",
+        "correct_word": "ester",
+        "first_letter_hint": "e"
+      },
+      {
+        "sentence_with_blank": "Cấu trúc xoắn kép đặc trưng là của phân tử _________.",
+        "correct_word": "DNA",
+        "first_letter_hint": "D"
+      },
+      {
+        "sentence_with_blank": "Thành phần chính của khí thiên nhiên và bioga là khí _________ (CH₄).",
+        "correct_word": "Methane",
+        "first_letter_hint": "M"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "dung dịch Bromine / Ethylene / làm mất màu / ở điều kiện thường / .",
+        "correct_sentence": "Ethylene làm mất màu dung dịch Bromine ở điều kiện thường."
+      },
+      {
+        "scrambled_text": "hai mạch / Phân tử DNA / cấu trúc / xoắn kép / gồm / .",
+        "correct_sentence": "Phân tử DNA gồm cấu trúc hai mạch xoắn kép."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Ứng dụng Ethylene và Ethanol",
+        "passage_text": "Ethylene là chất khí giúp kích thích quả mau chín và là nguyên liệu sản xuất nhựa PE. Ethanol tan vô hạn trong nước, dùng làm cồn sát khuẩn y tế 70° và pha xăng sinh học E5.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Kể tên 2 ứng dụng thực tế của Ethylene nêu trong bài.",
+            "answer": "Kích thích quả mau chín và sản xuất nhựa PE."
+          },
+          {
+            "id": 2,
+            "question": "Cồn y tế sát khuẩn thường dùng chứa chất hữu cơ nào?",
+            "answer": "Ethanol (C₂H₅OH)."
+          }
+        ]
+      }
+    ]
+  }
+}

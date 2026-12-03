@@ -13,6 +13,7 @@ from typing import Dict, List, Optional, Tuple
 from ai_engine.schemas import WorksheetSchema
 from core import db_router
 from core.database import SessionLocal, Worksheet
+from seo.catalog_ux import apply_active_2026_filter, apply_level_filter
 
 _LANG_NAMES = {
     "en": "Tiếng Anh (English)", "zh": "Tiếng Trung (中文 - HSK)", "ja": "Tiếng Nhật (日本語 - JLPT)",
@@ -259,16 +260,14 @@ def query_exam_repository(q: str = "", page: int = 1, per_page: int = 36, level:
             if lg not in allowed:
                 for kw_ex in kws:
                     qry = qry.filter(~Worksheet.book_series.ilike(kw_ex))
+        qry = apply_active_2026_filter(qry, Worksheet)
         total_all = qry.count()
-        lv = (level or "").strip().lower()
-        if lv == "pre_primary": qry = qry.filter((Worksheet.grade == 0) | (Worksheet.book_series.ilike("%tiền tiểu học%")))
-        elif lv == "primary": qry = qry.filter(Worksheet.grade.between(1, 5))
-        elif lv == "secondary": qry = qry.filter(Worksheet.grade.between(6, 9))
+        qry = apply_level_filter(qry, Worksheet, level)
         kw = expand_search_query(q)
         if kw:
             like_kw = f"%{kw}%"
             qry = qry.filter((Worksheet.title.ilike(like_kw)) | (Worksheet.book_series.ilike(like_kw)) | (Worksheet.unit_name.ilike(like_kw)))
-        filtered_total = qry.count() if (kw or lv) else total_all
+        filtered_total = qry.count() if (kw or (level or "").strip()) else total_all
         p = max(1, int(page or 1))
         rows = qry.order_by(Worksheet.created_at.desc()).offset((p - 1) * per_page).limit(per_page).all()
         exams = [{"id": r[0], "title": r[1], "book_series": r[2], "grade": r[3], "unit_name": r[4], "url": f"/worksheet/{r[0]}", "md_url": f"/worksheet/{r[0]}.md"} for r in rows]

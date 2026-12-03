@@ -4,26 +4,65 @@
    - 100% `.no-print .d-print-none` -> 0px ảnh hưởng bố cục trang giấy A4 khi in.
    ============================================================================ #}
 
-{% macro render_teacher_assistant_toolbar(short_id='8f2a9', style='standard') -%}
+{% macro render_teacher_assistant_toolbar(short_id='8f2a9', style='standard', worksheet=None, seo_info=None) -%}
 <div class="ta-toolbar-wrap no-print d-print-none" role="region" aria-label="Trợ lý Giáo viên Thông minh">
-    <div class="ta-toolbar-card">
-        <div class="ta-row">
-            <!-- CỤM 1 (TRÁI): TRỘN MÃ ĐỀ 101 - 104 & BỘ 4 MÃ -->
-            <div class="ta-group" title="Đảo ngẫu nhiên vị trí câu hỏi và đáp án A-B-C-D chống học sinh nhìn bài">
-                <button type="button" id="btn-shuffle-variant"
-                        class="btn btn-primary ta-action-btn"
-                        @click="shuffleNextCode()">
-                    <i class="ti ti-arrows-shuffle"></i><span>Trộn Mã Đề</span>
+    <div class="ta-toolbar-card py-2" x-data="{ openAdv: false, openInfo: false }">
+        {% if worksheet %}
+        <h1 class="visually-hidden">{{ worksheet.worksheet_title }}</h1>
+        {% endif %}
+
+        <div class="ta-slim-bar">
+            <div class="ta-slim-left">
+                <button type="button" class="btn btn-sm fw-bold ta-slim-btn"
+                        :class="showAnswers ? 'btn-success' : 'btn-outline-secondary'"
+                        @click="showAnswers = !showAnswers; onToggleAnswers()">
+                    <i class="ti ti-circle-check"></i>
+                    <span x-text="showAnswers ? 'Đang hiện Đáp án' : 'Xem Đáp án'">Xem Đáp án</span>
                 </button>
-                <template x-for="c in ['101', '102', '103', '104']" :key="c">
-                    <button type="button" class="ta-code-btn"
-                            :id="'btn-exam-code-' + c"
-                            :class="{ 'is-active': examCode === c }"
-                            @click="selectExamCode(c)"
-                            x-text="c"></button>
-                </template>
+                <button type="button" id="btn-shuffle-variant"
+                        class="btn btn-outline-secondary btn-sm fw-bold ta-slim-btn"
+                        @click="shuffleNextCode()"
+                        title="Đảo ngẫu nhiên vị trí câu hỏi và đáp án A-B-C-D">
+                    <i class="ti ti-arrows-shuffle"></i><span>Đổi đề</span>
+                </button>
+                <div class="d-none d-md-inline-flex ta-code-strip" role="group" aria-label="Chọn mã đề nhanh">
+                    <template x-for="c in ['101', '102', '103', '104']" :key="c">
+                        <button type="button" class="ta-code-btn"
+                                :id="'btn-exam-code-' + c"
+                                :class="{ 'is-active': examCode === c }"
+                                @click="selectExamCode(c)"
+                                x-text="c"></button>
+                    </template>
+                </div>
+            </div>
+
+            <div class="ta-slim-right">
+                <button type="button" class="btn btn-sm fw-bold ta-slim-btn"
+                        :class="openAdv ? 'btn-primary' : 'btn-outline-primary'"
+                        @click="openAdv = !openAdv; if(openAdv) openInfo = false"
+                        :aria-expanded="openAdv.toString()">
+                    <i class="ti ti-adjustments-horizontal"></i>
+                    <span>Tùy chỉnh GV</span>
+                    <i class="ti" :class="openAdv ? 'ti-chevron-up' : 'ti-chevron-down'"></i>
+                </button>
+                {% if seo_info %}
+                <button type="button" class="btn btn-ghost-secondary btn-sm fw-bold ta-slim-btn"
+                        @click="openInfo = !openInfo; if(openInfo) openAdv = false"
+                        :aria-expanded="openInfo.toString()"
+                        title="Nguồn chuẩn hóa GDPT 2018 & thông số đề">
+                    <i class="ti ti-info-circle"></i>
+                    <span class="d-none d-sm-inline">Thông tin đề</span>
+                </button>
+                {% endif %}
+            </div>
+        </div>
+
+        <div class="pt-2 mt-2 border-top" x-show="openAdv" x-cloak x-transition.opacity.duration.150ms>
+            <div class="ta-row">
+            <!-- CỤM 1 (TRÁI): BỘ 4 MÃ -->
+            <div class="ta-group">
                 <button type="button" id="btn-batch-pack-4"
-                        class="btn btn-warning text-dark ta-action-btn ms-1"
+                        class="btn btn-warning text-dark ta-action-btn"
                         onclick="window.triggerBatchExamPack && triggerBatchExamPack()"
                         title="Xuất liền 1 mạch đủ 4 Mã đề 101, 102, 103, 104 kèm Bảng Đáp Án Tổng Hợp 4 cột">
                     <i class="ti ti-files"></i><span>Bộ 4 Mã</span>
@@ -125,6 +164,38 @@
                 💼 Đề TOEIC 50 câu chuẩn ETS
             </button>
         </div>
+        </div>
+
+        {% if seo_info %}
+        <div class="pt-2 mt-2 border-top" x-show="openInfo" x-cloak x-transition.opacity.duration.150ms>
+            <a href="{{ seo_info.md_path | default('/worksheet/8f2a9.md') }}" target="_blank"
+               rel="alternate" type="text/markdown" class="d-none">Markdown (.md)</a>
+            <div class="geo-summary-grid m-0">
+                <div class="geo-metric-pill">
+                    <span>Cấp độ / Khung tham chiếu</span>
+                    <strong>{{ seo_info.educational_level }}</strong>
+                </div>
+                <div class="geo-metric-pill">
+                    <span>Quy mô &amp; Thời lượng</span>
+                    <strong id="geo-metric-scale">{{ seo_info.question_count }} câu · {{ seo_info.recommended_minutes }} phút</strong>
+                </div>
+                <div class="geo-metric-pill">
+                    <span>Ngôn ngữ &amp; Định dạng</span>
+                    <strong>{{ seo_info.lang_name }} · Khổ A4</strong>
+                </div>
+                <div class="geo-metric-pill">
+                    <span>Kỹ năng trọng tâm</span>
+                    <strong>{{ (seo_info.skills | default([])) | join(', ') }}</strong>
+                </div>
+                {% if seo_info.curriculum_basis %}
+                <div class="geo-metric-pill" style="grid-column: 1 / -1;">
+                    <span>Nguồn chuẩn hóa / Cập nhật</span>
+                    <strong>{{ seo_info.curriculum_basis }}</strong>
+                </div>
+                {% endif %}
+            </div>
+        </div>
+        {% endif %}
 
         <!-- THÔNG BÁO KHI BẬT SỬA CHỮ TRỰC TIẾP -->
         <div class="ta-edit-banner" x-show="liveEditMode" x-cloak>
@@ -148,28 +219,32 @@
 
 {% macro render_bottom_paper_dock(is_vip_clean, has_audio=True) -%}
 <div class="ta-bottom-dock no-print d-print-none" role="region" aria-label="Tác vụ hoàn tất dưới chân đề">
-    <div class="d-flex align-items-center gap-2 text-secondary fw-bold" style="font-size: 0.85rem;">
-        <span class="badge bg-green-lt text-green px-2 py-1"><i class="ti ti-check me-1"></i>Miễn phí trọn đời · Không bán phần mềm</span>
-        <span>Thao tác nhanh ngay tại đây:</span>
+    <div class="d-flex align-items-center gap-2 text-secondary fw-bold" style="font-size: 0.82rem;">
+        <span class="badge bg-green-lt text-green px-2 py-1 fw-bold"><i class="ti ti-shield-check me-1"></i>Miễn phí trọn đời · Không bán phần mềm</span>
     </div>
     <div class="ta-dock-actions">
+        <a href="https://t.me/+BDNeNnXS3uozNzI1" target="_blank" rel="noopener noreferrer"
+           class="btn btn-outline-info fw-bold" title="Góp ý hoặc đề xuất thêm đề mới qua Telegram">
+            <i class="ti ti-brand-telegram"></i><span>Góp ý</span>
+        </a>
         <button type="button" class="btn btn-outline-secondary" @click="shuffleNextCode()"
                 title="Đảo sang mã đề tiếp theo (101 -> 102 -> 103 -> 104)">
-            <i class="ti ti-arrows-shuffle"></i><span>Đổi Mã Đề Khác</span>
+            <i class="ti ti-arrows-shuffle"></i><span>Đổi đề khác</span>
         </button>
         {% if has_audio %}
         <button type="button" class="btn btn-outline-primary" onclick="PBTVoiceExport.prepare()"
                 title="Tạo âm thanh cho cả đề rồi lưu MP3 vào máy">
-            <i class="ti ti-headphones"></i><span>Tạo &amp; Lưu Voice</span>
+            <i class="ti ti-headphones"></i><span>Lưu Voice</span>
         </button>
         {% endif %}
-        <button type="button" class="btn btn-danger"
-                onclick="triggerSmartExportPDF({{ 'true' if is_vip_clean else 'false' }})">
-            <i class="ti ti-download"></i><span>Tải File PDF</span>
+        <button type="button" class="btn btn-outline-success"
+                onclick="window.triggerBatchExamPack && triggerBatchExamPack(10)"
+                title="Tạo &amp; tải nhanh 10 mã đề tương tự (101–110) kèm Bảng Đáp Án Tổng Hợp">
+            <i class="ti ti-files"></i><span>Bộ 10 đề PDF</span>
         </button>
         <button type="button" class="btn btn-primary px-3 shadow-sm"
-                onclick="triggerSmartPrint(Boolean(window.__IS_VIP_USER))">
-            <i class="ti ti-printer"></i><span>IN GIẤY A4 NGAY</span>
+                onclick="triggerSmartExportPDF({{ 'true' if is_vip_clean else 'false' }})">
+            <i class="ti ti-download"></i><span>Tải 1 đề PDF</span>
         </button>
     </div>
 </div>

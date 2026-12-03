@@ -1,0 +1,1322 @@
+{
+  "Hành Trang Tiền Tiểu Học (Chuẩn Bị Vào Lớp 1)|0|Chuyên đề 1: Nhận diện Bảng chữ cái Tiếng Việt, Nguyên âm & Dấu thanh": {
+    "tracing_pool": [
+      {
+        "word": "a ă â",
+        "phonetic": "",
+        "meaning_vi": "ba chữ cái đầu bảng",
+        "image_keyword": "apple"
+      },
+      {
+        "word": "o ô ơ",
+        "phonetic": "",
+        "meaning_vi": "nhóm chữ o, ô, ơ",
+        "image_keyword": "circle"
+      },
+      {
+        "word": "e ê i",
+        "phonetic": "",
+        "meaning_vi": "nhóm chữ e, ê, i",
+        "image_keyword": "book"
+      },
+      {
+        "word": "b c d đ",
+        "phonetic": "",
+        "meaning_vi": "nhóm phụ âm b, c, d, đ",
+        "image_keyword": "ball"
+      },
+      {
+        "word": "m n l h",
+        "phonetic": "",
+        "meaning_vi": "nhóm phụ âm m, n, l, h",
+        "image_keyword": "house"
+      },
+      {
+        "word": "sắc huyền hỏi ngã nặng",
+        "phonetic": "",
+        "meaning_vi": "các dấu thanh Tiếng Việt",
+        "image_keyword": "star"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Chữ 'ô' có đặc điểm gì trên đầu?",
+        "a": "Có đội một chiếc mũ nhọn (ˆ)."
+      },
+      {
+        "q": "Chữ 'ă' có đặc điểm gì trên đầu?",
+        "a": "Có dấu á cong như vầng trăng khuyết (˘)."
+      },
+      {
+        "q": "Chữ 'ơ' có đặc điểm gì bên phải?",
+        "a": "Có một chiếc râu nhỏ ở phía trên bên phải."
+      },
+      {
+        "q": "Chữ 'đ' khác chữ 'd' ở điểm nào?",
+        "a": "Có thêm một nét gạch ngang ở phần thân trên."
+      },
+      {
+        "q": "Tiếng 'cá' mang dấu thanh gì?",
+        "a": "Mang dấu sắc (´) đặt trên âm a."
+      },
+      {
+        "q": "Tiếng 'mẹ' mang dấu thanh gì?",
+        "a": "Mang dấu nặng (.) đặt dưới âm e."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Bảng chữ cái Tiếng Việt chuẩn có tất cả bao nhiêu chữ cái?",
+        "options": [
+          "29 chữ cái",
+          "24 chữ cái",
+          "26 chữ cái",
+          "30 chữ cái"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Bảng chữ cái Tiếng Việt gồm đúng 29 chữ cái từ a đến y."
+      },
+      {
+        "question_stem": "Từ 'con cá' bắt đầu bằng chữ cái nào?",
+        "options": [
+          "Chữ c",
+          "Chữ b",
+          "Chữ d",
+          "Chữ m"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Tiếng 'con' và 'cá' đều bắt đầu bằng phụ âm c."
+      },
+      {
+        "question_stem": "Từ 'bông hoa' có tiếng 'hoa' bắt đầu bằng chữ cái nào?",
+        "options": [
+          "Chữ h",
+          "Chữ k",
+          "Chữ l",
+          "Chữ n"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Tiếng 'hoa' bắt đầu bằng chữ cái h."
+      },
+      {
+        "question_stem": "Chữ cái nào dưới đây có đội chiếc mũ nhọn trên đầu?",
+        "options": [
+          "Chữ â",
+          "Chữ a",
+          "Chữ ă",
+          "Chữ o"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Trong nhóm a, ă, â thì chữ â có dấu mũ nhọn trên đầu."
+      },
+      {
+        "question_stem": "Tiếng 'bà' sử dụng dấu thanh nào trong Tiếng Việt?",
+        "options": [
+          "Dấu huyền (`)",
+          "Dấu sắc (´)",
+          "Dấu hỏi (?)",
+          "Dấu ngã (~)"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Tiếng 'bà' đánh vần là bờ-a-ba-huyền-bà, dùng dấu huyền."
+      },
+      {
+        "question_stem": "Trong các chữ cái sau, chữ cái nào đứng đầu tiên trong bảng chữ cái Tiếng Việt?",
+        "options": [
+          "Chữ a",
+          "Chữ b",
+          "Chữ c",
+          "Chữ đ"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chữ a là chữ cái đầu tiên trong bảng 29 chữ cái Tiếng Việt."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Thứ tự ba chữ cái đầu tiên trong bảng chữ cái Tiếng Việt là: a, ă, _________.",
+        "correct_word": "â",
+        "first_letter_hint": "â"
+      },
+      {
+        "sentence_with_blank": "Nhóm ba chữ cái tròn môi gồm: o, _________, ơ.",
+        "correct_word": "ô",
+        "first_letter_hint": "ô"
+      },
+      {
+        "sentence_with_blank": "Con _________ kêu 'meo meo' bắt đầu bằng chữ cái m.",
+        "correct_word": "mèo",
+        "first_letter_hint": "m"
+      },
+      {
+        "sentence_with_blank": "Quả _________ màu đỏ có tiếng bắt đầu bằng chữ c.",
+        "correct_word": "cà",
+        "first_letter_hint": "c"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "a / ă / â / b / c",
+        "correct_sentence": "a ă â b c"
+      },
+      {
+        "scrambled_text": "o / ô / ơ / e / ê",
+        "correct_sentence": "o ô ơ e ê"
+      },
+      {
+        "scrambled_text": "Bé / học / chữ / cái / .",
+        "correct_sentence": "Bé học chữ cái."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bé Na làm quen bảng chữ cái",
+        "passage_text": "Năm nay bé Na năm tuổi rưỡi, sắp vào học Lớp 1. Mỗi tối, mẹ dạy Na nhận biết các chữ cái a, ă, â và o, ô, ơ. Na thích nhất là chữ ô vì có chiếc mũ xinh xắn trên đầu.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Bé Na chuẩn bị vào học lớp mấy?",
+            "answer": "Bé Na chuẩn bị vào học Lớp 1."
+          },
+          {
+            "id": 2,
+            "question": "Vì sao bé Na thích chữ ô nhất?",
+            "answer": "Vì chữ ô có chiếc mũ xinh xắn trên đầu."
+          }
+        ]
+      }
+    ]
+  },
+  "Hành Trang Tiền Tiểu Học (Chuẩn Bị Vào Lớp 1)|0|Chuyên đề 2: Tập đánh vần, Ghép vần cơ bản & Luyện nét chữ đầu đời": {
+    "tracing_pool": [
+      {
+        "word": "ba bà bá",
+        "phonetic": "",
+        "meaning_vi": "tập đánh vần âm b",
+        "image_keyword": "father"
+      },
+      {
+        "word": "ca cà cá",
+        "phonetic": "",
+        "meaning_vi": "tập đánh vần âm c",
+        "image_keyword": "fish"
+      },
+      {
+        "word": "mẹ bé bà",
+        "phonetic": "",
+        "meaning_vi": "người thân của bé",
+        "image_keyword": "family"
+      },
+      {
+        "word": "cô giáo",
+        "phonetic": "",
+        "meaning_vi": "người dạy bé ở trường",
+        "image_keyword": "teacher"
+      },
+      {
+        "word": "nét cong kín",
+        "phonetic": "",
+        "meaning_vi": "nét viết chữ o, ô, ơ, a",
+        "image_keyword": "pencil"
+      },
+      {
+        "word": "nét khuyết trên",
+        "phonetic": "",
+        "meaning_vi": "nét viết chữ l, b, h, k",
+        "image_keyword": "pen"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Đánh vần: bờ - a - ba - sắc",
+        "a": "bá"
+      },
+      {
+        "q": "Đánh vần: cờ - a - ca - sắc",
+        "a": "cá"
+      },
+      {
+        "q": "Đánh vần: mờ - e - me - nặng",
+        "a": "mẹ"
+      },
+      {
+        "q": "Đánh vần: bờ - ô - bô - sắc",
+        "a": "bố"
+      },
+      {
+        "q": "Chữ 'o' được viết bằng nét cơ bản nào?",
+        "a": "Một nét cong kín."
+      },
+      {
+        "q": "Chữ 'l' và chữ 'h' đều có nét cơ bản nào?",
+        "a": "Nét khuyết trên."
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Khi ghép phụ âm 'b' với nguyên âm 'e' và thêm dấu sắc (´), bé được tiếng gì?",
+        "options": [
+          "bé",
+          "bè",
+          "bẻ",
+          "bẹ"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "bờ - e - be - sắc - bé."
+      },
+      {
+        "question_stem": "Khi ghép phụ âm 'c' với nguyên âm 'ô', bé đọc thành tiếng gì?",
+        "options": [
+          "cô",
+          "co",
+          "cơ",
+          "ca"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "cờ - ô - cô."
+      },
+      {
+        "question_stem": "Khi ngồi tập tô và tập viết, tư thế nào dưới đây là ĐÚNG?",
+        "options": [
+          "Lưng thẳng, ngực không tì vào bàn, mắt cách vở 25–30 cm",
+          "Cúi sát mắt xuống mặt bàn để nhìn cho rõ",
+          "Nằm dài trên bàn để tô chữ",
+          "Cầm bút bằng cả năm ngón tay nắm chặt"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Tư thế ngồi viết chuẩn: lưng thẳng, không tì ngực vào bàn, mắt cách vở 25–30 cm, cầm bút bằng 3 ngón tay."
+      },
+      {
+        "question_stem": "Cầm bút đúng cách khi tập viết là cầm bằng mấy ngón tay?",
+        "options": [
+          "3 ngón tay (ngón cái, ngón trỏ, ngón giữa)",
+          "2 ngón tay",
+          "4 ngón tay",
+          "Nắm cả bàn tay"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Quy tắc cầm bút chuẩn ở Lớp 1 là cầm bằng 3 ngón: ngón cái, ngón trỏ và tựa trên ngón giữa."
+      },
+      {
+        "question_stem": "Nét chữ tròn khép kín dùng để viết chữ 'o' được gọi là nét gì?",
+        "options": [
+          "Nét cong kín",
+          "Nét sổ thẳng",
+          "Nét ngang",
+          "Nét móc ngược"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chữ o được tạo bởi 1 nét cong kín."
+      },
+      {
+        "question_stem": "Ghép tiếng 'cá' với tiếng 'cờ' ta được từ gì?",
+        "options": [
+          "cá cờ",
+          "cà cơ",
+          "ca co",
+          "cô ca"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Ghép hai tiếng 'cá' và 'cờ' thành từ 'cá cờ'."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Đánh vần: bờ - a - ba - huyền - _________.",
+        "correct_word": "bà",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "Đánh vần: cờ - o - co - hỏi - _________.",
+        "correct_word": "cỏ",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "Đánh vần: lờ - a - la - sắc - _________.",
+        "correct_word": "lá",
+        "first_letter_hint": "l"
+      },
+      {
+        "sentence_with_blank": "Khi viết chữ, bé cầm bút bằng tay phải, mắt cách vở khoảng 25 đến 30 _________.",
+        "correct_word": "cm",
+        "first_letter_hint": "c"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "Bé / yêu / bố / mẹ / .",
+        "correct_sentence": "Bé yêu bố mẹ."
+      },
+      {
+        "scrambled_text": "Bà / cho / bé / quả / na / .",
+        "correct_sentence": "Bà cho bé quả na."
+      },
+      {
+        "scrambled_text": "Cô / dạy / bé / tập / tô / .",
+        "correct_sentence": "Cô dạy bé tập tô."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bé Bi tập đánh vần và tô chữ",
+        "passage_text": "Bé Bi ngồi ngay ngắn bên bàn học. Bi cầm bút bằng ba ngón tay và tô thật cẩn thận các nét cong kín, nét sổ thẳng. Hôm nay Bi đã tự đánh vần được các tiếng: ba, bà, mẹ, cá, cỏ.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Bé Bi cầm bút bằng mấy ngón tay?",
+            "answer": "Bé Bi cầm bút bằng ba ngón tay."
+          },
+          {
+            "id": 2,
+            "question": "Hôm nay bé Bi đã tự đánh vần được những tiếng nào?",
+            "answer": "Bi đánh vần được các tiếng: ba, bà, mẹ, cá, cỏ."
+          }
+        ]
+      }
+    ]
+  },
+  "Hành Trang Tiền Tiểu Học (Chuẩn Bị Vào Lớp 1)|0|Chuyên đề 3: Làm quen Chữ số 0–10, Đếm số lượng, So sánh & Cộng trừ phạm vi 10": {
+    "tracing_pool": [
+      {
+        "word": "0 1 2 3 4 5",
+        "phonetic": "",
+        "meaning_vi": "các chữ số từ 0 đến 5",
+        "image_keyword": "five"
+      },
+      {
+        "word": "6 7 8 9 10",
+        "phonetic": "",
+        "meaning_vi": "các chữ số từ 6 đến 10",
+        "image_keyword": "ten"
+      },
+      {
+        "word": "> < =",
+        "phonetic": "",
+        "meaning_vi": "lớn hơn, bé hơn, bằng nhau",
+        "image_keyword": "math"
+      },
+      {
+        "word": "2 + 3 = 5",
+        "phonetic": "",
+        "meaning_vi": "hai cộng ba bằng năm",
+        "image_keyword": "plus"
+      },
+      {
+        "word": "6 - 2 = 4",
+        "phonetic": "",
+        "meaning_vi": "sáu trừ hai bằng bốn",
+        "image_keyword": "minus"
+      },
+      {
+        "word": "5 + 5 = 10",
+        "phonetic": "",
+        "meaning_vi": "năm cộng năm bằng mười",
+        "image_keyword": "ten"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "2 + 3 = ?",
+        "a": "5"
+      },
+      {
+        "q": "4 + 4 = ?",
+        "a": "8"
+      },
+      {
+        "q": "9 - 3 = ?",
+        "a": "6"
+      },
+      {
+        "q": "10 - 3 = ?",
+        "a": "7"
+      },
+      {
+        "q": "Số liền sau của số 8 là số mấy?",
+        "a": "9"
+      },
+      {
+        "q": "Số liền trước của số 5 là số mấy?",
+        "a": "4"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Bàn tay phải của bé có tất cả mấy ngón tay?",
+        "options": [
+          "5 ngón tay",
+          "4 ngón tay",
+          "6 ngón tay",
+          "10 ngón tay"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Mỗi bàn tay có 5 ngón tay; cả hai bàn tay mới là 10 ngón."
+      },
+      {
+        "question_stem": "Trong các số: 3, 9, 1, 7, số nào là số LỚN NHẤT?",
+        "options": [
+          "9",
+          "7",
+          "3",
+          "1"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "So sánh các số trong phạm vi 10: 1 < 3 < 7 < 9, vậy 9 là số lớn nhất."
+      },
+      {
+        "question_stem": "Trong các số: 8, 2, 5, 0, số nào là số BÉ NHẤT?",
+        "options": [
+          "0",
+          "2",
+          "5",
+          "8"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Số 0 là số tự nhiên bé nhất trong dãy số từ 0 đến 10."
+      },
+      {
+        "question_stem": "Điền dấu thích hợp vào chỗ chấm: 7 ... 4",
+        "options": [
+          ">",
+          "<",
+          "=",
+          "+"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Vì 7 lớn hơn 4 nên ta điền dấu > (7 > 4)."
+      },
+      {
+        "question_stem": "Bé Mai có 3 quả táo, mẹ cho thêm 4 quả táo nữa. Hỏi bé Mai có tất cả mấy quả táo?",
+        "options": [
+          "7 quả táo",
+          "6 quả táo",
+          "8 quả táo",
+          "5 quả táo"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Thực hiện phép cộng: 3 + 4 = 7 (quả táo)."
+      },
+      {
+        "question_stem": "Trên cành cây có 8 con chim, sau đó 3 con chim bay đi. Hỏi trên cành còn lại mấy con chim?",
+        "options": [
+          "5 con chim",
+          "4 con chim",
+          "6 con chim",
+          "7 con chim"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Thực hiện phép trừ: 8 - 3 = 5 (con chim)."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Tính nhẩm: 3 + 5 = _________.",
+        "correct_word": "8",
+        "first_letter_hint": "8"
+      },
+      {
+        "sentence_with_blank": "Tính nhẩm: 10 - 6 = _________.",
+        "correct_word": "4",
+        "first_letter_hint": "4"
+      },
+      {
+        "sentence_with_blank": "Điền số còn thiếu vào dãy số: 1, 2, 3, 4, _________, 6, 7.",
+        "correct_word": "5",
+        "first_letter_hint": "5"
+      },
+      {
+        "sentence_with_blank": "Số liền sau của số 9 là số _________.",
+        "correct_word": "10",
+        "first_letter_hint": "1"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "5 / 1 / 3 / 2 / 4 (Sắp xếp từ bé đến lớn)",
+        "correct_sentence": "1 2 3 4 5"
+      },
+      {
+        "scrambled_text": "6 / 10 / 8 / 9 / 7 (Sắp xếp từ bé đến lớn)",
+        "correct_sentence": "6 7 8 9 10"
+      },
+      {
+        "scrambled_text": "4 / + / 3 / = / 7",
+        "correct_sentence": "4 + 3 = 7"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Giỏ kẹo của bé An",
+        "passage_text": "Bé An có 4 chiếc kẹo dâu và 5 chiếc kẹo cam trong giỏ. An biếu bà 2 chiếc kẹo. Bà khen An vừa ngoan ngoãn vừa biết đếm số rất giỏi.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Lúc đầu bé An có tất cả bao nhiêu chiếc kẹo dâu và kẹo cam?",
+            "answer": "4 + 5 = 9 (chiếc kẹo)."
+          },
+          {
+            "id": 2,
+            "question": "Sau khi biếu bà 2 chiếc kẹo, bé An còn lại mấy chiếc kẹo?",
+            "answer": "9 - 2 = 7 (chiếc kẹo)."
+          }
+        ]
+      }
+    ]
+  },
+  "Hành Trang Tiền Tiểu Học (Chuẩn Bị Vào Lớp 1)|0|Chuyên đề 4: Tư duy Logic, Nhận biết Hình học phẳng & Định hướng Không gian": {
+    "tracing_pool": [
+      {
+        "word": "hình tròn",
+        "phonetic": "",
+        "meaning_vi": "tròn như mặt trăng, bánh xe",
+        "image_keyword": "circle"
+      },
+      {
+        "word": "hình vuông",
+        "phonetic": "",
+        "meaning_vi": "như chiếc bánh chưng, viên gạch",
+        "image_keyword": "square"
+      },
+      {
+        "word": "hình tam giác",
+        "phonetic": "",
+        "meaning_vi": "như chiếc khăn quàng, mái nhà",
+        "image_keyword": "triangle"
+      },
+      {
+        "word": "hình chữ nhật",
+        "phonetic": "",
+        "meaning_vi": "như cánh cửa, quyển vở",
+        "image_keyword": "rectangle"
+      },
+      {
+        "word": "trái - phải",
+        "phonetic": "",
+        "meaning_vi": "phân biệt tay trái và tay phải",
+        "image_keyword": "hand"
+      },
+      {
+        "word": "trên - dưới",
+        "phonetic": "",
+        "meaning_vi": "phía trên cao và phía dưới thấp",
+        "image_keyword": "up"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Hình có 3 cạnh và 3 góc nhọn là hình gì?",
+        "a": "Hình tam giác"
+      },
+      {
+        "q": "Hình có 4 cạnh dài bằng nhau và 4 góc vuông là hình gì?",
+        "a": "Hình vuông"
+      },
+      {
+        "q": "Hình lăn tròn được và không có góc nào là hình gì?",
+        "a": "Hình tròn"
+      },
+      {
+        "q": "Bánh xe đạp và mặt đồng hồ treo tường thường có dạng hình gì?",
+        "a": "Dạng hình tròn"
+      },
+      {
+        "q": "Khi qua đường cùng bố mẹ, đèn tín hiệu màu gì báo hiệu được phép đi?",
+        "a": "Đèn màu xanh"
+      },
+      {
+        "q": "Khi gặp đèn giao thông màu đỏ, các phương tiện phải làm gì?",
+        "a": "Phải dừng lại trước vạch kẻ"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Chiếc bánh chưng ngày Tết thường có dạng hình gì?",
+        "options": [
+          "Hình vuông",
+          "Hình tròn",
+          "Hình tam giác",
+          "Hình ngôi sao"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Bánh chưng truyền thống có 4 cạnh bằng nhau là dạng hình vuông."
+      },
+      {
+        "question_stem": "Hình tam giác có tất cả mấy cạnh?",
+        "options": [
+          "3 cạnh",
+          "4 cạnh",
+          "2 cạnh",
+          "5 cạnh"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'Tam' nghĩa là ba: hình tam giác có 3 cạnh và 3 góc."
+      },
+      {
+        "question_stem": "Tìm số tiếp theo đúng quy luật của dãy số chẵn: 2, 4, 6, 8, ...",
+        "options": [
+          "10",
+          "9",
+          "7",
+          "11"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Dãy số đếm thêm 2 đơn vị: 2, 4, 6, 8, 10."
+      },
+      {
+        "question_stem": "Tìm hình tiếp theo đúng quy luật lặp lại: Tròn – Vuông – Tròn – Vuông – Tròn – ...",
+        "options": [
+          "Vuông",
+          "Tròn",
+          "Tam giác",
+          "Ngôi sao"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Quy luật xen kẽ Tròn rồi đến Vuông, nên sau hình Tròn là hình Vuông."
+      },
+      {
+        "question_stem": "Con cá sống ở đâu?",
+        "options": [
+          "Dưới nước",
+          "Trên ngọn cây",
+          "Trên bầu trời",
+          "Trong tổ chim"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cá thở bằng mang và bơi dưới nước."
+      },
+      {
+        "question_stem": "Một tuần lễ có tất cả bao nhiêu ngày?",
+        "options": [
+          "7 ngày",
+          "5 ngày",
+          "6 ngày",
+          "10 ngày"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Một tuần có 7 ngày: từ Thứ Hai đến Chủ Nhật."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Hình có 4 cạnh bằng nhau gọi là hình _________.",
+        "correct_word": "vuông",
+        "first_letter_hint": "v"
+      },
+      {
+        "sentence_with_blank": "Ông mặt trời mọc vào buổi sáng và lặn vào buổi _________.",
+        "correct_word": "chiều",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "Con chim bay ở phía _________ bầu trời.",
+        "correct_word": "trên",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "Khi cô giáo giảng bài trên lớp, bé phải chăm chú lắng _________.",
+        "correct_word": "nghe",
+        "first_letter_hint": "n"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "2 / 4 / 6 / 8 / 10 (Sắp xếp tăng dần)",
+        "correct_sentence": "2 4 6 8 10"
+      },
+      {
+        "scrambled_text": "1 / 3 / 5 / 7 / 9 (Sắp xếp tăng dần)",
+        "correct_sentence": "1 3 5 7 9"
+      },
+      {
+        "scrambled_text": "Bé / chuẩn / bị / vào / Lớp / 1 / .",
+        "correct_sentence": "Bé chuẩn bị vào Lớp 1."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Góc học tập của bé Minh",
+        "passage_text": "Trên mặt bàn hình chữ nhật của bé Minh có một hộp bút ở bên phải và một chồng sách ở bên trái. Phía trên tường có treo một chiếc đồng hồ hình tròn. Minh luôn sắp xếp góc học tập gọn gàng để chuẩn bị vào Lớp 1.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Hộp bút của bé Minh đặt ở bên nào của mặt bàn?",
+            "answer": "Hộp bút đặt ở bên phải mặt bàn."
+          },
+          {
+            "id": 2,
+            "question": "Chiếc đồng hồ treo trên tường có dạng hình gì?",
+            "answer": "Chiếc đồng hồ có dạng hình tròn."
+          }
+        ]
+      }
+    ]
+  },
+  "Hành Trang Tiền Tiểu Học (Chuẩn Bị Vào Lớp 1)|0|Chuyên đề 5: Làm quen chữ cái (Chữ nét tròn, nét móc & Âm vần đầu)": {
+    "tracing_pool": [
+      {
+        "word": "Chữ o, ô, ơ",
+        "phonetic": "",
+        "meaning_vi": "Nhóm chữ có nét cong kín",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Chữ a, ă, â",
+        "phonetic": "",
+        "meaning_vi": "Nét cong kín kèm nét móc ngược",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Dấu sắc (´)",
+        "phonetic": "",
+        "meaning_vi": "Đọc đi lên như tiếng 'cá'",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Dấu huyền (`)",
+        "phonetic": "",
+        "meaning_vi": "Đọc đi xuống như tiếng 'bà'",
+        "image_keyword": "book"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Chữ a",
+        "a": "cái ca, quả na"
+      },
+      {
+        "q": "Chữ b",
+        "a": "con bò, bà ngoại"
+      },
+      {
+        "q": "Chữ c",
+        "a": "con cá, cái cốc"
+      },
+      {
+        "q": "Chữ m",
+        "a": "mẹ hiền, con mèo"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Chữ cái nào có hình dáng tròn như quả bóng?",
+        "options": [
+          "Chữ o",
+          "Chữ l",
+          "Chữ t",
+          "Chữ i"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chữ o có nét cong kín tròn."
+      },
+      {
+        "question_stem": "Tiếng 'bà' mang dấu thanh gì?",
+        "options": [
+          "Dấu huyền",
+          "Dấu sắc",
+          "Dấu hỏi",
+          "Dấu nặng"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Dấu huyền đặt trên chữ a."
+      },
+      {
+        "question_stem": "Trong từ 'quả cam', tiếng nào bắt đầu bằng chữ c?",
+        "options": [
+          "cam",
+          "quả",
+          "không có",
+          "cả hai"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Tiếng 'cam' bắt đầu bằng c."
+      },
+      {
+        "question_stem": "Chữ nào có thêm chiếc mũ nhọn ở trên?",
+        "options": [
+          "Chữ â",
+          "Chữ a",
+          "Chữ e",
+          "Chữ u"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chữ â có dấu mũ ở trên."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Chữ ô có nét cong kín và dấu _________ ở trên.",
+        "correct_word": "mũ",
+        "first_letter_hint": "m"
+      },
+      {
+        "sentence_with_blank": "Con _________ kêu meo meo.",
+        "correct_word": "mèo",
+        "first_letter_hint": "m"
+      },
+      {
+        "sentence_with_blank": "Quả _________ có màu đỏ.",
+        "correct_word": "táo",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "Bé chào _________ mỗi sáng.",
+        "correct_word": "bà",
+        "first_letter_hint": "b"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "bà / Bé / chào / .",
+        "correct_sentence": "Bé chào bà."
+      },
+      {
+        "scrambled_text": "ăn / Mèo / cá / .",
+        "correct_sentence": "Mèo ăn cá."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Làm quen chữ cái cùng bé",
+        "passage_text": "Sáng chủ nhật, bé Na cầm bút chì tập tô chữ o, chữ a và đánh vần cùng bà ngoại.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Bé Na tập tô những chữ cái nào?",
+            "answer": "Chữ o và chữ a."
+          },
+          {
+            "id": 2,
+            "question": "Bé Na đánh vần cùng ai?",
+            "answer": "Cùng bà ngoại."
+          }
+        ]
+      }
+    ]
+  },
+  "Hành Trang Tiền Tiểu Học (Chuẩn Bị Vào Lớp 1)|0|Chuyên đề 6: Tập đếm 1–10 & Tách gộp số chuẩn bị vào Lớp 1": {
+    "tracing_pool": [
+      {
+        "word": "Số 5",
+        "phonetic": "",
+        "meaning_vi": "Bằng số ngón trên một bàn tay",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Số 10",
+        "phonetic": "",
+        "meaning_vi": "Bằng số ngón của cả hai bàn tay",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Gộp 2 và 3",
+        "phonetic": "",
+        "meaning_vi": "Được 5",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Tách 6 gồm",
+        "phonetic": "",
+        "meaning_vi": "Gồm 4 và 2 (hoặc 3 và 3)",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Một bàn tay có",
+        "a": "5 ngón tay"
+      },
+      {
+        "q": "Hai bàn tay có",
+        "a": "10 ngón tay"
+      },
+      {
+        "q": "Con gà có",
+        "a": "2 chân"
+      },
+      {
+        "q": "Con mèo có",
+        "a": "4 chân"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Bé có 3 quả bóng, thêm 2 quả bóng nữa. Bé có tất cả:",
+        "options": [
+          "5 quả bóng",
+          "4 quả bóng",
+          "6 quả bóng",
+          "1 quả bóng"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "3 gộp 2 được 5."
+      },
+      {
+        "question_stem": "Số liền sau của số 7 khi đếm 1 đến 10 là:",
+        "options": [
+          "8",
+          "6",
+          "9",
+          "5"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "6, 7, 8."
+      },
+      {
+        "question_stem": "Trong các số 4, 9, 2, 6, số lớn nhất là:",
+        "options": [
+          "9",
+          "6",
+          "4",
+          "2"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "9 lớn nhất."
+      },
+      {
+        "question_stem": "Có 6 cái kẹo, tách 4 cái cho bạn. Còn lại mấy cái?",
+        "options": [
+          "2 cái kẹo",
+          "3 cái kẹo",
+          "4 cái kẹo",
+          "1 cái kẹo"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "6 tách 4 còn 2."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Một tuần lễ bé nghỉ thứ Bảy và Chủ _________.",
+        "correct_word": "Nhật",
+        "first_letter_hint": "N"
+      },
+      {
+        "sentence_with_blank": "Hai bàn tay có tất cả _________ ngón tay.",
+        "correct_word": "10",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Số đứng giữa 4 và 6 là số _________.",
+        "correct_word": "5",
+        "first_letter_hint": "5"
+      },
+      {
+        "sentence_with_blank": "Gộp 4 và 3 ta được số _________.",
+        "correct_word": "7",
+        "first_letter_hint": "7"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "có / Bàn tay / năm ngón / .",
+        "correct_sentence": "Bàn tay có năm ngón."
+      },
+      {
+        "scrambled_text": "tròn / Mặt trời / xoe / .",
+        "correct_sentence": "Mặt trời tròn xoe."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Đếm quả trong giỏ",
+        "passage_text": "Trên bàn có 4 quả táo đỏ và 5 quả chuối vàng. Bé giúp mẹ đếm số quả vào giỏ.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Có mấy quả táo đỏ trên bàn?",
+            "answer": "4 quả táo đỏ."
+          },
+          {
+            "id": 2,
+            "question": "Có tất cả bao nhiêu quả táo và chuối?",
+            "answer": "9 quả."
+          }
+        ]
+      }
+    ]
+  },
+  "Hành Trang Tiền Tiểu Học (Chuẩn Bị Vào Lớp 1)|0|Chuyên đề 7: Hình khối (Vuông, Tròn, Tam giác, Chữ nhật) & Màu sắc": {
+    "tracing_pool": [
+      {
+        "word": "Hình tròn",
+        "phonetic": "",
+        "meaning_vi": "Không có góc nhọn, lăn được",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Hình vuông",
+        "phonetic": "",
+        "meaning_vi": "Có 4 cạnh dài bằng nhau",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Hình tam giác",
+        "phonetic": "",
+        "meaning_vi": "Có 3 cạnh giống mái nhà",
+        "image_keyword": "book"
+      },
+      {
+        "word": "3 màu cơ bản",
+        "phonetic": "",
+        "meaning_vi": "Đỏ, vàng, xanh dương",
+        "image_keyword": "book"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Mặt đồng hồ treo tường",
+        "a": "Hình tròn"
+      },
+      {
+        "q": "Mái ngói chữ A",
+        "a": "Hình tam giác"
+      },
+      {
+        "q": "Chiếc khăn tay",
+        "a": "Hình vuông"
+      },
+      {
+        "q": "Trang vở ô ly",
+        "a": "Hình chữ nhật"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Hình nào có 3 cạnh nhọn?",
+        "options": [
+          "Hình tam giác",
+          "Hình tròn",
+          "Hình vuông",
+          "Hình bầu dục"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Tam giác có 3 cạnh."
+      },
+      {
+        "question_stem": "Quả dưa hấu chín ruột thường có màu gì?",
+        "options": [
+          "Màu đỏ",
+          "Màu tím",
+          "Màu xanh dương",
+          "Màu đen"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Ruột dưa hấu màu đỏ."
+      },
+      {
+        "question_stem": "Pha màu đỏ với màu vàng ta được màu gì?",
+        "options": [
+          "Màu cam",
+          "Màu xanh lá",
+          "Màu đen",
+          "Màu trắng"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Đỏ + vàng = cam."
+      },
+      {
+        "question_stem": "Lá cây xanh tươi thường có màu gì?",
+        "options": [
+          "Màu xanh lá",
+          "Màu hồng",
+          "Màu nâu",
+          "Màu cam"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Lá cây màu xanh lá."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Hình vuông có bốn _________ bằng nhau.",
+        "correct_word": "cạnh",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "Ông mặt trời tỏa nắng màu _________.",
+        "correct_word": "vàng",
+        "first_letter_hint": "v"
+      },
+      {
+        "sentence_with_blank": "Bầu trời ban ngày có màu _________ dương.",
+        "correct_word": "xanh",
+        "first_letter_hint": "x"
+      },
+      {
+        "sentence_with_blank": "Bánh xe đạp có dạng hình _________.",
+        "correct_word": "tròn",
+        "first_letter_hint": "t"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "có / Lá cây / xanh lá / màu / .",
+        "correct_sentence": "Lá cây có màu xanh lá."
+      },
+      {
+        "scrambled_text": "ba cạnh / có / Hình tam giác / .",
+        "correct_sentence": "Hình tam giác có ba cạnh."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Xếp hình khối màu",
+        "passage_text": "Bé Bi dùng khối tam giác màu đỏ làm mái nhà và khối vuông màu vàng làm bức tường.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Bé Bi dùng hình gì làm mái nhà?",
+            "answer": "Hình tam giác màu đỏ."
+          },
+          {
+            "id": 2,
+            "question": "Bức tường ngôi nhà là khối hình gì?",
+            "answer": "Hình vuông màu vàng."
+          }
+        ]
+      }
+    ]
+  },
+  "Hành Trang Tiền Tiểu Học (Chuẩn Bị Vào Lớp 1)|0|Chuyên đề 8: So sánh nhiều hơn/ít hơn, Trái–Phải & Kỹ năng vào Lớp 1": {
+    "tracing_pool": [
+      {
+        "word": "Tay phải",
+        "phonetic": "",
+        "meaning_vi": "Tay bé thường cầm bút viết",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Nhiều hơn / Ít hơn",
+        "phonetic": "",
+        "meaning_vi": "Ghép đôi 1–1 để nhận biết",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Tư thế ngồi học",
+        "phonetic": "",
+        "meaning_vi": "Lưng thẳng, mắt cách vở 25–30 cm",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Chuẩn bị cặp sách",
+        "phonetic": "",
+        "meaning_vi": "Xếp vở, bút chì, tẩy gọn gàng",
+        "image_keyword": "book"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Bên phải",
+        "a": "ngược hướng với bên trái"
+      },
+      {
+        "q": "Phía trên",
+        "a": "ngược hướng với phía dưới"
+      },
+      {
+        "q": "Cao hơn",
+        "a": "như hươu cao cổ so với thỏ"
+      },
+      {
+        "q": "Ngắn hơn",
+        "a": "như bút chì dùng lâu so với bút mới"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Con vật nào có cái cổ cao hơn con thỏ?",
+        "options": [
+          "Hươu cao cổ",
+          "Con chuột",
+          "Con kiến",
+          "Con rùa"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hươu cao cổ cao hơn hẳn."
+      },
+      {
+        "question_stem": "Bé thường cầm bút viết bằng tay nào?",
+        "options": [
+          "Tay phải",
+          "Cả hai chân",
+          "Không dùng tay",
+          "Khuỷu tay"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Phần lớn học sinh viết tay phải."
+      },
+      {
+        "question_stem": "Khi vào lớp học, nghe tiếng trống báo hiệu em cần:",
+        "options": [
+          "Ngồi ngay ngắn vào bàn học",
+          "Chạy ra ngoài sân",
+          "Nói chuyện thật to",
+          "Nằm ngủ trên ghế"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Ngồi ngay ngắn chuẩn bị học."
+      },
+      {
+        "question_stem": "Để bảo vệ mắt khi tô chữ, đầu bé cần:",
+        "options": [
+          "Giữ thẳng lưng, không cúi sát mặt bàn",
+          "Cúi sát mặt xuống giấy",
+          "Tắt hết đèn trong phòng",
+          "Vừa nằm vừa tô"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Ngồi thẳng lưng giúp không cận thị."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Ngược với bên trái là bên _________.",
+        "correct_word": "phải",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "Vào lớp học em chào hỏi _________ giáo.",
+        "correct_word": "cô",
+        "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "Chiếc bút chì bỏ trong hộp _________.",
+        "correct_word": "bút",
+        "first_letter_hint": "b"
+      },
+      {
+        "sentence_with_blank": "Khi muốn phát biểu em giơ _________.",
+        "correct_word": "tay",
+        "first_letter_hint": "t"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "học tập / Chuẩn bị / gọn gàng / đồ dùng / .",
+        "correct_sentence": "Chuẩn bị đồ dùng học tập gọn gàng."
+      },
+      {
+        "scrambled_text": "thẳng lưng / Ngồi / khi viết bài / bé nhớ / .",
+        "correct_sentence": "Bé nhớ ngồi thẳng lưng khi viết bài."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Hành trang vào Lớp 1",
+        "passage_text": "Tối Chủ nhật, bé tự xếp sách vở, gọt hai chiếc bút chì và đặt hộp bút ngay ngắn vào ba lô.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Bé tự xếp những gì vào ba lô?",
+            "answer": "Sách vở, hai chiếc bút chì và hộp bút."
+          },
+          {
+            "id": 2,
+            "question": "Việc làm đó cho thấy bé là người thế nào?",
+            "answer": "Tự lập và gọn gàng trước khi vào Lớp 1."
+          }
+        ]
+      }
+    ]
+  }
+}

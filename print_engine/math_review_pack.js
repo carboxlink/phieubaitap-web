@@ -167,7 +167,7 @@
         const b5Nums = _distinctInts(r, 4, g === 1 ? 1 : 10 * g, g === 1 ? 15 : 25 * g), b5Max = r() < 0.5;
         const b5Ans = b5Max ? Math.max(...b5Nums) : Math.min(...b5Nums);
 
-        body.querySelectorAll(":scope > .ws-section, :scope > .ex-mr-frame").forEach(el => el.remove());
+        body.querySelectorAll(":scope > .ws-section, :scope > .ex-mr-frame, :scope > .ws-score-strip").forEach(el => el.remove());
         const frame = document.createElement("div");
         frame.className = "ex-mr-frame";
         frame.innerHTML = `

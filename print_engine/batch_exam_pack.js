@@ -6,7 +6,12 @@
 (function () {
     "use strict";
 
-    const CODES = ["101", "102", "103", "104"];
+    let _pendingBatchCount = 4;
+
+    function _codesFor(n) {
+        const cnt = Math.max(2, Math.min(10, Number(n) || 4));
+        return Array.from({ length: cnt }, function (_, i) { return String(101 + i); });
+    }
 
     function _esc(s) {
         return String(s ?? "").replace(/[&<>"]/g, function (c) {
@@ -45,57 +50,61 @@
         document.querySelectorAll("#a4-sheets-wrapper > .batch-pack-sheet").forEach(function (el) {
             el.remove();
         });
-        document.body.classList.remove("is-batch-pack-printing");
+        document.body.classList.remove("is-batch-pack-printing", "is-exporting-pdf", "is-printing-now");
+        if (window.PBTGuard && typeof window.PBTGuard.revokePrint === "function") {
+            window.PBTGuard.revokePrint();
+        }
         if (typeof window.scaleA4ForMobile === "function") {
             setTimeout(window.scaleA4ForMobile, 50);
         }
     }
 
-    function buildMasterKeySheet(ansByCode, titleText, fontClass, fontScale) {
+    function buildMasterKeySheet(ansByCode, codes, titleText, fontClass, fontScale) {
         const sec = document.createElement("section");
         sec.className = "sheet padding-10mm batch-pack-sheet " + (fontClass || "text-sheet-normal");
         sec.style.setProperty("--sheet-font-scale", fontScale || "1");
-        const baseList = ansByCode["101"] || [];
+        const baseList = ansByCode[codes[0]] || [];
+        const compact = codes.length > 4;
         let rowsHtml = "";
         baseList.forEach(function (row, idx) {
             const qLabel = row.num || String(idx + 1);
-            const c101 = (ansByCode["101"][idx] || {}).ans || "";
-            const c102 = (ansByCode["102"][idx] || {}).ans || "";
-            const c103 = (ansByCode["103"][idx] || {}).ans || "";
-            const c104 = (ansByCode["104"][idx] || {}).ans || "";
-            rowsHtml +=
-                "<tr>" +
-                `<td style="font-weight:700;text-align:center;">${_esc(qLabel)}</td>` +
-                `<td>${_esc(c101)}</td><td>${_esc(c102)}</td><td>${_esc(c103)}</td><td>${_esc(c104)}</td>` +
-                "</tr>";
+            const cells = codes.map(function (c) {
+                return `<td>${_esc(((ansByCode[c] || [])[idx] || {}).ans || "")}</td>`;
+            }).join("");
+            rowsHtml += `<tr><td style="font-weight:700;text-align:center;">${_esc(qLabel)}</td>${cells}</tr>`;
         });
+        const headCols = codes.map(function (c) {
+            return `<th>${compact ? _esc(c) : "Mã " + _esc(c)}</th>`;
+        }).join("");
+        const tableStyle = compact ? ' style="font-size:10px;"' : "";
 
         sec.innerHTML =
             '<div class="a4-body">' +
             '  <header class="ws-header">' +
             "    <div>" +
-            '      <div class="ws-title">BẢNG ĐÁP ÁN TỔNG HỢP 4 MÃ ĐỀ (101 · 102 · 103 · 104)</div>' +
+            `      <div class="ws-title">BẢNG ĐÁP ÁN TỔNG HỢP ${codes.length} MÃ ĐỀ (${codes[0]} – ${codes[codes.length - 1]})</div>` +
             `      <div style="font-size:12px;font-weight:600;">Đề: ${_esc(titleText)} — Dành cho Giáo viên chấm nhanh</div>` +
             "    </div>" +
-            '    <div class="ws-code-badge">4 MÃ ĐỀ</div>' +
+            `    <div class="ws-code-badge">${codes.length} MÃ ĐỀ</div>` +
             "  </header>" +
-            '  <table class="batch-master-key-table">' +
-            "    <thead><tr><th style='width:12%;'>Câu</th><th>Mã 101</th><th>Mã 102</th><th>Mã 103</th><th>Mã 104</th></tr></thead>" +
+            `  <table class="batch-master-key-table"${tableStyle}>` +
+            `    <thead><tr><th style="width:10%;">Câu</th>${headCols}</tr></thead>` +
             `    <tbody>${rowsHtml}</tbody>` +
             "  </table>" +
             "</div>";
         return sec;
     }
 
-    function triggerBatchExamPack() {
+    function triggerBatchExamPack(count) {
+        _pendingBatchCount = (Number(count) === 10) ? 10 : 4;
         if (typeof window.triggerSmartPrint === "function") {
             window.triggerSmartPrint(true, "batch");
             return;
         }
-        printBatchExamPackNow();
+        printBatchExamPackNow(_pendingBatchCount);
     }
 
-    function printBatchExamPackNow() {
+    function printBatchExamPackNow(count) {
         const wrapper = document.getElementById("a4-sheets-wrapper");
         if (!wrapper || typeof window.shuffleExamVariant !== "function") {
             if (typeof window.triggerNativePrint === "function") window.triggerNativePrint();
@@ -104,6 +113,7 @@
         }
 
         cleanupBatchExamPack();
+        const codes = _codesFor(count || _pendingBatchCount);
         const origCode = String(window.__activeExamCode || "101");
         const firstLive = wrapper.querySelector(".sheet:not(#answer-key-sheet)");
         const fontClass = firstLive && firstLive.classList.contains("text-sheet-lg")
@@ -117,7 +127,7 @@
         const clones = [];
         const ansByCode = {};
 
-        CODES.forEach(function (code) {
+        codes.forEach(function (code) {
             window.shuffleExamVariant(code);
             const examSheets = Array.from(
                 wrapper.querySelectorAll(":scope > .sheet:not(#answer-key-sheet):not(.ak-cont-sheet):not(.batch-pack-sheet)")
@@ -143,13 +153,27 @@
         window.shuffleExamVariant(origCode);
 
         clones.forEach(function (c) { wrapper.appendChild(c); });
-        wrapper.appendChild(buildMasterKeySheet(ansByCode, titleText, fontClass, fontScale));
+        wrapper.appendChild(buildMasterKeySheet(ansByCode, codes, titleText, fontClass, fontScale));
         document.body.classList.add("is-batch-pack-printing");
 
         if (typeof window.resetA4ScaleForPrint === "function") window.resetA4ScaleForPrint();
         if (window.PBTGuard) {
             window.PBTGuard.refreshWatermark();
             window.PBTGuard.authorizePrint();
+        }
+
+        if (typeof html2pdf !== "undefined") {
+            document.body.classList.add("is-exporting-pdf");
+            const opt = {
+                margin: [10, 10, 10, 10],
+                filename: `PhieuBaiTap_Bo_${codes.length}_De_${codes[0]}-${codes[codes.length - 1]}.pdf`,
+                image: { type: "jpeg", quality: 0.92 },
+                html2canvas: { scale: 1.5, useCORS: true, logging: false },
+                jsPDF: { unit: "mm", format: "a4", orientation: "portrait" },
+                pagebreak: { mode: ["css", "legacy"] },
+            };
+            html2pdf().set(opt).from(wrapper).save().then(cleanupBatchExamPack).catch(cleanupBatchExamPack);
+            return;
         }
 
         window.addEventListener("afterprint", cleanupBatchExamPack, { once: true });

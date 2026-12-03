@@ -144,7 +144,7 @@
         if (typeof window.ensureFreeWatermarkIntegrity === "function") {
             window.ensureFreeWatermarkIntegrity(true);
         }
-        if (actionType === "pdf" && typeof window.exportWorksheetPDF === "function") {
+        if (typeof window.exportWorksheetPDF === "function") {
             window.exportWorksheetPDF(true);
             return;
         }
@@ -155,7 +155,50 @@
         }
     }
 
+    let __printCountdownTimer = null;
+    let __printCountdownLeft = 0;
+
+    function clearPrintCountdown() {
+        if (__printCountdownTimer) {
+            clearInterval(__printCountdownTimer);
+            __printCountdownTimer = null;
+        }
+        __printCountdownLeft = 0;
+    }
+
+    function startPrintCountdown(seconds) {
+        clearPrintCountdown();
+        const total = Math.max(1, Number(seconds) || 5);
+        __printCountdownLeft = total;
+        const btn = document.getElementById("btn-proceed-print-countdown");
+        const bar = document.getElementById("print-countdown-bar");
+        const sync = () => {
+            if (bar) {
+                const pct = Math.round(((total - __printCountdownLeft) / total) * 100);
+                bar.style.width = `${pct}%`;
+            }
+            if (!btn) return;
+            if (__printCountdownLeft > 0) {
+                btn.disabled = true;
+                btn.innerHTML = `<i class="ti ti-clock me-1"></i>Đang chuẩn bị file PDF... (${__printCountdownLeft}s)`;
+            } else {
+                btn.disabled = false;
+                btn.innerHTML = '<i class="ti ti-download me-1"></i>Đang tự động tải file PDF...';
+            }
+        };
+        sync();
+        __printCountdownTimer = setInterval(() => {
+            __printCountdownLeft = Math.max(0, __printCountdownLeft - 1);
+            sync();
+            if (__printCountdownLeft <= 0) {
+                clearPrintCountdown();
+                proceedFreeOutputNow();
+            }
+        }, 1000);
+    }
+
     function closeSmartPrintModal() {
+        clearPrintCountdown();
         const modal = document.getElementById("modal-print-interstitial");
         if (modal) {
             modal.classList.remove("show");
@@ -167,6 +210,7 @@
     }
 
     function proceedFreeOutputNow() {
+        if (__printCountdownLeft > 0) return;
         const act = __pendingActionType || "print";
         closeSmartPrintModal();
         if (act === "batch" && typeof window.printBatchExamPackNow === "function") {
@@ -189,6 +233,7 @@
         modal.classList.add("show");
         modal.setAttribute("aria-hidden", "false");
         document.body.classList.add("modal-open");
+        startPrintCountdown(5);
 
         const backdrop = document.createElement("div");
         backdrop.className = "modal-backdrop fade show smart-print-backdrop";

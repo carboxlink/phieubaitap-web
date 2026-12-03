@@ -1,130 +1,134 @@
 {# Bảng tùy chỉnh hình chìm trên phiếu A4 #}
-<div class="card wm-control-card {{ 'is-vip-card' if is_vip_clean else '' }} mb-2 no-print d-print-none" id="watermark-control-card">
-    <div class="card-body py-3">
-        <div class="d-flex align-items-center justify-content-between gap-2 mb-2">
-            <div class="d-flex align-items-center gap-1 fw-bold text-dark" style="font-size: 0.92rem;">
-                <i class="ti ti-certificate text-primary fs-3"></i>
-                <span>Đóng dấu bản quyền (Watermark)</span>
-            </div>
-            <span class="badge bg-green-lt text-green fw-bold">
-                <i class="ti ti-circle-check me-1"></i>Miễn phí đầy đủ
-            </span>
-        </div>
-
-        <div class="wm-parallel-compare" role="region" aria-label="Chọn nhanh chế độ hình chìm">
-            <button type="button" class="wm-parallel-box wm-parallel-free text-start" style="cursor: pointer;"
-                :class="{ 'border-primary bg-blue-lt': watermarkEnabled && (watermarkText || '').trim().toLowerCase() === 'phieubaitap.net' }"
-                @click="previewVipWatermark('PhieuBaiTap.net', 'diagonal', 0.08)">
-                <span class="wm-parallel-tag text-secondary"><i class="ti ti-printer me-1"></i>Hình chìm mặc định</span>
-                <span class="wm-parallel-val">PhieuBaiTap.net</span>
-                <small class="d-block text-secondary">Bấm để dùng dấu mặc định</small>
-            </button>
-            <button type="button" class="wm-parallel-box wm-parallel-vip text-start" style="cursor: pointer;"
-                :class="{ 'border-warning': !watermarkEnabled || (watermarkText || '').trim().toLowerCase() !== 'phieubaitap.net' }"
-                @click="if (!watermarkEnabled || (watermarkText || '').trim().toLowerCase() === 'phieubaitap.net') { previewVipWatermark('TRƯỜNG THCS NGUYỄN DU — CÔ LAN', 'diagonal', 0.09); } $nextTick(() => document.getElementById('inp-wm-text')?.focus())">
-                <span class="wm-parallel-tag"><i class="ti ti-eye me-1"></i>Dấu riêng / Tùy chỉnh</span>
-                <span class="wm-parallel-val"
-                    x-text="!watermarkEnabled ? '✨ Sạch 100% (Không logo)' : ((watermarkText && watermarkText.toLowerCase() !== 'phieubaitap.net') ? watermarkText : 'THCS Nguyễn Du - Cô Lan')">
-                    THCS Nguyễn Du - Cô Lan
+<div class="card wm-control-card {{ 'is-vip-card' if is_vip_clean else '' }} mb-0 no-print d-print-none" id="watermark-control-card">
+    <div class="card-body py-2">
+        <details class="wm-collapse">
+            <summary class="d-flex align-items-center justify-content-between gap-2 fw-bold text-dark" style="cursor: pointer; list-style: none; font-size: 0.9rem;">
+                <span class="d-flex align-items-center gap-1">
+                    <i class="ti ti-certificate text-primary fs-3"></i>
+                    <span>Đóng dấu bản quyền (Watermark)</span>
                 </span>
-                <small class="d-block"
-                    x-text="!watermarkEnabled ? 'Đã tắt hình chìm khi in' : (watermarkStyle === 'tiled' ? 'Lưới 15 ô chống sao chép' : (watermarkStyle === 'footer_brand' ? 'Dòng thương hiệu cuối trang' : 'Bấm để nhập Tên Trường / GV'))">
-                    Bấm để nhập Tên Trường / GV
-                </small>
-            </button>
-        </div>
-
-        <!-- MẪU THỬ NHANH 1-CLICK ĐỂ THẦY CÔ TRẢI NGHIỆM TRỰC TIẾP TRÊN MÀN HÌNH -->
-        <div class="mb-2">
-            <div class="small fw-bold text-secondary mb-1" style="font-size: 0.74rem;">
-                <i class="ti ti-sparkles text-warning me-1"></i>Xem trước các kiểu hình chìm trên tờ giấy A4:
-            </div>
-            <div class="wm-sample-chips">
-                <button type="button" class="wm-sample-chip"
-                    :class="{ 'is-active': watermarkEnabled && watermarkStyle === 'diagonal' && watermarkText.includes('NGUYỄN DU') }"
-                    @click="previewVipWatermark('TRƯỜNG THCS NGUYỄN DU — CÔ LAN', 'diagonal', 0.09)">
-                    🏫 Tên Trường + GV
-                </button>
-                <button type="button" class="wm-sample-chip"
-                    :class="{ 'is-active': watermarkEnabled && watermarkStyle === 'tiled' }"
-                    @click="previewVipWatermark('TRUNG TÂM ANH NGỮ STAR — BẢN QUYỀN', 'tiled', 0.08)">
-                    🛡️ Lưới 15 ô chống copy
-                </button>
-                <button type="button" class="wm-sample-chip"
-                    :class="{ 'is-active': watermarkEnabled && watermarkStyle === 'footer_brand' }"
-                    @click="previewVipWatermark('TRƯỜNG TIỂU HỌC KIM ĐỒNG — KHỐI 4', 'footer_brand', 0.12)">
-                    📌 Chân trang tinh tế
-                </button>
-                <button type="button" class="wm-sample-chip"
-                    :class="{ 'is-active': !watermarkEnabled }"
-                    @click="previewVipWatermarkOff()">
-                    ✨ Tắt sạch 100%
-                </button>
-            </div>
-        </div>
-
-        <!-- 1. CÔNG TẮC BẬT / TẮT HÌNH CHÌM TRÊN PHIẾU -->
-        <div class="mb-2 pb-2 border-bottom">
-            <label class="form-check form-switch m-0 d-flex align-items-center justify-content-between" style="cursor: pointer;">
-                <span class="form-check-label fw-bold text-dark" style="font-size: 0.86rem;">
-                    Hiển thị hình chìm trên phiếu
+                <span class="badge bg-green-lt text-green fw-bold">
+                    <i class="ti ti-circle-check me-1"></i>Miễn phí ▾
                 </span>
-                <input id="chk-wm-enabled" class="form-check-input" type="checkbox" x-model="watermarkEnabled"
-                    @change="onWatermarkChange()">
-            </label>
-            <div class="text-secondary mt-1" style="font-size: 0.75rem;" x-show="!watermarkEnabled" x-cloak>
-                <i class="ti ti-circle-check text-success me-1"></i>Đã tắt hình chìm — bản in giấy A4 sạch sẽ.
-            </div>
-        </div>
+            </summary>
 
-        <!-- 2. TÙY CHỈNH HÌNH CHÌM (MIỄN PHÍ CHO MỌI GIÁO VIÊN) -->
-        <div x-show="watermarkEnabled" x-transition.opacity.duration.150ms>
-            <div class="mb-2">
-                <label class="form-label small fw-bold mb-1 d-flex justify-content-between" for="inp-wm-text">
-                    <span>Nội dung dấu riêng (Tên Trường / Giáo viên):</span>
-                </label>
-                <input id="inp-wm-text" type="text" maxlength="120" class="form-control form-control-sm fw-bold"
-                    x-model="watermarkText" @input="onWatermarkChange()"
-                    placeholder="Nhập thử: Trường THCS Nguyễn Du - Cô Lan">
-            </div>
-
-            <div class="mb-2">
-                <label class="form-label small fw-bold mb-1 d-flex justify-content-between" for="sel-wm-style">
-                    <span>Kiểu đóng dấu trên trang A4:</span>
-                </label>
-                <select id="sel-wm-style" class="form-select form-select-sm fw-semibold"
-                    x-model="watermarkStyle" @change="onWatermarkChange()">
-                    <option value="diagonal">1. Chéo giữa trang (Chuẩn)</option>
-                    <option value="tiled">2. Lưới 15 ô lặp lại</option>
-                    <option value="footer_brand">3. Khung thương hiệu cuối trang</option>
-                </select>
-            </div>
-
-            <div class="mb-2">
-                <div class="d-flex justify-content-between align-items-center mb-1">
-                    <label class="form-label small fw-bold m-0" for="rng-wm-opacity">
-                        Độ mờ: <span class="text-secondary fw-normal">Rất nhạt (4%) → Rõ (20%)</span>
-                    </label>
-                    <span class="badge bg-blue-lt text-blue fw-bold" x-text="Math.round(watermarkOpacity * 100) + '%'">8%</span>
+            <div class="pt-2 mt-2 border-top">
+                <div class="wm-parallel-compare" role="region" aria-label="Chọn nhanh chế độ hình chìm">
+                    <button type="button" class="wm-parallel-box wm-parallel-free text-start" style="cursor: pointer;"
+                        :class="{ 'border-primary bg-blue-lt': watermarkEnabled && (watermarkText || '').trim().toLowerCase() === 'phieubaitap.net' }"
+                        @click="previewVipWatermark('PhieuBaiTap.net', 'diagonal', 0.08)">
+                        <span class="wm-parallel-tag text-secondary"><i class="ti ti-printer me-1"></i>Hình chìm mặc định</span>
+                        <span class="wm-parallel-val">PhieuBaiTap.net</span>
+                        <small class="d-block text-secondary">Bấm để dùng dấu mặc định</small>
+                    </button>
+                    <button type="button" class="wm-parallel-box wm-parallel-vip text-start" style="cursor: pointer;"
+                        :class="{ 'border-warning': !watermarkEnabled || (watermarkText || '').trim().toLowerCase() !== 'phieubaitap.net' }"
+                        @click="if (!watermarkEnabled || (watermarkText || '').trim().toLowerCase() === 'phieubaitap.net') { previewVipWatermark('TRƯỜNG THCS NGUYỄN DU — CÔ LAN', 'diagonal', 0.09); } $nextTick(() => document.getElementById('inp-wm-text')?.focus())">
+                        <span class="wm-parallel-tag"><i class="ti ti-eye me-1"></i>Dấu riêng / Tùy chỉnh</span>
+                        <span class="wm-parallel-val"
+                            x-text="!watermarkEnabled ? '✨ Sạch 100% (Không logo)' : ((watermarkText && watermarkText.toLowerCase() !== 'phieubaitap.net') ? watermarkText : 'THCS Nguyễn Du - Cô Lan')">
+                            THCS Nguyễn Du - Cô Lan
+                        </span>
+                        <small class="d-block"
+                            x-text="!watermarkEnabled ? 'Đã tắt hình chìm khi in' : (watermarkStyle === 'tiled' ? 'Lưới 15 ô chống sao chép' : (watermarkStyle === 'footer_brand' ? 'Dòng thương hiệu cuối trang' : 'Bấm để nhập Tên Trường / GV'))">
+                            Bấm để nhập Tên Trường / GV
+                        </small>
+                    </button>
                 </div>
-                <input id="rng-wm-opacity" type="range" class="form-range m-0" min="0.04" max="0.20" step="0.01"
-                    x-model.number="watermarkOpacity" @input="onWatermarkChange()">
-            </div>
-        </div>
 
-        <div class="d-flex align-items-center justify-content-between gap-2 mt-2 pt-1">
-            <button type="button" id="btn-save-wm-default" class="btn btn-outline-primary btn-sm fw-bold w-100"
-                :disabled="wmSaving" @click="saveWatermarkDefaults()">
-                <i class="ti ti-device-floppy me-1" x-show="!wmSaving"></i>
-                <span class="spinner-border spinner-border-sm me-1" x-cloak x-show="wmSaving"></span>
-                <span x-text="wmSaving ? 'Đang lưu...' : 'Lưu làm mặc định'">Lưu làm mặc định</span>
-            </button>
-        </div>
-        <div class="small fw-bold text-success mt-1" x-cloak x-show="wmSavedMsg" x-text="wmSavedMsg"></div>
-        <div class="mt-2 pt-2 border-top text-center">
-            <a href="/donate" class="btn btn-sm btn-outline-warning text-dark fw-bold w-100">
-                ☕ Ủng hộ dự án (Tự nguyện)
-            </a>
-        </div>
+                <!-- MẪU THỬ NHANH 1-CLICK ĐỂ THẦY CÔ TRẢI NGHIỆM TRỰC TIẾP TRÊN MÀN HÌNH -->
+                <div class="mb-2">
+                    <div class="small fw-bold text-secondary mb-1" style="font-size: 0.74rem;">
+                        <i class="ti ti-sparkles text-warning me-1"></i>Xem trước các kiểu hình chìm trên tờ giấy A4:
+                    </div>
+                    <div class="wm-sample-chips">
+                        <button type="button" class="wm-sample-chip"
+                            :class="{ 'is-active': watermarkEnabled && watermarkStyle === 'diagonal' && watermarkText.includes('NGUYỄN DU') }"
+                            @click="previewVipWatermark('TRƯỜNG THCS NGUYỄN DU — CÔ LAN', 'diagonal', 0.09)">
+                            🏫 Tên Trường + GV
+                        </button>
+                        <button type="button" class="wm-sample-chip"
+                            :class="{ 'is-active': watermarkEnabled && watermarkStyle === 'tiled' }"
+                            @click="previewVipWatermark('TRUNG TÂM ANH NGỮ STAR — BẢN QUYỀN', 'tiled', 0.08)">
+                            🛡️ Lưới 15 ô chống copy
+                        </button>
+                        <button type="button" class="wm-sample-chip"
+                            :class="{ 'is-active': watermarkEnabled && watermarkStyle === 'footer_brand' }"
+                            @click="previewVipWatermark('TRƯỜNG TIỂU HỌC KIM ĐỒNG — KHỐI 4', 'footer_brand', 0.12)">
+                            📌 Chân trang tinh tế
+                        </button>
+                        <button type="button" class="wm-sample-chip"
+                            :class="{ 'is-active': !watermarkEnabled }"
+                            @click="previewVipWatermarkOff()">
+                            ✨ Tắt sạch 100%
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 1. CÔNG TẮC BẬT / TẮT HÌNH CHÌM TRÊN PHIẾU -->
+                <div class="mb-2 pb-2 border-bottom">
+                    <label class="form-check form-switch m-0 d-flex align-items-center justify-content-between" style="cursor: pointer;">
+                        <span class="form-check-label fw-bold text-dark" style="font-size: 0.86rem;">
+                            Hiển thị hình chìm trên phiếu
+                        </span>
+                        <input id="chk-wm-enabled" class="form-check-input" type="checkbox" x-model="watermarkEnabled"
+                            @change="onWatermarkChange()">
+                    </label>
+                    <div class="text-secondary mt-1" style="font-size: 0.75rem;" x-show="!watermarkEnabled" x-cloak>
+                        <i class="ti ti-circle-check text-success me-1"></i>Đã tắt hình chìm — bản in giấy A4 sạch sẽ.
+                    </div>
+                </div>
+
+                <!-- 2. TÙY CHỈNH HÌNH CHÌM (MIỄN PHÍ CHO MỌI GIÁO VIÊN) -->
+                <div x-show="watermarkEnabled" x-transition.opacity.duration.150ms>
+                    <div class="mb-2">
+                        <label class="form-label small fw-bold mb-1 d-flex justify-content-between" for="inp-wm-text">
+                            <span>Nội dung dấu riêng (Tên Trường / Giáo viên):</span>
+                        </label>
+                        <input id="inp-wm-text" type="text" maxlength="120" class="form-control form-control-sm fw-bold"
+                            x-model="watermarkText" @input="onWatermarkChange()"
+                            placeholder="Nhập thử: Trường THCS Nguyễn Du - Cô Lan">
+                    </div>
+
+                    <div class="mb-2">
+                        <label class="form-label small fw-bold mb-1 d-flex justify-content-between" for="sel-wm-style">
+                            <span>Kiểu đóng dấu trên trang A4:</span>
+                        </label>
+                        <select id="sel-wm-style" class="form-select form-select-sm fw-semibold"
+                            x-model="watermarkStyle" @change="onWatermarkChange()">
+                            <option value="diagonal">1. Chéo giữa trang (Chuẩn)</option>
+                            <option value="tiled">2. Lưới 15 ô lặp lại</option>
+                            <option value="footer_brand">3. Khung thương hiệu cuối trang</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-2">
+                        <div class="d-flex justify-content-between align-items-center mb-1">
+                            <label class="form-label small fw-bold m-0" for="rng-wm-opacity">
+                                Độ mờ: <span class="text-secondary fw-normal">Rất nhạt (4%) → Rõ (20%)</span>
+                            </label>
+                            <span class="badge bg-blue-lt text-blue fw-bold" x-text="Math.round(watermarkOpacity * 100) + '%'">8%</span>
+                        </div>
+                        <input id="rng-wm-opacity" type="range" class="form-range m-0" min="0.04" max="0.20" step="0.01"
+                            x-model.number="watermarkOpacity" @input="onWatermarkChange()">
+                    </div>
+                </div>
+
+                <div class="d-flex align-items-center justify-content-between gap-2 mt-2 pt-1">
+                    <button type="button" id="btn-save-wm-default" class="btn btn-outline-primary btn-sm fw-bold w-100"
+                        :disabled="wmSaving" @click="saveWatermarkDefaults()">
+                        <i class="ti ti-device-floppy me-1" x-show="!wmSaving"></i>
+                        <span class="spinner-border spinner-border-sm me-1" x-cloak x-show="wmSaving"></span>
+                        <span x-text="wmSaving ? 'Đang lưu...' : 'Lưu làm mặc định'">Lưu làm mặc định</span>
+                    </button>
+                </div>
+                <div class="small fw-bold text-success mt-1" x-cloak x-show="wmSavedMsg" x-text="wmSavedMsg"></div>
+                <div class="mt-2 pt-2 border-top text-center">
+                    <a href="/donate" class="btn btn-sm btn-outline-warning text-dark fw-bold w-100">
+                        ☕ Ủng hộ dự án (Tự nguyện)
+                    </a>
+                </div>
+            </div>
+        </details>
     </div>
 </div>

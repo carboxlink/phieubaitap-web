@@ -80,7 +80,7 @@
 /* --- Banner ngang: trên / dưới tờ giấy, trang QR, kho đề --- */
 .adx-banner {
     width: 100%;
-    max-width: 970px;
+    max-width: var(--a4-shown-w, 794px);
     min-height: 110px;
     margin: 0 auto;
 }
@@ -88,12 +88,12 @@
 /* Khoảng cách với khu nút bấm: chống nhấp nhầm (chính sách AdSense) */
 .adx-wrap {
     width: 100%;
-    padding: 28px 8px 0;
+    padding: 20px 0 0;
     box-sizing: border-box;
 }
 
 .adx-wrap.adx-after {
-    padding: 4px 8px 24px;
+    padding: 4px 0 14px;
 }
 
 /* Khung VIP/không có quảng cáo -> không chừa khoảng trắng */
@@ -260,6 +260,10 @@
 .sticky-promo-title { font-size: 0.9rem; font-weight: 800; color: #0f172a; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .sticky-promo-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
 .edtech-canvas-area { padding-bottom: 84px !important; }
+.ta-top-ad-wrap { width: 100%; max-width: var(--a4-shown-w, 794px); margin: 0 auto 10px auto; }
+.edtech-canvas-area .ad-slot-container { max-width: var(--a4-shown-w, 794px) !important; }
+@media (max-width: 820px) { .ta-top-ad-wrap { padding: 0 10px; } }
+body.is-exporting-pdf .ta-top-ad-wrap { display: none !important; }
 @media (max-width: 991.98px) {
     .sticky-promo-bar { left: 0; padding: 8px 10px; gap: 8px; }
     .sticky-promo-badge, .sticky-promo-extra { display: none !important; }
@@ -267,6 +271,7 @@
 
 @media print {
 
+    .ta-top-ad-wrap,
     .sticky-right-rail,
     .sticky-promo-bar,
     .ad-slot-container,

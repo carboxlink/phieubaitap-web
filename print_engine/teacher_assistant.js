@@ -8,7 +8,7 @@
    4. Lưu đề vào "Tủ Đề Của Tôi" (`saveToTeacherCabinet` -> `core_users.db`).
    ============================================================================= */
 
-const VALID_EXAM_CODES = ["101", "102", "103", "104"];
+const VALID_EXAM_CODES = ["101", "102", "103", "104", "105", "106", "107", "108", "109", "110"];
 const _LEGACY_CODE_MAP = { A: "101", B: "102", C: "103", D: "104" };
 
 function _hashSeed(str) {

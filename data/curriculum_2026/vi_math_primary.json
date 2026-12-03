@@ -1,0 +1,5069 @@
+{
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|1|Chuyên đề 1: Các số đến 100, So sánh số & Phép cộng, phép trừ không nhớ trong phạm vi 100": {
+    "tracing_pool": [
+      {
+        "word": "1 chục = 10 đơn vị",
+        "phonetic": "",
+        "meaning_vi": "mười đơn vị hợp thành một chục",
+        "image_keyword": "ten"
+      },
+      {
+        "word": "35 = 30 + 5",
+        "phonetic": "",
+        "meaning_vi": "gồm 3 chục và 5 đơn vị",
+        "image_keyword": "math"
+      },
+      {
+        "word": "42 + 15 = 57",
+        "phonetic": "",
+        "meaning_vi": "cộng hàng đơn vị và hàng chục",
+        "image_keyword": "plus"
+      },
+      {
+        "word": "68 - 23 = 45",
+        "phonetic": "",
+        "meaning_vi": "trừ hàng đơn vị và hàng chục",
+        "image_keyword": "minus"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "24 + 15 = ?",
+        "a": "39"
+      },
+      {
+        "q": "50 + 30 = ?",
+        "a": "80"
+      },
+      {
+        "q": "76 - 24 = ?",
+        "a": "52"
+      },
+      {
+        "q": "90 - 40 = ?",
+        "a": "50"
+      },
+      {
+        "q": "Số gồm 6 chục và 8 đơn vị là số nào?",
+        "a": "68"
+      },
+      {
+        "q": "Số lớn nhất có hai chữ số là số nào?",
+        "a": "99"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Số gồm 5 chục và 4 đơn vị được viết là:",
+        "options": [
+          "54",
+          "45",
+          "504",
+          "50"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "5 chục đứng ở hàng chục, 4 đơn vị đứng ở hàng đơn vị nên viết là 54."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 32 + 45 là:",
+        "options": [
+          "77",
+          "67",
+          "87",
+          "76"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "2 + 5 = 7, 3 + 4 = 7; vậy 32 + 45 = 77."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 89 - 36 là:",
+        "options": [
+          "53",
+          "52",
+          "63",
+          "43"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "9 - 6 = 3, 8 - 3 = 5; vậy 89 - 36 = 53."
+      },
+      {
+        "question_stem": "Số liền trước của số 60 là số nào?",
+        "options": [
+          "59",
+          "61",
+          "50",
+          "58"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Số liền trước của 60 là 60 - 1 = 59."
+      },
+      {
+        "question_stem": "Trong các số: 48, 84, 39, 75, số lớn nhất là:",
+        "options": [
+          "84",
+          "75",
+          "48",
+          "39"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "So sánh chữ số hàng chục: 8 > 7 > 4 > 3 nên 84 là số lớn nhất."
+      },
+      {
+        "question_stem": "Số tròn chục liền sau của 70 là:",
+        "options": [
+          "80",
+          "60",
+          "71",
+          "90"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Các số tròn chục liên tiếp là 60, 70, 80, 90; liền sau 70 là 80."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Tính kết quả: 43 + 26 = _________.",
+        "correct_word": "69",
+        "first_letter_hint": "6"
+      },
+      {
+        "sentence_with_blank": "Tính kết quả: 78 - 35 = _________.",
+        "correct_word": "43",
+        "first_letter_hint": "4"
+      },
+      {
+        "sentence_with_blank": "Số bé nhất có hai chữ số giống nhau là số _________.",
+        "correct_word": "11",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "10 chục bằng _________.",
+        "correct_word": "100",
+        "first_letter_hint": "1"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "65 / 23 / 89 / 41 (Sắp xếp theo thứ tự từ bé đến lớn)",
+        "correct_sentence": "23 41 65 89"
+      },
+      {
+        "scrambled_text": "30 / 90 / 10 / 50 (Sắp xếp theo thứ tự từ lớn đến bé)",
+        "correct_sentence": "90 50 30 10"
+      },
+      {
+        "scrambled_text": "25 / + / 34 / = / 59",
+        "correct_sentence": "25 + 34 = 59"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài toán trồng cây của khối Lớp 1",
+        "passage_text": "Trong ngày hội trồng cây của trường, lớp 1A trồng được 24 cây hoa và lớp 1B trồng được 25 cây hoa. Cả hai lớp cùng chăm sóc vườn hoa rất tươi tốt.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Cả hai lớp 1A và 1B trồng được tất cả bao nhiêu cây hoa?",
+            "answer": "24 + 25 = 49 (cây hoa)."
+          },
+          {
+            "id": 2,
+            "question": "Lớp nào trồng được nhiều cây hoa hơn và nhiều hơn mấy cây?",
+            "answer": "Lớp 1B trồng nhiều hơn lớp 1A là: 25 - 24 = 1 (cây)."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|1|Chuyên đề 2: Hình phẳng, Đo độ dài (cm) & Xem đồng hồ giờ đúng": {
+    "tracing_pool": [
+      {
+        "word": "15 cm + 20 cm = 35 cm",
+        "phonetic": "",
+        "meaning_vi": "cộng số đo độ dài cùng đơn vị cm",
+        "image_keyword": "ruler"
+      },
+      {
+        "word": "kim ngắn chỉ giờ",
+        "phonetic": "",
+        "meaning_vi": "kim dài chỉ số 12 là giờ đúng",
+        "image_keyword": "clock"
+      },
+      {
+        "word": "1 tuần = 7 ngày",
+        "phonetic": "",
+        "meaning_vi": "từ thứ Hai đến Chủ nhật",
+        "image_keyword": "calendar"
+      },
+      {
+        "word": "khối lập phương",
+        "phonetic": "",
+        "meaning_vi": "6 mặt đều là hình vuông",
+        "image_keyword": "box"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "12 cm + 16 cm = ?",
+        "a": "28 cm"
+      },
+      {
+        "q": "48 cm - 15 cm = ?",
+        "a": "33 cm"
+      },
+      {
+        "q": "Khi kim ngắn chỉ số 8, kim dài chỉ số 12 thì đồng hồ chỉ mấy giờ?",
+        "a": "8 giờ đúng"
+      },
+      {
+        "q": "Nếu hôm nay là Thứ Tư thì ngày mai là thứ mấy?",
+        "a": "Thứ Năm"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Đơn vị đo độ dài xăng-ti-mét được viết tắt là gì?",
+        "options": [
+          "cm",
+          "m",
+          "dm",
+          "kg"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Xăng-ti-mét viết tắt là cm."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 25 cm + 14 cm là:",
+        "options": [
+          "39 cm",
+          "39",
+          "11 cm",
+          "49 cm"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "25 + 14 = 39 và giữ nguyên đơn vị đo cm -> 39 cm."
+      },
+      {
+        "question_stem": "Khối lập phương có 6 mặt đều là hình gì?",
+        "options": [
+          "Hình vuông",
+          "Hình tròn",
+          "Hình tam giác",
+          "Hình chữ nhật"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Khối lập phương có 6 mặt đều là các hình vuông bằng nhau."
+      },
+      {
+        "question_stem": "Hôm qua là Thứ Bảy thì hôm nay là ngày nào?",
+        "options": [
+          "Chủ nhật",
+          "Thứ Sáu",
+          "Thứ Hai",
+          "Thứ Năm"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Sau Thứ Bảy là Chủ nhật."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Tính: 30 cm + 40 cm = _________ cm.",
+        "correct_word": "70",
+        "first_letter_hint": "7"
+      },
+      {
+        "sentence_with_blank": "Tính: 56 cm - 26 cm = _________ cm.",
+        "correct_word": "30",
+        "first_letter_hint": "3"
+      },
+      {
+        "sentence_with_blank": "Kim dài chỉ số 12, kim ngắn chỉ số 9 thì đồng hồ chỉ _________ giờ.",
+        "correct_word": "9",
+        "first_letter_hint": "9"
+      },
+      {
+        "sentence_with_blank": "Một tuần lễ có _________ ngày.",
+        "correct_word": "7",
+        "first_letter_hint": "7"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "10 cm / 50 cm / 20 cm / 30 cm (Sắp xếp tăng dần)",
+        "correct_sentence": "10 cm 20 cm 30 cm 50 cm"
+      },
+      {
+        "scrambled_text": "Thứ Hai / Thứ Ba / Thứ Tư / Thứ Năm",
+        "correct_sentence": "Thứ Hai Thứ Ba Thứ Tư Thứ Năm"
+      },
+      {
+        "scrambled_text": "15 cm / + / 23 cm / = / 38 cm",
+        "correct_sentence": "15 cm + 23 cm = 38 cm"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Sợi dây ruy-băng của Lan",
+        "passage_text": "Lan có một sợi dây ruy-băng dài 58 cm. Lan cắt ra 25 cm để buộc hộp quà tặng mẹ nhân ngày sinh nhật.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Sau khi cắt buộc quà, sợi dây ruy-băng của Lan còn lại dài bao nhiêu xăng-ti-mét?",
+            "answer": "58 - 25 = 33 (cm)."
+          },
+          {
+            "id": 2,
+            "question": "Phần dây còn lại dài hơn phần dây đã cắt ra bao nhiêu xăng-ti-mét?",
+            "answer": "33 - 25 = 8 (cm)."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|2|Chuyên đề 1: Phép cộng, phép trừ có nhớ trong phạm vi 100 & Giải toán Nhiều hơn – Ít hơn": {
+    "tracing_pool": [
+      {
+        "word": "28 + 35 = 63",
+        "phonetic": "",
+        "meaning_vi": "8 + 5 = 13 viết 3 nhớ 1",
+        "image_keyword": "plus"
+      },
+      {
+        "word": "72 - 36 = 36",
+        "phonetic": "",
+        "meaning_vi": "12 - 6 = 6 viết 6 nhớ 1",
+        "image_keyword": "minus"
+      },
+      {
+        "word": "Số hạng + Số hạng = Tổng",
+        "phonetic": "",
+        "meaning_vi": "tên gọi các thành phần trong phép cộng",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Số bị trừ - Số trừ = Hiệu",
+        "phonetic": "",
+        "meaning_vi": "tên gọi các thành phần trong phép trừ",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "37 + 28 = ?",
+        "a": "65"
+      },
+      {
+        "q": "49 + 36 = ?",
+        "a": "85"
+      },
+      {
+        "q": "64 - 27 = ?",
+        "a": "37"
+      },
+      {
+        "q": "100 - 45 = ?",
+        "a": "55"
+      },
+      {
+        "q": "Tìm x biết: x + 18 = 42",
+        "a": "x = 24"
+      },
+      {
+        "q": "Tìm x biết: x - 25 = 38",
+        "a": "x = 63"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Trong phép tính 46 + 29 = 75, số 75 được gọi là gì?",
+        "options": [
+          "Tổng",
+          "Số hạng",
+          "Hiệu",
+          "Số bị trừ"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Trong phép cộng: Số hạng + Số hạng = Tổng, nên 75 là Tổng."
+      },
+      {
+        "question_stem": "Trong phép trừ 81 - 34 = 47, số 81 được gọi là gì?",
+        "options": [
+          "Số bị trừ",
+          "Số trừ",
+          "Hiệu",
+          "Tổng"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Trong phép trừ a - b = c thì a là Số bị trừ, b là Số trừ, c là Hiệu."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 56 + 38 là:",
+        "options": [
+          "94",
+          "84",
+          "92",
+          "86"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "6 + 8 = 14 viết 4 nhớ 1; 5 + 3 = 8 thêm 1 bằng 9 -> 94."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 92 - 47 là:",
+        "options": [
+          "45",
+          "55",
+          "43",
+          "53"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "12 - 7 = 5 viết 5 nhớ 1; 4 thêm 1 bằng 5, 9 - 5 = 4 -> 45."
+      },
+      {
+        "question_stem": "Tổ Một gấp được 34 ngôi sao, Tổ Hai gấp được nhiều hơn Tổ Một 9 ngôi sao. Hỏi Tổ Hai gấp được bao nhiêu ngôi sao?",
+        "options": [
+          "43 ngôi sao",
+          "25 ngôi sao",
+          "42 ngôi sao",
+          "44 ngôi sao"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Bài toán về nhiều hơn: 34 + 9 = 43 (ngôi sao)."
+      },
+      {
+        "question_stem": "Bao gạo nặng 50 kg, bao ngô nhẹ hơn bao gạo 14 kg. Hỏi bao ngô nặng bao nhiêu ki-lô-gam?",
+        "options": [
+          "36 kg",
+          "64 kg",
+          "46 kg",
+          "34 kg"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Bài toán về ít hơn (nhẹ hơn): 50 - 14 = 36 (kg)."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Tính nhẩm: 48 + 37 = _________.",
+        "correct_word": "85",
+        "first_letter_hint": "8"
+      },
+      {
+        "sentence_with_blank": "Tính nhẩm: 83 - 29 = _________.",
+        "correct_word": "54",
+        "first_letter_hint": "5"
+      },
+      {
+        "sentence_with_blank": "Biết số bị trừ là 70, số trừ là 26. Hiệu của hai số là _________.",
+        "correct_word": "44",
+        "first_letter_hint": "4"
+      },
+      {
+        "sentence_with_blank": "Đổi đơn vị đo: 1 dm = _________ cm.",
+        "correct_word": "10",
+        "first_letter_hint": "1"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "Số hạng / + / Số hạng / = / Tổng",
+        "correct_sentence": "Số hạng + Số hạng = Tổng"
+      },
+      {
+        "scrambled_text": "Số bị trừ / - / Số trừ / = / Hiệu",
+        "correct_sentence": "Số bị trừ - Số trừ = Hiệu"
+      },
+      {
+        "scrambled_text": "47 / + / 35 / = / 82",
+        "correct_sentence": "47 + 35 = 82"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Thư viện xanh của lớp 2A",
+        "passage_text": "Tủ sách của lớp 2A có 45 quyển truyện cổ tích. Số sách khoa học ít hơn số truyện cổ tích là 17 quyển.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Tủ sách lớp 2A có bao nhiêu quyển sách khoa học?",
+            "answer": "45 - 17 = 28 (quyển sách khoa học)."
+          },
+          {
+            "id": 2,
+            "question": "Cả hai loại truyện cổ tích và sách khoa học có tất cả bao nhiêu quyển?",
+            "answer": "45 + 28 = 73 (quyển)."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|2|Chuyên đề 2: Bảng nhân 2, 5, Bảng chia 2, 5, Các số đến 1000 & Đơn vị đo (dm, m, kg, lít)": {
+    "tracing_pool": [
+      {
+        "word": "2 × 8 = 16",
+        "phonetic": "",
+        "meaning_vi": "hai nhân tám bằng mười sáu",
+        "image_keyword": "math"
+      },
+      {
+        "word": "5 × 7 = 35",
+        "phonetic": "",
+        "meaning_vi": "năm nhân bảy bằng ba mươi lăm",
+        "image_keyword": "math"
+      },
+      {
+        "word": "1 m = 10 dm = 100 cm",
+        "phonetic": "",
+        "meaning_vi": "quan hệ giữa m, dm và cm",
+        "image_keyword": "ruler"
+      },
+      {
+        "word": "Thừa số × Thừa số = Tích",
+        "phonetic": "",
+        "meaning_vi": "thành phần của phép nhân",
+        "image_keyword": "star"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "5 × 6 = ?",
+        "a": "30"
+      },
+      {
+        "q": "2 × 9 = ?",
+        "a": "18"
+      },
+      {
+        "q": "45 : 5 = ?",
+        "a": "9"
+      },
+      {
+        "q": "16 : 2 = ?",
+        "a": "8"
+      },
+      {
+        "q": "1 m bằng bao nhiêu xăng-ti-mét?",
+        "a": "100 cm"
+      },
+      {
+        "q": "1 ngày đêm có tất cả bao nhiêu giờ?",
+        "a": "24 giờ"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Tổng của 4 số 5 cộng lại (5 + 5 + 5 + 5) được viết thành phép nhân nào?",
+        "options": [
+          "5 × 4 = 20",
+          "5 + 4 = 9",
+          "4 × 4 = 16",
+          "5 × 5 = 25"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "5 được lấy 4 lần nên ta viết 5 × 4 = 20."
+      },
+      {
+        "question_stem": "Kết quả của phép chia 35 : 5 là:",
+        "options": [
+          "7",
+          "6",
+          "8",
+          "5"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Vì 5 × 7 = 35 nên 35 : 5 = 7."
+      },
+      {
+        "question_stem": "Số gồm 5 trăm, 0 chục và 8 đơn vị được viết là:",
+        "options": [
+          "508",
+          "580",
+          "58",
+          "805"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "5 trăm, 0 chục, 8 đơn vị viết là 508."
+      },
+      {
+        "question_stem": "Mỗi bàn học có 2 học sinh ngồi. Hỏi 8 bàn học như vậy có tất cả bao nhiêu học sinh?",
+        "options": [
+          "16 học sinh",
+          "10 học sinh",
+          "14 học sinh",
+          "18 học sinh"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Số học sinh của 8 bàn là: 2 × 8 = 16 (học sinh)."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Tính nhẩm: 5 × 9 = _________.",
+        "correct_word": "45",
+        "first_letter_hint": "4"
+      },
+      {
+        "sentence_with_blank": "Tính nhẩm: 18 : 2 = _________.",
+        "correct_word": "9",
+        "first_letter_hint": "9"
+      },
+      {
+        "sentence_with_blank": "Đổi đơn vị: 3 m = _________ dm.",
+        "correct_word": "30",
+        "first_letter_hint": "3"
+      },
+      {
+        "sentence_with_blank": "Số lớn nhất có ba chữ số là số _________.",
+        "correct_word": "999",
+        "first_letter_hint": "9"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "Thừa số / × / Thừa số / = / Tích",
+        "correct_sentence": "Thừa số × Thừa số = Tích"
+      },
+      {
+        "scrambled_text": "Số bị chia / : / Số chia / = / Thương",
+        "correct_sentence": "Số bị chia : Số chia = Thương"
+      },
+      {
+        "scrambled_text": "305 / 298 / 510 / 400 (Sắp xếp tăng dần)",
+        "correct_sentence": "298 305 400 510"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Chia kẹo đều cho các tổ",
+        "passage_text": "Cô giáo có 40 chiếc bút chì màu, cô chia đều cho 5 tổ trong lớp 2B để các bạn cùng vẽ tranh.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Mỗi tổ nhận được bao nhiêu chiếc bút chì màu?",
+            "answer": "40 : 5 = 8 (chiếc bút chì màu)."
+          },
+          {
+            "id": 2,
+            "question": "Nếu mỗi tổ chỉ có 2 bàn học thì trung bình mỗi bàn có mấy chiếc bút chì màu?",
+            "answer": "8 : 2 = 4 (chiếc bút chì màu)."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|3|Chuyên đề 1: Bảng nhân, bảng chia 3–9, Biểu thức số & Giải bài toán bằng hai bước tính": {
+    "tracing_pool": [
+      {
+        "word": "7 × 8 = 56",
+        "phonetic": "",
+        "meaning_vi": "bảy nhân tám bằng năm mươi sáu",
+        "image_keyword": "math"
+      },
+      {
+        "word": "63 : 9 = 7",
+        "phonetic": "",
+        "meaning_vi": "sáu mươi ba chia chín bằng bảy",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Nhân chia trước, cộng trừ sau",
+        "phonetic": "",
+        "meaning_vi": "quy tắc tính giá trị biểu thức",
+        "image_keyword": "star"
+      },
+      {
+        "word": "Tính trong ngoặc ( ) trước",
+        "phonetic": "",
+        "meaning_vi": "ưu tiên tính trong ngoặc trước",
+        "image_keyword": "book"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "8 × 9 = ?",
+        "a": "72"
+      },
+      {
+        "q": "54 : 6 = ?",
+        "a": "9"
+      },
+      {
+        "q": "Giá trị của biểu thức 15 + 5 × 4 là:",
+        "a": "35"
+      },
+      {
+        "q": "Giá trị của biểu thức (15 + 5) × 4 là:",
+        "a": "80"
+      },
+      {
+        "q": "Một phần tư (1/4) của 36 m là:",
+        "a": "9 m"
+      },
+      {
+        "q": "Gấp 7 lên 6 lần ta được:",
+        "a": "42"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Giá trị của biểu thức 120 - 20 × 4 là bao nhiêu?",
+        "options": [
+          "40",
+          "400",
+          "80",
+          "60"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Thực hiện phép nhân trước: 20 × 4 = 80; sau đó 120 - 80 = 40."
+      },
+      {
+        "question_stem": "Trong một phép chia có số chia là 7, số dư lớn nhất có thể là bao nhiêu?",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "1"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Số dư luôn nhỏ hơn số chia, nên số dư lớn nhất bằng số chia trừ 1: 7 - 1 = 6."
+      },
+      {
+        "question_stem": "Tìm x biết: x : 6 = 14 (dư 3).",
+        "options": [
+          "x = 87",
+          "x = 84",
+          "x = 81",
+          "x = 90"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Trong phép chia có dư, Số bị chia = Thương × Số chia + Số dư = 14 × 6 + 3 = 87."
+      },
+      {
+        "question_stem": "Ngăn trên có 18 quyển sách, số sách ở ngăn dưới gấp 3 lần số sách ở ngăn trên. Hỏi cả hai ngăn có bao nhiêu quyển sách?",
+        "options": [
+          "72 quyển sách",
+          "54 quyển sách",
+          "36 quyển sách",
+          "64 quyển sách"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Ngăn dưới có: 18 × 3 = 54 (quyển). Cả hai ngăn có: 18 + 54 = 72 (quyển)."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Tính giá trị biểu thức: 36 + 64 : 8 = _________.",
+        "correct_word": "44",
+        "first_letter_hint": "4"
+      },
+      {
+        "sentence_with_blank": "Một phần năm (1/5) của 45 kg là _________ kg.",
+        "correct_word": "9",
+        "first_letter_hint": "9"
+      },
+      {
+        "sentence_with_blank": "Giảm 56 đi 7 lần ta được số _________.",
+        "correct_word": "8",
+        "first_letter_hint": "8"
+      },
+      {
+        "sentence_with_blank": "Số La Mã XIV biểu thị số tự nhiên là _________.",
+        "correct_word": "14",
+        "first_letter_hint": "1"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "Nhân / chia / trước, / cộng / trừ / sau",
+        "correct_sentence": "Nhân chia trước, cộng trừ sau"
+      },
+      {
+        "scrambled_text": "(24 / + / 16) / : / 5 / = / 8",
+        "correct_sentence": "(24 + 16) : 5 = 8"
+      },
+      {
+        "scrambled_text": "IV / IX / XII /XV / XX (Sắp xếp tăng dần)",
+        "correct_sentence": "IV IX XII XV XX"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Thu hoạch cam tại nông trại",
+        "passage_text": "Buổi sáng bác Tư thu hoạch được 35 kg cam. Buổi chiều bác thu hoạch được số cam gấp 2 lần buổi sáng. Sau đó bác đóng đều toàn bộ số cam thu hoạch được cả ngày vào 5 thùng.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Cả hai buổi bác Tư thu hoạch được tất cả bao nhiêu ki-lô-gam cam?",
+            "answer": "Buổi chiều: 35 × 2 = 70 (kg). Cả ngày: 35 + 70 = 105 (kg)."
+          },
+          {
+            "id": 2,
+            "question": "Mỗi thùng chứa bao nhiêu ki-lô-gam cam?",
+            "answer": "105 : 5 = 21 (kg cam)."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|3|Chuyên đề 2: Các số trong phạm vi 100.000, Chu vi và Diện tích Hình chữ nhật, Hình vuông": {
+    "tracing_pool": [
+      {
+        "word": "P_HCN = (a + b) × 2",
+        "phonetic": "",
+        "meaning_vi": "dài cộng rộng tất cả nhân 2",
+        "image_keyword": "rectangle"
+      },
+      {
+        "word": "S_HCN = a × b",
+        "phonetic": "",
+        "meaning_vi": "chiều dài nhân chiều rộng",
+        "image_keyword": "rectangle"
+      },
+      {
+        "word": "P_vuông = a × 4",
+        "phonetic": "",
+        "meaning_vi": "độ dài một cạnh nhân 4",
+        "image_keyword": "square"
+      },
+      {
+        "word": "S_vuông = a × a",
+        "phonetic": "",
+        "meaning_vi": "độ dài một cạnh nhân với chính nó",
+        "image_keyword": "square"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Chu vi hình vuông có cạnh a = 9 cm là:",
+        "a": "36 cm"
+      },
+      {
+        "q": "Diện tích hình vuông có cạnh a = 9 cm là:",
+        "a": "81 cm²"
+      },
+      {
+        "q": "Chu vi hình chữ nhật có chiều dài 12 cm, chiều rộng 8 cm là:",
+        "a": "40 cm"
+      },
+      {
+        "q": "Diện tích hình chữ nhật có chiều dài 12 cm, chiều rộng 8 cm là:",
+        "a": "96 cm²"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Một hình vuông có chu vi bằng 32 cm. Diện tích của hình vuông đó là:",
+        "options": [
+          "64 cm²",
+          "32 cm²",
+          "16 cm²",
+          "81 cm²"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cạnh hình vuông là 32 : 4 = 8 (cm). Diện tích hình vuông là 8 × 8 = 64 (cm²)."
+      },
+      {
+        "question_stem": "Một hình chữ nhật có chiều dài 15 cm, chiều rộng bằng 1/3 chiều dài. Chu vi hình chữ nhật đó là:",
+        "options": [
+          "40 cm",
+          "75 cm",
+          "20 cm",
+          "45 cm"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chiều rộng là 15 : 3 = 5 (cm). Chu vi là (15 + 5) × 2 = 40 (cm)."
+      },
+      {
+        "question_stem": "Đường kính của một hình tròn luôn gấp mấy lần bán kính của hình tròn đó?",
+        "options": [
+          "Gấp 2 lần",
+          "Gấp 3 lần",
+          "Gấp 4 lần",
+          "Bằng nhau"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Đường kính d = 2 × r (gấp 2 lần bán kính)."
+      },
+      {
+        "question_stem": "Số 45 208 được đọc là:",
+        "options": [
+          "Bốn mươi lăm nghìn hai trăm linh tám",
+          "Bốn mươi lăm nghìn hai trăm tám mươi",
+          "Bốn nghìn năm trăm hai mươi tám",
+          "Bốn mươi lăm nghìn không trăm hai mươi tám"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "45 208 đọc là: Bốn mươi lăm nghìn hai trăm linh tám."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Hình vuông có cạnh 7 cm thì diện tích bằng _________ cm².",
+        "correct_word": "49",
+        "first_letter_hint": "4"
+      },
+      {
+        "sentence_with_blank": "Hình chữ nhật có chiều dài 14 cm, chiều rộng 6 cm thì diện tích bằng _________ cm².",
+        "correct_word": "84",
+        "first_letter_hint": "8"
+      },
+      {
+        "sentence_with_blank": "Hình tròn có bán kính R = 6 cm thì đường kính CD = _________ cm.",
+        "correct_word": "12",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Đổi đơn vị khối lượng: 1 kg = _________ g.",
+        "correct_word": "1000",
+        "first_letter_hint": "1"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "Chu vi HCN / = / (Chiều dài / + / Chiều rộng) / × / 2",
+        "correct_sentence": "Chu vi HCN = (Chiều dài + Chiều rộng) × 2"
+      },
+      {
+        "scrambled_text": "Diện tích hình vuông / = / Cạnh / × / Cạnh",
+        "correct_sentence": "Diện tích hình vuông = Cạnh × Cạnh"
+      },
+      {
+        "scrambled_text": "12 500 / 9 800 / 45 000 / 32 100 (Sắp xếp tăng dần)",
+        "correct_sentence": "9 800 12 500 32 100 45 000"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Sân bóng đá mini của trường",
+        "passage_text": "Một mảnh sân tập hình chữ nhật có chiều dài 24 m, chiều rộng bằng một nửa chiều dài. Nhà trường dự định kẻ vạch sơn trắng xung quanh mép sân.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Chiều rộng của mảnh sân tập là bao nhiêu mét?",
+            "answer": "24 : 2 = 12 (m)."
+          },
+          {
+            "id": 2,
+            "question": "Chu vi và diện tích của mảnh sân tập là bao nhiêu?",
+            "answer": "Chu vi: (24 + 12) × 2 = 72 (m). Diện tích: 24 × 12 = 288 (m²)."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|4|Chuyên đề 1: Số tự nhiên lớp triệu, Trung bình cộng & Bài toán Tìm hai số khi biết Tổng và Hiệu": {
+    "tracing_pool": [
+      {
+        "word": "Số lớn = (Tổng + Hiệu) : 2",
+        "phonetic": "",
+        "meaning_vi": "công thức tìm số lớn",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Số bé = (Tổng - Hiệu) : 2",
+        "phonetic": "",
+        "meaning_vi": "công thức tìm số bé",
+        "image_keyword": "math"
+      },
+      {
+        "word": "TBC = Tổng các số : Số các số hạng",
+        "phonetic": "",
+        "meaning_vi": "công thức tính số trung bình cộng",
+        "image_keyword": "star"
+      },
+      {
+        "word": "1 tấn = 10 tạ = 100 yến = 1000 kg",
+        "phonetic": "",
+        "meaning_vi": "bảng đơn vị đo khối lượng",
+        "image_keyword": "box"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Trung bình cộng của ba số 12, 15 và 21 là:",
+        "a": "16"
+      },
+      {
+        "q": "Hai số có tổng là 50 và hiệu là 14. Số lớn là:",
+        "a": "32"
+      },
+      {
+        "q": "Hai số có tổng là 50 và hiệu là 14. Số bé là:",
+        "a": "18"
+      },
+      {
+        "q": "Năm 2026 thuộc thế kỷ thứ mấy?",
+        "a": "Thế kỷ XXI (21)"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Trung bình cộng của bốn số: 20, 30, 40 và 50 là:",
+        "options": [
+          "35",
+          "30",
+          "40",
+          "140"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "(20 + 30 + 40 + 50) : 4 = 140 : 4 = 35."
+      },
+      {
+        "question_stem": "Lớp 4A có 36 học sinh, biết số học sinh nữ nhiều hơn số học sinh nam là 4 bạn. Số học sinh nữ của lớp 4A là:",
+        "options": [
+          "20 bạn",
+          "16 bạn",
+          "18 bạn",
+          "22 bạn"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Số học sinh nữ (số lớn) = (36 + 4) : 2 = 20 (bạn); số học sinh nam = 16 (bạn)."
+      },
+      {
+        "question_stem": "Một hình chữ nhật có nửa chu vi là 28 m, chiều dài hơn chiều rộng 6 m. Diện tích hình chữ nhật đó là:",
+        "options": [
+          "187 m²",
+          "196 m²",
+          "168 m²",
+          "210 m²"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Nửa chu vi chính là tổng dài + rộng = 28 m. Dài = (28 + 6) : 2 = 17 m; Rộng = 11 m. Diện tích = 17 × 11 = 187 (m²)."
+      },
+      {
+        "question_stem": "Góc tù là góc có số đo như thế nào so với góc vuông (90°)?",
+        "options": [
+          "Lớn hơn góc vuông (90°) nhưng nhỏ hơn góc bẹt (180°)",
+          "Nhỏ hơn góc vuông (90°)",
+          "Bằng 90°",
+          "Bằng 180°"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Góc nhọn < 90°, góc vuông = 90°, 90° < góc tù < 180°, góc bẹt = 180°."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Đổi đơn vị: 4 tấn 5 tạ = _________ kg.",
+        "correct_word": "4500",
+        "first_letter_hint": "4"
+      },
+      {
+        "sentence_with_blank": "Đổi đơn vị thời gian: 3 giờ 15 phút = _________ phút.",
+        "correct_word": "195",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Hai số có tổng bằng 100 và hiệu bằng 24. Số bé là _________.",
+        "correct_word": "38",
+        "first_letter_hint": "3"
+      },
+      {
+        "sentence_with_blank": "Trung bình cộng của hai số là 45, biết một số là 37 thì số kia là _________.",
+        "correct_word": "53",
+        "first_letter_hint": "5"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "Số lớn / = / (Tổng / + / Hiệu) / : / 2",
+        "correct_sentence": "Số lớn = (Tổng + Hiệu) : 2"
+      },
+      {
+        "scrambled_text": "Số bé / = / (Tổng / - / Hiệu) / : / 2",
+        "correct_sentence": "Số bé = (Tổng - Hiệu) : 2"
+      },
+      {
+        "scrambled_text": "Góc nhọn / Góc vuông / Góc tù / Góc bẹt (Tăng dần số đo)",
+        "correct_sentence": "Góc nhọn Góc vuông Góc tù Góc bẹt"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài toán tuổi của bố và con",
+        "passage_text": "Hiện nay tổng số tuổi của hai bố con là 48 tuổi. Biết bố hơn con 28 tuổi.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Hiện nay bố bao nhiêu tuổi và con bao nhiêu tuổi?",
+            "answer": "Tuổi bố: (48 + 28) : 2 = 38 (tuổi). Tuổi con: 48 - 38 = 10 (tuổi)."
+          },
+          {
+            "id": 2,
+            "question": "Sau 5 năm nữa, tổng số tuổi của hai bố con là bao nhiêu?",
+            "answer": "Mỗi người tăng thêm 5 tuổi nên tổng số tuổi sau 5 năm là: 48 + 5 × 2 = 58 (tuổi)."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|4|Chuyên đề 2: Phân số, Các phép tính với Phân số, Hình bình hành & Hình thoi": {
+    "tracing_pool": [
+      {
+        "word": "a/b + c/b = (a + c)/b",
+        "phonetic": "",
+        "meaning_vi": "cộng tử số, giữ nguyên mẫu số",
+        "image_keyword": "math"
+      },
+      {
+        "word": "a/b × c/d = (a × c)/(b × d)",
+        "phonetic": "",
+        "meaning_vi": "tử nhân tử, mẫu nhân mẫu",
+        "image_keyword": "math"
+      },
+      {
+        "word": "S_HBH = a × h",
+        "phonetic": "",
+        "meaning_vi": "độ dài đáy nhân chiều cao",
+        "image_keyword": "rectangle"
+      },
+      {
+        "word": "S_thoi = (m × n) : 2",
+        "phonetic": "",
+        "meaning_vi": "tích hai đường chéo chia 2",
+        "image_keyword": "star"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Rút gọn phân số 18/24 về tối giản ta được:",
+        "a": "3/4"
+      },
+      {
+        "q": "Kết quả của phép cộng 2/5 + 1/5 là:",
+        "a": "3/5"
+      },
+      {
+        "q": "Kết quả của phép nhân 3/4 × 2/3 (đã rút gọn) là:",
+        "a": "1/2"
+      },
+      {
+        "q": "2/3 của 24 bông hoa là:",
+        "a": "16 bông hoa"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Phân số nào dưới đây bằng phân số 3/5?",
+        "options": [
+          "12/20",
+          "9/20",
+          "6/15",
+          "15/20"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Nhân cả tử và mẫu của 3/5 với 4 ta được 12/20."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 1/2 + 1/3 là:",
+        "options": [
+          "5/6",
+          "2/5",
+          "1/6",
+          "3/5"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Quy đồng mẫu số chung là 6: 3/6 + 2/6 = 5/6."
+      },
+      {
+        "question_stem": "Một hình thoi có độ dài hai đường chéo lần lượt là 12 cm và 8 cm. Diện tích hình thoi đó là:",
+        "options": [
+          "48 cm²",
+          "96 cm²",
+          "20 cm²",
+          "40 cm²"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Diện tích hình thoi S = (12 × 8) : 2 = 48 (cm²)."
+      },
+      {
+        "question_stem": "Một lớp học có 35 học sinh, trong đó số học sinh giỏi chiếm 3/7 số học sinh cả lớp. Số học sinh giỏi là:",
+        "options": [
+          "15 học sinh",
+          "21 học sinh",
+          "14 học sinh",
+          "20 học sinh"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Tìm phân số của một số: 35 × 3/7 = 15 (học sinh)."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Hình bình hành có độ dài đáy 15 cm và chiều cao 8 cm thì diện tích bằng _________ cm².",
+        "correct_word": "120",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Đổi đơn vị diện tích: 5 m² 8 dm² = _________ dm².",
+        "correct_word": "508",
+        "first_letter_hint": "5"
+      },
+      {
+        "sentence_with_blank": "Tìm x biết x × 2/5 = 4/5. Giá trị của x là _________.",
+        "correct_word": "2",
+        "first_letter_hint": "2"
+      },
+      {
+        "sentence_with_blank": "Số tự nhiên nhỏ nhất khác 0 chia hết cho cả 2, 3, 5 và 9 là _________.",
+        "correct_word": "90",
+        "first_letter_hint": "9"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "1/5 / 4/5 / 2/5 / 3/5 (Sắp xếp từ bé đến lớn)",
+        "correct_sentence": "1/5 2/5 3/5 4/5"
+      },
+      {
+        "scrambled_text": "1/2 / 1/6 / 1/3 / 1/4 (Sắp xếp từ bé đến lớn)",
+        "correct_sentence": "1/6 1/4 1/3 1/2"
+      },
+      {
+        "scrambled_text": "Diện tích hình thoi / = / Tích hai đường chéo / chia / 2",
+        "correct_sentence": "Diện tích hình thoi = Tích hai đường chéo chia 2"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Chi tiêu tiền tiết kiệm của Nam",
+        "passage_text": "Nam tiết kiệm được 120.000 đồng. Nam dùng 2/5 số tiền đó để mua một cuốn sách Toán nâng cao, và dùng 1/3 số tiền ban đầu để mua dụng cụ học tập.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Cuốn sách Toán nâng cao có giá bao nhiêu tiền?",
+            "answer": "120.000 × 2/5 = 48.000 (đồng)."
+          },
+          {
+            "id": 2,
+            "question": "Sau khi mua sách và dụng cụ học tập, Nam còn lại bao nhiêu tiền?",
+            "answer": "Tiền dụng cụ: 120.000 × 1/3 = 40.000 (đồng). Còn lại: 120.000 - (48.000 + 40.000) = 32.000 (đồng)."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|5|Chuyên đề 1: Số thập phân, Tỉ số phần trăm & Bài toán Tổng – Tỉ, Hiệu – Tỉ": {
+    "tracing_pool": [
+      {
+        "word": "25% = 25/100 = 0,25",
+        "phonetic": "",
+        "meaning_vi": "chuyển đổi giữa phân số, số thập phân và %",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Tổng số phần = a + b",
+        "phonetic": "",
+        "meaning_vi": "bước 1 giải bài toán Tổng - Tỉ",
+        "image_keyword": "plus"
+      },
+      {
+        "word": "Hiệu số phần = a - b",
+        "phonetic": "",
+        "meaning_vi": "bước 1 giải bài toán Hiệu - Tỉ",
+        "image_keyword": "minus"
+      },
+      {
+        "word": "Nhân với 0,1; 0,01; 0,001",
+        "phonetic": "",
+        "meaning_vi": "chuyển dấu phẩy sang trái 1, 2, 3 chữ số",
+        "image_keyword": "star"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "3,25 + 4,75 = ?",
+        "a": "8"
+      },
+      {
+        "q": "12,5 × 0,8 = ?",
+        "a": "10"
+      },
+      {
+        "q": "Tỉ số phần trăm của 15 và 60 là:",
+        "a": "25%"
+      },
+      {
+        "q": "20% của 350 là:",
+        "a": "70"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Chữ số 7 trong số thập phân 24,579 có giá trị là bao nhiêu?",
+        "options": [
+          "7/100 (hoặc 0,07)",
+          "7/10",
+          "7/1000",
+          "7 đơn vị"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chữ số 7 đứng ở hàng phần trăm (sau dấu phẩy 2 chữ số) nên có giá trị là 7/100 = 0,07."
+      },
+      {
+        "question_stem": "Hai số có tổng là 96 và tỉ số của hai số đó là 3/5. Hai số đó lần lượt là:",
+        "options": [
+          "36 và 60",
+          "32 và 64",
+          "30 và 66",
+          "40 và 56"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Tổng số phần bằng nhau: 3 + 5 = 8 (phần). Số bé: 96 : 8 × 3 = 36; Số lớn: 96 - 36 = 60."
+      },
+      {
+        "question_stem": "Một cửa hàng bán một chiếc cặp sách giá 250.000 đồng, nhân dịp khai giảng giảm giá 15%. Giá chiếc cặp sau khi giảm là:",
+        "options": [
+          "212.500 đồng",
+          "225.000 đồng",
+          "215.000 đồng",
+          "200.000 đồng"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Số tiền được giảm: 250.000 × 15% = 37.500 (đồng). Giá sau giảm: 250.000 - 37.500 = 212.500 (đồng)."
+      },
+      {
+        "question_stem": "Khi nhân một số thập phân với 100, ta chỉ việc chuyển dấu phẩy của số đó sang bên nào mấy chữ số?",
+        "options": [
+          "Sang bên phải hai chữ số",
+          "Sang bên trái hai chữ số",
+          "Sang bên phải một chữ số",
+          "Sang bên trái ba chữ số"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Nhân với 10, 100, 1000 ta dịch dấu phẩy sang bên phải tương ứng 1, 2, 3 chữ số."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Tính nhẩm: 4,56 × 100 = _________.",
+        "correct_word": "456",
+        "first_letter_hint": "4"
+      },
+      {
+        "sentence_with_blank": "Đổi đơn vị: 3 ha = _________ m².",
+        "correct_word": "30000",
+        "first_letter_hint": "3"
+      },
+      {
+        "sentence_with_blank": "Biết 25% của một số bằng 40. Số đó là _________.",
+        "correct_word": "160",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Hiệu của hai số là 36, tỉ số của hai số là 7/4. Số lớn là _________.",
+        "correct_word": "84",
+        "first_letter_hint": "8"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "3,14 / 3,09 / 3,4 / 3,045 (Sắp xếp từ bé đến lớn)",
+        "correct_sentence": "3,045 3,09 3,14 3,4"
+      },
+      {
+        "scrambled_text": "Muốn tìm a% của B / ta lấy / B × a : 100",
+        "correct_sentence": "Muốn tìm a% của B ta lấy B × a : 100"
+      },
+      {
+        "scrambled_text": "1,25 / × / 8 / = / 10",
+        "correct_sentence": "1,25 × 8 = 10"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Vườn cây ăn quả của ông Ngoại",
+        "passage_text": "Vườn cây của ông Ngoại trồng tất cả 150 cây gồm xoài và nhãn. Biết số cây xoài bằng 2/3 số cây nhãn.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Trong vườn có bao nhiêu cây xoài và bao nhiêu cây nhãn?",
+            "answer": "Tổng số phần: 2 + 3 = 5 (phần). Cây xoài: 150 : 5 × 2 = 60 (cây). Cây nhãn: 150 - 60 = 90 (cây)."
+          },
+          {
+            "id": 2,
+            "question": "Số cây xoài chiếm bao nhiêu phần trăm tổng số cây trong vườn?",
+            "answer": "(60 : 150) × 100% = 40%."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|5|Chuyên đề 2: Hình tam giác, Hình thang, Hình tròn, Thể tích Hình hộp & Toán chuyển động đều": {
+    "tracing_pool": [
+      {
+        "word": "S_tam_giác = (a × h) : 2",
+        "phonetic": "",
+        "meaning_vi": "đáy nhân chiều cao chia 2",
+        "image_keyword": "triangle"
+      },
+      {
+        "word": "S_hình_thang = (a + b) × h : 2",
+        "phonetic": "",
+        "meaning_vi": "tổng hai đáy nhân chiều cao chia 2",
+        "image_keyword": "math"
+      },
+      {
+        "word": "C = d × 3,14 | S = r × r × 3,14",
+        "phonetic": "",
+        "meaning_vi": "chu vi và diện tích hình tròn",
+        "image_keyword": "circle"
+      },
+      {
+        "word": "v = s : t | s = v × t | t = s : v",
+        "phonetic": "",
+        "meaning_vi": "vận tốc, quãng đường, thời gian",
+        "image_keyword": "car"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Diện tích hình tam giác có đáy 12 cm và chiều cao 8 cm là:",
+        "a": "48 cm²"
+      },
+      {
+        "q": "Chu vi hình tròn có bán kính r = 5 cm là:",
+        "a": "31,4 cm"
+      },
+      {
+        "q": "Diện tích hình tròn có bán kính r = 5 cm là:",
+        "a": "78,5 cm²"
+      },
+      {
+        "q": "Một ô tô đi quãng đường 135 km trong 2,5 giờ. Vận tốc ô tô là:",
+        "a": "54 km/giờ"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Một hình thang có đáy lớn 18 cm, đáy bé 12 cm và chiều cao 10 cm. Diện tích hình thang đó là:",
+        "options": [
+          "150 cm²",
+          "300 cm²",
+          "180 cm²",
+          "120 cm²"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "S = (18 + 12) × 10 : 2 = 300 : 2 = 150 (cm²)."
+      },
+      {
+        "question_stem": "Một hình lập phương có cạnh dài 4 dm. Thể tích của hình lập phương đó là:",
+        "options": [
+          "64 dm³",
+          "96 dm³",
+          "16 dm³",
+          "48 dm³"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Thể tích hình lập phương V = a × a × a = 4 × 4 × 4 = 64 (dm³)."
+      },
+      {
+        "question_stem": "Một người đi xe đạp với vận tốc 15 km/giờ trong thời gian 1 giờ 20 phút. Quãng đường người đó đi được là:",
+        "options": [
+          "20 km",
+          "18 km",
+          "22,5 km",
+          "19,5 km"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Đổi 1 giờ 20 phút = 4/3 giờ. Quãng đường s = v × t = 15 × 4/3 = 20 (km)."
+      },
+      {
+        "question_stem": "Đổi đơn vị vận tốc: 36 km/giờ bằng bao nhiêu mét/giây (m/s)?",
+        "options": [
+          "10 m/s",
+          "12 m/s",
+          "6 m/s",
+          "15 m/s"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "36 km = 36.000 m; 1 giờ = 3.600 giây -> 36.000 : 3.600 = 10 (m/s)."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Hình hộp chữ nhật có chiều dài 5 dm, chiều rộng 4 dm, chiều cao 3 dm thì thể tích V = _________ dm³.",
+        "correct_word": "60",
+        "first_letter_hint": "6"
+      },
+      {
+        "sentence_with_blank": "Đổi đơn vị thể tích: 1 m³ = _________ lít (dm³).",
+        "correct_word": "1000",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Hình lập phương có cạnh 5 cm thì diện tích toàn phần bằng _________ cm².",
+        "correct_word": "150",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Hai xe đi ngược chiều nhau từ A và B cách nhau 120 km với vận tốc 35 km/h và 25 km/h thì gặp nhau sau _________ giờ.",
+        "correct_word": "2",
+        "first_letter_hint": "2"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "Quãng đường / = / Vận tốc / × / Thời gian",
+        "correct_sentence": "Quãng đường = Vận tốc × Thời gian"
+      },
+      {
+        "scrambled_text": "Diện tích hình thang / = / (Đáy lớn + Đáy bé) / × / Chiều cao / : / 2",
+        "correct_sentence": "Diện tích hình thang = (Đáy lớn + Đáy bé) × Chiều cao : 2"
+      },
+      {
+        "scrambled_text": "Thể tích hình hộp chữ nhật / = / Dài / × / Rộng / × / Cao",
+        "correct_sentence": "Thể tích hình hộp chữ nhật = Dài × Rộng × Cao"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài toán chuyển động trên quốc lộ",
+        "passage_text": "Lúc 7 giờ sáng, một ô tô khởi hành từ thành phố A đi đến thành phố B với vận tốc 60 km/giờ. Quãng đường từ A đến B dài 150 km. Giữa đường ô tô nghỉ giải lao 15 phút.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Thời gian ô tô thực chạy trên đường (không kể thời gian nghỉ) là bao nhiêu giờ?",
+            "answer": "t = 150 : 60 = 2,5 giờ = 2 giờ 30 phút."
+          },
+          {
+            "id": 2,
+            "question": "Ô tô đến thành phố B lúc mấy giờ?",
+            "answer": "7 giờ + 2 giờ 30 phút + 15 phút = 9 giờ 45 phút."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|1|Phiếu Cuối Tuần: Phép cộng, phép trừ có nhớ phạm vi 100 & Xem đồng hồ": {
+    "tracing_pool": [
+      {
+        "word": "1 chục = 10 đơn vị",
+        "phonetic": "",
+        "meaning_vi": "số tròn chục",
+        "image_keyword": "book"
+      },
+      {
+        "word": "cm (xăng-ti-mét)",
+        "phonetic": "",
+        "meaning_vi": "đơn vị đo độ dài lớp 1",
+        "image_keyword": "ruler"
+      },
+      {
+        "word": "7 giờ đúng",
+        "phonetic": "",
+        "meaning_vi": "kim ngắn chỉ 7, kim dài chỉ 12",
+        "image_keyword": "clock"
+      },
+      {
+        "word": "Cộng / Trừ",
+        "phonetic": "",
+        "meaning_vi": "thêm vào và bớt đi",
+        "image_keyword": "pencil"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "25 + 14 =",
+        "a": "39"
+      },
+      {
+        "q": "68 - 23 =",
+        "a": "45"
+      },
+      {
+        "q": "50 + 30 =",
+        "a": "80"
+      },
+      {
+        "q": "Số gồm 4 chục và 7 đơn vị là",
+        "a": "47"
+      },
+      {
+        "q": "1 tuần lễ có mấy ngày?",
+        "a": "7 ngày"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Kết quả của phép tính 34 + 25 là bao nhiêu?",
+        "options": [
+          "59",
+          "58",
+          "69",
+          "49"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "4 + 5 = 9; 3 + 2 = 5 nên 34 + 25 = 59."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 87 - 32 là bao nhiêu?",
+        "options": [
+          "55",
+          "54",
+          "65",
+          "45"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "7 - 2 = 5; 8 - 3 = 5 nên 87 - 32 = 55."
+      },
+      {
+        "question_stem": "Số liền sau của số 79 là số nào?",
+        "options": [
+          "80",
+          "78",
+          "81",
+          "70"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Số liền sau của 79 là 79 + 1 = 80."
+      },
+      {
+        "question_stem": "Trong các số 45, 72, 29, 64, số lớn nhất là số nào?",
+        "options": [
+          "72",
+          "64",
+          "45",
+          "29"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "So sánh hàng chục: 7 > 6 > 4 > 2 nên 72 lớn nhất."
+      },
+      {
+        "question_stem": "Lan có 15 nhãn vở, mẹ cho thêm 12 nhãn vở. Hỏi Lan có tất cả bao nhiêu nhãn vở?",
+        "options": [
+          "27 nhãn vở",
+          "26 nhãn vở",
+          "3 nhãn vở",
+          "28 nhãn vở"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "15 + 12 = 27 nhãn vở."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "40 + 50 = _________.",
+        "correct_word": "90",
+        "first_letter_hint": "9"
+      },
+      {
+        "sentence_with_blank": "Số liền trước của 50 là _________.",
+        "correct_word": "49",
+        "first_letter_hint": "4"
+      },
+      {
+        "sentence_with_blank": "12 cm + 15 cm = _________ cm.",
+        "correct_word": "27",
+        "first_letter_hint": "2"
+      },
+      {
+        "sentence_with_blank": "Số lớn nhất có hai chữ số là _________.",
+        "correct_word": "99",
+        "first_letter_hint": "9"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "18 / 25 / 42 / 67 / (từ bé đến lớn)",
+        "correct_sentence": "18, 25, 42, 67"
+      },
+      {
+        "scrambled_text": "90 / 75 / 54 / 31 / (từ lớn đến bé)",
+        "correct_sentence": "90, 75, 54, 31"
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Toán có lời văn — Vườn cây nhà Minh",
+        "passage_text": "Trong vườn nhà Minh có 24 cây cam và 15 cây bưởi. Cuối tuần, bố Minh trồng thêm 10 cây chanh nữa.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Ban đầu vườn nhà Minh có tất cả bao nhiêu cây cam và cây bưởi?",
+            "answer": "24 + 15 = 39 cây."
+          },
+          {
+            "id": 2,
+            "question": "Sau khi trồng thêm cây chanh, cả vườn có bao nhiêu cây?",
+            "answer": "39 + 10 = 49 cây."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|3|Phiếu Cuối Tuần: Bảng nhân chia 6–9, Tính giá trị biểu thức & Chu vi hình chữ nhật": {
+    "tracing_pool": [
+      {
+        "word": "P = (a + b) × 2",
+        "phonetic": "",
+        "meaning_vi": "chiều dài cộng chiều rộng nhân 2",
+        "image_keyword": "ruler"
+      },
+      {
+        "word": "P = a × 4",
+        "phonetic": "",
+        "meaning_vi": "độ dài 1 cạnh nhân 4",
+        "image_keyword": "ruler"
+      },
+      {
+        "word": "1 kg = 1000 g",
+        "phonetic": "",
+        "meaning_vi": "đổi đơn vị kilôgam sang gam",
+        "image_keyword": "scale"
+      },
+      {
+        "word": "Nhân chia trước",
+        "phonetic": "",
+        "meaning_vi": "cộng trừ sau, trong ngoặc trước",
+        "image_keyword": "book"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "7 × 8 =",
+        "a": "56"
+      },
+      {
+        "q": "72 : 9 =",
+        "a": "8"
+      },
+      {
+        "q": "6 × 9 =",
+        "a": "54"
+      },
+      {
+        "q": "Chu vi hình vuông cạnh 9 cm",
+        "a": "36 cm"
+      },
+      {
+        "q": "1/4 của 32 bông hoa là",
+        "a": "8 bông hoa"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Giá trị của biểu thức 45 + 15 × 3 là bao nhiêu?",
+        "options": [
+          "90",
+          "180",
+          "75",
+          "60"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Nhân trước cộng sau: 15 × 3 = 45; 45 + 45 = 90."
+      },
+      {
+        "question_stem": "Một hình chữ nhật có chiều dài 14 cm, chiều rộng 6 cm. Chu vi hình chữ nhật đó là bao nhiêu?",
+        "options": [
+          "40 cm",
+          "20 cm",
+          "84 cm",
+          "36 cm"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "P = (14 + 6) × 2 = 20 × 2 = 40 cm."
+      },
+      {
+        "question_stem": "Tìm x biết: x : 7 = 14.",
+        "options": [
+          "x = 98",
+          "x = 2",
+          "x = 21",
+          "x = 88"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Muốn tìm số bị chia ta lấy thương nhân số chia: 14 × 7 = 98."
+      },
+      {
+        "question_stem": "Có 56 quyển vở xếp đều vào 8 chồng. Mỗi chồng có bao nhiêu quyển vở?",
+        "options": [
+          "7 quyển",
+          "8 quyển",
+          "6 quyển",
+          "9 quyển"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "56 : 8 = 7 quyển vở."
+      },
+      {
+        "question_stem": "Đồng hồ chỉ 8 giờ 45 phút còn gọi là mấy giờ kém?",
+        "options": [
+          "9 giờ kém 15 phút",
+          "8 giờ kém 15 phút",
+          "9 giờ kém 45 phút",
+          "8 giờ rưỡi"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "60 - 45 = 15 phút nên 8 giờ 45 phút là 9 giờ kém 15 phút."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "8 × 9 - 22 = _________.",
+        "correct_word": "50",
+        "first_letter_hint": "5"
+      },
+      {
+        "sentence_with_blank": "3 m 5 cm = _________ cm.",
+        "correct_word": "305",
+        "first_letter_hint": "3"
+      },
+      {
+        "sentence_with_blank": "Chu vi hình vuông cạnh 12 cm là _________ cm.",
+        "correct_word": "48",
+        "first_letter_hint": "4"
+      },
+      {
+        "sentence_with_blank": "1/5 của 45 kg là _________ kg.",
+        "correct_word": "9",
+        "first_letter_hint": "9"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "120 / 240 / 360 / 480 / (dãy cách đều 120)",
+        "correct_sentence": "120, 240, 360, 480"
+      },
+      {
+        "scrambled_text": "nhân chia / thực hiện / trước / cộng trừ / sau / .",
+        "correct_sentence": "Thực hiện nhân chia trước, cộng trừ sau."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Toán giải bằng hai bước tính",
+        "passage_text": "Một cửa hàng buổi sáng bán được 36 kg gạo. Buổi chiều bán được số gạo gấp 2 lần buổi sáng.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Buổi chiều cửa hàng bán được bao nhiêu ki-lô-gam gạo?",
+            "answer": "36 × 2 = 72 kg gạo."
+          },
+          {
+            "id": 2,
+            "question": "Cả hai buổi cửa hàng bán được tất cả bao nhiêu ki-lô-gam gạo?",
+            "answer": "36 + 72 = 108 kg gạo."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|5|Phiếu Ôn Thi Cuối Kỳ: Số thập phân, Tỉ số phần trăm & Chuyển động đều": {
+    "tracing_pool": [
+      {
+        "word": "v = s : t",
+        "phonetic": "",
+        "meaning_vi": "quãng đường chia thời gian",
+        "image_keyword": "speed"
+      },
+      {
+        "word": "s = v × t",
+        "phonetic": "",
+        "meaning_vi": "vận tốc nhân thời gian",
+        "image_keyword": "speed"
+      },
+      {
+        "word": "S = r × r × 3,14",
+        "phonetic": "",
+        "meaning_vi": "bán kính nhân bán kính nhân 3,14",
+        "image_keyword": "circle"
+      },
+      {
+        "word": "V = a × b × c",
+        "phonetic": "",
+        "meaning_vi": "dài nhân rộng nhân cao",
+        "image_keyword": "book"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "25% của 200 là",
+        "a": "50"
+      },
+      {
+        "q": "3/4 viết dưới dạng số thập phân",
+        "a": "0,75"
+      },
+      {
+        "q": "1,5 giờ bằng bao nhiêu phút?",
+        "a": "90 phút"
+      },
+      {
+        "q": "Diện tích tam giác đáy 10 cm, cao 6 cm",
+        "a": "30 cm2"
+      },
+      {
+        "q": "Chu vi hình tròn đường kính 10 cm",
+        "a": "31,4 cm"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Tỉ số phần trăm của 18 và 40 là bao nhiêu?",
+        "options": [
+          "45%",
+          "40%",
+          "50%",
+          "35%"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "18 : 40 = 0,45 = 45%."
+      },
+      {
+        "question_stem": "Một ô tô đi với vận tốc 54 km/giờ trong 2 giờ 30 phút. Quãng đường ô tô đi được là bao nhiêu?",
+        "options": [
+          "135 km",
+          "108 km",
+          "124 km",
+          "145 km"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "2 giờ 30 phút = 2,5 giờ; s = 54 × 2,5 = 135 km."
+      },
+      {
+        "question_stem": "Diện tích hình tròn có bán kính r = 5 cm là bao nhiêu?",
+        "options": [
+          "78,5 cm²",
+          "31,4 cm²",
+          "15,7 cm²",
+          "25 cm²"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "S = 5 × 5 × 3,14 = 78,5 cm²."
+      },
+      {
+        "question_stem": "Thể tích hình lập phương có cạnh 4 dm là bao nhiêu?",
+        "options": [
+          "64 dm³",
+          "16 dm³",
+          "96 dm³",
+          "48 dm³"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "V = 4 × 4 × 4 = 64 dm³."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 12,5 × 0,4 là bao nhiêu?",
+        "options": [
+          "5",
+          "50",
+          "0,5",
+          "4,5"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "12,5 × 0,4 = 5,0 = 5."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "2,4 m³ = _________ dm³.",
+        "correct_word": "2400",
+        "first_letter_hint": "2"
+      },
+      {
+        "sentence_with_blank": "15% của 400 là _________.",
+        "correct_word": "60",
+        "first_letter_hint": "6"
+      },
+      {
+        "sentence_with_blank": "Một xe đạp đi 30 km hết 2,5 giờ thì vận tốc là _________ km/giờ.",
+        "correct_word": "12",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Chữ số 7 trong số thập phân 24,578 có giá trị là 7 phần _________.",
+        "correct_word": "trăm",
+        "first_letter_hint": "t"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "0,5 / 0,75 / 1,25 / 2,5 / (tăng dần)",
+        "correct_sentence": "0,5; 0,75; 1,25; 2,5"
+      },
+      {
+        "scrambled_text": "bán kính / Diện tích / nhân / hình tròn / 3,14 / bằng / nhân / bán kính / .",
+        "correct_sentence": "Diện tích hình tròn bằng bán kính nhân bán kính nhân 3,14."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài toán Hai xe đi ngược chiều",
+        "passage_text": "Quãng đường AB dài 180 km. Lúc 7 giờ sáng, một ô tô đi từ A với vận tốc 50 km/giờ và một xe máy đi từ B ngược chiều với vận tốc 40 km/giờ.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Tổng vận tốc của hai xe là bao nhiêu km/giờ?",
+            "answer": "50 + 40 = 90 km/giờ."
+          },
+          {
+            "id": 2,
+            "question": "Hai xe gặp nhau lúc mấy giờ?",
+            "answer": "Thời gian gặp nhau là 180 : 90 = 2 giờ; hai xe gặp nhau lúc 7 + 2 = 9 giờ sáng."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|1|Đề Kiểm Tra Cuối Học Kỳ I Toán Lớp 1 — Số trong phạm vi 10, phép cộng trừ & hình học cơ bản": {
+    "tracing_pool": [
+      {
+        "word": "Phép cộng (+)",
+        "phonetic": "",
+        "meaning_vi": "Gộp hai nhóm số lại với nhau",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Phép trừ (−)",
+        "phonetic": "",
+        "meaning_vi": "Bớt đi một phần từ tổng ban đầu",
+        "image_keyword": "math"
+      },
+      {
+        "word": "So sánh (> , < , =)",
+        "phonetic": "",
+        "meaning_vi": "Đọc từ trái sang phải",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Độ dài & Thời gian",
+        "phonetic": "",
+        "meaning_vi": "Xăng-ti-mét (cm), 1 tuần = 7 ngày",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "4 + 5 =",
+        "a": "9"
+      },
+      {
+        "q": "10 - 3 =",
+        "a": "7"
+      },
+      {
+        "q": "8 - 2 =",
+        "a": "6"
+      },
+      {
+        "q": "3 + 5 =",
+        "a": "8"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Số bé nhất trong các số 7, 2, 9, 4 là:",
+        "options": [
+          "2",
+          "4",
+          "7",
+          "9"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "So sánh: 2 < 4 < 7 < 9 nên số bé nhất là 2."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 5 + 4 - 2 bằng:",
+        "options": [
+          "7",
+          "6",
+          "8",
+          "5"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "5 + 4 = 9; 9 - 2 = 7."
+      },
+      {
+        "question_stem": "Số thích hợp điền vào chỗ chấm: 3 + ... = 9 là:",
+        "options": [
+          "6",
+          "5",
+          "7",
+          "4"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "3 + 6 = 9."
+      },
+      {
+        "question_stem": "Hình nào sau đây có 3 cạnh và 3 đỉnh?",
+        "options": [
+          "Hình tam giác",
+          "Hình tròn",
+          "Hình vuông",
+          "Hình chữ nhật"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hình tam giác có 3 cạnh, 3 đỉnh."
+      },
+      {
+        "question_stem": "Lan có 4 bông hoa, mẹ cho thêm 5 bông hoa. Lan có tất cả:",
+        "options": [
+          "9 bông hoa",
+          "8 bông hoa",
+          "7 bông hoa",
+          "10 bông hoa"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "4 + 5 = 9 bông hoa."
+      },
+      {
+        "question_stem": "So sánh: 6 + 3 ... 10 - 1. Dấu thích hợp là:",
+        "options": [
+          "=",
+          ">",
+          "<",
+          "+"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "6 + 3 = 9 và 10 - 1 = 9 nên điền dấu =."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Kết quả của 7 + 3 là _________.",
+        "correct_word": "10",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Kết quả của 9 - 4 là _________.",
+        "correct_word": "5",
+        "first_letter_hint": "5"
+      },
+      {
+        "sentence_with_blank": "Số liền sau số 8 là _________.",
+        "correct_word": "9",
+        "first_letter_hint": "9"
+      },
+      {
+        "sentence_with_blank": "Số liền trước số 6 là _________.",
+        "correct_word": "5",
+        "first_letter_hint": "5"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "9 / bằng / 4 / cộng / 5 / .",
+        "correct_sentence": "4 cộng 5 bằng 9."
+      },
+      {
+        "scrambled_text": "3 / bằng / 8 / trừ / 5 / .",
+        "correct_sentence": "8 trừ 5 bằng 3."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài toán có lời văn (Toán 1 — HKI)",
+        "passage_text": "Vườn nhà An có 5 cây cam và 4 cây chanh. Sáng nay bố trồng thêm 1 cây bưởi.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Vườn nhà An có tất cả bao nhiêu cây cam và chanh?",
+            "answer": "9 cây."
+          },
+          {
+            "id": 2,
+            "question": "Sau khi bố trồng thêm, vườn có tất cả bao nhiêu cây?",
+            "answer": "10 cây."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|1|Đề Kiểm Tra Cuối Học Kỳ II Toán Lớp 1 — Số trong phạm vi 100, cộng trừ không nhớ & xem giờ đúng": {
+    "tracing_pool": [
+      {
+        "word": "Phép cộng (+)",
+        "phonetic": "",
+        "meaning_vi": "Gộp hai nhóm số lại với nhau",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Phép trừ (−)",
+        "phonetic": "",
+        "meaning_vi": "Bớt đi một phần từ tổng ban đầu",
+        "image_keyword": "math"
+      },
+      {
+        "word": "So sánh (> , < , =)",
+        "phonetic": "",
+        "meaning_vi": "Đọc từ trái sang phải",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Độ dài & Thời gian",
+        "phonetic": "",
+        "meaning_vi": "Xăng-ti-mét (cm), 1 tuần = 7 ngày",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "24 + 13 =",
+        "a": "37"
+      },
+      {
+        "q": "68 - 25 =",
+        "a": "43"
+      },
+      {
+        "q": "50 + 30 =",
+        "a": "80"
+      },
+      {
+        "q": "99 - 44 =",
+        "a": "55"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Số gồm 4 chục và 7 đơn vị là:",
+        "options": [
+          "47",
+          "74",
+          "40",
+          "70"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "4 chục và 7 đơn vị viết là 47."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 32 + 25 là:",
+        "options": [
+          "57",
+          "58",
+          "67",
+          "47"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "32 + 25 = 57."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 86 - 34 là:",
+        "options": [
+          "52",
+          "42",
+          "54",
+          "62"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "86 - 34 = 52."
+      },
+      {
+        "question_stem": "Một tuần lễ có mấy ngày?",
+        "options": [
+          "7 ngày",
+          "5 ngày",
+          "6 ngày",
+          "8 ngày"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Một tuần có 7 ngày từ Thứ Hai đến Chủ Nhật."
+      },
+      {
+        "question_stem": "Đồng hồ có kim ngắn chỉ số 8, kim dài chỉ số 12 là mấy giờ?",
+        "options": [
+          "8 giờ đúng",
+          "12 giờ đúng",
+          "8 giờ rưỡi",
+          "7 giờ đúng"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Kim dài chỉ số 12 là giờ đúng: 8 giờ."
+      },
+      {
+        "question_stem": "Băng giấy dài 45 cm, cắt đi 15 cm còn lại:",
+        "options": [
+          "30 cm",
+          "35 cm",
+          "25 cm",
+          "60 cm"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "45 - 15 = 30 cm."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Số lớn nhất có hai chữ số là _________.",
+        "correct_word": "99",
+        "first_letter_hint": "9"
+      },
+      {
+        "sentence_with_blank": "Kết quả 41 + 26 là _________.",
+        "correct_word": "67",
+        "first_letter_hint": "6"
+      },
+      {
+        "sentence_with_blank": "Kết quả 75 - 23 là _________.",
+        "correct_word": "52",
+        "first_letter_hint": "5"
+      },
+      {
+        "sentence_with_blank": "1 tuần lễ có _________ ngày.",
+        "correct_word": "7",
+        "first_letter_hint": "7"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "7 / Một / có / tuần / ngày / .",
+        "correct_sentence": "Một tuần có 7 ngày."
+      },
+      {
+        "scrambled_text": "30 / bằng / 50 / trừ / 20 / .",
+        "correct_sentence": "50 trừ 20 bằng 30."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài toán có lời văn (Toán 1 — HKII)",
+        "passage_text": "Lớp 1A có 18 bạn nữ và 11 bạn nam. Hôm nay cả lớp đi tham quan vườn thú.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Lớp 1A có tất cả bao nhiêu học sinh?",
+            "answer": "29 học sinh."
+          },
+          {
+            "id": 2,
+            "question": "Số bạn nữ nhiều hơn số bạn nam bao nhiêu bạn?",
+            "answer": "7 bạn."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|2|Đề Kiểm Tra Cuối Học Kỳ I Toán Lớp 2 — Cộng trừ có nhớ trong phạm vi 100, lít, ki-lô-gam & ngày giờ": {
+    "tracing_pool": [
+      {
+        "word": "Cộng trừ có nhớ",
+        "phonetic": "",
+        "meaning_vi": "Đặt tính thẳng hàng đơn vị và hàng chục",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Bảng nhân chia 2 & 5",
+        "phonetic": "",
+        "meaning_vi": "Thuộc lòng để tính nhẩm nhanh",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Đơn vị đo",
+        "phonetic": "",
+        "meaning_vi": "1 m = 100 cm; 1 ngày = 24 giờ",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Tìm thành phần chưa biết",
+        "phonetic": "",
+        "meaning_vi": "Kiểm tra lại bằng phép tính ngược",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "46 + 29 =",
+        "a": "75"
+      },
+      {
+        "q": "71 - 28 =",
+        "a": "43"
+      },
+      {
+        "q": "18 + 37 =",
+        "a": "55"
+      },
+      {
+        "q": "90 - 45 =",
+        "a": "45"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Kết quả của phép tính 38 + 27 là:",
+        "options": [
+          "65",
+          "55",
+          "64",
+          "75"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "38 + 27 = 65."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 82 - 36 là:",
+        "options": [
+          "46",
+          "56",
+          "44",
+          "48"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "82 - 36 = 46."
+      },
+      {
+        "question_stem": "1 ngày có bao nhiêu giờ?",
+        "options": [
+          "24 giờ",
+          "12 giờ",
+          "60 giờ",
+          "30 giờ"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Một ngày đêm có 24 giờ."
+      },
+      {
+        "question_stem": "Bao gạo cân nặng 25 kg, bao đường nhẹ hơn bao gạo 8 kg. Bao đường nặng:",
+        "options": [
+          "17 kg",
+          "33 kg",
+          "18 kg",
+          "16 kg"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "25 - 8 = 17 kg."
+      },
+      {
+        "question_stem": "Can thứ nhất đựng 16 lít nước, can thứ hai đựng 19 lít. Cả hai can đựng:",
+        "options": [
+          "35 lít",
+          "34 lít",
+          "25 lít",
+          "36 lít"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "16 + 19 = 35 lít."
+      },
+      {
+        "question_stem": "Tìm x biết: x + 18 = 45. Giá trị của x là:",
+        "options": [
+          "27",
+          "63",
+          "37",
+          "23"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "x = 45 - 18 = 27."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "1 ngày có _________ giờ.",
+        "correct_word": "24",
+        "first_letter_hint": "2"
+      },
+      {
+        "sentence_with_blank": "Kết quả của 54 + 28 là _________.",
+        "correct_word": "82",
+        "first_letter_hint": "8"
+      },
+      {
+        "sentence_with_blank": "Kết quả của 63 - 19 là _________.",
+        "correct_word": "44",
+        "first_letter_hint": "4"
+      },
+      {
+        "sentence_with_blank": "2 giờ chiều còn gọi là _________ giờ.",
+        "correct_word": "14",
+        "first_letter_hint": "1"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "24 / Một / có / ngày / giờ / .",
+        "correct_sentence": "Một ngày có 24 giờ."
+      },
+      {
+        "scrambled_text": "65 / bằng / 38 / cộng / 27 / .",
+        "correct_sentence": "38 cộng 27 bằng 65."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài toán có lời văn (Toán 2 — HKI)",
+        "passage_text": "Cửa hàng buổi sáng bán được 28 lít dầu, buổi chiều bán nhiều hơn buổi sáng 14 lít dầu.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Buổi chiều cửa hàng bán được bao nhiêu lít dầu?",
+            "answer": "42 lít dầu."
+          },
+          {
+            "id": 2,
+            "question": "Cả hai buổi cửa hàng bán được bao nhiêu lít dầu?",
+            "answer": "70 lít dầu."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|2|Đề Kiểm Tra Cuối Học Kỳ II Toán Lớp 2 — Bảng nhân chia 2 & 5, số trong phạm vi 1000 & đo độ dài": {
+    "tracing_pool": [
+      {
+        "word": "Cộng trừ có nhớ",
+        "phonetic": "",
+        "meaning_vi": "Đặt tính thẳng hàng đơn vị và hàng chục",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Bảng nhân chia 2 & 5",
+        "phonetic": "",
+        "meaning_vi": "Thuộc lòng để tính nhẩm nhanh",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Đơn vị đo",
+        "phonetic": "",
+        "meaning_vi": "1 m = 100 cm; 1 ngày = 24 giờ",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Tìm thành phần chưa biết",
+        "phonetic": "",
+        "meaning_vi": "Kiểm tra lại bằng phép tính ngược",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "2 × 8 =",
+        "a": "16"
+      },
+      {
+        "q": "45 : 5 =",
+        "a": "9"
+      },
+      {
+        "q": "340 + 250 =",
+        "a": "590"
+      },
+      {
+        "q": "860 - 320 =",
+        "a": "540"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Kết quả của phép tính 5 × 7 là:",
+        "options": [
+          "35",
+          "30",
+          "40",
+          "25"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "5 × 7 = 35."
+      },
+      {
+        "question_stem": "Kết quả của phép chia 18 : 2 là:",
+        "options": [
+          "9",
+          "8",
+          "7",
+          "6"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "18 : 2 = 9."
+      },
+      {
+        "question_stem": "Số gồm 6 trăm, 3 chục và 5 đơn vị viết là:",
+        "options": [
+          "635",
+          "653",
+          "365",
+          "536"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Viết là 635."
+      },
+      {
+        "question_stem": "1 mét (m) bằng bao nhiêu xăng-ti-mét (cm)?",
+        "options": [
+          "100 cm",
+          "10 cm",
+          "1000 cm",
+          "50 cm"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "1 m = 100 cm."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 425 + 314 là:",
+        "options": [
+          "739",
+          "738",
+          "729",
+          "639"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "425 + 314 = 739."
+      },
+      {
+        "question_stem": "Có 30 cái kẹo chia đều vào 5 túi. Mỗi túi có:",
+        "options": [
+          "6 cái kẹo",
+          "5 cái kẹo",
+          "7 cái kẹo",
+          "8 cái kẹo"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "30 : 5 = 6 cái kẹo."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "1 m bằng _________ cm.",
+        "correct_word": "100",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "1 km bằng _________ m.",
+        "correct_word": "1000",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Kết quả 5 × 9 là _________.",
+        "correct_word": "45",
+        "first_letter_hint": "4"
+      },
+      {
+        "sentence_with_blank": "Kết quả 20 : 2 là _________.",
+        "correct_word": "10",
+        "first_letter_hint": "1"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "100 / 1 mét / bằng / xăng-ti-mét / .",
+        "correct_sentence": "1 mét bằng 100 xăng-ti-mét."
+      },
+      {
+        "scrambled_text": "6 / bằng / 30 / chia / 5 / .",
+        "correct_sentence": "30 chia 5 bằng 6."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài toán có lời văn (Toán 2 — HKII)",
+        "passage_text": "Cô giáo có 35 quyển vở chia đều làm phần thưởng cho 5 tổ học sinh xuất sắc.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Mỗi tổ nhận được bao nhiêu quyển vở?",
+            "answer": "7 quyển vở."
+          },
+          {
+            "id": 2,
+            "question": "Nếu có thêm 1 tổ nữa cùng nhận 7 quyển thì cần tất cả bao nhiêu quyển?",
+            "answer": "42 quyển vở."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|3|Đề Kiểm Tra Cuối Học Kỳ I Toán Lớp 3 — Nhân chia trong phạm vi 1000, biểu thức số & hình học": {
+    "tracing_pool": [
+      {
+        "word": "Thứ tự thực hiện phép tính",
+        "phonetic": "",
+        "meaning_vi": "Nhân chia trước, cộng trừ sau; trong ngoặc trước",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Chu vi hình vuông",
+        "phonetic": "",
+        "meaning_vi": "P = cạnh × 4",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Diện tích hình chữ nhật",
+        "phonetic": "",
+        "meaning_vi": "S = chiều dài × chiều rộng",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Đơn vị khối lượng",
+        "phonetic": "",
+        "meaning_vi": "1 kg = 1 000 g",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "125 × 4 =",
+        "a": "500"
+      },
+      {
+        "q": "369 : 3 =",
+        "a": "123"
+      },
+      {
+        "q": "(30 + 20) × 5 =",
+        "a": "250"
+      },
+      {
+        "q": "Chu vi hình vuông cạnh 9 cm",
+        "a": "36 cm"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Giá trị của biểu thức 120 + 40 × 3 là:",
+        "options": [
+          "240",
+          "480",
+          "160",
+          "360"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Nhân chia trước: 40 × 3 = 120; 120 + 120 = 240."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 214 × 4 là:",
+        "options": [
+          "856",
+          "846",
+          "854",
+          "866"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "214 × 4 = 856."
+      },
+      {
+        "question_stem": "Kết quả của phép chia 486 : 6 là:",
+        "options": [
+          "81",
+          "82",
+          "71",
+          "86"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "486 : 6 = 81."
+      },
+      {
+        "question_stem": "Chu vi hình vuông có cạnh 15 cm là:",
+        "options": [
+          "60 cm",
+          "30 cm",
+          "225 cm",
+          "45 cm"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chu vi hình vuông = 15 × 4 = 60 cm."
+      },
+      {
+        "question_stem": "1 kg bằng bao nhiêu gam (g)?",
+        "options": [
+          "1000 g",
+          "100 g",
+          "10 g",
+          "500 g"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "1 kg = 1000 g."
+      },
+      {
+        "question_stem": "Gấp 25 lên 4 lần rồi bớt đi 15 ta được:",
+        "options": [
+          "85",
+          "100",
+          "115",
+          "75"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "25 × 4 - 15 = 100 - 15 = 85."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "1 kg bằng _________ gam.",
+        "correct_word": "1000",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Giá trị của 150 × 2 là _________.",
+        "correct_word": "300",
+        "first_letter_hint": "3"
+      },
+      {
+        "sentence_with_blank": "Kết quả 648 : 8 là _________.",
+        "correct_word": "81",
+        "first_letter_hint": "8"
+      },
+      {
+        "sentence_with_blank": "Chu vi hình chữ nhật dài 12 cm, rộng 8 cm là _________ cm.",
+        "correct_word": "40",
+        "first_letter_hint": "4"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "cạnh / Chu vi / hình vuông / nhân 4 / bằng / .",
+        "correct_sentence": "Chu vi hình vuông bằng cạnh nhân 4."
+      },
+      {
+        "scrambled_text": "240 / bằng / 120 + 40 × 3 / .",
+        "correct_sentence": "120 + 40 × 3 bằng 240."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài toán có lời văn (Toán 3 — HKI)",
+        "passage_text": "Một mảnh vườn hình chữ nhật có chiều dài 24 m và chiều rộng bằng một nửa chiều dài.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Chiều rộng mảnh vườn là bao nhiêu mét?",
+            "answer": "12 m."
+          },
+          {
+            "id": 2,
+            "question": "Chu vi mảnh vườn hình chữ nhật đó là bao nhiêu mét?",
+            "answer": "72 m."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|3|Đề Kiểm Tra Cuối Học Kỳ II Toán Lớp 3 — Số đến 100 000, diện tích hình chữ nhật & bài toán rút về đơn vị": {
+    "tracing_pool": [
+      {
+        "word": "Thứ tự thực hiện phép tính",
+        "phonetic": "",
+        "meaning_vi": "Nhân chia trước, cộng trừ sau; trong ngoặc trước",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Chu vi hình vuông",
+        "phonetic": "",
+        "meaning_vi": "P = cạnh × 4",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Diện tích hình chữ nhật",
+        "phonetic": "",
+        "meaning_vi": "S = chiều dài × chiều rộng",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Đơn vị khối lượng",
+        "phonetic": "",
+        "meaning_vi": "1 kg = 1 000 g",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Diện tích hình vuông cạnh 8 cm",
+        "a": "64 cm²"
+      },
+      {
+        "q": "12 000 × 3 =",
+        "a": "36 000"
+      },
+      {
+        "q": "8 400 : 4 =",
+        "a": "2 100"
+      },
+      {
+        "q": "1 giờ 15 phút =",
+        "a": "75 phút"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Diện tích hình chữ nhật có chiều dài 14 cm, chiều rộng 6 cm là:",
+        "options": [
+          "84 cm²",
+          "40 cm²",
+          "20 cm²",
+          "74 cm²"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "S = 14 × 6 = 84 cm²."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 24 560 + 13 440 là:",
+        "options": [
+          "38 000",
+          "37 900",
+          "38 100",
+          "37 000"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "24 560 + 13 440 = 38 000."
+      },
+      {
+        "question_stem": "Mua 4 quyển vở hết 32 000 đồng. Mua 7 quyển vở như thế hết:",
+        "options": [
+          "56 000 đồng",
+          "48 000 đồng",
+          "64 000 đồng",
+          "52 000 đồng"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "1 quyển = 8 000đ; 7 quyển = 56 000đ."
+      },
+      {
+        "question_stem": "Diện tích hình vuông có cạnh 9 cm là:",
+        "options": [
+          "81 cm²",
+          "36 cm²",
+          "18 cm²",
+          "72 cm²"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "S = 9 × 9 = 81 cm²."
+      },
+      {
+        "question_stem": "Kết quả phép chia 4 824 : 4 là:",
+        "options": [
+          "1 206",
+          "1 260",
+          "1 026",
+          "1 216"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "4 824 : 4 = 1 206."
+      },
+      {
+        "question_stem": "Tháng 2 của năm nhuận có bao nhiêu ngày?",
+        "options": [
+          "29 ngày",
+          "28 ngày",
+          "30 ngày",
+          "31 ngày"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Năm nhuận tháng 2 có 29 ngày."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Diện tích hình chữ nhật dài 9 cm, rộng 5 cm là _________ cm².",
+        "correct_word": "45",
+        "first_letter_hint": "4"
+      },
+      {
+        "sentence_with_blank": "2 giờ bằng _________ phút.",
+        "correct_word": "120",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Kết quả 15 000 + 25 000 là _________.",
+        "correct_word": "40000",
+        "first_letter_hint": "4"
+      },
+      {
+        "sentence_with_blank": "Tháng 8 có _________ ngày.",
+        "correct_word": "31",
+        "first_letter_hint": "3"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "rộng / Diện tích / dài / nhân / bằng / .",
+        "correct_sentence": "Diện tích bằng dài nhân rộng."
+      },
+      {
+        "scrambled_text": "29 / Tháng 2 / năm nhuận / ngày / có / .",
+        "correct_sentence": "Tháng 2 năm nhuận có 29 ngày."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài toán có lời văn (Toán 3 — HKII)",
+        "passage_text": "Có 45 kg gạo đựng đều vào 9 bao. Cửa hàng đã bán đi 4 bao gạo đó.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Mỗi bao đựng bao nhiêu ki-lô-gam gạo?",
+            "answer": "5 kg."
+          },
+          {
+            "id": 2,
+            "question": "Cửa hàng còn lại bao nhiêu ki-lô-gam gạo?",
+            "answer": "25 kg."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|4|Đề Kiểm Tra Cuối Học Kỳ I Toán Lớp 4 — Số có nhiều chữ số, trung bình cộng, hai đường thẳng vuông góc & song song": {
+    "tracing_pool": [
+      {
+        "word": "Trung bình cộng",
+        "phonetic": "",
+        "meaning_vi": "Tổng các số chia cho số các số hạng",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Tìm hai số biết tổng – hiệu",
+        "phonetic": "",
+        "meaning_vi": "Số lớn = (Tổng + Hiệu) : 2",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Diện tích hình bình hành",
+        "phonetic": "",
+        "meaning_vi": "S = đáy × chiều cao (cùng đơn vị)",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Diện tích hình thoi",
+        "phonetic": "",
+        "meaning_vi": "S = (tích hai đường chéo) : 2",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "1 tấn =",
+        "a": "1 000 kg"
+      },
+      {
+        "q": "1 thế kỷ =",
+        "a": "100 năm"
+      },
+      {
+        "q": "Số đo góc vuông",
+        "a": "90°"
+      },
+      {
+        "q": "Trung bình cộng 10, 20, 30",
+        "a": "20"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Trung bình cộng của ba số 24, 36 và 45 là:",
+        "options": [
+          "35",
+          "34",
+          "36",
+          "40"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "(24 + 36 + 45) : 3 = 105 : 3 = 35."
+      },
+      {
+        "question_stem": "Năm 2026 thuộc thế kỷ thứ mấy?",
+        "options": [
+          "Thế kỷ XXI (21)",
+          "Thế kỷ XX (20)",
+          "Thế kỷ XXII (22)",
+          "Thế kỷ XIX (19)"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Từ 2001 đến 2100 là thế kỷ XXI."
+      },
+      {
+        "question_stem": "3 tấn 50 kg bằng bao nhiêu ki-lô-gam?",
+        "options": [
+          "3 050 kg",
+          "350 kg",
+          "3 500 kg",
+          "30 050 kg"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "3 tấn = 3 000 kg; + 50 kg = 3 050 kg."
+      },
+      {
+        "question_stem": "Tổng hai số là 60, hiệu hai số là 12. Số lớn là:",
+        "options": [
+          "36",
+          "24",
+          "48",
+          "30"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Số lớn = (60 + 12) : 2 = 36."
+      },
+      {
+        "question_stem": "Góc bẹt có số đo bằng bao nhiêu độ?",
+        "options": [
+          "180°",
+          "90°",
+          "60°",
+          "360°"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Góc vuông 90°, góc bẹt 180°."
+      },
+      {
+        "question_stem": "Giá trị của chữ số 7 trong số 4 725 108 là:",
+        "options": [
+          "700 000",
+          "70 000",
+          "7 000",
+          "7 000 000"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chữ số 7 ở hàng trăm nghìn."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Góc vuông có số đo bằng _________ độ.",
+        "correct_word": "90",
+        "first_letter_hint": "9"
+      },
+      {
+        "sentence_with_blank": "2 tạ 5 kg bằng _________ kg.",
+        "correct_word": "205",
+        "first_letter_hint": "2"
+      },
+      {
+        "sentence_with_blank": "Trung bình cộng của 18 và 26 là _________.",
+        "correct_word": "22",
+        "first_letter_hint": "2"
+      },
+      {
+        "sentence_with_blank": "1 phút bằng _________ giây.",
+        "correct_word": "60",
+        "first_letter_hint": "6"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "180 độ / Góc bẹt / bằng / số đo / có / .",
+        "correct_sentence": "Góc bẹt có số đo bằng 180 độ."
+      },
+      {
+        "scrambled_text": "1000 / 1 tấn / ki-lô-gam / bằng / .",
+        "correct_sentence": "1 tấn bằng 1000 ki-lô-gam."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài toán có lời văn (Toán 4 — HKI)",
+        "passage_text": "Hai lớp 4A và 4B trồng được tất cả 84 cây xanh. Lớp 4A trồng nhiều hơn lớp 4B là 12 cây.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Lớp 4A trồng được bao nhiêu cây xanh?",
+            "answer": "48 cây."
+          },
+          {
+            "id": 2,
+            "question": "Lớp 4B trồng được bao nhiêu cây xanh?",
+            "answer": "36 cây."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|4|Đề Kiểm Tra Cuối Học Kỳ II Toán Lớp 4 — Phân số, các phép tính với phân số & diện tích hình bình hành, hình thoi": {
+    "tracing_pool": [
+      {
+        "word": "Trung bình cộng",
+        "phonetic": "",
+        "meaning_vi": "Tổng các số chia cho số các số hạng",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Tìm hai số biết tổng – hiệu",
+        "phonetic": "",
+        "meaning_vi": "Số lớn = (Tổng + Hiệu) : 2",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Diện tích hình bình hành",
+        "phonetic": "",
+        "meaning_vi": "S = đáy × chiều cao (cùng đơn vị)",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Diện tích hình thoi",
+        "phonetic": "",
+        "meaning_vi": "S = (tích hai đường chéo) : 2",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Rút gọn 12/18",
+        "a": "2/3"
+      },
+      {
+        "q": "2/3 × 3/5 =",
+        "a": "2/5"
+      },
+      {
+        "q": "1 - 3/7 =",
+        "a": "4/7"
+      },
+      {
+        "q": "1 m² =",
+        "a": "10 000 cm²"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Phân số nào bằng phân số 3/4?",
+        "options": [
+          "9/12",
+          "6/10",
+          "12/15",
+          "8/12"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "3/4 = (3×3)/(4×3) = 9/12."
+      },
+      {
+        "question_stem": "Kết quả của phép cộng 2/5 + 3/10 là:",
+        "options": [
+          "7/10",
+          "5/15",
+          "5/10",
+          "1/2"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "2/5 + 3/10 = 4/10 + 3/10 = 7/10."
+      },
+      {
+        "question_stem": "3/5 của 45 kg là:",
+        "options": [
+          "27 kg",
+          "15 kg",
+          "30 kg",
+          "25 kg"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "45 × 3 : 5 = 27 kg."
+      },
+      {
+        "question_stem": "Diện tích hình bình hành có độ dài đáy 15 cm, chiều cao 8 cm là:",
+        "options": [
+          "120 cm²",
+          "60 cm²",
+          "46 cm²",
+          "23 cm²"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "S = a × h = 15 × 8 = 120 cm²."
+      },
+      {
+        "question_stem": "Diện tích hình thoi có hai đường chéo 12 cm và 10 cm là:",
+        "options": [
+          "60 cm²",
+          "120 cm²",
+          "22 cm²",
+          "44 cm²"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "S = (12 × 10) : 2 = 60 cm²."
+      },
+      {
+        "question_stem": "Kết quả của phép chia 3/4 : 1/2 là:",
+        "options": [
+          "3/2",
+          "3/8",
+          "2/3",
+          "4/3"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "3/4 × 2/1 = 6/4 = 3/2."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Phân số rút gọn của 15/25 là _________.",
+        "correct_word": "3/5",
+        "first_letter_hint": "3"
+      },
+      {
+        "sentence_with_blank": "2/3 của 30 là _________.",
+        "correct_word": "20",
+        "first_letter_hint": "2"
+      },
+      {
+        "sentence_with_blank": "1 dm² bằng _________ cm².",
+        "correct_word": "100",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Kết quả 5/6 - 1/2 là _________.",
+        "correct_word": "1/3",
+        "first_letter_hint": "1"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "nhân / hình bình hành / bằng / đáy / chiều cao / Diện tích / .",
+        "correct_sentence": "Diện tích hình bình hành bằng đáy nhân chiều cao."
+      },
+      {
+        "scrambled_text": "2/3 / Rút gọn / được / phân số 8/12 / .",
+        "correct_sentence": "Rút gọn phân số 8/12 được 2/3."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài toán có lời văn (Toán 4 — HKII)",
+        "passage_text": "Một mảnh đất hình chữ nhật có chiều dài 30 m, chiều rộng bằng 2/3 chiều dài. Người ta dùng 1/5 diện tích để làm lối đi.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Chiều rộng và diện tích mảnh đất là bao nhiêu?",
+            "answer": "Rộng 20 m; diện tích 600 m²."
+          },
+          {
+            "id": 2,
+            "question": "Diện tích phần đất làm lối đi là bao nhiêu mét vuông?",
+            "answer": "120 m²."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|5|Đề Kiểm Tra Cuối Học Kỳ I Toán Lớp 5 — Số thập phân, bốn phép tính số thập phân & diện tích tam giác, hình thang": {
+    "tracing_pool": [
+      {
+        "word": "Diện tích hình tam giác",
+        "phonetic": "",
+        "meaning_vi": "S = (đáy × chiều cao) : 2",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Diện tích hình thang",
+        "phonetic": "",
+        "meaning_vi": "S = (đáy lớn + đáy bé) × chiều cao : 2",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Hình tròn",
+        "phonetic": "",
+        "meaning_vi": "C = d × 3,14; S = r × r × 3,14",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Chuyển động đều",
+        "phonetic": "",
+        "meaning_vi": "v = s : t; s = v × t; t = s : v",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "0,5 × 100 =",
+        "a": "50"
+      },
+      {
+        "q": "3,6 : 0,1 =",
+        "a": "36"
+      },
+      {
+        "q": "1 ha =",
+        "a": "10 000 m²"
+      },
+      {
+        "q": "50% của 80",
+        "a": "40"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Số thập phân gồm 15 đơn vị, 4 phần mười và 8 phần trăm viết là:",
+        "options": [
+          "15,48",
+          "15,048",
+          "15,408",
+          "154,8"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Viết là 15,48."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 12,5 × 4 là:",
+        "options": [
+          "50",
+          "48",
+          "52",
+          "49,5"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "12,5 × 4 = 50."
+      },
+      {
+        "question_stem": "Diện tích hình tam giác có đáy 12 cm và chiều cao 7 cm là:",
+        "options": [
+          "42 cm²",
+          "84 cm²",
+          "19 cm²",
+          "38 cm²"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "S = (12 × 7) : 2 = 42 cm²."
+      },
+      {
+        "question_stem": "Tìm 25% của 160:",
+        "options": [
+          "40",
+          "25",
+          "35",
+          "45"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "160 × 25 : 100 = 40."
+      },
+      {
+        "question_stem": "Kết quả của phép chia 18,6 : 3 là:",
+        "options": [
+          "6,2",
+          "6,3",
+          "5,2",
+          "6,02"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "18,6 : 3 = 6,2."
+      },
+      {
+        "question_stem": "Diện tích hình thang có hai đáy 10 cm, 14 cm và chiều cao 6 cm là:",
+        "options": [
+          "72 cm²",
+          "144 cm²",
+          "84 cm²",
+          "60 cm²"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "S = (10 + 14) × 6 : 2 = 72 cm²."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "1 héc-ta (ha) bằng _________ m².",
+        "correct_word": "10000",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Kết quả 4,5 + 5,5 là _________.",
+        "correct_word": "10",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "20% của 150 là _________.",
+        "correct_word": "30",
+        "first_letter_hint": "3"
+      },
+      {
+        "sentence_with_blank": "Kết quả 7,2 : 0,9 là _________.",
+        "correct_word": "8",
+        "first_letter_hint": "8"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "chia 2 / đáy nhân chiều cao / bằng / Diện tích tam giác / .",
+        "correct_sentence": "Diện tích tam giác bằng đáy nhân chiều cao chia 2."
+      },
+      {
+        "scrambled_text": "10000 / 1 ha / mét vuông / bằng / .",
+        "correct_sentence": "1 ha bằng 10000 mét vuông."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài toán có lời văn (Toán 5 — HKI)",
+        "passage_text": "Một thửa ruộng hình thang có đáy lớn 40 m, đáy bé 24 m và chiều cao 25 m. Cứ 100 m² thu hoạch được 65 kg thóc.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Diện tích thửa ruộng hình thang là bao nhiêu m²?",
+            "answer": "800 m²."
+          },
+          {
+            "id": 2,
+            "question": "Cả thửa ruộng thu hoạch được bao nhiêu ki-lô-gam thóc?",
+            "answer": "520 kg thóc."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|5|Đề Kiểm Tra Cuối Học Kỳ II Toán Lớp 5 — Hình tròn, thể tích hình hộp chữ nhật, lập phương & toán chuyển động đều": {
+    "tracing_pool": [
+      {
+        "word": "Diện tích hình tam giác",
+        "phonetic": "",
+        "meaning_vi": "S = (đáy × chiều cao) : 2",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Diện tích hình thang",
+        "phonetic": "",
+        "meaning_vi": "S = (đáy lớn + đáy bé) × chiều cao : 2",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Hình tròn",
+        "phonetic": "",
+        "meaning_vi": "C = d × 3,14; S = r × r × 3,14",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Chuyển động đều",
+        "phonetic": "",
+        "meaning_vi": "v = s : t; s = v × t; t = s : v",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "v = s : t",
+        "a": "Công thức tính vận tốc"
+      },
+      {
+        "q": "s = v × t",
+        "a": "Công thức tính quãng đường"
+      },
+      {
+        "q": "1 dm³ =",
+        "a": "1 lít"
+      },
+      {
+        "q": "1 m³ =",
+        "a": "1 000 dm³"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Chu vi hình tròn có bán kính r = 5 cm là (lấy π = 3,14):",
+        "options": [
+          "31,4 cm",
+          "15,7 cm",
+          "78,5 cm",
+          "62,8 cm"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "C = 5 × 2 × 3,14 = 31,4 cm."
+      },
+      {
+        "question_stem": "Thể tích hình lập phương có cạnh 4 cm là:",
+        "options": [
+          "64 cm³",
+          "16 cm³",
+          "96 cm³",
+          "48 cm³"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "V = 4 × 4 × 4 = 64 cm³."
+      },
+      {
+        "question_stem": "Một ô tô đi quãng đường 150 km trong 2 giờ 30 phút. Vận tốc của ô tô là:",
+        "options": [
+          "60 km/giờ",
+          "50 km/giờ",
+          "75 km/giờ",
+          "65 km/giờ"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "2 giờ 30 phút = 2,5 giờ; v = 150 : 2,5 = 60 km/giờ."
+      },
+      {
+        "question_stem": "Thể tích hình hộp chữ nhật dài 8 cm, rộng 5 cm, cao 4 cm là:",
+        "options": [
+          "160 cm³",
+          "120 cm³",
+          "80 cm³",
+          "170 cm³"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "V = 8 × 5 × 4 = 160 cm³."
+      },
+      {
+        "question_stem": "Diện tích hình tròn có bán kính r = 3 cm là:",
+        "options": [
+          "28,26 cm²",
+          "18,84 cm²",
+          "9,42 cm²",
+          "28,62 cm²"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "S = 3 × 3 × 3,14 = 28,26 cm²."
+      },
+      {
+        "question_stem": "2,5 giờ bằng bao nhiêu phút?",
+        "options": [
+          "150 phút",
+          "125 phút",
+          "140 phút",
+          "130 phút"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "2,5 × 60 = 150 phút."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "1 dm³ bằng _________ lít.",
+        "correct_word": "1",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "1,5 giờ bằng _________ phút.",
+        "correct_word": "90",
+        "first_letter_hint": "9"
+      },
+      {
+        "sentence_with_blank": "Thể tích hình lập phương cạnh 5 cm là _________ cm³.",
+        "correct_word": "125",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Ô tô đi 45 km/h trong 2 giờ được _________ km.",
+        "correct_word": "90",
+        "first_letter_hint": "9"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "thời gian / Quãng đường / nhân / vận tốc / bằng / .",
+        "correct_sentence": "Quãng đường bằng vận tốc nhân thời gian."
+      },
+      {
+        "scrambled_text": "1 lít / 1 dm³ / bằng / .",
+        "correct_sentence": "1 dm³ bằng 1 lít."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài toán có lời văn (Toán 5 — HKII)",
+        "passage_text": "Lúc 7 giờ 30 phút, một xe máy đi từ A đến B cách nhau 108 km với vận tốc 36 km/giờ.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Xe máy đi từ A đến B hết bao nhiêu giờ?",
+            "answer": "3 giờ."
+          },
+          {
+            "id": 2,
+            "question": "Xe máy đến B lúc mấy giờ?",
+            "answer": "10 giờ 30 phút."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|1|Tuần 2: Các số 0, 1, 2, 3, 4, 5 & So sánh nhiều hơn – ít hơn": {
+    "tracing_pool": [
+      {
+        "word": "Ghi nhớ 1",
+        "phonetic": "",
+        "meaning_vi": "Đọc kỹ đề bài trước khi khoanh hoặc điền số",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 2",
+        "phonetic": "",
+        "meaning_vi": "Viết chữ và số rõ ràng, thẳng hàng, sạch đẹp",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 3",
+        "phonetic": "",
+        "meaning_vi": "Tính nhẩm cẩn thận và kiểm tra lại kết quả",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 4",
+        "phonetic": "",
+        "meaning_vi": "Hoàn thành đủ cả phần Trắc nghiệm và Tự luận",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Số 0",
+        "a": "không có đồ vật nào"
+      },
+      {
+        "q": "3 ... 5",
+        "a": "điền dấu <"
+      },
+      {
+        "q": "4 ... 4",
+        "a": "điền dấu ="
+      },
+      {
+        "q": "5 ... 2",
+        "a": "điền dấu >"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Số nào lớn nhất trong các số 1, 4, 2, 5?",
+        "options": [
+          "5",
+          "4",
+          "2",
+          "1"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "5 lớn hơn 4, 2, 1."
+      },
+      {
+        "question_stem": "Số bé nhất trong các số 3, 0, 5, 2 là:",
+        "options": [
+          "0",
+          "2",
+          "3",
+          "5"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "0 là số bé nhất."
+      },
+      {
+        "question_stem": "Điền dấu thích hợp: 4 ... 2",
+        "options": [
+          ">",
+          "<",
+          "=",
+          "+"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "4 lớn hơn 2."
+      },
+      {
+        "question_stem": "Số liền sau của số 3 là:",
+        "options": [
+          "4",
+          "2",
+          "5",
+          "1"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Đếm 1, 2, 3, 4 -> liền sau 3 là 4."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Số lớn nhất trong dãy 0, 2, 5, 3 là _________.",
+        "correct_word": "5",
+        "first_letter_hint": "5"
+      },
+      {
+        "sentence_with_blank": "Số liền trước số 4 là _________.",
+        "correct_word": "3",
+        "first_letter_hint": "3"
+      },
+      {
+        "sentence_with_blank": "Số liền sau số 1 là _________.",
+        "correct_word": "2",
+        "first_letter_hint": "2"
+      },
+      {
+        "sentence_with_blank": "So sánh 3 và 3 ta điền dấu _________.",
+        "correct_word": "=",
+        "first_letter_hint": "="
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "5 / Số / lớn hơn / 3 / .",
+        "correct_sentence": "Số 5 lớn hơn 3."
+      },
+      {
+        "scrambled_text": "0 / bé nhất / là số / .",
+        "correct_sentence": "0 là số bé nhất."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập đọc hiểu / lời văn (Toán 1)",
+        "passage_text": "Trên bàn có 3 quả táo đỏ và 5 quả cam vàng.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Số quả nào nhiều hơn?",
+            "answer": "Quả cam nhiều hơn (5 > 3)."
+          },
+          {
+            "id": 2,
+            "question": "Có mấy quả táo đỏ trên bàn?",
+            "answer": "3 quả táo đỏ."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|1|Tuần 5: Các số 6, 7, 8, 9, 10 & Thứ tự dãy số": {
+    "tracing_pool": [
+      {
+        "word": "Ghi nhớ 1",
+        "phonetic": "",
+        "meaning_vi": "Đọc kỹ đề bài trước khi khoanh hoặc điền số",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 2",
+        "phonetic": "",
+        "meaning_vi": "Viết chữ và số rõ ràng, thẳng hàng, sạch đẹp",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 3",
+        "phonetic": "",
+        "meaning_vi": "Tính nhẩm cẩn thận và kiểm tra lại kết quả",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 4",
+        "phonetic": "",
+        "meaning_vi": "Hoàn thành đủ cả phần Trắc nghiệm và Tự luận",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Số liền sau 8",
+        "a": "9"
+      },
+      {
+        "q": "Số liền trước 10",
+        "a": "9"
+      },
+      {
+        "q": "Số lớn nhất 1 chữ số",
+        "a": "9"
+      },
+      {
+        "q": "Số giữa 6 và 8",
+        "a": "7"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Số đứng giữa số 7 và số 9 là:",
+        "options": [
+          "8",
+          "6",
+          "10",
+          "5"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "7, 8, 9."
+      },
+      {
+        "question_stem": "Dãy số nào xếp theo thứ tự từ BÉ đến LỚN?",
+        "options": [
+          "2, 5, 7, 10",
+          "10, 7, 5, 2",
+          "5, 2, 10, 7",
+          "7, 5, 2, 10"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "2 < 5 < 7 < 10."
+      },
+      {
+        "question_stem": "Số lớn nhất có MỘT chữ số là:",
+        "options": [
+          "9",
+          "10",
+          "8",
+          "7"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "9 có một chữ số; 10 có hai chữ số."
+      },
+      {
+        "question_stem": "Điền số còn thiếu: 6; 7; ...; 9; 10",
+        "options": [
+          "8",
+          "5",
+          "7",
+          "9"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Đếm tăng dần 6, 7, 8, 9, 10."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Số liền sau của số 9 là _________.",
+        "correct_word": "10",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Số liền trước của số 7 là _________.",
+        "correct_word": "6",
+        "first_letter_hint": "6"
+      },
+      {
+        "sentence_with_blank": "Số lớn nhất có một chữ số là _________.",
+        "correct_word": "9",
+        "first_letter_hint": "9"
+      },
+      {
+        "sentence_with_blank": "Số đứng giữa 5 và 7 là _________.",
+        "correct_word": "6",
+        "first_letter_hint": "6"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "10 / lớn nhất / Số / trong dãy 1 đến 10 / là / .",
+        "correct_sentence": "Số lớn nhất trong dãy 1 đến 10 là 10."
+      },
+      {
+        "scrambled_text": "6 / đứng trước / Số / số 7 / .",
+        "correct_sentence": "Số 6 đứng trước số 7."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập đọc hiểu / lời văn (Toán 1)",
+        "passage_text": "Trong hộp bút của Nam có 6 bút chì màu xanh, 8 bút chì màu đỏ và 10 bút chì màu vàng.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Màu bút nào có nhiều nhất?",
+            "answer": "Màu vàng (10 chiếc)."
+          },
+          {
+            "id": 2,
+            "question": "Màu bút nào có ít nhất?",
+            "answer": "Màu xanh (6 chiếc)."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|1|Tuần 8: Hình vuông, Hình tròn, Hình tam giác & Hình chữ nhật": {
+    "tracing_pool": [
+      {
+        "word": "Ghi nhớ 1",
+        "phonetic": "",
+        "meaning_vi": "Đọc kỹ đề bài trước khi khoanh hoặc điền số",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 2",
+        "phonetic": "",
+        "meaning_vi": "Viết chữ và số rõ ràng, thẳng hàng, sạch đẹp",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 3",
+        "phonetic": "",
+        "meaning_vi": "Tính nhẩm cẩn thận và kiểm tra lại kết quả",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 4",
+        "phonetic": "",
+        "meaning_vi": "Hoàn thành đủ cả phần Trắc nghiệm và Tự luận",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Hình tam giác",
+        "a": "có 3 cạnh, 3 đỉnh"
+      },
+      {
+        "q": "Hình vuông",
+        "a": "có 4 cạnh bằng nhau"
+      },
+      {
+        "q": "Hình tròn",
+        "a": "giống mặt đồng hồ, bánh xe"
+      },
+      {
+        "q": "Hình chữ nhật",
+        "a": "giống quyển vở, bảng đen"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Hình nào không có góc và có thể lăn tròn?",
+        "options": [
+          "Hình tròn",
+          "Hình vuông",
+          "Hình tam giác",
+          "Hình chữ nhật"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hình tròn có đường viền cong khép kín."
+      },
+      {
+        "question_stem": "Hình nào có 4 cạnh BẰNG NHAU?",
+        "options": [
+          "Hình vuông",
+          "Hình tam giác",
+          "Hình tròn",
+          "Đoạn thẳng"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hình vuông có 4 cạnh dài bằng nhau."
+      },
+      {
+        "question_stem": "Hình tam giác có mấy cạnh?",
+        "options": [
+          "3 cạnh",
+          "4 cạnh",
+          "2 cạnh",
+          "5 cạnh"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Tam = ba -> 3 cạnh."
+      },
+      {
+        "question_stem": "Cánh cửa lớp học thường có dạng hình gì?",
+        "options": [
+          "Hình chữ nhật",
+          "Hình tròn",
+          "Hình tam giác",
+          "Hình cầu"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cánh cửa có 2 cạnh dài, 2 cạnh ngắn: hình chữ nhật."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Hình tam giác có _________ cạnh.",
+        "correct_word": "3",
+        "first_letter_hint": "3"
+      },
+      {
+        "sentence_with_blank": "Hình vuông có _________ cạnh bằng nhau.",
+        "correct_word": "4",
+        "first_letter_hint": "4"
+      },
+      {
+        "sentence_with_blank": "Bánh xe đạp có dạng hình _________.",
+        "correct_word": "tròn",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "Tờ giấy A4 có dạng hình _________.",
+        "correct_word": "chữ nhật",
+        "first_letter_hint": "c"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "3 cạnh / Hình tam giác / có / .",
+        "correct_sentence": "Hình tam giác có 3 cạnh."
+      },
+      {
+        "scrambled_text": "bằng nhau / Hình vuông / 4 cạnh / có / .",
+        "correct_sentence": "Hình vuông có 4 cạnh bằng nhau."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập đọc hiểu / lời văn (Toán 1)",
+        "passage_text": "Bé Mai xếp một ngôi nhà bằng 1 hình tam giác làm mái nhà và 1 hình vuông làm thân nhà.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Mái nhà của bé Mai là hình gì?",
+            "answer": "Hình tam giác."
+          },
+          {
+            "id": 2,
+            "question": "Thân nhà của bé Mai là hình gì?",
+            "answer": "Hình vuông."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|1|Tuần 12: Phép cộng trong phạm vi 10 & Bảng cộng cơ bản": {
+    "tracing_pool": [
+      {
+        "word": "Ghi nhớ 1",
+        "phonetic": "",
+        "meaning_vi": "Đọc kỹ đề bài trước khi khoanh hoặc điền số",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 2",
+        "phonetic": "",
+        "meaning_vi": "Viết chữ và số rõ ràng, thẳng hàng, sạch đẹp",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 3",
+        "phonetic": "",
+        "meaning_vi": "Tính nhẩm cẩn thận và kiểm tra lại kết quả",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 4",
+        "phonetic": "",
+        "meaning_vi": "Hoàn thành đủ cả phần Trắc nghiệm và Tự luận",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "3 + 4 =",
+        "a": "7"
+      },
+      {
+        "q": "5 + 5 =",
+        "a": "10"
+      },
+      {
+        "q": "7 + 2 =",
+        "a": "9"
+      },
+      {
+        "q": "8 + 0 =",
+        "a": "8"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Kết quả của phép tính 6 + 3 là:",
+        "options": [
+          "9",
+          "8",
+          "10",
+          "7"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "6 + 3 = 9."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 4 + 6 là:",
+        "options": [
+          "10",
+          "9",
+          "8",
+          "7"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "4 + 6 = 10."
+      },
+      {
+        "question_stem": "Số thích hợp điền vào chỗ chấm: 5 + ... = 8 là:",
+        "options": [
+          "3",
+          "2",
+          "4",
+          "5"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "5 + 3 = 8."
+      },
+      {
+        "question_stem": "Một số cộng với 0 thì kết quả bằng:",
+        "options": [
+          "Chính số đó",
+          "0",
+          "1",
+          "10"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "a + 0 = a."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Kết quả của 4 + 5 là _________.",
+        "correct_word": "9",
+        "first_letter_hint": "9"
+      },
+      {
+        "sentence_with_blank": "Kết quả của 7 + 3 là _________.",
+        "correct_word": "10",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Kết quả của 6 + 0 là _________.",
+        "correct_word": "6",
+        "first_letter_hint": "6"
+      },
+      {
+        "sentence_with_blank": "Số điền vào chỗ chấm: 2 + _________ = 7.",
+        "correct_word": "5",
+        "first_letter_hint": "5"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "10 / bằng / 6 / cộng / 4 / .",
+        "correct_sentence": "6 cộng 4 bằng 10."
+      },
+      {
+        "scrambled_text": "9 / bằng / 5 / cộng / 4 / .",
+        "correct_sentence": "5 cộng 4 bằng 9."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập đọc hiểu / lời văn (Toán 1)",
+        "passage_text": "Trên cành cây có 5 chú chim đang đậu, lát sau có thêm 4 chú chim nữa bay đến.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Trên cành cây có tất cả bao nhiêu chú chim?",
+            "answer": "9 chú chim (5 + 4 = 9)."
+          },
+          {
+            "id": 2,
+            "question": "Phép tính đúng của bài toán là gì?",
+            "answer": "5 + 4 = 9."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|1|Tuần 15: Phép trừ trong phạm vi 10 & Mối quan hệ cộng – trừ": {
+    "tracing_pool": [
+      {
+        "word": "Ghi nhớ 1",
+        "phonetic": "",
+        "meaning_vi": "Đọc kỹ đề bài trước khi khoanh hoặc điền số",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 2",
+        "phonetic": "",
+        "meaning_vi": "Viết chữ và số rõ ràng, thẳng hàng, sạch đẹp",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 3",
+        "phonetic": "",
+        "meaning_vi": "Tính nhẩm cẩn thận và kiểm tra lại kết quả",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 4",
+        "phonetic": "",
+        "meaning_vi": "Hoàn thành đủ cả phần Trắc nghiệm và Tự luận",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "10 - 3 =",
+        "a": "7"
+      },
+      {
+        "q": "8 - 5 =",
+        "a": "3"
+      },
+      {
+        "q": "9 - 2 =",
+        "a": "7"
+      },
+      {
+        "q": "6 - 6 =",
+        "a": "0"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Kết quả của phép tính 9 - 4 là:",
+        "options": [
+          "5",
+          "4",
+          "6",
+          "3"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "9 - 4 = 5."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 10 - 6 là:",
+        "options": [
+          "4",
+          "5",
+          "3",
+          "6"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "10 - 6 = 4."
+      },
+      {
+        "question_stem": "Số thích hợp điền vào chỗ chấm: 8 - ... = 5 là:",
+        "options": [
+          "3",
+          "2",
+          "4",
+          "5"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "8 - 3 = 5."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 7 - 7 bằng:",
+        "options": [
+          "0",
+          "7",
+          "1",
+          "14"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hai số giống nhau trừ nhau bằng 0."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Kết quả của 10 - 4 là _________.",
+        "correct_word": "6",
+        "first_letter_hint": "6"
+      },
+      {
+        "sentence_with_blank": "Kết quả của 9 - 5 là _________.",
+        "correct_word": "4",
+        "first_letter_hint": "4"
+      },
+      {
+        "sentence_with_blank": "Kết quả của 8 - 0 là _________.",
+        "correct_word": "8",
+        "first_letter_hint": "8"
+      },
+      {
+        "sentence_with_blank": "Số điền vào chỗ chấm: 7 - _________ = 2.",
+        "correct_word": "5",
+        "first_letter_hint": "5"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "5 / bằng / 9 / trừ / 4 / .",
+        "correct_sentence": "9 trừ 4 bằng 5."
+      },
+      {
+        "scrambled_text": "0 / bằng / 6 / trừ / 6 / .",
+        "correct_sentence": "6 trừ 6 bằng 0."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập đọc hiểu / lời văn (Toán 1)",
+        "passage_text": "Mẹ mua 10 quả trứng gà, mẹ đã dùng 3 quả để rán cho cả nhà ăn sáng.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Mẹ còn lại bao nhiêu quả trứng gà?",
+            "answer": "7 quả trứng (10 - 3 = 7)."
+          },
+          {
+            "id": 2,
+            "question": "Viết phép tính tìm số trứng còn lại.",
+            "answer": "10 - 3 = 7."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|1|Tuần 19: Khối lập phương, Khối hộp chữ nhật & Luyện tập chung": {
+    "tracing_pool": [
+      {
+        "word": "Ghi nhớ 1",
+        "phonetic": "",
+        "meaning_vi": "Đọc kỹ đề bài trước khi khoanh hoặc điền số",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 2",
+        "phonetic": "",
+        "meaning_vi": "Viết chữ và số rõ ràng, thẳng hàng, sạch đẹp",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 3",
+        "phonetic": "",
+        "meaning_vi": "Tính nhẩm cẩn thận và kiểm tra lại kết quả",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 4",
+        "phonetic": "",
+        "meaning_vi": "Hoàn thành đủ cả phần Trắc nghiệm và Tự luận",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Con xúc xắc, khối Rubik",
+        "a": "Khối lập phương"
+      },
+      {
+        "q": "Hộp bánh, hộp phấn, viên gạch",
+        "a": "Khối hộp chữ nhật"
+      },
+      {
+        "q": "6 + 3 - 4 =",
+        "a": "5"
+      },
+      {
+        "q": "10 - 5 + 2 =",
+        "a": "7"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Con xúc xắc (xí ngầu) có dạng khối hình gì?",
+        "options": [
+          "Khối lập phương",
+          "Hình tròn",
+          "Hình tam giác",
+          "Hình chữ nhật"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Xúc xắc có 6 mặt đều là hình vuông: khối lập phương."
+      },
+      {
+        "question_stem": "Hộp sữa tươi hoặc viên gạch có dạng hình gì?",
+        "options": [
+          "Khối hộp chữ nhật",
+          "Khối lập phương",
+          "Hình tròn",
+          "Hình tam giác"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hộp sữa có dạng khối hộp chữ nhật."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 3 + 5 - 2 là:",
+        "options": [
+          "6",
+          "5",
+          "7",
+          "8"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "3 + 5 = 8; 8 - 2 = 6."
+      },
+      {
+        "question_stem": "So sánh: 4 + 4 ... 10 - 2. Dấu thích hợp là:",
+        "options": [
+          "=",
+          ">",
+          "<",
+          "+"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "4 + 4 = 8 và 10 - 2 = 8."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Khối Rubik có dạng khối _________.",
+        "correct_word": "lập phương",
+        "first_letter_hint": "l"
+      },
+      {
+        "sentence_with_blank": "Hộp bút có dạng khối _________.",
+        "correct_word": "hộp chữ nhật",
+        "first_letter_hint": "h"
+      },
+      {
+        "sentence_with_blank": "Kết quả 9 - 3 + 2 là _________.",
+        "correct_word": "8",
+        "first_letter_hint": "8"
+      },
+      {
+        "sentence_with_blank": "Kết quả 4 + 5 - 6 là _________.",
+        "correct_word": "3",
+        "first_letter_hint": "3"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "lập phương / Khối Rubik / có dạng / khối / .",
+        "correct_sentence": "Khối Rubik có dạng khối lập phương."
+      },
+      {
+        "scrambled_text": "7 / bằng / 5 + 4 - 2 / .",
+        "correct_sentence": "5 + 4 - 2 bằng 7."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập đọc hiểu / lời văn (Toán 1)",
+        "passage_text": "Bé An có 4 khối lập phương màu xanh và 5 khối hộp chữ nhật màu đỏ để xếp tòa tháp.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Bé An có tất cả bao nhiêu khối hình?",
+            "answer": "9 khối hình (4 + 5 = 9)."
+          },
+          {
+            "id": 2,
+            "question": "Nếu bé cất đi 2 khối thì còn lại mấy khối?",
+            "answer": "7 khối hình."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|1|Tuần 23: Các số có hai chữ số (Chục và Đơn vị — Phạm vi 100)": {
+    "tracing_pool": [
+      {
+        "word": "Ghi nhớ 1",
+        "phonetic": "",
+        "meaning_vi": "Đọc kỹ đề bài trước khi khoanh hoặc điền số",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 2",
+        "phonetic": "",
+        "meaning_vi": "Viết chữ và số rõ ràng, thẳng hàng, sạch đẹp",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 3",
+        "phonetic": "",
+        "meaning_vi": "Tính nhẩm cẩn thận và kiểm tra lại kết quả",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 4",
+        "phonetic": "",
+        "meaning_vi": "Hoàn thành đủ cả phần Trắc nghiệm và Tự luận",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "6 chục và 2 đơn vị",
+        "a": "62"
+      },
+      {
+        "q": "8 chục và 0 đơn vị",
+        "a": "80"
+      },
+      {
+        "q": "Số liền sau 49",
+        "a": "50"
+      },
+      {
+        "q": "Số lớn nhất có 2 chữ số",
+        "a": "99"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Số gồm 5 chục và 3 đơn vị viết là:",
+        "options": [
+          "53",
+          "35",
+          "50",
+          "30"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "5 chục = 50; thêm 3 đơn vị = 53."
+      },
+      {
+        "question_stem": "Trong số 74, chữ số 7 chỉ:",
+        "options": [
+          "7 chục",
+          "7 đơn vị",
+          "4 chục",
+          "70 chục"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Chữ số 7 ở hàng chục."
+      },
+      {
+        "question_stem": "Số tròn chục nằm giữa 35 và 45 là:",
+        "options": [
+          "40",
+          "30",
+          "50",
+          "45"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "40 là số tròn chục giữa 35 và 45."
+      },
+      {
+        "question_stem": "Số bé nhất có HAI chữ số là:",
+        "options": [
+          "10",
+          "11",
+          "99",
+          "20"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "10 là số bé nhất có hai chữ số."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Số gồm 3 chục và 8 đơn vị là _________.",
+        "correct_word": "38",
+        "first_letter_hint": "3"
+      },
+      {
+        "sentence_with_blank": "Số liền sau số 69 là _________.",
+        "correct_word": "70",
+        "first_letter_hint": "7"
+      },
+      {
+        "sentence_with_blank": "Số bé nhất có hai chữ số là _________.",
+        "correct_word": "10",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Số 45 gồm 4 chục và _________ đơn vị.",
+        "correct_word": "5",
+        "first_letter_hint": "5"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "4 chục / Số 42 / và 2 đơn vị / gồm / .",
+        "correct_sentence": "Số 42 gồm 4 chục và 2 đơn vị."
+      },
+      {
+        "scrambled_text": "99 / là / Số lớn nhất / có hai chữ số / .",
+        "correct_sentence": "Số lớn nhất có hai chữ số là 99."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập đọc hiểu / lời văn (Toán 1)",
+        "passage_text": "Cô giáo chia 3 bó que tính, mỗi bó có 1 chục que tính và thêm 6 que tính rời.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Cô giáo có tất cả bao nhiêu que tính?",
+            "answer": "36 que tính."
+          },
+          {
+            "id": 2,
+            "question": "Số 36 gồm mấy chục và mấy đơn vị?",
+            "answer": "3 chục và 6 đơn vị."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|1|Tuần 27: Phép cộng không nhớ trong phạm vi 100": {
+    "tracing_pool": [
+      {
+        "word": "Ghi nhớ 1",
+        "phonetic": "",
+        "meaning_vi": "Đọc kỹ đề bài trước khi khoanh hoặc điền số",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 2",
+        "phonetic": "",
+        "meaning_vi": "Viết chữ và số rõ ràng, thẳng hàng, sạch đẹp",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 3",
+        "phonetic": "",
+        "meaning_vi": "Tính nhẩm cẩn thận và kiểm tra lại kết quả",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 4",
+        "phonetic": "",
+        "meaning_vi": "Hoàn thành đủ cả phần Trắc nghiệm và Tự luận",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "21 + 14 =",
+        "a": "35"
+      },
+      {
+        "q": "50 + 28 =",
+        "a": "78"
+      },
+      {
+        "q": "33 + 45 =",
+        "a": "78"
+      },
+      {
+        "q": "12 + 76 =",
+        "a": "88"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Kết quả của phép tính 34 + 25 là:",
+        "options": [
+          "59",
+          "58",
+          "69",
+          "49"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "34 + 25 = 59."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 40 + 35 là:",
+        "options": [
+          "75",
+          "65",
+          "85",
+          "70"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "40 + 35 = 75."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 62 + 17 là:",
+        "options": [
+          "79",
+          "78",
+          "89",
+          "69"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "62 + 17 = 79."
+      },
+      {
+        "question_stem": "Lan gấp được 22 ngôi sao, Mai gấp được 15 ngôi sao. Cả hai bạn gấp được:",
+        "options": [
+          "37 ngôi sao",
+          "36 ngôi sao",
+          "27 ngôi sao",
+          "47 ngôi sao"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "22 + 15 = 37."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Kết quả của 42 + 36 là _________.",
+        "correct_word": "78",
+        "first_letter_hint": "7"
+      },
+      {
+        "sentence_with_blank": "Kết quả của 51 + 24 là _________.",
+        "correct_word": "75",
+        "first_letter_hint": "7"
+      },
+      {
+        "sentence_with_blank": "Kết quả của 30 + 60 là _________.",
+        "correct_word": "90",
+        "first_letter_hint": "9"
+      },
+      {
+        "sentence_with_blank": "Kết quả của 15 + 43 là _________.",
+        "correct_word": "58",
+        "first_letter_hint": "5"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "79 / bằng / 45 / cộng / 34 / .",
+        "correct_sentence": "45 cộng 34 bằng 79."
+      },
+      {
+        "scrambled_text": "80 / bằng / 50 / cộng / 30 / .",
+        "correct_sentence": "50 cộng 30 bằng 80."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập đọc hiểu / lời văn (Toán 1)",
+        "passage_text": "Thùng thứ nhất đựng 32 quả cam, thùng thứ hai đựng 26 quả cam.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Cả hai thùng đựng tất cả bao nhiêu quả cam?",
+            "answer": "58 quả cam (32 + 26 = 58)."
+          },
+          {
+            "id": 2,
+            "question": "Viết phép tính đúng.",
+            "answer": "32 + 26 = 58."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|1|Tuần 30: Phép trừ không nhớ trong phạm vi 100": {
+    "tracing_pool": [
+      {
+        "word": "Ghi nhớ 1",
+        "phonetic": "",
+        "meaning_vi": "Đọc kỹ đề bài trước khi khoanh hoặc điền số",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 2",
+        "phonetic": "",
+        "meaning_vi": "Viết chữ và số rõ ràng, thẳng hàng, sạch đẹp",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 3",
+        "phonetic": "",
+        "meaning_vi": "Tính nhẩm cẩn thận và kiểm tra lại kết quả",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 4",
+        "phonetic": "",
+        "meaning_vi": "Hoàn thành đủ cả phần Trắc nghiệm và Tự luận",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "67 - 24 =",
+        "a": "43"
+      },
+      {
+        "q": "89 - 52 =",
+        "a": "37"
+      },
+      {
+        "q": "90 - 30 =",
+        "a": "60"
+      },
+      {
+        "q": "58 - 18 =",
+        "a": "40"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Kết quả của phép tính 78 - 35 là:",
+        "options": [
+          "43",
+          "42",
+          "53",
+          "33"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "78 - 35 = 43."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 96 - 42 là:",
+        "options": [
+          "54",
+          "44",
+          "52",
+          "64"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "96 - 42 = 54."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 80 - 50 là:",
+        "options": [
+          "30",
+          "40",
+          "20",
+          "35"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "80 - 50 = 30."
+      },
+      {
+        "question_stem": "Cửa hàng có 65 quả bóng bay, đã bán đi 23 quả. Còn lại:",
+        "options": [
+          "42 quả bóng",
+          "43 quả bóng",
+          "32 quả bóng",
+          "88 quả bóng"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "65 - 23 = 42."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Kết quả của 76 - 24 là _________.",
+        "correct_word": "52",
+        "first_letter_hint": "5"
+      },
+      {
+        "sentence_with_blank": "Kết quả của 85 - 41 là _________.",
+        "correct_word": "44",
+        "first_letter_hint": "4"
+      },
+      {
+        "sentence_with_blank": "Kết quả của 99 - 55 là _________.",
+        "correct_word": "44",
+        "first_letter_hint": "4"
+      },
+      {
+        "sentence_with_blank": "Kết quả của 60 - 20 là _________.",
+        "correct_word": "40",
+        "first_letter_hint": "4"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "42 / bằng / 65 / trừ / 23 / .",
+        "correct_sentence": "65 trừ 23 bằng 42."
+      },
+      {
+        "scrambled_text": "50 / bằng / 80 / trừ / 30 / .",
+        "correct_sentence": "80 trừ 30 bằng 50."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập đọc hiểu / lời văn (Toán 1)",
+        "passage_text": "Trên giá sách có 48 quyển truyện tranh. Các bạn học sinh đã mượn đi 16 quyển.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Trên giá sách còn lại bao nhiêu quyển truyện?",
+            "answer": "32 quyển truyện (48 - 16 = 32)."
+          },
+          {
+            "id": 2,
+            "question": "Viết phép tính đúng.",
+            "answer": "48 - 16 = 32."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán Tiểu Học Chuẩn GDPT 2018 (Lớp 1 – Lớp 5)|1|Tuần 33: Độ dài xăng-ti-mét (cm), Xem giờ đúng & Lịch tuần lễ": {
+    "tracing_pool": [
+      {
+        "word": "Ghi nhớ 1",
+        "phonetic": "",
+        "meaning_vi": "Đọc kỹ đề bài trước khi khoanh hoặc điền số",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 2",
+        "phonetic": "",
+        "meaning_vi": "Viết chữ và số rõ ràng, thẳng hàng, sạch đẹp",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 3",
+        "phonetic": "",
+        "meaning_vi": "Tính nhẩm cẩn thận và kiểm tra lại kết quả",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ghi nhớ 4",
+        "phonetic": "",
+        "meaning_vi": "Hoàn thành đủ cả phần Trắc nghiệm và Tự luận",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "1 tuần lễ",
+        "a": "7 ngày"
+      },
+      {
+        "q": "Kim dài chỉ số 12",
+        "a": "giờ đúng"
+      },
+      {
+        "q": "Hôm qua của Thứ Năm",
+        "a": "Thứ Tư"
+      },
+      {
+        "q": "15 cm + 20 cm",
+        "a": "35 cm"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Đơn vị đo độ dài học ở Lớp 1 viết tắt là:",
+        "options": [
+          "cm (xăng-ti-mét)",
+          "kg",
+          "lít",
+          "giờ"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Xăng-ti-mét viết tắt là cm."
+      },
+      {
+        "question_stem": "Đoạn thẳng AB dài 12 cm, đoạn thẳng BC dài 6 cm. Cả hai đoạn dài:",
+        "options": [
+          "18 cm",
+          "6 cm",
+          "16 cm",
+          "20 cm"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "12 + 6 = 18 cm."
+      },
+      {
+        "question_stem": "Hôm nay là Thứ Tư, vậy ngày mai là:",
+        "options": [
+          "Thứ Năm",
+          "Thứ Ba",
+          "Thứ Sáu",
+          "Thứ Hai"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Sau Thứ Tư là Thứ Năm."
+      },
+      {
+        "question_stem": "Kim ngắn chỉ số 7, kim dài chỉ số 12. Đồng hồ chỉ:",
+        "options": [
+          "7 giờ đúng",
+          "12 giờ đúng",
+          "6 giờ đúng",
+          "8 giờ đúng"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Kim dài chỉ số 12 là giờ đúng."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Một tuần lễ có _________ ngày.",
+        "correct_word": "7",
+        "first_letter_hint": "7"
+      },
+      {
+        "sentence_with_blank": "Hôm nay là Thứ Hai, ngày mai là Thứ _________.",
+        "correct_word": "Ba",
+        "first_letter_hint": "B"
+      },
+      {
+        "sentence_with_blank": "25 cm - 10 cm = _________ cm.",
+        "correct_word": "15",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Kim ngắn chỉ số 9, kim dài chỉ số 12 là _________ giờ.",
+        "correct_word": "9",
+        "first_letter_hint": "9"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "7 ngày / Một tuần lễ / có / .",
+        "correct_sentence": "Một tuần lễ có 7 ngày."
+      },
+      {
+        "scrambled_text": "30 cm / bằng / 18 cm + 12 cm / .",
+        "correct_sentence": "18 cm + 12 cm bằng 30 cm."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bài tập đọc hiểu / lời văn (Toán 1)",
+        "passage_text": "Mỗi sáng, bé Minh thức dậy lúc 6 giờ đúng và đi học lúc 7 giờ đúng từ Thứ Hai đến Thứ Sáu.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Bé Minh thức dậy lúc mấy giờ?",
+            "answer": "6 giờ đúng."
+          },
+          {
+            "id": 2,
+            "question": "Mỗi tuần bé Minh đi học mấy ngày?",
+            "answer": "5 ngày (từ Thứ Hai đến Thứ Sáu)."
+          }
+        ]
+      }
+    ]
+  }
+}
