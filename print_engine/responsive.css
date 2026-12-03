@@ -101,8 +101,16 @@
 /* --- Điện thoại di động (< 768px): đóng/mở bộ lọc qua Alpine mobileFilterOpen --- */
 @media (max-width: 767.98px) {
     .edtech-navbar {
-        padding: 6px 10px;
+        padding: 6px 8px;
+        gap: 6px;
     }
+
+    .edtech-navbar .ed-nav-btn { min-height: 34px; padding: 0.32rem 0.6rem; font-size: 0.82rem; }
+    .edtech-navbar .ed-nav-cta { min-height: 34px; padding: 0.34rem 0.65rem; font-size: 0.82rem; }
+    .edtech-navbar-tools { width: 100%; flex-wrap: nowrap; gap: 6px; }
+    .edtech-navbar-tools .ed-dd { flex: 1 1 0; min-width: 0; }
+    .edtech-navbar-tools .ed-dd > .btn { width: 100%; justify-content: center; }
+    .edtech-navbar-tools .ed-dd-menu { max-width: calc(100vw - 16px); }
 
     .edtech-brand-sub {
         display: none !important;
@@ -205,21 +213,49 @@
         font-weight: 600;
     }
 
-    body.mobile-reflow-mode:not(.is-printing-now):not(.is-exporting-pdf) .ex-match-table,
-    body.mobile-reflow-mode:not(.is-printing-now):not(.is-exporting-pdf) .ex-match-table tbody,
-    body.mobile-reflow-mode:not(.is-printing-now):not(.is-exporting-pdf) .ex-match-table tr,
-    body.mobile-reflow-mode:not(.is-printing-now):not(.is-exporting-pdf) .ex-match-table td {
-        display: block !important;
+    body.mobile-reflow-mode:not(.is-printing-now):not(.is-exporting-pdf) .ex-match-table {
+        display: table !important;
         width: 100% !important;
-        font-size: 0.95rem !important;
+        table-layout: fixed !important;
+        border-collapse: separate !important;
+        border-spacing: 0 6px !important;
+        font-size: 0.88rem !important;
+    }
+
+    body.mobile-reflow-mode:not(.is-printing-now):not(.is-exporting-pdf) .ex-match-table tbody {
+        display: table-row-group !important;
     }
 
     body.mobile-reflow-mode:not(.is-printing-now):not(.is-exporting-pdf) .ex-match-table tr {
+        display: table-row !important;
         background: #f8fafc;
-        border: 1.5px solid #cbd5e1;
-        border-radius: 10px;
-        margin-bottom: 8px;
-        padding: 6px;
+    }
+
+    body.mobile-reflow-mode:not(.is-printing-now):not(.is-exporting-pdf) .ex-match-table td {
+        display: table-cell !important;
+        vertical-align: middle !important;
+        padding: 8px 6px !important;
+        border-top: 1.5px solid #cbd5e1 !important;
+        border-bottom: 1.5px solid #cbd5e1 !important;
+        word-break: break-word;
+    }
+
+    body.mobile-reflow-mode:not(.is-printing-now):not(.is-exporting-pdf) .ex-match-table td:first-child {
+        width: 42% !important;
+        border-left: 1.5px solid #cbd5e1 !important;
+        border-radius: 10px 0 0 10px;
+    }
+
+    body.mobile-reflow-mode:not(.is-printing-now):not(.is-exporting-pdf) .ex-match-table td:nth-child(2) {
+        width: 18% !important;
+        text-align: center !important;
+        padding: 6px 2px !important;
+    }
+
+    body.mobile-reflow-mode:not(.is-printing-now):not(.is-exporting-pdf) .ex-match-table td:last-child {
+        width: 40% !important;
+        border-right: 1.5px solid #cbd5e1 !important;
+        border-radius: 0 10px 10px 0;
     }
 
     body.mobile-reflow-mode:not(.is-printing-now):not(.is-exporting-pdf) .a4-footer-bar {

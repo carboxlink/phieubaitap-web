@@ -162,14 +162,14 @@ request.query_params.get('wid') else '/' -%}
                 </button>
 
                 <a href="/my-worksheets" class="btn ed-nav-btn ed-nav-neutral rounded-pill"
-                    title="Kho đề đã lưu trên máy này">
-                    <i class="ti ti-folder"></i><span>Tủ đề đã lưu</span>
+                    title="Kho đề đã lưu trên máy này" aria-label="Tủ đề đã lưu">
+                    <i class="ti ti-folder"></i><span class="d-none d-sm-inline">Tủ đề đã lưu</span>
                 </a>
 
                 <a href="https://t.me/+BDNeNnXS3uozNzI1" target="_blank" rel="noopener noreferrer"
                     id="btn-navbar-feedback" class="btn ed-nav-btn ed-nav-feedback rounded-pill"
-                    title="Góp ý, báo lỗi đề hoặc đề xuất bài học mới qua Telegram">
-                    <i class="ti ti-brand-telegram"></i><span>Góp ý</span>
+                    title="Góp ý, báo lỗi đề hoặc đề xuất bài học mới qua Telegram" aria-label="Góp ý">
+                    <i class="ti ti-brand-telegram"></i><span class="d-none d-sm-inline">Góp ý</span>
                 </a>
 
                 {{ render_quick_pdf_menu('btn-navbar-quickpdf', 'btn btn-danger ed-nav-cta rounded-pill shadow-sm') }}
