@@ -6,19 +6,13 @@
 
 {% macro render_teacher_assistant_toolbar(short_id='8f2a9', style='standard', worksheet=None, seo_info=None) -%}
 <div class="ta-toolbar-wrap no-print d-print-none" role="region" aria-label="Trợ lý Giáo viên Thông minh">
-    <div class="ta-toolbar-card py-2" x-data="{ openAdv: false, openInfo: false }">
+    <div class="ta-toolbar-card py-2" x-data="{ openInfo: false }">
         {% if worksheet %}
         <h1 class="visually-hidden">{{ worksheet.worksheet_title }}</h1>
         {% endif %}
 
         <div class="ta-slim-bar">
             <div class="ta-slim-left">
-                <button type="button" class="btn btn-sm fw-bold ta-slim-btn"
-                        :class="showAnswers ? 'btn-success' : 'btn-outline-secondary'"
-                        @click="showAnswers = !showAnswers; onToggleAnswers()">
-                    <i class="ti ti-circle-check"></i>
-                    <span x-text="showAnswers ? 'Đang hiện Đáp án' : 'Xem Đáp án'">Xem Đáp án</span>
-                </button>
                 <button type="button" id="btn-shuffle-variant"
                         class="btn btn-outline-secondary btn-sm fw-bold ta-slim-btn"
                         @click="shuffleNextCode()"
@@ -37,133 +31,50 @@
             </div>
 
             <div class="ta-slim-right">
-                <button type="button" class="btn btn-sm fw-bold ta-slim-btn"
-                        :class="openAdv ? 'btn-primary' : 'btn-outline-primary'"
-                        @click="openAdv = !openAdv; if(openAdv) openInfo = false"
-                        :aria-expanded="openAdv.toString()">
-                    <i class="ti ti-adjustments-horizontal"></i>
-                    <span>Tùy chỉnh GV</span>
-                    <i class="ti" :class="openAdv ? 'ti-chevron-up' : 'ti-chevron-down'"></i>
-                </button>
-                {% if seo_info %}
-                <button type="button" class="btn btn-ghost-secondary btn-sm fw-bold ta-slim-btn"
-                        @click="openInfo = !openInfo; if(openInfo) openAdv = false"
-                        :aria-expanded="openInfo.toString()"
-                        title="Nguồn chuẩn hóa GDPT 2018 & thông số đề">
-                    <i class="ti ti-info-circle"></i>
-                    <span class="d-none d-sm-inline">Thông tin đề</span>
-                </button>
-                {% endif %}
-            </div>
-        </div>
-
-        <div class="pt-2 mt-2 border-top" x-show="openAdv" x-cloak x-transition.opacity.duration.150ms>
-            <div class="ta-row">
-            <!-- CỤM 1 (TRÁI): BỘ 4 MÃ -->
-            <div class="ta-group">
-                <button type="button" id="btn-batch-pack-4"
-                        class="btn btn-warning text-dark ta-action-btn"
-                        onclick="window.triggerBatchExamPack && triggerBatchExamPack()"
-                        title="Xuất liền 1 mạch đủ 4 Mã đề 101, 102, 103, 104 kèm Bảng Đáp Án Tổng Hợp 4 cột">
-                    <i class="ti ti-files"></i><span>Bộ 4 Mã</span>
-                </button>
-            </div>
-
-            <!-- CỤM 2 (GIỮA): TÙY CHỈNH TRỰC TIẾP TRÊN TỜ ĐỀ (SỬA CHỮ, CỠ CHỮ, ĐÁP ÁN) -->
-            <div class="d-inline-flex flex-wrap align-items-center gap-2">
                 <button type="button" id="btn-live-edit-paper"
-                        class="btn ta-action-btn"
+                        class="btn btn-sm fw-bold ta-slim-btn"
                         :class="liveEditMode ? 'btn-warning text-dark shadow-sm' : 'btn-outline-dark'"
-                        @click="toggleLiveEdit()">
+                        @click="toggleLiveEdit()"
+                        title="Bật chế độ sửa trực tiếp chữ trên giấy A4">
                     <i class="ti ti-pencil"></i>
-                    <span x-text="liveEditMode ? 'Đang sửa trên giấy (Xong)' : 'Sửa chữ trực tiếp'">Sửa chữ trực tiếp</span>
+                    <span x-text="liveEditMode ? 'Xong' : 'Sửa chữ'">Sửa chữ</span>
                 </button>
 
-                <div class="ta-group" role="group" aria-label="Cỡ chữ bản in A4">
+                <div class="ta-code-strip" role="group" aria-label="Cỡ chữ và dòng kẻ bản in A4">
                     <button type="button" class="ta-code-btn" @click="adjustSheetFont(-5)"
-                            :disabled="fontScale <= 80" aria-label="Giảm cỡ chữ"
-                            title="Giảm cỡ chữ 5%">A−</button>
+                            :disabled="fontScale <= 80" aria-label="Giảm cỡ chữ" title="Giảm cỡ chữ 5%">A−</button>
                     <span class="ta-font-scale" aria-live="polite" x-text="fontScale + '%'">100%</span>
                     <button type="button" class="ta-code-btn" @click="adjustSheetFont(5)"
-                            :disabled="fontScale >= 150" aria-label="Tăng cỡ chữ"
-                            title="Tăng cỡ chữ 5%">A+</button>
+                            :disabled="fontScale >= 150" aria-label="Tăng cỡ chữ" title="Tăng cỡ chữ 5%">A+</button>
                     <button type="button" class="ta-code-btn" @click="setSheetFont(100)"
-                            :disabled="fontScale === 100" aria-label="Đặt lại cỡ chữ"
-                            title="Đặt lại cỡ chữ 100%">↺</button>
+                            :disabled="fontScale === 100" aria-label="Đặt lại cỡ chữ" title="Đặt lại cỡ chữ 100%">↺</button>
                     <button type="button" id="btn-toggle-lines" class="ta-code-btn"
                             :class="{ 'is-active': writingLines }"
                             @click="writingLines = !writingLines"
-                            title="Bật/tắt dòng kẻ viết bài của học sinh để in gọn hơn">
+                            title="Bật/tắt dòng kẻ viết bài của học sinh">
                         <i class="ti ti-line-dashed me-1"></i>Dòng kẻ
                     </button>
                 </div>
 
-                <div class="ta-group px-2" title="Tự động đính kèm 1 tờ A4 Bảng đáp án & hướng dẫn chấm ở cuối đề">
-                    <label class="form-check form-switch m-0 d-inline-flex align-items-center gap-2" style="cursor: pointer;">
-                        <input id="chk-teacher-answer-sheet" class="form-check-input m-0" type="checkbox"
-                               x-model="showAnswers" @change="onToggleAnswers()">
-                        <span class="fw-bold text-dark" style="font-size: 0.8rem;">
-                            <i class="ti ti-circle-check text-success me-1"></i>Kèm Đáp Án
-                        </span>
-                    </label>
-                </div>
-            </div>
+                <label class="ta-code-strip px-2 m-0 d-inline-flex align-items-center gap-2" style="cursor: pointer; min-height: 32px;"
+                       title="Tự động đính kèm 1 tờ A4 Bảng đáp án & hướng dẫn chấm ở cuối đề">
+                    <input id="chk-teacher-answer-sheet" class="form-check-input m-0" type="checkbox"
+                           x-model="showAnswers" @change="onToggleAnswers()">
+                    <span class="fw-bold text-dark" style="font-size: 0.78rem; white-space: nowrap;">
+                        <i class="ti ti-circle-check text-success me-1"></i>Kèm Đáp Án
+                    </span>
+                </label>
 
-            <!-- CỤM 3 (PHẢI): LƯU TỦ ĐỀ, GIAO BÀI THI ONLINE & BẢNG ĐIỂM -->
-            <div class="d-inline-flex flex-wrap align-items-center gap-2">
-                <a href="/practice/{{ short_id }}?style={{ style }}"
-                   id="btn-student-practice"
-                   class="btn btn-outline-primary ta-action-btn"
-                   title="Mở chế độ học sinh tự làm bài và chấm điểm tự động (ẩn đáp án)">
-                    <i class="ti ti-school"></i><span>Học sinh làm bài</span>
-                </a>
-                <button type="button" id="btn-save-cabinet"
-                        class="btn btn-outline-success ta-action-btn"
-                        :disabled="cabinetSaving"
-                        @click="saveToCabinet()">
-                    <i class="ti ti-device-floppy"></i>
-                    <span x-text="cabinetSaving ? 'Đang lưu...' : 'Lưu vào Tủ đề'">Lưu vào Tủ đề</span>
+                {% if seo_info %}
+                <button type="button" class="btn btn-sm fw-bold ta-slim-btn"
+                        :class="openInfo ? 'btn-primary' : 'btn-outline-secondary'"
+                        @click="openInfo = !openInfo"
+                        :aria-expanded="openInfo.toString()"
+                        title="Nguồn chuẩn hóa GDPT 2018 &amp; thông số đề">
+                    <i class="ti ti-info-circle"></i><span>Thông tin đề</span>
                 </button>
-
+                {% endif %}
             </div>
-        </div>
-
-        <!-- DẢI CHỌN NHANH ĐỀ MẪU 1-CLICK -->
-        <div class="ta-quick-templates">
-            <span class="text-secondary fw-bold" style="font-size: 0.78rem;">
-                <i class="ti ti-bolt text-amber me-1"></i>Đổi nhanh mẫu đề:
-            </span>
-            <button type="button" class="ta-tpl-pill" data-tpl="pre_primary_fun" onclick="quickApplyTemplate('pre_primary_fun')">
-                🎨 Tô màu &amp; Nối hình (5–6 tuổi)
-            </button>
-            <button type="button" class="ta-tpl-pill" data-tpl="math_vertical" onclick="quickApplyTemplate('math_vertical')">
-                🧮 Đặt tính rồi tính
-            </button>
-            <button type="button" class="ta-tpl-pill" data-tpl="math_clock" onclick="quickApplyTemplate('math_clock')">
-                🕒 Xem đồng hồ SVG
-            </button>
-            <button type="button" class="ta-tpl-pill" data-tpl="exam_15m" onclick="quickApplyTemplate('exam_15m')">
-                ⏱️ Ôn tập 15 phút
-            </button>
-            <button type="button" class="ta-tpl-pill" data-tpl="exam_term" onclick="quickApplyTemplate('exam_term')">
-                📋 Kiểm tra định kỳ 45p
-            </button>
-            <button type="button" class="ta-tpl-pill" data-tpl="visual" onclick="quickApplyTemplate('visual')">
-                🖼️ Phiếu có hình Tiểu học
-            </button>
-            <button type="button" class="ta-tpl-pill" data-tpl="exam_trangnguyen" onclick="quickApplyTemplate('exam_trangnguyen')">
-                🏆 Đề Trạng Nguyên / Violympic
-            </button>
-            <button type="button" class="ta-tpl-pill" data-tpl="exam_lop10" onclick="quickApplyTemplate('exam_lop10')">
-                🎯 Đề thi vào lớp 10
-            </button>
-            <button type="button" class="ta-tpl-pill" data-tpl="exam_thpt" onclick="quickApplyTemplate('exam_thpt')">
-                🎯 Đề luyện thi tổng hợp
-            </button>
-            <button type="button" class="ta-tpl-pill" data-tpl="exam_toeic" onclick="quickApplyTemplate('exam_toeic')">
-                💼 Đề TOEIC 50 câu chuẩn ETS
-            </button>
-        </div>
         </div>
 
         {% if seo_info %}
@@ -237,14 +148,39 @@
             <i class="ti ti-headphones"></i><span>Lưu Voice</span>
         </button>
         {% endif %}
-        <button type="button" class="btn btn-outline-success"
-                onclick="window.triggerBatchExamPack && triggerBatchExamPack(10)"
-                title="Tạo &amp; tải nhanh 10 mã đề tương tự (101–110) kèm Bảng Đáp Án Tổng Hợp">
-            <i class="ti ti-files"></i><span>Bộ 10 đề PDF</span>
+        {{ render_quick_pdf_menu('btn-dock-quickpdf', 'btn btn-danger shadow-sm', true) }}
+        {{ render_print_menu('btn-dock-print', 'btn btn-primary px-3 shadow-sm', true) }}
+    </div>
+</div>
+{%- endmacro %}
+{% macro render_quick_pdf_menu(btn_id='btn-quickpdf', btn_class='btn btn-danger', drop_up=false) -%}
+<div class="ed-dd no-print d-print-none" x-data="{ open: false }" @click.outside="open = false" @keydown.escape.window="open = false">
+    <button type="button" id="{{ btn_id }}" class="{{ btn_class }}" @click="open = !open" :aria-expanded="open.toString()"
+            aria-haspopup="true" title="Tải thẳng file PDF về máy (1 đề hoặc bộ 10 đề)">
+        <i class="ti ti-download"></i><span>Tải PDF</span><i class="ti" :class="open ? 'ti-chevron-up' : 'ti-chevron-down'"></i>
+    </button>
+    <div class="ed-dd-menu{{ ' ed-dd-up' if drop_up else '' }}" x-show="open" x-cloak x-transition.opacity.duration.120ms role="menu">
+        <button type="button" class="ed-dd-item" role="menuitem" @click="open = false; window.triggerQuickPdf && triggerQuickPdf()">
+            <i class="ti ti-file-download"></i><span><b>Tải 1 đề (PDF)</b><small>Đề đang xem, tải thẳng về máy</small></span>
         </button>
-        <button type="button" class="btn btn-primary px-3 shadow-sm"
-                onclick="triggerSmartExportPDF({{ 'true' if is_vip_clean else 'false' }})">
-            <i class="ti ti-download"></i><span>Tải 1 đề PDF</span>
+        <button type="button" class="ed-dd-item" role="menuitem" @click="open = false; window.triggerQuickBatchPdf && triggerQuickBatchPdf()">
+            <i class="ti ti-files"></i><span><b>Tải bộ 10 đề (PDF)</b><small>Mã 101–110 + bảng đáp án tổng hợp</small></span>
+        </button>
+    </div>
+</div>
+{%- endmacro %}
+{% macro render_print_menu(btn_id='btn-print-menu', btn_class='btn btn-primary', drop_up=false) -%}
+<div class="ed-dd no-print d-print-none" x-data="{ open: false }" @click.outside="open = false" @keydown.escape.window="open = false">
+    <button type="button" id="{{ btn_id }}" class="{{ btn_class }}" @click="open = !open" :aria-expanded="open.toString()"
+            aria-haspopup="true" title="In giấy A4 chuẩn vector sắc nét (1 đề hoặc bộ 10 đề)">
+        <i class="ti ti-printer"></i><span>In A4</span><i class="ti" :class="open ? 'ti-chevron-up' : 'ti-chevron-down'"></i>
+    </button>
+    <div class="ed-dd-menu{{ ' ed-dd-up' if drop_up else '' }}" x-show="open" x-cloak x-transition.opacity.duration.120ms role="menu">
+        <button type="button" class="ed-dd-item" role="menuitem" @click="open = false; triggerSmartPrint(Boolean(window.__IS_VIP_USER))">
+            <i class="ti ti-printer"></i><span><b>In 1 đề A4</b><small>Đề đang xem, chữ vector sắc nét</small></span>
+        </button>
+        <button type="button" class="ed-dd-item" role="menuitem" @click="open = false; window.triggerBatchExamPack && triggerBatchExamPack(10)">
+            <i class="ti ti-files"></i><span><b>In bộ 10 đề A4</b><small>Mã 101–110 + bảng đáp án tổng hợp</small></span>
         </button>
     </div>
 </div>

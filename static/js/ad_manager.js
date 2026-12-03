@@ -144,10 +144,6 @@
         if (typeof window.ensureFreeWatermarkIntegrity === "function") {
             window.ensureFreeWatermarkIntegrity(true);
         }
-        if (typeof window.exportWorksheetPDF === "function") {
-            window.exportWorksheetPDF(true);
-            return;
-        }
         if (typeof window.triggerNativePrint === "function") {
             window.triggerNativePrint();
         } else {
@@ -180,10 +176,12 @@
             if (!btn) return;
             if (__printCountdownLeft > 0) {
                 btn.disabled = true;
-                btn.innerHTML = `<i class="ti ti-clock me-1"></i>Đang chuẩn bị file PDF... (${__printCountdownLeft}s)`;
+                btn.innerHTML = `<i class="ti ti-clock me-1"></i>Đang chuẩn bị bản in / PDF... (${__printCountdownLeft}s)`;
             } else {
                 btn.disabled = false;
-                btn.innerHTML = '<i class="ti ti-download me-1"></i>Đang tự động tải file PDF...';
+                btn.innerHTML = /pdf$/.test(__pendingActionType) && __pendingActionType !== "pdf"
+                    ? '<i class="ti ti-download me-1"></i>Đang tạo file PDF để tải về...'
+                    : '<i class="ti ti-printer me-1"></i>Đang mở In / Lưu PDF...';
             }
         };
         sync();
@@ -213,15 +211,19 @@
         if (__printCountdownLeft > 0) return;
         const act = __pendingActionType || "print";
         closeSmartPrintModal();
-        if (act === "batch" && typeof window.printBatchExamPackNow === "function") {
-            window.printBatchExamPackNow();
+        if ((act === "batch" || act === "batchpdf") && typeof window.printBatchExamPackNow === "function") {
+            window.printBatchExamPackNow(undefined, act === "batchpdf" ? "pdf" : "print");
+            return;
+        }
+        if (act === "quickpdf" && window.PBTQuickPdf) {
+            window.PBTQuickPdf.downloadCurrent().catch(() => {});
             return;
         }
         executeActualOutput(act);
     }
 
     function triggerSmartPrint(isVip, actionType) {
-        const act = actionType === "pdf" ? "pdf" : (actionType === "batch" ? "batch" : "print");
+        const act = ["pdf", "batch", "quickpdf", "batchpdf"].includes(actionType) ? actionType : "print";
         __pendingActionType = act;
         closeSmartPrintModal();
         const modal = document.getElementById("modal-print-interstitial");
@@ -246,6 +248,10 @@
     window.smartAdSlot = createSmartAdComponent;
     window.triggerSmartPrint = triggerSmartPrint;
     window.triggerSmartExportPDF = function (isVip) { triggerSmartPrint(isVip, "pdf"); };
+    window.triggerQuickPdf = function () { triggerSmartPrint(Boolean(window.__IS_VIP_USER), "quickpdf"); };
+    window.triggerQuickBatchPdf = function () {
+        if (typeof window.triggerBatchExamPack === "function") window.triggerBatchExamPack(10, "pdf");
+    };
     window.proceedFreeOutputNow = proceedFreeOutputNow;
     window.cancelSmartPrint = closeSmartPrintModal;
 

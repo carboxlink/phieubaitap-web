@@ -1,6 +1,6 @@
 {% from "macros/ad_slots.html" import render_ad_slot with context -%}
 {% from "partials/seo_geo_blocks.html" import render_geo_summary_box, render_geo_topic_cluster -%}
-{% from "partials/teacher_toolbar.html" import render_teacher_assistant_toolbar, render_bottom_paper_dock, render_coffee_sponsor_card -%}
+{% from "partials/teacher_toolbar.html" import render_teacher_assistant_toolbar, render_bottom_paper_dock, render_coffee_sponsor_card, render_quick_pdf_menu, render_print_menu -%}
 {% set active_user = current_user if current_user is defined else user -%}
 {% set is_student_mode = True if (student_mode is defined and student_mode) else False -%}
 {% set is_vip_clean = True if (effective_is_vip is defined and effective_is_vip) else (True if (active_user and
@@ -172,18 +172,9 @@ request.query_params.get('wid') else '/' -%}
                     <i class="ti ti-brand-telegram"></i><span>Góp ý</span>
                 </a>
 
-                <button type="button" id="btn-navbar-batch-10"
-                    class="btn ed-nav-btn ed-nav-batch rounded-pill"
-                    onclick="window.triggerBatchExamPack && triggerBatchExamPack(10)"
-                    title="Tạo nhanh 10 mã đề trộn khác nhau (101–110) kèm Bảng Đáp Án Tổng Hợp 10 cột để tải PDF">
-                    <i class="ti ti-files"></i><span>Bộ 10 đề PDF</span>
-                </button>
+                {{ render_quick_pdf_menu('btn-navbar-quickpdf', 'btn btn-danger ed-nav-cta rounded-pill shadow-sm') }}
 
-                <button type="button" id="btn-navbar-pdf" class="btn btn-primary ed-nav-cta rounded-pill shadow-sm"
-                    onclick="triggerSmartExportPDF(Boolean(window.__IS_VIP_USER))"
-                    title="Tự động tạo và tải xuống file PDF phiếu bài tập (chuẩn khổ A4)">
-                    <i class="ti ti-download"></i><span>Tải 1 đề PDF</span>
-                </button>
+                {{ render_print_menu('btn-navbar-print', 'btn btn-primary ed-nav-cta rounded-pill shadow-sm') }}
             </div>
 
         </div>
@@ -301,22 +292,30 @@ request.query_params.get('wid') else '/' -%}
                             <span>Xuất bản &amp; In giấy A4</span>
                         </div>
 
-                        <!-- Cụm nút Nghe phát âm (chỉ Tiếng Anh), Tải PDF & Nút In A4 -->
+                        <!-- Cụm nút Nghe phát âm (chỉ Tiếng Anh), Tải PDF & In A4 (1 đề / 10 đề) -->
                         <div class="edtech-print-grid">
+                            <button id="btn-download-pdf" type="button" class="btn btn-danger fw-bold"
+                                onclick="window.triggerQuickPdf && triggerQuickPdf()">
+                                <i class="ti ti-file-download me-1"></i>Tải 1 đề PDF
+                            </button>
+                            <button type="button" class="btn btn-outline-danger fw-bold"
+                                onclick="window.triggerQuickBatchPdf && triggerQuickBatchPdf()">
+                                <i class="ti ti-files me-1"></i>Tải 10 đề PDF
+                            </button>
+                            <button type="button" id="btn-sidebar-print" class="btn btn-primary fw-bold"
+                                onclick="triggerSmartPrint(Boolean(window.__IS_VIP_USER))">
+                                <i class="ti ti-printer me-1"></i>In 1 đề A4
+                            </button>
+                            <button type="button" class="btn btn-outline-primary fw-bold"
+                                onclick="window.triggerBatchExamPack && triggerBatchExamPack(10)">
+                                <i class="ti ti-files me-1"></i>In 10 đề A4
+                            </button>
                             {% if current_lang == "🇬🇧 Tiếng Anh" %}
-                            <a href="/q/{{ short_id }}" target="_blank" class="btn btn-outline-primary fw-bold px-2"
-                                title="Mở trang nghe phát âm">
+                            <a href="/q/{{ short_id }}" target="_blank" class="btn btn-outline-secondary fw-bold px-2"
+                                style="grid-column: 1 / -1;" title="Mở trang nghe phát âm">
                                 <i class="ti ti-headphones me-1"></i>Nghe phát âm
                             </a>
                             {% endif %}
-                            <button id="btn-download-pdf" type="button" class="btn btn-danger fw-bold"
-                                onclick="triggerSmartExportPDF({{ 'true' if is_vip_clean else 'false' }})">
-                                <i class="ti ti-download me-1"></i>Tải PDF
-                            </button>
-                            <button type="button" id="btn-sidebar-print" class="btn btn-primary fw-bold btn-main-print"
-                                onclick="triggerSmartPrint(Boolean(window.__IS_VIP_USER))">
-                                <i class="ti ti-printer me-1"></i>IN GIẤY A4
-                            </button>
                         </div>
 
                         <div class="text-secondary small mt-2 fw-semibold">
@@ -872,7 +871,7 @@ request.query_params.get('wid') else '/' -%}
                     </div>
                     <button type="button" id="btn-proceed-print-countdown" class="btn btn-primary fw-bold w-100"
                         disabled onclick="proceedFreeOutputNow()">
-                        <i class="ti ti-clock me-1"></i>Đang chuẩn bị file PDF... (5s)
+                        <i class="ti ti-clock me-1"></i>Đang chuẩn bị bản in / PDF... (5s)
                     </button>
                 </div>
             </div>
@@ -1002,6 +1001,7 @@ request.query_params.get('wid') else '/' -%}
     <script src="/print_engine/exam_answer_key.js"></script>
     <script src="/print_engine/teacher_assistant.js"></script>
     <script src="/print_engine/batch_exam_pack.js"></script>
+    <script src="/print_engine/quick_pdf.js"></script>
     <script src="/print_engine/wizard.js"></script>
     <script src="/print_engine/history_nav.js"></script>
     <script src="/print_engine/voice.js"></script>
@@ -1355,63 +1355,13 @@ request.query_params.get('wid') else '/' -%}
             window.triggerSmartPrint = function () { triggerNativePrint(); };
         }
 
-        // Xuất trực tiếp file PDF chuẩn A4 (khớp lề 10mm với @page; thu hồi VIP trên bản Free)
+        // Xuất / In trực tiếp chuẩn A4 vector qua window.print()
         function exportWorksheetPDF(skipGate) {
-            if (!window.__IS_VIP_USER && !skipGate && typeof window.triggerSmartExportPDF === "function") {
-                window.triggerSmartExportPDF(false);
+            if (!window.__IS_VIP_USER && !skipGate && typeof window.triggerSmartPrint === "function") {
+                window.triggerSmartPrint(false);
                 return;
             }
-            document.body.classList.add("is-exporting-pdf");
-            if (window.PBTGuard && typeof window.PBTGuard.authorizePrint === "function") {
-                window.PBTGuard.authorizePrint();
-            }
-            if (typeof ensureFreeWatermarkIntegrity === "function") ensureFreeWatermarkIntegrity(true);
-            const btn = document.getElementById("btn-download-pdf");
-            const wrapper = document.getElementById("a4-sheets-wrapper");
-            if (!wrapper || typeof html2pdf === "undefined") {
-                document.body.classList.remove("is-exporting-pdf");
-                triggerNativePrint();
-                return;
-            }
-
-            const origText = btn ? btn.innerHTML : "";
-            if (btn) {
-                btn.innerHTML = "⏳ Đang tạo PDF...";
-                btn.disabled = true;
-            }
-
-            applyFitMode();
-            resetA4ScaleForPrint();
-
-            const safeUnit = (CURRENT_UNIT || "Worksheet").replace(/[^a-zA-Z0-9_\u00C0-\u1EF9\s-]/g, "").trim().replace(/\s+/g, "_");
-            const opt = {
-                margin: [10, 10, 10, 10],
-                filename: `PhieuBaiTap_${safeUnit}.pdf`,
-                image: { type: 'jpeg', quality: 0.98 },
-                html2canvas: { scale: 2, useCORS: true, logging: false },
-                jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' },
-                pagebreak: { mode: ['css', 'legacy'] }
-            };
-
-            const restoreScreenAfterPdf = () => {
-                document.body.classList.remove("is-exporting-pdf", "is-printing-now");
-                if (window.PBTGuard && typeof window.PBTGuard.revokePrint === "function") {
-                    window.PBTGuard.revokePrint();
-                }
-                if (typeof syncAllWatermarks === "function") syncAllWatermarks();
-                if (btn) {
-                    btn.innerHTML = origText;
-                    btn.disabled = false;
-                }
-                applyFitMode();
-            };
-
-            html2pdf().set(opt).from(wrapper).save().then(() => {
-                restoreScreenAfterPdf();
-            }).catch(() => {
-                restoreScreenAfterPdf();
-                triggerNativePrint();
-            });
+            triggerNativePrint();
         }
 
         window.addEventListener("resize", () => {

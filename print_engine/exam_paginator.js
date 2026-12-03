@@ -6,15 +6,19 @@
 
 const SINGLE_PAGE_MIN_SCALE = 0.76;
 
-function _sheetMaxBodyBottom(sheet, safetyPx = 8) {
+function _sheetMaxBodyBottom(sheet, safetyPx = 12) {
     const cs = getComputedStyle(sheet);
     const rect = sheet.getBoundingClientRect();
     const scale = sheet.offsetHeight ? (rect.height / sheet.offsetHeight) : 1;
     const pageH = parseFloat(cs.minHeight) || (297 * 96 / 25.4);
+    const padTop = parseFloat(cs.paddingTop) || 0;
     const padBottom = parseFloat(cs.paddingBottom) || 0;
+    // Vừa cả giấy A4 lẫn Letter (vùng in Letter 279.4mm - 2 x 10mm lề = 259.4mm)
+    const letterBottom = padTop + 259.4 * 96 / 25.4;
+    const usableBottom = Math.min(pageH - padBottom, letterBottom);
     const footer = sheet.querySelector(":scope > .a4-footer-bar");
     const footerH = footer ? footer.offsetHeight + 4 : 0;
-    return rect.top + (pageH - padBottom - footerH - safetyPx) * scale;
+    return rect.top + (usableBottom - footerH - safetyPx) * scale;
 }
 
 function _bodyContentBottom(bodyEl) {

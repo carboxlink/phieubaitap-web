@@ -87,6 +87,8 @@
 .ta-slim-left, .ta-slim-right { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px; }
 .ta-slim-btn { min-height: 32px; padding: 0.25rem 0.65rem; font-size: 0.8rem; border-radius: 8px; white-space: nowrap; }
 .ta-code-strip { display: inline-flex; align-items: center; gap: 2px; background: #f1f5f9; border: 1px solid #e2e8f0; border-radius: 8px; padding: 2px; }
+.ta-code-strip .ta-code-btn { min-height: 28px; padding: 0.16rem 0.45rem; font-size: 0.78rem; }
+.ta-font-scale { font-size: 0.76rem; font-weight: 800; color: #334155; padding: 0 3px; min-width: 36px; text-align: center; }
 .ta-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; }
 
 .ta-group {
@@ -274,3 +276,12 @@ body.is-batch-pack-printing #a4-sheets-wrapper > .sheet:not(.batch-pack-sheet) {
 .batch-master-key-table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 11.5px; }
 .batch-master-key-table th, .batch-master-key-table td { border: 1px solid #334155; padding: 4px 6px; vertical-align: top; }
 .batch-master-key-table th { background: #f1f5f9; font-weight: 800; text-align: center; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+.ed-dd { position: relative; display: inline-flex; }
+.ed-dd-menu { position: absolute; right: 0; top: calc(100% + 6px); min-width: 255px; background: #fff; border: 1px solid #cbd5e1; border-radius: 12px; padding: 6px; box-shadow: 0 12px 28px rgba(15, 23, 42, 0.14); z-index: 1080; display: flex; flex-direction: column; gap: 3px; }
+.ed-dd-menu.ed-dd-up { top: auto; bottom: calc(100% + 6px); }
+.ed-dd-item { display: flex; align-items: flex-start; gap: 9px; width: 100%; border: 0; background: transparent; padding: 8px 10px; border-radius: 8px; text-align: left; cursor: pointer; color: #0f172a; transition: background 0.12s ease; }
+.ed-dd-item:hover { background: #eff6ff; color: #1d4ed8; }
+.ed-dd-item .ti { font-size: 1.15rem; margin-top: 2px; color: #2563eb; flex-shrink: 0; }
+.ed-dd-item b { display: block; font-size: 0.84rem; line-height: 1.25; }
+.ed-dd-item small { display: block; font-size: 0.72rem; color: #64748b; font-weight: 500; }

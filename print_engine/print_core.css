@@ -266,11 +266,12 @@ body.is-vip-user .a4-free-watermark { display: none !important; }
     }
 
     body.A4 .sheet, .A4 .sheet {
+        display: block !important;
         position: relative !important;
         transform: none !important;
         width: var(--a4-content-w) !important;
         max-width: 100% !important;
-        min-height: calc(var(--a4-content-h) - 1mm) !important;
+        min-height: 0 !important;
         height: auto !important;
         max-height: none !important;
         margin: 0 !important;
@@ -282,6 +283,14 @@ body.is-vip-user .a4-free-watermark { display: none !important; }
         page-break-inside: auto;
         break-after: page;
         page-break-after: always;
+    }
+
+    body.A4 .sheet > .a4-footer-bar,
+    .A4 .sheet > .a4-footer-bar {
+        margin-top: 8px !important;
+        break-inside: avoid !important;
+        break-before: avoid !important;
+        page-break-before: avoid !important;
     }
 
     /* The answer key is a separate print unit, never a continuation of the exam body. */

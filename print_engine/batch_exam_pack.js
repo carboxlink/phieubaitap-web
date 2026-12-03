@@ -7,6 +7,7 @@
     "use strict";
 
     let _pendingBatchCount = 4;
+    let _pendingBatchMode = "print";
 
     function _codesFor(n) {
         const cnt = Math.max(2, Math.min(10, Number(n) || 4));
@@ -95,16 +96,18 @@
         return sec;
     }
 
-    function triggerBatchExamPack(count) {
+    function triggerBatchExamPack(count, mode) {
         _pendingBatchCount = (Number(count) === 10) ? 10 : 4;
+        _pendingBatchMode = (mode === "pdf") ? "pdf" : "print";
         if (typeof window.triggerSmartPrint === "function") {
-            window.triggerSmartPrint(true, "batch");
+            window.triggerSmartPrint(true, _pendingBatchMode === "pdf" ? "batchpdf" : "batch");
             return;
         }
-        printBatchExamPackNow(_pendingBatchCount);
+        printBatchExamPackNow(_pendingBatchCount, _pendingBatchMode);
     }
 
-    function printBatchExamPackNow(count) {
+    function printBatchExamPackNow(count, mode) {
+        const outMode = mode || _pendingBatchMode;
         const wrapper = document.getElementById("a4-sheets-wrapper");
         if (!wrapper || typeof window.shuffleExamVariant !== "function") {
             if (typeof window.triggerNativePrint === "function") window.triggerNativePrint();
@@ -152,8 +155,9 @@
         // Khôi phục lại mã đề đang xem trên bàn làm việc
         window.shuffleExamVariant(origCode);
 
+        const masterKeySheet = buildMasterKeySheet(ansByCode, codes, titleText, fontClass, fontScale);
         clones.forEach(function (c) { wrapper.appendChild(c); });
-        wrapper.appendChild(buildMasterKeySheet(ansByCode, codes, titleText, fontClass, fontScale));
+        wrapper.appendChild(masterKeySheet);
         document.body.classList.add("is-batch-pack-printing");
 
         if (typeof window.resetA4ScaleForPrint === "function") window.resetA4ScaleForPrint();
@@ -162,17 +166,11 @@
             window.PBTGuard.authorizePrint();
         }
 
-        if (typeof html2pdf !== "undefined") {
-            document.body.classList.add("is-exporting-pdf");
-            const opt = {
-                margin: [10, 10, 10, 10],
-                filename: `PhieuBaiTap_Bo_${codes.length}_De_${codes[0]}-${codes[codes.length - 1]}.pdf`,
-                image: { type: "jpeg", quality: 0.92 },
-                html2canvas: { scale: 1.5, useCORS: true, logging: false },
-                jsPDF: { unit: "mm", format: "a4", orientation: "portrait" },
-                pagebreak: { mode: ["css", "legacy"] },
-            };
-            html2pdf().set(opt).from(wrapper).save().then(cleanupBatchExamPack).catch(cleanupBatchExamPack);
+        if (outMode === "pdf" && window.PBTQuickPdf) {
+            const fname = `PhieuBaiTap_Bo_${codes.length}_De_${codes[0]}-${codes[codes.length - 1]}.pdf`;
+            window.PBTQuickPdf.downloadSheets(clones.concat([masterKeySheet]), fname)
+                .catch(function () { /* đã báo lỗi cho người dùng */ })
+                .finally(cleanupBatchExamPack);
             return;
         }
 
